@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "note": "Headlines and links from public RSS feeds. News signal only; verify at the source. No retailer pages are scraped.",
  "feedStatus": {
   "pokebeach": "failed: HTTPError 500",
-  "googlenews-reprint": "ok (34 entries, 0 new matches)",
+  "googlenews-reprint": "ok (37 entries, 1 new matches)",
   "pokemon-com-news": "disabled"
  },
  "items": [
@@ -19,6 +19,20 @@
    ],
    "matched": [
     "restock"
+   ]
+  },
+  {
+   "id": "6f3b285a68b0",
+   "feed": "googlenews-reprint",
+   "title": "Pokémon Winds & Waves Release Date Speculation Rises From Gap In Anime Scheduling - Nintendo Life",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONDVROWVpUUpzeERHa1ZjRGJiZTFWVDFWSEs2TE56ZDl4UDgtYmloenZ0Y2YyRld1N0U2ZExsc2hjcnhlT0doYmRGdkJTMUVHUEZtQ2ZUOU16WDg0VUlfWlNvUWlwdUFoTmtycC0yYWRNOHk4a3pNNmJDTW9EdklEaUo1YUFmMzJBT2tmUV9tcUhPVzZKMG5fRENlU080eThnTGR4NjhqMWd5c1NSNnl1aU5aY2hxUHJZYWtsYVp4b1NRX1E?oc=5",
+   "published": "2026-11-27",
+   "firstSeen": "2026-11-29",
+   "classes": [
+    "release"
+   ],
+   "matched": [
+    "release date"
    ]
   },
   {
