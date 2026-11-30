@@ -1,208 +1,214 @@
 {
- "count": 514,
- "generated": "2026-11-29T16:58:17Z",
- "pinMismatch": [],
+ "count": 512,
+ "generated": "2026-11-30T21:28:35Z",
+ "pinMismatch": [
+  {
+   "got": "1st Edition",
+   "id": "kg-603931-unlimited",
+   "pin": "Unlimited"
+  }
+ ],
  "prices": {
   "ah-bundle": {
-   "low": 59.9,
-   "market": 76.74,
-   "mid": 89.39,
+   "low": 65.0,
+   "market": 74.14,
+   "mid": 85.99,
    "productId": 668541,
    "subType": "Normal"
   },
   "ah-etb": {
-   "low": 109.0,
-   "market": 129.01,
+   "low": 114.98,
+   "market": 128.09,
    "mid": 157.67,
    "productId": 668496,
    "subType": "Normal"
   },
   "bs-breeder": {
-   "low": 3.0,
-   "market": 8.58,
-   "mid": 6.14,
+   "low": 3.14,
+   "market": 8.73,
+   "mid": 6.0,
    "productId": 42422,
    "subType": "Normal"
   },
   "bs-clefairydoll": {
    "low": 3.01,
-   "market": 10.17,
-   "mid": 6.98,
+   "market": 10.29,
+   "mid": 6.99,
    "productId": 42416,
    "subType": "Normal"
   },
   "bs-computersearch": {
    "low": 0.75,
-   "market": 4.28,
-   "mid": 3.28,
+   "market": 3.97,
+   "mid": 3.36,
    "productId": 42417,
    "subType": "Normal"
   },
   "bs-devolutionspray": {
    "low": 1.5,
-   "market": 6.19,
-   "mid": 5.3,
+   "market": 6.06,
+   "mid": 5.26,
    "productId": 42418,
    "subType": "Normal"
   },
   "bs-imposteroak": {
    "low": 3.5,
-   "market": 8.0,
-   "mid": 6.88,
+   "market": 8.34,
+   "mid": 6.78,
    "productId": 86271,
    "subType": "Normal"
   },
   "bs-itemfinder": {
    "low": 3.82,
-   "market": 8.97,
-   "mid": 8.68,
+   "market": 8.82,
+   "mid": 8.67,
    "productId": 42420,
    "subType": "Normal"
   },
   "bs-lass": {
-   "low": 0.99,
-   "market": 3.13,
+   "low": 1.0,
+   "market": 3.17,
    "mid": 3.0,
    "productId": 42421,
    "subType": "Normal"
   },
   "bs-scoopup": {
-   "low": 1.99,
-   "market": 9.14,
+   "low": 1.8,
+   "market": 9.21,
    "mid": 7.99,
    "productId": 42423,
    "subType": "Normal"
   },
   "bs-superenergyremoval": {
    "low": 1.25,
-   "market": 4.88,
-   "mid": 3.25,
+   "market": 4.71,
+   "mid": 3.17,
    "productId": 42424,
    "subType": "Normal"
   },
   "bs-trader": {
    "low": 2.85,
-   "market": 5.16,
+   "market": 5.61,
    "mid": 5.0,
    "productId": 108648,
    "subType": "Normal"
   },
   "c30-etb": {
-   "low": 108.99,
-   "market": 117.36,
-   "mid": 134.99,
+   "low": 109.99,
+   "market": 117.23,
+   "mid": 134.17,
    "productId": 704143,
    "subType": "Normal"
   },
   "c30-pcetb": {
    "low": 245.0,
-   "market": 248.0,
-   "mid": 330.25,
+   "market": 264.56,
+   "mid": 350.0,
    "productId": 704144,
    "subType": "Normal"
   },
   "c30-poster": {
    "low": 19.0,
-   "market": 29.41,
-   "mid": 34.74,
+   "market": 30.75,
+   "mid": 33.99,
    "productId": 704153,
    "subType": "Normal"
   },
   "c30-upc": {
-   "low": 319.99,
-   "market": 319.97,
-   "mid": 385.0,
+   "low": 308.0,
+   "market": 296.38,
+   "mid": 370.0,
    "productId": 704190,
    "subType": "Normal"
   },
   "c30-upc-night": {
-   "low": 339.01,
-   "market": 346.01,
-   "mid": 400.0,
+   "low": 301.99,
+   "market": 345.51,
+   "mid": 403.96,
    "productId": 704191,
    "subType": "Normal"
   },
   "cr-etb": {
    "low": 55.0,
-   "market": 70.59,
+   "market": 72.15,
    "mid": 79.99,
    "productId": 684450,
    "subType": "Normal"
   },
   "fpic1": {
-   "low": 47.86,
-   "market": 50.3,
-   "mid": 64.95,
+   "low": 49.99,
+   "market": 53.37,
+   "mid": 64.36,
    "productId": 673436,
    "subType": "Normal"
   },
   "gy-151-130-165": {
    "low": 0.05,
-   "market": 0.32,
+   "market": 0.3,
    "mid": 0.35,
    "productId": 516693,
    "subType": "Holofoil"
   },
   "gy-151-130-165-rev": {
    "low": 0.5,
-   "market": 1.42,
-   "mid": 1.5,
+   "market": 1.46,
+   "mid": 1.51,
    "productId": 516693,
    "subType": "Reverse Holofoil"
   },
   "gy-ancient-origins-20-98": {
    "low": 0.25,
-   "market": 0.97,
-   "mid": 0.95,
+   "market": 0.99,
+   "mid": 0.97,
    "productId": 101441,
    "subType": "Normal"
   },
   "gy-ancient-origins-20-98-rev": {
-   "low": 1.99,
-   "market": 7.02,
-   "mid": 5.04,
+   "low": 2.41,
+   "market": 7.18,
+   "mid": 5.1,
    "productId": 101441,
    "subType": "Reverse Holofoil"
   },
   "gy-ancient-origins-21-98": {
-   "low": 34.99,
-   "market": 63.7,
-   "mid": 60.0,
+   "low": 33.51,
+   "market": 63.85,
+   "mid": 59.5,
    "productId": 101442,
    "subType": "Holofoil"
   },
   "gy-ancient-origins-21-98-rev": {
    "low": 39.42,
    "market": 68.2,
-   "mid": 63.63,
+   "mid": 64.21,
    "productId": 101442,
    "subType": "Reverse Holofoil"
   },
   "gy-base-set-2-7-130": {
    "low": 28.72,
    "market": 63.93,
-   "mid": 41.99,
+   "mid": 45.64,
    "productId": 42489,
    "subType": "Holofoil"
   },
   "gy-burning-shadows-33-147": {
    "low": 1.0,
-   "market": 2.96,
-   "mid": 3.01,
+   "market": 3.04,
+   "mid": 3.06,
    "productId": 138513,
    "subType": "Holofoil"
   },
   "gy-burning-shadows-33-147-rev": {
-   "low": 1.25,
+   "low": 1.49,
    "market": 3.36,
-   "mid": 3.52,
+   "mid": 3.53,
    "productId": 138513,
    "subType": "Reverse Holofoil"
   },
   "gy-call-of-legends-7-95": {
    "low": 99.98,
    "market": 147.11,
-   "mid": 154.99,
+   "mid": 152.24,
    "productId": 85999,
    "subType": "Holofoil"
   },
@@ -214,114 +220,114 @@
    "subType": "Reverse Holofoil"
   },
   "gy-celebrations-dark-gyarados-reprint-8-82": {
-   "low": 4.0,
-   "market": 4.76,
-   "mid": 6.3,
+   "low": 3.87,
+   "market": 4.79,
+   "mid": 6.29,
    "productId": 250294,
    "subType": "Holofoil"
   },
   "gy-destined-rivals-misty-s-49-182": {
-   "low": 14.07,
-   "market": 15.43,
-   "mid": 18.23,
+   "low": 15.0,
+   "market": 15.18,
+   "mid": 19.0,
    "productId": 633108,
    "subType": "Holofoil"
   },
   "gy-dragon-majesty-20-70": {
    "low": 1.88,
-   "market": 3.2,
-   "mid": 3.4,
+   "market": 3.23,
+   "mid": 3.5,
    "productId": 175382,
    "subType": "Holofoil"
   },
   "gy-dragon-majesty-20-70-rev": {
    "low": 19.06,
-   "market": 8.67,
+   "market": 9.26,
    "mid": 40.0,
    "productId": 175382,
    "subType": "Reverse Holofoil"
   },
   "gy-dragons-exalted-24-124": {
-   "low": 2.5,
-   "market": 3.34,
-   "mid": 3.88,
+   "low": 3.29,
+   "market": 3.32,
+   "mid": 3.5,
    "productId": 86000,
    "subType": "Normal"
   },
   "gy-dragons-exalted-24-124-rev": {
    "low": 20.0,
    "market": 26.2,
-   "mid": 29.95,
+   "mid": 34.98,
    "productId": 86000,
    "subType": "Reverse Holofoil"
   },
   "gy-evolutions-34-108": {
-   "low": 7.8,
-   "market": 10.48,
-   "mid": 11.27,
+   "low": 7.79,
+   "market": 10.42,
+   "mid": 10.99,
    "productId": 124047,
    "subType": "Holofoil"
   },
   "gy-evolutions-34-108-rev": {
-   "low": 6.66,
-   "market": 10.1,
+   "low": 6.15,
+   "market": 10.15,
    "mid": 11.0,
    "productId": 124047,
    "subType": "Reverse Holofoil"
   },
   "gy-ex-deoxys-8-107": {
    "low": 275.0,
-   "market": 312.0,
-   "mid": 316.92,
+   "market": 308.88,
+   "mid": 334.05,
    "productId": 85991,
    "subType": "Holofoil"
   },
   "gy-ex-deoxys-8-107-rev": {
-   "low": 174.92,
+   "low": 174.91,
    "market": 300.0,
-   "mid": 370.0,
+   "mid": 300.0,
    "productId": 85991,
    "subType": "Reverse Holofoil"
   },
   "gy-ex-dragon-32-97": {
    "low": 15.0,
-   "market": 22.06,
-   "mid": 25.94,
+   "market": 22.18,
+   "mid": 27.88,
    "productId": 85990,
    "subType": "Normal"
   },
   "gy-ex-dragon-32-97-rev": {
-   "low": 777.99,
+   "low": 777.98,
    "market": 140.0,
-   "mid": 777.99,
+   "mid": 777.98,
    "productId": 85990,
    "subType": "Reverse Holofoil"
   },
   "gy-ex-firered-leafgreen-ex-109-112": {
    "low": 150.0,
    "market": 299.99,
-   "mid": 287.47,
+   "mid": 399.94,
    "productId": 86004,
    "subType": "Holofoil"
   },
   "gy-generations-23-83": {
    "low": 0.34,
    "market": 1.19,
-   "mid": 1.18,
+   "mid": 1.19,
    "productId": 113681,
    "subType": "Normal"
   },
   "gy-generations-23-83-rev": {
    "low": 3.11,
-   "market": 10.48,
-   "mid": 12.96,
+   "market": 10.79,
+   "mid": 15.0,
    "productId": 113681,
    "subType": "Reverse Holofoil"
   },
   "gy-gym-challenge-giovanni-s-5-132": {
-   "low": 120.0,
-   "market": 142.66,
-   "mid": 150.99,
+   "low": 115.0,
+   "market": 142.11,
+   "mid": 153.32,
    "productId": 85710,
    "subType": "Unlimited Holofoil"
   },
@@ -333,7 +339,7 @@
    "subType": "Unlimited Holofoil"
   },
   "gy-heartgold-soulsilver-4-123": {
-   "low": 95.0,
+   "low": 90.0,
    "market": 182.45,
    "mid": 182.45,
    "productId": 85992,
@@ -347,9 +353,9 @@
    "subType": "Reverse Holofoil"
   },
   "gy-legendary-collection-12-110": {
-   "low": 35.77,
+   "low": 30.4,
    "market": 51.48,
-   "mid": 56.28,
+   "mid": 54.45,
    "productId": 85989,
    "subType": "Holofoil"
   },
@@ -363,7 +369,7 @@
   "gy-legendary-treasures-31-113": {
    "low": 0.25,
    "market": 4.26,
-   "mid": 1.57,
+   "mid": 1.58,
    "productId": 86001,
    "subType": "Normal"
   },
@@ -377,14 +383,14 @@
   "gy-mysterious-treasures-26-123": {
    "low": 7.71,
    "market": 16.35,
-   "mid": 16.94,
+   "mid": 16.88,
    "productId": 85993,
    "subType": "Normal"
   },
   "gy-mysterious-treasures-26-123-rev": {
    "low": 26.26,
    "market": 46.79,
-   "mid": 32.5,
+   "mid": 35.0,
    "productId": 85993,
    "subType": "Reverse Holofoil"
   },
@@ -397,14 +403,14 @@
   },
   "gy-paldea-evolved-43-193": {
    "low": 0.1,
-   "market": 0.46,
-   "mid": 0.43,
+   "market": 0.39,
+   "mid": 0.39,
    "productId": 497454,
    "subType": "Holofoil"
   },
   "gy-paldea-evolved-43-193-rev": {
    "low": 0.24,
-   "market": 0.49,
+   "market": 0.5,
    "mid": 0.5,
    "productId": 497454,
    "subType": "Reverse Holofoil"
@@ -418,22 +424,22 @@
   },
   "gy-pokemon-go-22-078-rev": {
    "low": 0.2,
-   "market": 0.73,
+   "market": 0.69,
    "mid": 0.74,
    "productId": 276955,
    "subType": "Reverse Holofoil"
   },
   "gy-rebel-clash-40-192": {
    "low": 0.61,
-   "market": 1.48,
-   "mid": 1.83,
+   "market": 1.52,
+   "mid": 1.85,
    "productId": 213118,
    "subType": "Holofoil"
   },
   "gy-rebel-clash-40-192-rev": {
    "low": 1.68,
-   "market": 3.23,
-   "mid": 3.25,
+   "market": 3.2,
+   "mid": 3.5,
    "productId": 213118,
    "subType": "Reverse Holofoil"
   },
@@ -445,36 +451,36 @@
    "subType": "Normal"
   },
   "gy-stormfront-19-100": {
-   "low": 9.15,
-   "market": 15.44,
-   "mid": 41.38,
+   "low": 9.99,
+   "market": 15.56,
+   "mid": 44.77,
    "productId": 85994,
    "subType": "Normal"
   },
   "gy-stormfront-19-100-rev": {
-   "low": 499.56,
+   "low": 498.06,
    "market": 48.46,
-   "mid": 499.66,
+   "mid": 499.65,
    "productId": 85994,
    "subType": "Reverse Holofoil"
   },
   "gy-team-rocket-dark-gyarados-25-82": {
-   "low": 11.75,
-   "market": 20.16,
-   "mid": 17.75,
+   "low": 10.95,
+   "market": 20.15,
+   "mid": 17.47,
    "productId": 84607,
    "subType": "Unlimited"
   },
   "gy-team-rocket-dark-gyarados-8-82": {
    "low": 43.5,
    "market": 78.31,
-   "mid": 61.56,
+   "mid": 61.98,
    "productId": 84606,
    "subType": "Unlimited Holofoil"
   },
   "gy-team-up-30-181": {
    "low": 7.13,
-   "market": 12.77,
+   "market": 12.68,
    "mid": 12.49,
    "productId": 183801,
    "subType": "Holofoil"
@@ -482,236 +488,236 @@
   "gy-team-up-30-181-rev": {
    "low": 8.42,
    "market": 12.8,
-   "mid": 11.15,
+   "mid": 11.45,
    "productId": 183801,
    "subType": "Reverse Holofoil"
   },
   "h-cr-box": {
    "low": 159.95,
-   "market": 167.39,
+   "market": 169.91,
    "mid": 200.0,
    "productId": 684444,
    "subType": "Normal"
   },
   "h-fpic2": {
-   "low": 21.4,
-   "market": 25.92,
-   "mid": 31.99,
+   "low": 15.51,
+   "market": 25.41,
+   "mid": 31.09,
    "productId": 688712,
    "subType": "Normal"
   },
   "h-fpic3": {
-   "low": 19.51,
-   "market": 23.38,
-   "mid": 28.99,
+   "low": 19.99,
+   "market": 23.99,
+   "mid": 29.0,
    "productId": 695400,
    "subType": "Normal"
   },
   "h-greninja": {
    "low": 39.99,
-   "market": 43.91,
-   "mid": 50.0,
+   "market": 44.37,
+   "mid": 50.73,
    "productId": 690660,
    "subType": "Normal"
   },
   "h-lumiose": {
-   "low": 64.98,
+   "low": 60.0,
    "market": 61.83,
-   "mid": 70.0,
+   "mid": 69.97,
    "productId": 685580,
    "subType": "Normal"
   },
   "h-moonlit-clefable": {
    "low": 15.0,
-   "market": 28.62,
-   "mid": 31.44,
+   "market": 28.11,
+   "mid": 30.62,
    "productId": 686438,
    "subType": "Normal"
   },
   "h-moonlit-gengar": {
    "low": 25.99,
-   "market": 30.5,
-   "mid": 35.59,
+   "market": 31.75,
+   "mid": 35.44,
    "productId": 686437,
    "subType": "Normal"
   },
   "h-pb-box": {
    "low": 159.95,
-   "market": 165.5,
+   "market": 172.07,
    "mid": 200.0,
    "productId": 692939,
    "subType": "Normal"
   },
   "h-po-box": {
-   "low": 162.0,
-   "market": 170.56,
-   "mid": 214.95,
+   "low": 165.0,
+   "market": 168.69,
+   "mid": 219.96,
    "productId": 672394,
    "subType": "Normal"
   },
   "h-tsc": {
-   "low": 65.0,
-   "market": 70.75,
+   "low": 60.0,
+   "market": 69.89,
    "mid": 71.99,
    "productId": 704147,
    "subType": "Normal"
   },
   "k-001": {
    "low": 0.34,
-   "market": 4.01,
-   "mid": 2.38,
+   "market": 4.92,
+   "mid": 2.53,
    "productId": 42387,
    "subType": "Normal"
   },
   "k-002": {
    "low": 0.9,
    "market": 4.07,
-   "mid": 3.16,
+   "mid": 3.31,
    "productId": 42372,
    "subType": "Normal"
   },
   "k-003": {
-   "low": 91.5,
-   "market": 130.14,
-   "mid": 134.84,
+   "low": 98.14,
+   "market": 135.9,
+   "mid": 135.9,
    "productId": 42355,
    "subType": "Holofoil"
   },
   "k-004": {
    "low": 0.15,
-   "market": 3.08,
-   "mid": 1.5,
+   "market": 3.14,
+   "mid": 1.77,
    "productId": 42389,
    "subType": "Normal"
   },
   "k-005": {
    "low": 0.3,
-   "market": 3.71,
+   "market": 3.35,
    "mid": 1.51,
    "productId": 42365,
    "subType": "Normal"
   },
   "k-006": {
-   "low": 522.47,
-   "market": 1022.84,
-   "mid": 719.99,
+   "low": 524.14,
+   "market": 978.94,
+   "mid": 697.55,
    "productId": 42382,
    "subType": "Holofoil"
   },
   "k-007": {
    "low": 0.6,
-   "market": 6.23,
-   "mid": 4.0,
+   "market": 6.9,
+   "mid": 4.49,
    "productId": 42408,
    "subType": "Normal"
   },
   "k-008": {
    "low": 0.69,
-   "market": 5.93,
-   "mid": 2.89,
+   "market": 5.57,
+   "mid": 2.99,
    "productId": 42385,
    "subType": "Normal"
   },
   "k-009": {
    "low": 140.0,
-   "market": 232.43,
-   "mid": 224.0,
+   "market": 240.02,
+   "mid": 199.99,
    "productId": 42360,
    "subType": "Holofoil"
   },
   "k-010": {
-   "low": 0.4,
-   "market": 1.15,
+   "low": 0.25,
+   "market": 1.11,
    "mid": 0.9,
    "productId": 42388,
    "subType": "Normal"
   },
   "k-011": {
    "low": 0.33,
-   "market": 1.21,
-   "mid": 0.89,
+   "market": 1.2,
+   "mid": 0.9,
    "productId": 42398,
    "subType": "Normal"
   },
   "k-012": {
-   "low": 0.37,
-   "market": 1.8,
-   "mid": 1.35,
+   "low": 0.38,
+   "market": 1.73,
+   "mid": 1.4,
    "productId": 45136,
    "subType": "Unlimited"
   },
   "k-013": {
-   "low": 0.2,
-   "market": 0.64,
+   "low": 0.15,
+   "market": 0.63,
    "mid": 0.5,
    "productId": 42414,
    "subType": "Normal"
   },
   "k-014": {
    "low": 0.37,
-   "market": 1.45,
+   "market": 1.31,
    "mid": 1.0,
    "productId": 42375,
    "subType": "Normal"
   },
   "k-015": {
-   "low": 1.29,
-   "market": 5.5,
-   "mid": 4.69,
+   "low": 1.0,
+   "market": 5.09,
+   "mid": 4.38,
    "productId": 42357,
    "subType": "Normal"
   },
   "k-016": {
    "low": 0.33,
-   "market": 1.45,
+   "market": 1.56,
    "mid": 1.0,
    "productId": 42401,
    "subType": "Normal"
   },
   "k-017": {
-   "low": 5.0,
-   "market": 14.82,
-   "mid": 8.48,
+   "low": 4.49,
+   "market": 15.8,
+   "mid": 8.42,
    "productId": 42363,
    "subType": "Normal"
   },
   "k-018": {
-   "low": 29.62,
+   "low": 30.0,
    "market": 48.16,
-   "mid": 49.01,
+   "mid": 50.0,
    "productId": 45134,
    "subType": "Unlimited Holofoil"
   },
   "k-019": {
    "low": 0.15,
-   "market": 0.89,
+   "market": 0.87,
    "mid": 0.76,
    "productId": 42406,
    "subType": "Normal"
   },
   "k-020": {
    "low": 0.7,
-   "market": 2.78,
-   "mid": 1.92,
+   "market": 2.6,
+   "mid": 1.85,
    "productId": 42383,
    "subType": "Normal"
   },
   "k-021": {
    "low": 0.09,
-   "market": 0.51,
-   "mid": 0.44,
+   "market": 0.42,
+   "mid": 0.42,
    "productId": 45165,
    "subType": "Unlimited"
   },
   "k-022": {
    "low": 0.25,
-   "market": 1.82,
+   "market": 1.88,
    "mid": 0.99,
    "productId": 45139,
    "subType": "Unlimited"
   },
   "k-023": {
-   "low": 0.06,
+   "low": 0.1,
    "market": 0.46,
    "mid": 0.48,
    "productId": 44448,
@@ -719,42 +725,42 @@
   },
   "k-024": {
    "low": 0.24,
-   "market": 1.61,
-   "mid": 0.85,
+   "market": 1.59,
+   "mid": 0.87,
    "productId": 44433,
    "subType": "Unlimited"
   },
   "k-025": {
-   "low": 2.3,
-   "market": 6.45,
-   "mid": 6.0,
+   "low": 2.0,
+   "market": 7.43,
+   "mid": 6.43,
    "productId": 42402,
    "subType": "Normal"
   },
   "k-026": {
    "low": 40.0,
-   "market": 64.56,
-   "mid": 59.99,
+   "market": 65.7,
+   "mid": 57.9,
    "productId": 42354,
    "subType": "Holofoil"
   },
   "k-027": {
    "low": 0.2,
-   "market": 0.53,
+   "market": 0.5,
    "mid": 0.5,
    "productId": 42542,
    "subType": "Normal"
   },
   "k-028": {
    "low": 0.36,
-   "market": 1.16,
-   "mid": 0.89,
+   "market": 1.17,
+   "mid": 0.86,
    "productId": 44443,
    "subType": "Unlimited"
   },
   "k-029": {
    "low": 0.29,
-   "market": 1.82,
+   "market": 1.85,
    "mid": 1.0,
    "productId": 45142,
    "subType": "Unlimited"
@@ -762,69 +768,69 @@
   "k-030": {
    "low": 0.15,
    "market": 0.58,
-   "mid": 0.5,
+   "mid": 0.52,
    "productId": 45143,
    "subType": "Unlimited"
   },
   "k-031": {
-   "low": 22.99,
-   "market": 39.48,
-   "mid": 39.48,
+   "low": 23.79,
+   "market": 39.69,
+   "mid": 39.59,
    "productId": 45133,
    "subType": "Unlimited Holofoil"
   },
   "k-032": {
-   "low": 0.25,
-   "market": 3.47,
+   "low": 0.4,
+   "market": 3.62,
    "mid": 1.82,
    "productId": 42377,
    "subType": "Normal"
   },
   "k-033": {
    "low": 0.7,
-   "market": 3.79,
+   "market": 3.73,
    "mid": 2.23,
    "productId": 42379,
    "subType": "Normal"
   },
   "k-034": {
-   "low": 20.99,
-   "market": 39.16,
+   "low": 21.67,
+   "market": 39.06,
    "mid": 37.23,
    "productId": 42351,
    "subType": "Holofoil"
   },
   "k-035": {
    "low": 21.99,
-   "market": 47.67,
-   "mid": 41.5,
+   "market": 52.74,
+   "mid": 37.83,
    "productId": 42393,
    "subType": "Holofoil"
   },
   "k-036": {
-   "low": 18.0,
+   "low": 20.0,
    "market": 38.36,
    "mid": 36.0,
    "productId": 45120,
    "subType": "Unlimited Holofoil"
   },
   "k-037": {
-   "low": 0.25,
-   "market": 0.89,
-   "mid": 0.75,
+   "low": 0.22,
+   "market": 0.78,
+   "mid": 0.7,
    "productId": 42413,
    "subType": "Normal"
   },
   "k-038": {
-   "low": 15.75,
-   "market": 37.31,
-   "mid": 30.0,
+   "low": 15.18,
+   "market": 40.45,
+   "mid": 29.99,
    "productId": 42352,
    "subType": "Holofoil"
   },
   "k-039": {
    "low": 0.19,
-   "market": 1.31,
+   "market": 1.25,
    "mid": 0.99,
    "productId": 45157,
    "subType": "Unlimited"
@@ -832,229 +838,229 @@
   "k-040": {
    "low": 24.39,
    "market": 39.32,
-   "mid": 37.77,
+   "mid": 38.26,
    "productId": 45127,
    "subType": "Unlimited Holofoil"
   },
   "k-041": {
    "low": 0.1,
-   "market": 0.56,
+   "market": 0.51,
    "mid": 0.49,
    "productId": 44459,
    "subType": "Unlimited"
   },
   "k-042": {
    "low": 0.19,
-   "market": 0.83,
-   "mid": 0.62,
+   "market": 0.82,
+   "mid": 0.6,
    "productId": 44436,
    "subType": "Unlimited"
   },
   "k-043": {
    "low": 0.12,
-   "market": 0.48,
-   "mid": 0.48,
+   "market": 0.52,
+   "mid": 0.49,
    "productId": 45161,
    "subType": "Unlimited"
   },
   "k-044": {
    "low": 0.15,
-   "market": 0.69,
-   "mid": 0.71,
+   "market": 0.72,
+   "mid": 0.69,
    "productId": 45140,
    "subType": "Unlimited"
   },
   "k-045": {
    "low": 20.0,
-   "market": 34.42,
-   "mid": 32.97,
+   "market": 34.12,
+   "mid": 34.12,
    "productId": 45126,
    "subType": "Unlimited Holofoil"
   },
   "k-046": {
    "low": 0.15,
-   "market": 0.51,
+   "market": 0.52,
    "mid": 0.49,
    "productId": 45162,
    "subType": "Unlimited"
   },
   "k-047": {
    "low": 0.25,
-   "market": 0.97,
+   "market": 0.95,
    "mid": 0.75,
    "productId": 45144,
    "subType": "Unlimited"
   },
   "k-048": {
    "low": 0.1,
-   "market": 0.44,
-   "mid": 0.45,
+   "market": 0.4,
+   "mid": 0.44,
    "productId": 45166,
    "subType": "Unlimited"
   },
   "k-049": {
-   "low": 16.19,
-   "market": 34.72,
-   "mid": 32.0,
+   "low": 16.72,
+   "market": 34.46,
+   "mid": 32.82,
    "productId": 45124,
    "subType": "Unlimited Holofoil"
   },
   "k-050": {
    "low": 0.2,
-   "market": 0.89,
-   "mid": 0.7,
+   "market": 0.91,
+   "mid": 0.66,
    "productId": 42390,
    "subType": "Normal"
   },
   "k-051": {
    "low": 3.79,
-   "market": 10.8,
-   "mid": 9.2,
+   "market": 10.54,
+   "mid": 8.0,
    "productId": 42359,
    "subType": "Normal"
   },
   "k-052": {
    "low": 0.15,
-   "market": 0.74,
-   "mid": 0.7,
+   "market": 0.82,
+   "mid": 0.69,
    "productId": 45159,
    "subType": "Unlimited"
   },
   "k-053": {
-   "low": 0.29,
-   "market": 1.2,
-   "mid": 0.76,
+   "low": 0.25,
+   "market": 1.27,
+   "mid": 0.75,
    "productId": 45145,
    "subType": "Unlimited"
   },
   "k-054": {
    "low": 0.25,
-   "market": 2.4,
+   "market": 2.32,
    "mid": 1.3,
    "productId": 44455,
    "subType": "Unlimited"
   },
   "k-055": {
    "low": 0.3,
-   "market": 1.45,
+   "market": 1.46,
    "mid": 0.99,
    "productId": 44437,
    "subType": "Unlimited"
   },
   "k-056": {
-   "low": 0.11,
-   "market": 0.48,
-   "mid": 0.48,
+   "low": 0.15,
+   "market": 0.46,
+   "mid": 0.47,
    "productId": 45158,
    "subType": "Unlimited"
   },
   "k-057": {
    "low": 0.38,
-   "market": 1.56,
+   "market": 1.53,
    "mid": 0.99,
    "productId": 45146,
    "subType": "Unlimited"
   },
   "k-058": {
    "low": 0.25,
-   "market": 1.28,
-   "mid": 0.95,
+   "market": 1.29,
+   "mid": 0.92,
    "productId": 42369,
    "subType": "Normal"
   },
   "k-059": {
    "low": 1.0,
-   "market": 4.66,
+   "market": 5.18,
    "mid": 2.99,
    "productId": 42364,
    "subType": "Normal"
   },
   "k-060": {
    "low": 0.2,
-   "market": 0.8,
+   "market": 0.82,
    "mid": 0.69,
    "productId": 42403,
    "subType": "Normal"
   },
   "k-061": {
    "low": 0.4,
-   "market": 2.37,
-   "mid": 1.08,
+   "market": 2.38,
+   "mid": 1.12,
    "productId": 42380,
    "subType": "Normal"
   },
   "k-062": {
    "low": 19.4,
-   "market": 34.69,
+   "market": 33.84,
    "mid": 33.99,
    "productId": 42353,
    "subType": "Holofoil"
   },
   "k-063": {
    "low": 0.15,
-   "market": 1.79,
+   "market": 1.42,
    "mid": 0.75,
    "productId": 42386,
    "subType": "Normal"
   },
   "k-064": {
    "low": 0.4,
-   "market": 2.87,
-   "mid": 1.12,
+   "market": 2.93,
+   "mid": 1.14,
    "productId": 42374,
    "subType": "Normal"
   },
   "k-065": {
-   "low": 42.5,
-   "market": 74.56,
-   "mid": 58.61,
+   "low": 41.94,
+   "market": 75.46,
+   "mid": 59.5,
    "productId": 42346,
    "subType": "Holofoil"
   },
   "k-066": {
    "low": 0.09,
-   "market": 0.61,
+   "market": 0.63,
    "mid": 0.5,
    "productId": 42396,
    "subType": "Normal"
   },
   "k-067": {
    "low": 0.15,
-   "market": 1.13,
+   "market": 1.11,
    "mid": 0.79,
    "productId": 42376,
    "subType": "Normal"
   },
   "k-068": {
    "low": 13.7,
-   "market": 24.35,
-   "mid": 25.38,
+   "market": 24.18,
+   "mid": 25.0,
    "productId": 42425,
    "subType": "1st Edition Holofoil"
   },
   "k-069": {
-   "low": 0.06,
-   "market": 0.51,
-   "mid": 0.5,
+   "low": 0.08,
+   "market": 0.52,
+   "mid": 0.49,
    "productId": 45152,
    "subType": "Unlimited"
   },
   "k-070": {
    "low": 0.24,
-   "market": 0.73,
+   "market": 0.7,
    "mid": 0.6,
    "productId": 45151,
    "subType": "Unlimited"
   },
   "k-071": {
-   "low": 23.5,
+   "low": 23.6,
    "market": 42.1,
-   "mid": 32.28,
+   "mid": 33.63,
    "productId": 45125,
    "subType": "Unlimited Holofoil"
   },
   "k-072": {
-   "low": 0.1,
+   "low": 0.15,
    "market": 0.54,
    "mid": 0.49,
    "productId": 44458,
@@ -1062,14 +1068,14 @@
   },
   "k-073": {
    "low": 0.4,
-   "market": 1.45,
-   "mid": 0.94,
+   "market": 1.37,
+   "mid": 0.9,
    "productId": 44446,
    "subType": "Unlimited"
   },
   "k-074": {
    "low": 0.07,
-   "market": 0.56,
+   "market": 0.51,
    "mid": 0.48,
    "productId": 44449,
    "subType": "Unlimited"
@@ -1083,533 +1089,533 @@
   },
   "k-076": {
    "low": 0.5,
-   "market": 2.88,
-   "mid": 1.19,
+   "market": 2.86,
+   "mid": 1.22,
    "productId": 44438,
    "subType": "Unlimited"
   },
   "k-077": {
-   "low": 0.25,
-   "market": 1.14,
+   "low": 0.3,
+   "market": 1.05,
    "mid": 1.0,
    "productId": 42405,
    "subType": "Normal"
   },
   "k-078": {
    "low": 0.4,
-   "market": 2.32,
-   "mid": 1.5,
+   "market": 2.26,
+   "mid": 1.49,
    "productId": 45147,
    "subType": "Unlimited"
   },
   "k-079": {
-   "low": 0.1,
-   "market": 1.03,
+   "low": 0.2,
+   "market": 1.02,
    "mid": 0.8,
    "productId": 44457,
    "subType": "Unlimited"
   },
   "k-080": {
    "low": 0.47,
-   "market": 1.97,
-   "mid": 1.49,
+   "market": 1.93,
+   "mid": 1.5,
    "productId": 44445,
    "subType": "Unlimited"
   },
   "k-081": {
    "low": 0.2,
-   "market": 0.71,
-   "mid": 0.57,
+   "market": 0.64,
+   "mid": 0.56,
    "productId": 42397,
    "subType": "Normal"
   },
   "k-082": {
-   "low": 14.98,
-   "market": 30.49,
-   "mid": 29.01,
+   "low": 13.42,
+   "market": 30.43,
+   "mid": 29.25,
    "productId": 42433,
    "subType": "Holofoil"
   },
   "k-083": {
-   "low": 0.25,
-   "market": 2.03,
+   "low": 0.2,
+   "market": 2.08,
    "mid": 1.0,
    "productId": 42368,
    "subType": "Normal"
   },
   "k-084": {
-   "low": 0.09,
-   "market": 1.19,
-   "mid": 0.91,
+   "low": 0.15,
+   "market": 1.15,
+   "mid": 0.92,
    "productId": 42391,
    "subType": "Normal"
   },
   "k-085": {
    "low": 0.4,
-   "market": 1.33,
-   "mid": 0.95,
+   "market": 1.34,
+   "mid": 0.99,
    "productId": 45137,
    "subType": "Unlimited"
   },
   "k-086": {
    "low": 0.3,
-   "market": 1.19,
+   "market": 1.2,
    "mid": 0.99,
    "productId": 42384,
    "subType": "Normal"
   },
   "k-087": {
    "low": 0.75,
-   "market": 4.22,
-   "mid": 2.0,
+   "market": 3.59,
+   "mid": 2.02,
    "productId": 42366,
    "subType": "Normal"
   },
   "k-088": {
    "low": 0.15,
-   "market": 0.53,
+   "market": 0.55,
    "mid": 0.5,
    "productId": 44450,
    "subType": "Unlimited"
   },
   "k-089": {
    "low": 5.0,
-   "market": 10.41,
-   "mid": 9.99,
+   "market": 10.54,
+   "mid": 10.0,
    "productId": 44422,
    "subType": "Unlimited Holofoil"
   },
   "k-090": {
    "low": 0.09,
-   "market": 0.5,
+   "market": 0.49,
    "mid": 0.48,
    "productId": 44456,
    "subType": "Unlimited"
   },
   "k-091": {
    "low": 0.2,
-   "market": 1.55,
+   "market": 1.52,
    "mid": 0.79,
    "productId": 44434,
    "subType": "Unlimited"
   },
   "k-092": {
    "low": 0.01,
-   "market": 0.95,
-   "mid": 0.81,
+   "market": 0.91,
+   "mid": 0.79,
    "productId": 42394,
    "subType": "Normal"
   },
   "k-093": {
    "low": 0.4,
-   "market": 2.38,
-   "mid": 1.5,
+   "market": 2.4,
+   "mid": 1.51,
    "productId": 42370,
    "subType": "Normal"
   },
   "k-094": {
    "low": 131.99,
-   "market": 218.83,
+   "market": 218.11,
    "mid": 210.0,
    "productId": 106521,
    "subType": "Unlimited Holofoil"
   },
   "k-095": {
    "low": 0.19,
-   "market": 1.0,
+   "market": 1.04,
    "mid": 0.69,
    "productId": 42400,
    "subType": "Normal"
   },
   "k-096": {
    "low": 0.2,
-   "market": 0.7,
-   "mid": 0.69,
+   "market": 0.71,
+   "mid": 0.68,
    "productId": 42392,
    "subType": "Normal"
   },
   "k-097": {
    "low": 16.0,
-   "market": 37.8,
-   "mid": 34.96,
+   "market": 36.92,
+   "mid": 34.07,
    "productId": 106524,
    "subType": "Unlimited Holofoil"
   },
   "k-098": {
    "low": 0.08,
-   "market": 0.58,
+   "market": 0.61,
    "mid": 0.5,
    "productId": 44453,
    "subType": "Unlimited"
   },
   "k-099": {
    "low": 0.2,
-   "market": 1.09,
+   "market": 1.11,
    "mid": 0.7,
    "productId": 44440,
    "subType": "Unlimited"
   },
   "k-100": {
-   "low": 0.57,
-   "market": 2.88,
+   "low": 0.56,
+   "market": 2.79,
    "mid": 2.0,
    "productId": 42412,
    "subType": "Normal"
   },
   "k-101": {
-   "low": 3.0,
-   "market": 9.3,
-   "mid": 6.5,
+   "low": 2.99,
+   "market": 9.17,
+   "mid": 6.82,
    "productId": 42362,
    "subType": "Normal"
   },
   "k-102": {
    "low": 0.07,
-   "market": 0.51,
-   "mid": 0.49,
+   "market": 0.45,
+   "mid": 0.47,
    "productId": 45155,
    "subType": "Unlimited"
   },
   "k-103": {
    "low": 0.25,
-   "market": 1.42,
-   "mid": 1.0,
+   "market": 1.47,
+   "mid": 1.01,
    "productId": 45138,
    "subType": "Unlimited"
   },
   "k-104": {
    "low": 0.05,
-   "market": 1.57,
+   "market": 1.59,
    "mid": 1.0,
    "productId": 45153,
    "subType": "Unlimited"
   },
   "k-105": {
    "low": 0.29,
-   "market": 1.82,
+   "market": 1.85,
    "mid": 1.0,
    "productId": 45142,
    "subType": "Unlimited"
   },
   "k-106": {
    "low": 24.99,
-   "market": 39.28,
-   "mid": 30.24,
+   "market": 38.83,
+   "mid": 30.93,
    "productId": 106523,
    "subType": "Unlimited Holofoil"
   },
   "k-107": {
    "low": 11.99,
-   "market": 20.56,
-   "mid": 16.95,
+   "market": 22.13,
+   "mid": 16.04,
    "productId": 42415,
    "subType": "Holofoil"
   },
   "k-108": {
    "low": 0.36,
-   "market": 2.09,
+   "market": 2.06,
    "mid": 1.0,
    "productId": 45141,
    "subType": "Unlimited"
   },
   "k-109": {
    "low": 0.15,
-   "market": 0.86,
+   "market": 0.82,
    "mid": 0.64,
    "productId": 42395,
    "subType": "Normal"
   },
   "k-110": {
    "low": 0.25,
-   "market": 1.59,
+   "market": 1.43,
    "mid": 0.99,
    "productId": 44447,
    "subType": "Unlimited"
   },
   "k-111": {
    "low": 0.09,
-   "market": 0.55,
+   "market": 0.51,
    "mid": 0.45,
    "productId": 45164,
    "subType": "Unlimited"
   },
   "k-112": {
-   "low": 0.24,
-   "market": 1.98,
-   "mid": 0.95,
+   "low": 0.25,
+   "market": 1.97,
+   "mid": 0.94,
    "productId": 45148,
    "subType": "Unlimited"
   },
   "k-113": {
    "low": 19.99,
-   "market": 48.21,
-   "mid": 37.56,
+   "market": 47.77,
+   "mid": 40.0,
    "productId": 42371,
    "subType": "Holofoil"
   },
   "k-114": {
    "low": 0.25,
-   "market": 0.88,
-   "mid": 0.74,
+   "market": 0.94,
+   "mid": 0.73,
    "productId": 42411,
    "subType": "Normal"
   },
   "k-115": {
-   "low": 8.99,
-   "market": 22.34,
-   "mid": 16.84,
+   "low": 9.99,
+   "market": 22.47,
+   "mid": 18.09,
    "productId": 45131,
    "subType": "Unlimited Holofoil"
   },
   "k-116": {
    "low": 0.1,
-   "market": 0.44,
+   "market": 0.48,
    "mid": 0.45,
    "productId": 44451,
    "subType": "Unlimited"
   },
   "k-117": {
    "low": 0.2,
-   "market": 1.1,
-   "mid": 0.73,
+   "market": 1.13,
+   "mid": 0.7,
    "productId": 44444,
    "subType": "Unlimited"
   },
   "k-118": {
    "low": 0.1,
-   "market": 0.54,
+   "market": 0.5,
    "mid": 0.5,
    "productId": 45156,
    "subType": "Unlimited"
   },
   "k-119": {
    "low": 0.3,
-   "market": 1.25,
-   "mid": 0.89,
+   "market": 1.28,
+   "mid": 0.9,
    "productId": 45149,
    "subType": "Unlimited"
   },
   "k-120": {
    "low": 0.16,
-   "market": 0.77,
+   "market": 0.72,
    "mid": 0.58,
    "productId": 42410,
    "subType": "Normal"
   },
   "k-121": {
-   "low": 0.24,
-   "market": 0.66,
-   "mid": 0.69,
+   "low": 0.25,
+   "market": 0.68,
+   "mid": 0.67,
    "productId": 42409,
    "subType": "Normal"
   },
   "k-122": {
-   "low": 19.49,
+   "low": 21.99,
    "market": 39.09,
-   "mid": 30.79,
+   "mid": 35.0,
    "productId": 45132,
    "subType": "Unlimited Holofoil"
   },
   "k-123": {
-   "low": 32.33,
-   "market": 61.54,
-   "mid": 51.0,
+   "low": 33.12,
+   "market": 57.79,
+   "mid": 54.56,
    "productId": 45121,
    "subType": "Unlimited Holofoil"
   },
   "k-124": {
    "low": 0.25,
-   "market": 0.97,
-   "mid": 0.85,
+   "market": 0.94,
+   "mid": 0.84,
    "productId": 42373,
    "subType": "Normal"
   },
   "k-125": {
    "low": 3.0,
-   "market": 9.29,
-   "mid": 7.94,
+   "market": 8.88,
+   "mid": 7.95,
    "productId": 42361,
    "subType": "Normal"
   },
   "k-126": {
    "low": 0.4,
-   "market": 2.77,
-   "mid": 1.72,
+   "market": 2.69,
+   "mid": 1.68,
    "productId": 42378,
    "subType": "Normal"
   },
   "k-127": {
    "low": 17.0,
    "market": 36.07,
-   "mid": 32.5,
+   "mid": 32.9,
    "productId": 45135,
    "subType": "Unlimited Holofoil"
   },
   "k-128": {
    "low": 0.25,
-   "market": 1.41,
-   "mid": 0.87,
+   "market": 1.42,
+   "mid": 0.88,
    "productId": 45150,
    "subType": "Unlimited"
   },
   "k-129": {
-   "low": 0.25,
-   "market": 3.47,
+   "low": 0.4,
+   "market": 3.62,
    "mid": 1.82,
    "productId": 42377,
    "subType": "Normal"
   },
   "k-130": {
    "low": 20.97,
-   "market": 61.7,
-   "mid": 50.19,
+   "market": 62.53,
+   "mid": 50.1,
    "productId": 42404,
    "subType": "Holofoil"
   },
   "k-131": {
    "low": 14.5,
-   "market": 39.0,
-   "mid": 36.29,
+   "market": 38.95,
+   "mid": 36.15,
    "productId": 44419,
    "subType": "Unlimited Holofoil"
   },
   "k-132": {
    "low": 33.0,
-   "market": 49.55,
-   "mid": 44.39,
+   "market": 49.42,
+   "mid": 41.97,
    "productId": 106519,
    "subType": "Unlimited Holofoil"
   },
   "k-133": {
    "low": 0.29,
-   "market": 1.99,
-   "mid": 1.49,
+   "market": 1.86,
+   "mid": 1.42,
    "productId": 45154,
    "subType": "Unlimited"
   },
   "k-134": {
    "low": 19.99,
-   "market": 59.31,
-   "mid": 40.75,
+   "market": 54.61,
+   "mid": 46.96,
    "productId": 45123,
    "subType": "Unlimited Holofoil"
   },
   "k-135": {
    "low": 53.47,
-   "market": 105.95,
-   "mid": 96.5,
+   "market": 106.39,
+   "mid": 96.75,
    "productId": 45130,
    "subType": "Unlimited Holofoil"
   },
   "k-136": {
    "low": 64.48,
    "market": 98.24,
-   "mid": 95.49,
+   "mid": 97.12,
    "productId": 45129,
    "subType": "Unlimited Holofoil"
   },
   "k-137": {
    "low": 0.79,
-   "market": 3.13,
-   "mid": 2.35,
+   "market": 3.21,
+   "mid": 2.41,
    "productId": 42381,
    "subType": "Normal"
   },
   "k-138": {
    "low": 0.12,
-   "market": 1.05,
+   "market": 1.1,
    "mid": 0.75,
    "productId": 44454,
    "subType": "Unlimited"
   },
   "k-139": {
    "low": 0.3,
-   "market": 1.33,
-   "mid": 0.82,
+   "market": 1.29,
+   "mid": 0.81,
    "productId": 44442,
    "subType": "Unlimited"
   },
   "k-140": {
    "low": 0.19,
-   "market": 1.63,
-   "mid": 1.3,
+   "market": 1.61,
+   "mid": 1.6,
    "productId": 44452,
    "subType": "Unlimited"
   },
   "k-141": {
-   "low": 19.75,
-   "market": 45.0,
-   "mid": 34.24,
+   "low": 20.0,
+   "market": 44.76,
+   "mid": 33.99,
    "productId": 106525,
    "subType": "Unlimited Holofoil"
   },
   "k-142": {
    "low": 26.5,
-   "market": 38.2,
-   "mid": 34.74,
+   "market": 38.5,
+   "mid": 33.32,
    "productId": 44418,
    "subType": "Unlimited Holofoil"
   },
   "k-143": {
-   "low": 84.02,
+   "low": 82.5,
    "market": 182.42,
-   "mid": 174.99,
+   "mid": 172.5,
    "productId": 45122,
    "subType": "Unlimited Holofoil"
   },
   "k-144": {
    "low": 36.2,
-   "market": 71.05,
-   "mid": 59.47,
+   "market": 70.49,
+   "mid": 63.5,
    "productId": 106518,
    "subType": "Unlimited Holofoil"
   },
   "k-145": {
    "low": 26.0,
-   "market": 59.29,
-   "mid": 41.99,
+   "market": 59.28,
+   "mid": 38.02,
    "productId": 42356,
    "subType": "Holofoil"
   },
   "k-146": {
    "low": 37.0,
-   "market": 67.08,
-   "mid": 50.66,
+   "market": 66.56,
+   "mid": 52.0,
    "productId": 44421,
    "subType": "Unlimited Holofoil"
   },
   "k-147": {
-   "low": 0.4,
-   "market": 2.91,
-   "mid": 1.74,
+   "low": 0.5,
+   "market": 2.9,
+   "mid": 1.73,
    "productId": 42367,
    "subType": "Normal"
   },
   "k-148": {
    "low": 8.23,
-   "market": 18.03,
-   "mid": 14.54,
+   "market": 17.68,
+   "mid": 14.95,
    "productId": 42358,
    "subType": "Normal"
   },
   "k-149": {
    "low": 107.23,
-   "market": 194.62,
-   "mid": 150.0,
+   "market": 194.13,
+   "mid": 182.07,
    "productId": 106520,
    "subType": "Unlimited Holofoil"
   },
   "k-150": {
-   "low": 35.99,
-   "market": 87.5,
+   "low": 38.99,
+   "market": 83.11,
    "mid": 80.0,
    "productId": 42347,
    "subType": "Holofoil"
   },
   "k-151": {
    "low": 5.0,
-   "market": 13.26,
-   "mid": 10.72,
+   "market": 12.46,
+   "mid": 10.55,
    "productId": 87394,
    "subType": "Normal"
   },
@@ -1637,55 +1643,55 @@
   "kg-107000-unlimitedholofoil": {
    "low": 89.95,
    "market": 116.59,
-   "mid": 100.0,
+   "mid": 102.96,
    "productId": 107000,
    "subType": "Unlimited Holofoil"
   },
   "kg-107032-1stedition": {
    "low": 114.99,
    "market": 164.99,
-   "mid": 147.78,
+   "mid": 139.13,
    "productId": 107032,
    "subType": "1st Edition"
   },
   "kg-107032-unlimited": {
    "low": 8.98,
    "market": 27.31,
-   "mid": 19.99,
+   "mid": 18.99,
    "productId": 107032,
    "subType": "Unlimited"
   },
   "kg-111529": {
    "low": 10.49,
-   "market": 26.53,
-   "mid": 27.25,
+   "market": 26.49,
+   "mid": 26.9,
    "productId": 111529,
    "subType": "Holofoil"
   },
   "kg-111530": {
-   "low": 47.0,
-   "market": 81.03,
-   "mid": 63.49,
+   "low": 46.95,
+   "market": 80.87,
+   "mid": 61.16,
    "productId": 111530,
    "subType": "Holofoil"
   },
   "kg-111531": {
-   "low": 128.32,
-   "market": 212.61,
-   "mid": 209.49,
+   "low": 127.95,
+   "market": 213.81,
+   "mid": 200.48,
    "productId": 111531,
    "subType": "Holofoil"
   },
   "kg-111532": {
-   "low": 25.0,
-   "market": 51.64,
-   "mid": 47.05,
+   "low": 29.99,
+   "market": 51.72,
+   "mid": 46.76,
    "productId": 111532,
    "subType": "Holofoil"
   },
   "kg-111533": {
    "low": 60.0,
-   "market": 129.79,
+   "market": 130.38,
    "mid": 99.98,
    "productId": 111533,
    "subType": "Holofoil"
@@ -1699,15 +1705,15 @@
   },
   "kg-111632-reverseholofoil": {
    "low": 1.0,
-   "market": 7.02,
-   "mid": 6.58,
+   "market": 6.8,
+   "mid": 6.43,
    "productId": 111632,
    "subType": "Reverse Holofoil"
   },
   "kg-116779": {
    "low": 63.5,
-   "market": 86.45,
-   "mid": 86.29,
+   "market": 85.99,
+   "mid": 86.45,
    "productId": 116779,
    "subType": "Holofoil"
   },
@@ -1719,56 +1725,56 @@
    "subType": "Normal"
   },
   "kg-117701": {
-   "low": 15.44,
-   "market": 30.69,
-   "mid": 30.48,
+   "low": 17.3,
+   "market": 30.84,
+   "mid": 29.25,
    "productId": 117701,
    "subType": "Holofoil"
   },
   "kg-118775": {
-   "low": 29.0,
-   "market": 37.87,
-   "mid": 42.49,
+   "low": 27.26,
+   "market": 39.12,
+   "mid": 45.17,
    "productId": 118775,
    "subType": "Holofoil"
   },
   "kg-123196": {
-   "low": 35.97,
+   "low": 30.7,
    "market": 49.51,
-   "mid": 64.75,
+   "mid": 64.57,
    "productId": 123196,
    "subType": "Holofoil"
   },
   "kg-126024": {
-   "low": 158.0,
-   "market": 174.99,
-   "mid": 200.0,
+   "low": 148.0,
+   "market": 225.69,
+   "mid": 183.74,
    "productId": 126024,
    "subType": "Holofoil"
   },
   "kg-131314": {
    "low": 28.28,
-   "market": 41.49,
-   "mid": 33.91,
+   "market": 41.44,
+   "mid": 32.88,
    "productId": 131314,
    "subType": "Normal"
   },
   "kg-141249": {
    "low": 11.0,
-   "market": 22.52,
-   "mid": 17.0,
+   "market": 22.69,
+   "mid": 17.5,
    "productId": 141249,
    "subType": "Holofoil"
   },
   "kg-141250": {
    "low": 144.98,
    "market": 238.69,
-   "mid": 235.15,
+   "mid": 236.32,
    "productId": 141250,
    "subType": "Holofoil"
   },
   "kg-144669": {
-   "low": 36.0,
+   "low": 34.52,
    "market": 48.87,
    "mid": 74.99,
    "productId": 144669,
@@ -1776,22 +1782,22 @@
   },
   "kg-149039": {
    "low": 10.15,
-   "market": 20.73,
-   "mid": 20.24,
+   "market": 18.51,
+   "mid": 19.61,
    "productId": 149039,
    "subType": "Holofoil"
   },
   "kg-149126": {
    "low": 19.97,
-   "market": 28.48,
-   "mid": 32.0,
+   "market": 29.06,
+   "mid": 31.7,
    "productId": 149126,
    "subType": "Holofoil"
   },
   "kg-149127": {
    "low": 57.64,
    "market": 85.84,
-   "mid": 97.51,
+   "mid": 96.27,
    "productId": 149127,
    "subType": "Holofoil"
   },
@@ -1812,62 +1818,62 @@
   "kg-180722": {
    "low": 16.0,
    "market": 51.68,
-   "mid": 40.88,
+   "mid": 41.76,
    "productId": 180722,
    "subType": "Holofoil"
   },
   "kg-181694": {
-   "low": 94.61,
-   "market": 187.93,
-   "mid": 185.44,
+   "low": 94.49,
+   "market": 194.78,
+   "mid": 179.3,
    "productId": 181694,
    "subType": "Holofoil"
   },
   "kg-181804": {
    "low": 44.99,
    "market": 49.9,
-   "mid": 253.48,
+   "mid": 252.95,
    "productId": 181804,
    "subType": "Normal"
   },
   "kg-183963": {
    "low": 105.0,
    "market": 138.95,
-   "mid": 138.95,
+   "mid": 140.67,
    "productId": 183963,
    "subType": "Holofoil"
   },
   "kg-183964": {
    "low": 879.99,
    "market": 957.79,
-   "mid": 964.51,
+   "mid": 969.01,
    "productId": 183964,
    "subType": "Holofoil"
   },
   "kg-183965": {
-   "low": 109.16,
+   "low": 110.39,
    "market": 147.54,
-   "mid": 317.15,
+   "mid": 313.9,
    "productId": 183965,
    "subType": "Holofoil"
   },
   "kg-193436": {
    "low": 180.0,
-   "market": 177.01,
-   "mid": 257.93,
+   "market": 178.3,
+   "mid": 253.94,
    "productId": 193436,
    "subType": "Normal"
   },
   "kg-197660": {
    "low": 3.15,
-   "market": 6.82,
-   "mid": 7.09,
+   "market": 6.78,
+   "mid": 7.47,
    "productId": 197660,
    "subType": "Holofoil"
   },
   "kg-197875": {
-   "low": 2.35,
-   "market": 3.15,
+   "low": 1.86,
+   "market": 3.26,
    "mid": 3.99,
    "productId": 197875,
    "subType": "Holofoil"
@@ -1881,7 +1887,7 @@
   },
   "kg-205167": {
    "low": 5.02,
-   "market": 6.05,
+   "market": 6.04,
    "mid": 6.05,
    "productId": 205167,
    "subType": "Holofoil"
@@ -1889,7 +1895,7 @@
   "kg-226912": {
    "low": 150.0,
    "market": 111.26,
-   "mid": 315.26,
+   "mid": 314.31,
    "productId": 226912,
    "subType": "Holofoil"
   },
@@ -1901,37 +1907,37 @@
    "subType": "Normal"
   },
   "kg-246724": {
-   "low": 7.3,
-   "market": 8.47,
-   "mid": 9.97,
+   "low": 4.99,
+   "market": 8.76,
+   "mid": 9.99,
    "productId": 246724,
    "subType": "Holofoil"
   },
   "kg-246726": {
    "low": 35.99,
-   "market": 43.44,
-   "mid": 46.12,
+   "market": 43.63,
+   "mid": 45.0,
    "productId": 246726,
    "subType": "Holofoil"
   },
   "kg-246729": {
    "low": 1.8,
-   "market": 2.4,
-   "mid": 2.73,
+   "market": 2.65,
+   "mid": 2.77,
    "productId": 246729,
    "subType": "Holofoil"
   },
   "kg-246732": {
    "low": 16.18,
-   "market": 19.6,
-   "mid": 24.19,
+   "market": 19.82,
+   "mid": 25.0,
    "productId": 246732,
    "subType": "Holofoil"
   },
   "kg-250327": {
-   "low": 24.0,
-   "market": 25.52,
-   "mid": 30.99,
+   "low": 24.5,
+   "market": 25.95,
+   "mid": 31.75,
    "productId": 250327,
    "subType": "Holofoil"
   },
@@ -1959,14 +1965,14 @@
   "kg-275060": {
    "low": 79.98,
    "market": 149.99,
-   "mid": 79.99,
+   "mid": 79.98,
    "productId": 275060,
    "subType": "Holofoil"
   },
   "kg-480052": {
    "low": 6.69,
    "market": 11.83,
-   "mid": 14.08,
+   "mid": 14.16,
    "productId": 480052,
    "subType": "Normal"
   },
@@ -1979,57 +1985,57 @@
   },
   "kg-487889": {
    "low": 0.75,
-   "market": 1.8,
-   "mid": 1.94,
+   "market": 1.89,
+   "mid": 2.02,
    "productId": 487889,
    "subType": "Holofoil"
   },
   "kg-490083": {
    "low": 8.0,
-   "market": 8.84,
-   "mid": 10.0,
+   "market": 9.03,
+   "mid": 9.99,
    "productId": 490083,
    "subType": "Holofoil"
   },
   "kg-524054": {
    "low": 6.0,
-   "market": 9.28,
-   "mid": 9.52,
+   "market": 9.38,
+   "mid": 9.93,
    "productId": 524054,
    "subType": "Normal"
   },
   "kg-524055": {
-   "low": 17.28,
+   "low": 68.95,
    "market": 13.32,
-   "mid": 73.28,
+   "mid": 69.99,
    "productId": 524055,
    "subType": "Normal"
   },
   "kg-526914": {
-   "low": 139.99,
-   "market": 131.15,
-   "mid": 149.5,
+   "low": 131.15,
+   "market": 131.74,
+   "mid": 149.0,
    "productId": 526914,
    "subType": "Normal"
   },
   "kg-527991": {
-   "low": 7.89,
-   "market": 10.74,
-   "mid": 10.99,
+   "low": 7.9,
+   "market": 10.78,
+   "mid": 11.16,
    "productId": 527991,
    "subType": "Holofoil"
   },
   "kg-527992": {
    "low": 15.53,
-   "market": 15.82,
-   "mid": 18.19,
+   "market": 15.78,
+   "mid": 18.15,
    "productId": 527992,
    "subType": "Holofoil"
   },
   "kg-549339": {
-   "low": 6.35,
+   "low": 6.41,
    "market": 9.73,
-   "mid": 9.73,
+   "mid": 9.75,
    "productId": 549339,
    "subType": "Holofoil"
   },
@@ -2042,22 +2048,22 @@
   },
   "kg-566475": {
    "low": 0.1,
-   "market": 0.3,
+   "market": 0.29,
    "mid": 0.3,
    "productId": 566475,
    "subType": "Holofoil"
   },
   "kg-566671": {
-   "low": 0.92,
+   "low": 0.97,
    "market": 1.13,
-   "mid": 1.14,
+   "mid": 1.13,
    "productId": 566671,
    "subType": "Holofoil"
   },
   "kg-566672": {
    "low": 1.0,
-   "market": 1.26,
-   "mid": 1.3,
+   "market": 1.23,
+   "mid": 1.31,
    "productId": 566672,
    "subType": "Holofoil"
   },
@@ -2070,8 +2076,8 @@
   },
   "kg-566825": {
    "low": 58.0,
-   "market": 57.17,
-   "mid": 71.0,
+   "market": 54.95,
+   "mid": 70.0,
    "productId": 566825,
    "subType": "Holofoil"
   },
@@ -2085,14 +2091,14 @@
   "kg-567131": {
    "low": 0.5,
    "market": 0.81,
-   "mid": 0.99,
+   "mid": 0.98,
    "productId": 567131,
    "subType": "Holofoil"
   },
   "kg-567208": {
-   "low": 10.59,
+   "low": 11.03,
    "market": 9.59,
-   "mid": 11.51,
+   "mid": 11.69,
    "productId": 567208,
    "subType": "Holofoil"
   },
@@ -2111,22 +2117,22 @@
    "subType": "Holofoil"
   },
   "kg-568203": {
-   "low": 105.0,
-   "market": 114.62,
-   "mid": 118.06,
+   "low": 103.49,
+   "market": 114.28,
+   "mid": 117.4,
    "productId": 568203,
    "subType": "Holofoil"
   },
   "kg-569432": {
    "low": 1.0,
    "market": 1.51,
-   "mid": 1.55,
+   "mid": 1.57,
    "productId": 569432,
    "subType": "Holofoil"
   },
   "kg-569433": {
    "low": 3.69,
-   "market": 4.15,
+   "market": 4.14,
    "mid": 5.0,
    "productId": 569433,
    "subType": "Holofoil"
@@ -2141,14 +2147,14 @@
   "kg-569493": {
    "low": 35.7,
    "market": 30.06,
-   "mid": 44.99,
+   "mid": 40.5,
    "productId": 569493,
    "subType": "Holofoil"
   },
   "kg-570203": {
    "low": 7.99,
-   "market": 12.31,
-   "mid": 11.59,
+   "market": 11.79,
+   "mid": 11.49,
    "productId": 570203,
    "subType": "Normal"
   },
@@ -2161,42 +2167,35 @@
   },
   "kg-572003": {
    "low": 5.0,
-   "market": 14.25,
+   "market": 14.7,
    "mid": 12.85,
    "productId": 572003,
    "subType": "Normal"
   },
-  "kg-572004": {
-   "low": 10.0,
-   "market": 10.74,
-   "mid": 10.0,
-   "productId": 572004,
-   "subType": "Holofoil"
-  },
   "kg-572553": {
-   "low": 23.97,
-   "market": 27.69,
-   "mid": 30.45,
+   "low": 23.0,
+   "market": 26.79,
+   "mid": 30.09,
    "productId": 572553,
    "subType": "Holofoil"
   },
   "kg-572561": {
    "low": 0.5,
    "market": 1.08,
-   "mid": 1.13,
+   "mid": 1.25,
    "productId": 572561,
    "subType": "Normal"
   },
   "kg-572562": {
    "low": 2.4,
    "market": 3.14,
-   "mid": 9.98,
+   "mid": 9.95,
    "productId": 572562,
    "subType": "Holofoil"
   },
   "kg-572632": {
    "low": 63.8,
-   "market": 60.77,
+   "market": 60.88,
    "mid": 65.0,
    "productId": 572632,
    "subType": "Holofoil"
@@ -2211,26 +2210,26 @@
   "kg-573473": {
    "low": 5.5,
    "market": 10.0,
-   "mid": 10.64,
+   "mid": 10.0,
    "productId": 573473,
    "subType": "Normal"
   },
   "kg-573474": {
-   "low": 12.99,
+   "low": 8.99,
    "market": 9.59,
-   "mid": 12.99,
+   "mid": 8.99,
    "productId": 573474,
    "subType": "Holofoil"
   },
   "kg-573730": {
    "low": 4.0,
-   "market": 6.78,
+   "market": 7.06,
    "mid": 5.45,
    "productId": 573730,
    "subType": "Normal"
   },
   "kg-573731": {
-   "low": 10.75,
+   "low": 10.0,
    "market": 10.83,
    "mid": 10.75,
    "productId": 573731,
@@ -2239,12 +2238,12 @@
   "kg-575307": {
    "low": 1.2,
    "market": 2.58,
-   "mid": 2.54,
+   "mid": 2.36,
    "productId": 575307,
    "subType": "Normal"
   },
   "kg-575334": {
-   "low": 39.99,
+   "low": 41.57,
    "market": 55.08,
    "mid": 60.0,
    "productId": 575334,
@@ -2253,12 +2252,12 @@
   "kg-575606": {
    "low": 50.0,
    "market": 92.75,
-   "mid": 113.49,
+   "mid": 111.99,
    "productId": 575606,
    "subType": "Holofoil"
   },
   "kg-575647": {
-   "low": 4.55,
+   "low": 9.97,
    "market": 8.06,
    "mid": 22.5,
    "productId": 575647,
@@ -2266,15 +2265,15 @@
   },
   "kg-575727": {
    "low": 0.89,
-   "market": 2.13,
-   "mid": 1.75,
+   "market": 2.17,
+   "mid": 1.99,
    "productId": 575727,
    "subType": "Normal"
   },
   "kg-575748": {
    "low": 29.99,
-   "market": 46.5,
-   "mid": 47.0,
+   "market": 46.4,
+   "mid": 48.0,
    "productId": 575748,
    "subType": "Holofoil"
   },
@@ -2293,7 +2292,7 @@
    "subType": "Holofoil"
   },
   "kg-576700": {
-   "low": 0.15,
+   "low": 0.14,
    "market": 0.37,
    "mid": 0.37,
    "productId": 576700,
@@ -2302,14 +2301,14 @@
   "kg-576819": {
    "low": 42.66,
    "market": 53.85,
-   "mid": 65.0,
+   "mid": 69.5,
    "productId": 576819,
    "subType": "Holofoil"
   },
   "kg-576822": {
-   "low": 1.48,
+   "low": 1.42,
    "market": 2.81,
-   "mid": 2.95,
+   "mid": 2.8,
    "productId": 576822,
    "subType": "Normal"
   },
@@ -2329,22 +2328,22 @@
   },
   "kg-594621": {
    "low": 25.0,
-   "market": 36.44,
-   "mid": 36.44,
+   "market": 36.19,
+   "mid": 36.15,
    "productId": 594621,
    "subType": "Holofoil"
   },
   "kg-594622": {
    "low": 89.99,
-   "market": 140.0,
+   "market": 127.5,
    "mid": 94.62,
    "productId": 594622,
    "subType": "Holofoil"
   },
   "kg-596450": {
    "low": 2.09,
-   "market": 2.13,
-   "mid": 2.54,
+   "market": 2.16,
+   "mid": 2.99,
    "productId": 596450,
    "subType": "Holofoil"
   },
@@ -2378,17 +2377,10 @@
   },
   "kg-603931-1stedition": {
    "low": 2.25,
-   "market": 3.72,
+   "market": 3.59,
    "mid": 4.86,
    "productId": 603931,
    "subType": "1st Edition"
-  },
-  "kg-603931-unlimited": {
-   "low": 3.0,
-   "market": 4.89,
-   "mid": 3.0,
-   "productId": 603931,
-   "subType": "Unlimited"
   },
   "kg-603932": {
    "low": 50.0,
@@ -2399,7 +2391,7 @@
   },
   "kg-603948": {
    "low": 2.95,
-   "market": 3.95,
+   "market": 3.94,
    "mid": 3.69,
    "productId": 603948,
    "subType": "1st Edition"
@@ -2461,16 +2453,16 @@
    "subType": "1st Edition"
   },
   "kg-607072": {
-   "low": 10.0,
+   "low": 9.99,
    "market": 16.0,
-   "mid": 17.0,
+   "mid": 16.0,
    "productId": 607072,
    "subType": "1st Edition"
   },
   "kg-608161-1stedition": {
-   "low": 12.99,
+   "low": 39.99,
    "market": 43.5,
-   "mid": 15.0,
+   "mid": 44.24,
    "productId": 608161,
    "subType": "1st Edition"
   },
@@ -2482,16 +2474,16 @@
    "subType": "Unlimited"
   },
   "kg-608178-1stedition": {
-   "low": 19.99,
+   "low": 12.0,
    "market": 20.0,
-   "mid": 19.99,
+   "mid": 16.0,
    "productId": 608178,
    "subType": "1st Edition"
   },
   "kg-608178-unlimited": {
-   "low": 14.0,
+   "low": 12.0,
    "market": 18.17,
-   "mid": 14.5,
+   "mid": 14.0,
    "productId": 608178,
    "subType": "Unlimited"
   },
@@ -2519,7 +2511,7 @@
   "kg-612252": {
    "low": 30.0,
    "market": 28.69,
-   "mid": 33.94,
+   "mid": 34.67,
    "productId": 612252,
    "subType": "Unlimited"
   },
@@ -2533,7 +2525,7 @@
   "kg-612297-1stedition": {
    "low": 9.95,
    "market": 15.5,
-   "mid": 10.0,
+   "mid": 14.97,
    "productId": 612297,
    "subType": "1st Edition"
   },
@@ -2546,20 +2538,20 @@
   },
   "kg-612412": {
    "low": 8.0,
-   "market": 10.0,
+   "market": 8.38,
    "mid": 8.0,
    "productId": 612412,
    "subType": "1st Edition"
   },
   "kg-612972-1stedition": {
-   "low": 5.0,
+   "low": 7.0,
    "market": 12.0,
-   "mid": 9.27,
+   "mid": 12.0,
    "productId": 612972,
    "subType": "1st Edition"
   },
   "kg-612972-unlimited": {
-   "low": 4.0,
+   "low": 5.0,
    "market": 8.5,
    "mid": 9.3,
    "productId": 612972,
@@ -2567,13 +2559,13 @@
   },
   "kg-623271": {
    "low": 0.05,
-   "market": 0.31,
+   "market": 0.29,
    "mid": 0.25,
    "productId": 623271,
    "subType": "Normal"
   },
   "kg-623272": {
-   "low": 0.23,
+   "low": 0.25,
    "market": 0.57,
    "mid": 0.57,
    "productId": 623272,
@@ -2588,13 +2580,13 @@
   },
   "kg-630816-reverseholofoil": {
    "low": 0.18,
-   "market": 0.37,
-   "mid": 0.45,
+   "market": 0.35,
+   "mid": 0.43,
    "productId": 630816,
    "subType": "Reverse Holofoil"
   },
   "kg-631900": {
-   "low": 299.99,
+   "low": 199.99,
    "market": 200.0,
    "mid": 524.75,
    "productId": 631900,
@@ -2608,37 +2600,37 @@
    "subType": "Holofoil"
   },
   "kg-635481": {
-   "low": 0.25,
-   "market": 1.14,
-   "mid": 1.09,
+   "low": 0.15,
+   "market": 1.15,
+   "mid": 1.14,
    "productId": 635481,
    "subType": "Normal"
   },
   "kg-669897": {
    "low": 8.99,
    "market": 12.0,
-   "mid": 10.8,
+   "mid": 12.0,
    "productId": 669897,
    "subType": "Normal"
   },
   "kg-716210": {
-   "low": 60.0,
-   "market": 64.68,
-   "mid": 75.6,
+   "low": 65.84,
+   "market": 70.43,
+   "mid": 82.61,
    "productId": 716210,
    "subType": "Holofoil"
   },
   "kg-717006": {
-   "low": 47.91,
-   "market": 45.68,
-   "mid": 72.86,
+   "low": 48.96,
+   "market": 47.89,
+   "mid": 79.93,
    "productId": 717006,
    "subType": "Holofoil"
   },
   "kg-84608-normal": {
    "low": 55.2,
    "market": 53.59,
-   "mid": 81.95,
+   "mid": 85.97,
    "productId": 84608,
    "subType": "Normal"
   },
@@ -2652,7 +2644,7 @@
   "kg-85260": {
    "low": 2.78,
    "market": 4.21,
-   "mid": 2.99,
+   "mid": 3.26,
    "productId": 85260,
    "subType": "Normal"
   },
@@ -2664,9 +2656,9 @@
    "subType": "Holofoil"
   },
   "kg-85995-reverseholofoil": {
-   "low": 1212.66,
+   "low": 399.95,
    "market": 499.99,
-   "mid": 2107.57,
+   "mid": 1211.51,
    "productId": 85995,
    "subType": "Reverse Holofoil"
   },
@@ -2678,23 +2670,23 @@
    "subType": "Normal"
   },
   "kg-85997": {
-   "low": 6.73,
+   "low": 6.81,
    "market": 9.13,
    "mid": 10.6,
    "productId": 85997,
    "subType": "Normal"
   },
   "kg-85998": {
-   "low": 24.78,
+   "low": 24.77,
    "market": 47.37,
-   "mid": 44.5,
+   "mid": 40.37,
    "productId": 85998,
    "subType": "Holofoil"
   },
   "kg-86002-holofoil": {
    "low": 334.74,
    "market": 407.89,
-   "mid": 599.5,
+   "mid": 599.99,
    "productId": 86002,
    "subType": "Holofoil"
   },
@@ -2715,7 +2707,7 @@
   "kg-86005-normal": {
    "low": 4.76,
    "market": 12.84,
-   "mid": 13.87,
+   "mid": 14.69,
    "productId": 86005,
    "subType": "Normal"
   },
@@ -2727,16 +2719,16 @@
    "subType": "Reverse Holofoil"
   },
   "kg-87033": {
-   "low": 3.35,
+   "low": 3.25,
    "market": 6.35,
-   "mid": 4.09,
+   "mid": 4.12,
    "productId": 87033,
    "subType": "Normal"
   },
   "kg-87034": {
    "low": 4.0,
-   "market": 10.49,
-   "mid": 12.5,
+   "market": 10.45,
+   "mid": 7.5,
    "productId": 87034,
    "subType": "Normal"
   },
@@ -2750,35 +2742,35 @@
   "kg-89719": {
    "low": 0.93,
    "market": 1.78,
-   "mid": 1.1,
+   "mid": 1.14,
    "productId": 89719,
    "subType": "Normal"
   },
   "mk-151-129-165": {
    "low": 0.01,
-   "market": 0.18,
-   "mid": 0.2,
+   "market": 0.19,
+   "mid": 0.21,
    "productId": 516692,
    "subType": "Normal"
   },
   "mk-151-129-165-rev": {
    "low": 0.1,
-   "market": 0.27,
-   "mid": 0.33,
+   "market": 0.29,
+   "mid": 0.32,
    "productId": 516692,
    "subType": "Reverse Holofoil"
   },
   "mk-ancient-origins-19-98": {
    "low": 0.05,
-   "market": 0.31,
+   "market": 0.33,
    "mid": 0.3,
    "productId": 101440,
    "subType": "Normal"
   },
   "mk-ancient-origins-19-98-rev": {
-   "low": 0.74,
-   "market": 5.27,
-   "mid": 4.05,
+   "low": 0.75,
+   "market": 5.28,
+   "mid": 4.42,
    "productId": 101440,
    "subType": "Reverse Holofoil"
   },
@@ -2791,21 +2783,21 @@
   },
   "mk-burning-shadows-32-147": {
    "low": 0.04,
-   "market": 0.36,
-   "mid": 0.36,
+   "market": 0.34,
+   "mid": 0.35,
    "productId": 138512,
    "subType": "Normal"
   },
   "mk-burning-shadows-32-147-rev": {
    "low": 0.95,
-   "market": 3.85,
+   "market": 3.81,
    "mid": 1.97,
    "productId": 138512,
    "subType": "Reverse Holofoil"
   },
   "mk-call-of-legends-61-95": {
    "low": 1.29,
-   "market": 3.16,
+   "market": 3.11,
    "mid": 2.94,
    "productId": 87035,
    "subType": "Normal"
@@ -2819,64 +2811,64 @@
   },
   "mk-crimson-invasion-17-111": {
    "low": 0.1,
-   "market": 0.39,
-   "mid": 0.39,
+   "market": 0.38,
+   "mid": 0.38,
    "productId": 149038,
    "subType": "Normal"
   },
   "mk-crimson-invasion-17-111-rev": {
    "low": 0.79,
-   "market": 1.7,
-   "mid": 1.71,
+   "market": 1.85,
+   "mid": 1.85,
    "productId": 149038,
    "subType": "Reverse Holofoil"
   },
   "mk-destined-rivals-misty-s-48-182": {
    "low": 0.01,
-   "market": 0.25,
-   "mid": 0.22,
+   "market": 0.23,
+   "mid": 0.23,
    "productId": 630815,
    "subType": "Normal"
   },
   "mk-destined-rivals-misty-s-48-182-rev": {
    "low": 0.1,
-   "market": 0.34,
+   "market": 0.33,
    "mid": 0.4,
    "productId": 630815,
    "subType": "Reverse Holofoil"
   },
   "mk-detective-pikachu-8-18": {
-   "low": 0.25,
-   "market": 0.8,
-   "mid": 0.8,
+   "low": 0.15,
+   "market": 0.76,
+   "mid": 0.78,
    "productId": 186012,
    "subType": "Holofoil"
   },
   "mk-dragon-majesty-19-70": {
    "low": 0.15,
-   "market": 0.59,
+   "market": 0.58,
    "mid": 0.6,
    "productId": 175381,
    "subType": "Normal"
   },
   "mk-dragon-majesty-19-70-rev": {
    "low": 7.14,
-   "market": 12.67,
-   "mid": 12.84,
+   "market": 12.61,
+   "mid": 12.38,
    "productId": 175381,
    "subType": "Reverse Holofoil"
   },
   "mk-dragons-exalted-23-124": {
    "low": 0.45,
    "market": 1.26,
-   "mid": 1.13,
+   "mid": 1.12,
    "productId": 87036,
    "subType": "Normal"
   },
   "mk-dragons-exalted-23-124-rev": {
    "low": 10.5,
-   "market": 15.78,
-   "mid": 15.24,
+   "market": 15.83,
+   "mid": 15.08,
    "productId": 87036,
    "subType": "Reverse Holofoil"
   },
@@ -2888,44 +2880,44 @@
    "subType": "Normal"
   },
   "mk-evolutions-33-108-rev": {
-   "low": 0.49,
-   "market": 1.94,
-   "mid": 1.46,
+   "low": 0.46,
+   "market": 1.92,
+   "mid": 1.44,
    "productId": 124046,
    "subType": "Reverse Holofoil"
   },
   "mk-ex-deoxys-64-107": {
-   "low": 4.99,
+   "low": 5.0,
    "market": 9.52,
-   "mid": 9.52,
+   "mid": 9.5,
    "productId": 87028,
    "subType": "Normal"
   },
   "mk-ex-deoxys-64-107-rev": {
    "low": 199.98,
-   "market": 267.5,
-   "mid": 264.97,
+   "market": 275.0,
+   "mid": 259.95,
    "productId": 87028,
    "subType": "Reverse Holofoil"
   },
   "mk-ex-dragon-60-97": {
    "low": 3.13,
-   "market": 5.25,
-   "mid": 5.15,
+   "market": 5.29,
+   "mid": 5.25,
    "productId": 87025,
    "subType": "Normal"
   },
   "mk-ex-dragon-60-97-rev": {
    "low": 42.98,
    "market": 74.26,
-   "mid": 369.99,
+   "mid": 310.0,
    "productId": 87025,
    "subType": "Reverse Holofoil"
   },
   "mk-ex-firered-leafgreen-67-112": {
    "low": 3.66,
-   "market": 7.61,
-   "mid": 7.0,
+   "market": 8.04,
+   "mid": 8.62,
    "productId": 87026,
    "subType": "Normal"
   },
@@ -2937,30 +2929,30 @@
    "subType": "Reverse Holofoil"
   },
   "mk-ex-holon-phantoms-69-110": {
-   "low": 1.52,
-   "market": 5.51,
-   "mid": 5.05,
+   "low": 2.4,
+   "market": 5.52,
+   "mid": 4.99,
    "productId": 87038,
    "subType": "Normal"
   },
   "mk-ex-holon-phantoms-69-110-rev": {
-   "low": 150.0,
+   "low": 118.0,
    "market": 216.35,
-   "mid": 256.16,
+   "mid": 242.31,
    "productId": 87038,
    "subType": "Reverse Holofoil"
   },
   "mk-ex-team-rocket-returns-65-109": {
-   "low": 3.9,
-   "market": 9.12,
+   "low": 4.0,
+   "market": 8.92,
    "mid": 9.0,
    "productId": 87027,
    "subType": "Normal"
   },
   "mk-ex-team-rocket-returns-65-109-rev": {
-   "low": 185.0,
+   "low": 299.99,
    "market": 146.12,
-   "mid": 231.49,
+   "mid": 600.94,
    "productId": 87027,
    "subType": "Reverse Holofoil"
   },
@@ -2974,41 +2966,41 @@
   "mk-expedition-base-set-118-165-rev": {
    "low": 489.95,
    "market": 158.48,
-   "mid": 1059.78,
+   "mid": 599.99,
    "productId": 87024,
    "subType": "Reverse Holofoil"
   },
   "mk-generations-22-83": {
    "low": 0.25,
-   "market": 0.68,
-   "mid": 0.68,
+   "market": 0.73,
+   "mid": 0.69,
    "productId": 113680,
    "subType": "Normal"
   },
   "mk-generations-22-83-rev": {
    "low": 3.18,
-   "market": 6.87,
-   "mid": 6.8,
+   "market": 7.13,
+   "mid": 6.65,
    "productId": 113680,
    "subType": "Reverse Holofoil"
   },
   "mk-gym-challenge-giovanni-s-73-132": {
    "low": 1.98,
-   "market": 3.97,
-   "mid": 3.64,
+   "market": 4.01,
+   "mid": 3.48,
    "productId": 85715,
    "subType": "Unlimited"
   },
   "mk-gym-challenge-misty-s-88-132": {
-   "low": 1.4,
-   "market": 4.27,
+   "low": 1.0,
+   "market": 4.26,
    "mid": 3.82,
    "productId": 87534,
    "subType": "Unlimited"
   },
   "mk-heartgold-soulsilver-72-123": {
    "low": 0.9,
-   "market": 2.24,
+   "market": 2.22,
    "mid": 1.25,
    "productId": 87032,
    "subType": "Normal"
@@ -3022,113 +3014,113 @@
   },
   "mk-hidden-fates-15-68": {
    "low": 0.02,
-   "market": 0.31,
-   "mid": 0.32,
+   "market": 0.3,
+   "mid": 0.31,
    "productId": 197659,
    "subType": "Normal"
   },
   "mk-hidden-fates-15-68-rev": {
-   "low": 0.9,
-   "market": 2.51,
-   "mid": 2.26,
+   "low": 0.65,
+   "market": 2.38,
+   "mid": 2.24,
    "productId": 197659,
    "subType": "Reverse Holofoil"
   },
   "mk-legendary-collection-52-110": {
    "low": 2.79,
-   "market": 7.44,
-   "mid": 6.46,
+   "market": 7.32,
+   "mid": 6.83,
    "productId": 87022,
    "subType": "Normal"
   },
   "mk-legendary-collection-52-110-rev": {
    "low": 900.98,
    "market": 699.99,
-   "mid": 1501.66,
+   "mid": 1419.75,
    "productId": 87022,
    "subType": "Reverse Holofoil"
   },
   "mk-legendary-treasures-30-113": {
-   "low": 0.7,
-   "market": 4.96,
-   "mid": 2.05,
+   "low": 0.84,
+   "market": 4.95,
+   "mid": 2.2,
    "productId": 87037,
    "subType": "Normal"
   },
   "mk-legendary-treasures-30-113-rev": {
    "low": 13.71,
    "market": 31.9,
-   "mid": 19.95,
+   "mid": 19.35,
    "productId": 87037,
    "subType": "Reverse Holofoil"
   },
   "mk-mysterious-treasures-89-123": {
    "low": 0.26,
    "market": 1.95,
-   "mid": 1.32,
+   "mid": 1.39,
    "productId": 87029,
    "subType": "Normal"
   },
   "mk-mysterious-treasures-89-123-rev": {
-   "low": 10.25,
+   "low": 29.99,
    "market": 33.74,
-   "mid": 27.0,
+   "mid": 41.1,
    "productId": 87029,
    "subType": "Reverse Holofoil"
   },
   "mk-neo-revelation-shining-66-64": {
    "low": 500.0,
    "market": 399.81,
-   "mid": 1149.99,
+   "mid": 900.0,
    "productId": 89166,
    "subType": "Unlimited Holofoil"
   },
   "mk-paldea-evolved-203-193": {
    "low": 228.5,
-   "market": 286.59,
+   "market": 293.69,
    "mid": 344.98,
    "productId": 497606,
    "subType": "Holofoil"
   },
   "mk-paldea-evolved-42-193": {
    "low": 0.03,
-   "market": 0.19,
-   "mid": 0.22,
+   "market": 0.2,
+   "mid": 0.21,
    "productId": 497453,
    "subType": "Normal"
   },
   "mk-paldea-evolved-42-193-rev": {
    "low": 0.09,
-   "market": 0.4,
-   "mid": 0.35,
+   "market": 0.39,
+   "mid": 0.37,
    "productId": 497453,
    "subType": "Reverse Holofoil"
   },
   "mk-pokemon-go-021-078": {
-   "low": 0.03,
-   "market": 0.19,
-   "mid": 0.21,
+   "low": 0.05,
+   "market": 0.16,
+   "mid": 0.2,
    "productId": 276951,
    "subType": "Normal"
   },
   "mk-pokemon-go-021-078-rev": {
    "low": 0.2,
-   "market": 0.55,
+   "market": 0.51,
    "mid": 0.5,
    "productId": 276951,
    "subType": "Reverse Holofoil"
   },
   "mk-rebel-clash-39-192": {
    "low": 0.17,
-   "market": 1.93,
+   "market": 2.0,
    "mid": 1.98,
    "productId": 213117,
    "subType": "Normal"
   },
   "mk-rebel-clash-39-192-rev": {
-   "low": 9.4,
-   "market": 20.09,
-   "mid": 15.0,
+   "low": 9.98,
+   "market": 21.31,
+   "mid": 16.71,
    "productId": 213117,
    "subType": "Reverse Holofoil"
   },
@@ -3141,7 +3133,7 @@
   },
   "mk-scarlet-violet-44-198-rev": {
    "low": 0.05,
-   "market": 0.35,
+   "market": 0.33,
    "mid": 0.33,
    "productId": 487888,
    "subType": "Reverse Holofoil"
@@ -3149,28 +3141,28 @@
   "mk-skyridge-75-144": {
    "low": 99.13,
    "market": 106.95,
-   "mid": 99.16,
+   "mid": 112.58,
    "productId": 87023,
    "subType": "Normal"
   },
   "mk-stormfront-65-100": {
    "low": 2.03,
-   "market": 6.7,
-   "mid": 6.2,
+   "market": 6.64,
+   "mid": 6.03,
    "productId": 87030,
    "subType": "Normal"
   },
   "mk-stormfront-65-100-rev": {
-   "low": 61.46,
-   "market": 19.99,
-   "mid": 290.75,
+   "low": 69.69,
+   "market": 47.5,
+   "mid": 499.99,
    "productId": 87030,
    "subType": "Reverse Holofoil"
   },
   "mk-supreme-victors-110-147": {
    "low": 1.25,
-   "market": 2.65,
-   "mid": 2.33,
+   "market": 2.66,
+   "mid": 2.52,
    "productId": 87031,
    "subType": "Normal"
   },
@@ -3184,62 +3176,62 @@
   "mk-team-rocket-47-82": {
    "low": 1.0,
    "market": 4.23,
-   "mid": 2.56,
+   "mid": 2.62,
    "productId": 87021,
    "subType": "Unlimited"
   },
   "mk-team-up-29-181": {
    "low": 0.2,
-   "market": 0.47,
+   "market": 0.45,
    "mid": 0.47,
    "productId": 183800,
    "subType": "Normal"
   },
   "mk-team-up-29-181-rev": {
-   "low": 2.45,
-   "market": 7.51,
-   "mid": 6.97,
+   "low": 2.44,
+   "market": 7.43,
+   "mid": 7.01,
    "productId": 183800,
    "subType": "Reverse Holofoil"
   },
   "pe-etb": {
-   "low": 104.95,
-   "market": 124.48,
-   "mid": 175.0,
+   "low": 111.99,
+   "market": 129.5,
+   "mid": 172.5,
    "productId": 593355,
    "subType": "Normal"
   },
   "pe-spc": {
-   "low": 235.0,
-   "market": 244.58,
-   "mid": 322.59,
+   "low": 231.99,
+   "market": 247.98,
+   "mid": 320.18,
    "productId": 622770,
    "subType": "Normal"
   },
   "pe-spc-2": {
-   "low": 235.0,
-   "market": 244.58,
-   "mid": 322.59,
+   "low": 231.99,
+   "market": 247.98,
+   "mid": 320.18,
    "productId": 622770,
    "subType": "Normal"
   },
   "radar-282401": {
-   "low": 574.0,
-   "market": 584.84,
-   "mid": 650.0,
+   "low": 570.0,
+   "market": 584.73,
+   "mid": 658.5,
    "productId": 282401,
    "subType": "Normal"
   },
   "radar-565236": {
-   "low": 130.0,
+   "low": 125.0,
    "market": 144.55,
-   "mid": 150.25,
+   "mid": 150.0,
    "productId": 565236,
    "subType": "Normal"
   },
   "radar-565248": {
    "low": 133.9,
-   "market": 149.96,
+   "market": 149.24,
    "mid": 155.0,
    "productId": 565248,
    "subType": "Normal"
@@ -3254,258 +3246,258 @@
   "radar-575042": {
    "low": 190.0,
    "market": 191.08,
-   "mid": 201.83,
+   "mid": 195.0,
    "productId": 575042,
    "subType": "Normal"
   },
   "radar-587728": {
    "low": 100.0,
-   "market": 136.56,
+   "market": 131.35,
    "mid": 148.89,
    "productId": 587728,
    "subType": "Normal"
   },
   "radar-603428": {
-   "low": 97.04,
-   "market": 100.53,
+   "low": 99.99,
+   "market": 100.05,
    "mid": 138.74,
    "productId": 603428,
    "subType": "Normal"
   },
   "radar-637384": {
    "low": 125.0,
-   "market": 142.95,
-   "mid": 170.0,
+   "market": 140.6,
+   "mid": 160.0,
    "productId": 637384,
    "subType": "Normal"
   },
   "rp-672733": {
-   "low": 42.9,
-   "market": 44.28,
-   "mid": 58.73,
+   "low": 42.0,
+   "market": 43.88,
+   "mid": 57.88,
    "productId": 672733,
    "subType": "Normal"
   },
   "rp-692947": {
    "low": 50.0,
-   "market": 69.64,
-   "mid": 80.0,
+   "market": 71.13,
+   "mid": 81.72,
    "productId": 692947,
    "subType": "Normal"
   },
   "rp-704188": {
-   "low": 25.0,
-   "market": 29.64,
-   "mid": 31.79,
+   "low": 25.99,
+   "market": 28.88,
+   "mid": 31.0,
    "productId": 704188,
    "subType": "Normal"
   },
   "rp-712097": {
-   "low": 32.99,
-   "market": 42.27,
+   "low": 10.0,
+   "market": 42.2,
    "mid": 44.99,
    "productId": 712097,
    "subType": "Normal"
   },
   "s-30-sir-jirachi": {
-   "low": 27.4,
-   "market": 30.21,
-   "mid": 37.2,
+   "low": 29.8,
+   "market": 31.7,
+   "mid": 40.0,
    "productId": 716232,
    "subType": "Holofoil"
   },
   "s-30-sir-sylveon": {
-   "low": 30.0,
-   "market": 32.9,
-   "mid": 38.6,
+   "low": 30.82,
+   "market": 35.0,
+   "mid": 40.0,
    "productId": 716231,
    "subType": "Holofoil"
   },
   "s-cc-zard": {
-   "low": 104.99,
-   "market": 125.66,
-   "mid": 188.78,
+   "low": 136.28,
+   "market": 140.46,
+   "mid": 200.0,
    "productId": 714372,
    "subType": "Holofoil"
   },
   "s-charizard-tg03": {
-   "low": 20.05,
-   "market": 24.0,
-   "mid": 29.13,
+   "low": 21.4,
+   "market": 25.22,
+   "mid": 30.0,
    "productId": 284251,
    "subType": "Holofoil"
   },
   "s-cri-ampharos-090": {
-   "low": 2.0,
-   "market": 3.59,
-   "mid": 4.4,
+   "low": 2.15,
+   "market": 3.33,
+   "mid": 4.42,
    "productId": 693446,
    "subType": "Holofoil"
   },
   "s-cri-bubbly-water-energy-084": {
    "low": 0.01,
-   "market": 0.28,
-   "mid": 0.25,
+   "market": 0.22,
+   "mid": 0.21,
    "productId": 693458,
    "subType": "Holofoil"
   },
   "s-cri-cinccino-ex-105": {
-   "low": 1.79,
-   "market": 2.7,
-   "mid": 3.51,
+   "low": 1.83,
+   "market": 2.8,
+   "mid": 3.5,
    "productId": 693464,
    "subType": "Holofoil"
   },
   "s-cri-cobalion-ex-064": {
-   "low": 0.05,
-   "market": 0.66,
-   "mid": 0.65,
+   "low": 0.1,
+   "market": 0.52,
+   "mid": 0.64,
    "productId": 693468,
    "subType": "Holofoil"
   },
   "s-cri-crobat-051": {
    "low": 0.01,
-   "market": 0.18,
+   "market": 0.19,
    "mid": 0.2,
    "productId": 693470,
    "subType": "Holofoil"
   },
   "s-cri-crobat-093": {
-   "low": 0.9,
-   "market": 1.65,
-   "mid": 2.21,
+   "low": 0.87,
+   "market": 1.5,
+   "mid": 2.03,
    "productId": 693471,
    "subType": "Holofoil"
   },
   "s-cri-energy-retrieval-108": {
-   "low": 0.98,
-   "market": 1.47,
-   "mid": 1.75,
+   "low": 1.0,
+   "market": 1.58,
+   "mid": 1.83,
    "productId": 693482,
    "subType": "Holofoil"
   },
   "s-cri-fennekin-mep080": {
-   "low": 0.99,
-   "market": 1.76,
-   "mid": 2.0,
+   "low": 0.98,
+   "market": 1.62,
+   "mid": 2.02,
    "productId": 694694,
    "subType": "Holofoil"
   },
   "s-cri-froakie-088": {
-   "low": 2.4,
-   "market": 4.41,
-   "mid": 5.29,
+   "low": 2.9,
+   "market": 5.0,
+   "mid": 5.49,
    "productId": 693489,
    "subType": "Holofoil"
   },
   "s-cri-ho-oh-010": {
    "low": 0.01,
-   "market": 0.22,
+   "market": 0.2,
    "mid": 0.22,
    "productId": 693500,
    "subType": "Holofoil"
   },
   "s-cri-jumbo-ice-cream-109": {
-   "low": 1.5,
-   "market": 2.87,
-   "mid": 3.25,
+   "low": 1.93,
+   "market": 2.91,
+   "mid": 3.35,
    "productId": 693501,
    "subType": "Holofoil"
   },
   "s-cri-mega-dragalge-ex-104": {
    "low": 0.99,
-   "market": 1.95,
-   "mid": 2.29,
+   "market": 1.81,
+   "mid": 2.31,
    "productId": 693509,
    "subType": "Holofoil"
   },
   "s-cri-nitro-fire-energy-086": {
    "low": 0.01,
-   "market": 0.2,
-   "mid": 0.2,
+   "market": 0.22,
+   "mid": 0.22,
    "productId": 693527,
    "subType": "Holofoil"
   },
   "s-cri-sliggoo-095": {
    "low": 1.0,
-   "market": 1.59,
+   "market": 1.58,
    "mid": 2.0,
    "productId": 693546,
    "subType": "Holofoil"
   },
   "s-cri-watchog-097": {
-   "low": 0.8,
-   "market": 1.16,
-   "mid": 1.59,
+   "low": 0.88,
+   "market": 1.22,
+   "mid": 1.5,
    "productId": 693560,
    "subType": "Holofoil"
   },
   "s-darkrai-sir": {
-   "low": 126.86,
-   "market": 131.38,
-   "mid": 174.32,
+   "low": 134.97,
+   "market": 138.17,
+   "mid": 185.5,
    "productId": 704873,
    "subType": "Holofoil"
   },
   "s-drago-sir": {
-   "low": 359.67,
-   "market": 361.05,
-   "mid": 402.8,
+   "low": 343.66,
+   "market": 360.82,
+   "mid": 401.69,
    "productId": 676102,
    "subType": "Holofoil"
   },
   "s-flareon-065-svp-jp": {
    "low": 83.98,
-   "market": 93.82,
-   "mid": 96.06,
+   "market": 93.94,
+   "mid": 97.35,
    "productId": 587823,
    "subType": "Holofoil"
   },
   "s-fur-mew": {
    "low": 29.75,
-   "market": 31.88,
-   "mid": 40.0,
+   "market": 32.32,
+   "mid": 42.8,
    "productId": 696688,
    "subType": "Holofoil"
   },
   "s-fur-mewtwo": {
-   "low": 20.0,
-   "market": 22.05,
-   "mid": 27.89,
+   "low": 20.97,
+   "market": 23.52,
+   "mid": 29.42,
    "productId": 696687,
    "subType": "Holofoil"
   },
   "s-gengar-tg06": {
    "low": 32.0,
-   "market": 43.57,
+   "market": 42.18,
    "mid": 48.82,
    "productId": 284266,
    "subType": "Holofoil"
   },
   "s-gren-sir": {
-   "low": 103.41,
-   "market": 113.6,
-   "mid": 148.27,
+   "low": 110.61,
+   "market": 117.3,
+   "mid": 159.97,
    "productId": 693517,
    "subType": "Holofoil"
   },
   "s-mew-paf": {
-   "low": 700.0,
-   "market": 781.51,
-   "mid": 849.48,
+   "low": 699.2,
+   "market": 774.23,
+   "mid": 854.48,
    "productId": 534919,
    "subType": "Holofoil"
   },
   "s-pikachu-vmax-tg29": {
    "low": 16.11,
-   "market": 19.2,
+   "market": 19.97,
    "mid": 23.0,
    "productId": 284302,
    "subType": "Holofoil"
   },
   "s-por-mega-clefable-ex-031": {
-   "low": 0.27,
-   "market": 0.5,
+   "low": 0.1,
+   "market": 0.52,
    "mid": 0.75,
    "productId": 684383,
    "subType": "Holofoil"
@@ -3519,22 +3511,22 @@
   },
   "sf-etb": {
    "low": 142.75,
-   "market": 149.63,
-   "mid": 191.54,
+   "market": 152.96,
+   "mid": 189.9,
    "productId": 228821,
    "subType": "Normal"
   },
   "sv2a-box": {
-   "low": 229.79,
-   "market": 237.03,
+   "low": 213.0,
+   "market": 232.92,
    "mid": 325.0,
    "productId": 565243,
    "subType": "Normal"
   },
   "sv4a-box": {
    "low": 100.0,
-   "market": 120.52,
-   "mid": 133.86,
+   "market": 109.37,
+   "mid": 131.93,
    "productId": 565232,
    "subType": "Normal"
   },
@@ -3546,44 +3538,44 @@
    "subType": "Normal"
   },
   "w-610931": {
-   "low": 200.0,
-   "market": 199.79,
-   "mid": 283.74,
+   "low": 197.99,
+   "market": 206.42,
+   "mid": 281.49,
    "productId": 610931,
    "subType": "Normal"
   },
   "w-625695": {
-   "low": 45.0,
-   "market": 51.89,
-   "mid": 56.61,
+   "low": 39.94,
+   "market": 51.65,
+   "mid": 56.05,
    "productId": 625695,
    "subType": "Normal"
   },
   "w-655739": {
    "low": 100.01,
-   "market": 96.82,
+   "market": 96.71,
    "mid": 110.0,
    "productId": 655739,
    "subType": "Normal"
   },
   "w-704152": {
-   "low": 18.0,
-   "market": 21.61,
-   "mid": 24.0,
+   "low": 14.17,
+   "market": 22.0,
+   "mid": 23.24,
    "productId": 704152,
    "subType": "Normal"
   },
   "w-716231": {
-   "low": 30.0,
-   "market": 32.9,
-   "mid": 38.6,
+   "low": 30.82,
+   "market": 35.0,
+   "mid": 40.0,
    "productId": 716231,
    "subType": "Holofoil"
   },
   "w-716232": {
-   "low": 27.4,
-   "market": 30.21,
-   "mid": 37.2,
+   "low": 29.8,
+   "market": 31.7,
+   "mid": 40.0,
    "productId": 716232,
    "subType": "Holofoil"
   },
@@ -3596,8 +3588,8 @@
   },
   "zard-special-collection": {
    "low": 35.0,
-   "market": 41.19,
-   "mid": 58.69,
+   "market": 39.96,
+   "mid": 55.0,
    "productId": 616305,
    "subType": "Normal"
   }
@@ -3606,15 +3598,17 @@
  "unresolved": [
   "gy-skyridge-h10-h32",
   "kg-126025",
+  "kg-572004",
+  "kg-603931-unlimited",
   "kg-608258"
  ],
  "feedStaleness": {
-  "checked": "2026-11-29T16:58:17Z",
+  "checked": "2026-11-30T21:28:35Z",
   "feeds": [
    {
     "feed": "untracked_sealed.json",
     "generated": "2026-11-23T20:48:04Z",
-    "ageDays": 5.8,
+    "ageDays": 7.0,
     "maxAgeDays": 7,
     "status": "ok"
    }
