@@ -24,8 +24,10 @@ can still pass when the rest of the card is strong. `grade_card.py` reports both
   no fraying, no rounding. One corner with the faintest touch of white: 9 at best. Slight fraying on one or two: 8.
   White showing on three or more, or any rounding: 7 or lower.
 - **Edges (by eye, edges sheet; whitening % on the back is an aid).** The back's blue border should stay solid to the
-  edge. A clean back measures about 0%. Any visible nick or speck line: 9 at best. Several along one side: 8. Whitening
-  on most sides: 7 or lower. A reading above 25% is a reflection, not wear: ask for a retake.
+  edge. The whitening % only counts white that reaches 0.3 mm or more into the border, so 0% is not proof of a clean
+  edge: nicks right on the edge show only on the edges sheet (the Kabutops test back read 0% with clear nicks along
+  its top edge). Any visible nick or speck line: 9 at best. Several along one side: 8. Whitening on most sides: 7 or
+  lower. A reading above 25% is a reflection, not wear: ask for a retake.
 - **Surface (by eye, overview plus an angled-light photo).** Scratches, print lines, dents, scuffs, silvering on holo
   edges, dirt. Flat photos hide most of these: without an angled-light photo say the surface was not checked, and cap
   the estimate at "9 to 10 not separable" rather than calling a 10.
