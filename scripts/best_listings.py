@@ -95,7 +95,8 @@ def main():
         card = w.get('kind') != 'items'
         rev = bool(re.search(r'-rev$|reverseholofoil$', i))
         t = (w.get('title') or '') + ' ' + (w.get('set') or '')
-        lang = 'Japanese' if re.search(r'\[JP\]|japanese', t, re.I) else 'Korean' if re.search(r'\[KR\]|korean', t, re.I) else 'English'
+        # 'Pokemon Japan · SV8a ...' set names count too (Dec 1: Japanese boxes were being queried as English)
+        lang = 'Japanese' if re.search(r'\[JP\]|japan', t, re.I) else 'Korean' if re.search(r'\[KR\]|korea', t, re.I) else 'English'
         try:
             ls = query(pid, card, rev, lang)
         except Exception as e:
@@ -107,7 +108,9 @@ def main():
             time.sleep(2)
             continue
         mkt = float(w.get('market') or 0)
-        BAD = re.compile((r'chinese|japanese|korean|thai|indonesian|\bjp\b|\bjpn\b|' if lang == 'English' else '') + r'promo|no pack|cards only|empty|opened|damag|read desc|art card|code card|proxy|custom|replica|lot of|bundle of', re.I)
+        # sellers file other-language versions (often Chinese) as custom listings under the English or Japanese product
+        other = r'chinese|simplified|traditional|thai|indonesian|' + ('' if lang == 'Japanese' else r'japanese|\bjp\b|\bjpn\b|') + ('' if lang == 'Korean' else r'korean|')
+        BAD = re.compile(other + r'promo|no pack|cards only|empty|opened|damag|read desc|art card|code card|proxy|custom|replica|lot of|bundle of', re.I)
         def sane(x):
             if x['ttl'] and BAD.search(x['ttl']):
                 return False
