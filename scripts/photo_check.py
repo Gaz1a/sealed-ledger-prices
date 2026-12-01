@@ -127,6 +127,39 @@ def seller_listings(seller, H, cap=80):
     return dict(list(out.items())[:cap])
 
 
+PREV_URL = "https://raw.githubusercontent.com/" + os.environ.get("GITHUB_REPOSITORY", "Gaz1a/sealed-ledger-prices") + "/photos/"
+
+
+def prev_checks():
+    """The last published checks.json (photos branch), so a run that eBay refuses can keep the last good results."""
+    try:
+        with urllib.request.urlopen(urllib.request.Request(PREV_URL + "checks.json", headers=UA), timeout=30) as r:
+            d = json.load(r)
+        L = d.get("listings") or {}
+        return (L if isinstance(L, dict) else {}), d.get("generated")
+    except Exception:
+        return {}, None
+
+
+def photos_bulk(ids, H):
+    """Photos for up to 20 listings per call through eBay's bulk item lookup. It has its own daily allowance, separate from
+    the Browse allowance the searches use (which was running out every afternoon). Returns {itemId: [urls]}; empty when the
+    app may not use it, and the caller then falls back to one call per listing."""
+    out = {}
+    for i in range(0, len(ids), 20):
+        chunk = ids[i:i + 20]
+        d = get("https://api.ebay.com/buy/browse/v1/item/?item_ids=" + urllib.parse.quote(",".join(chunk), safe=","), H, tries=1)
+        if not d or not d.get("items"):
+            if i == 0:
+                break
+            continue
+        for it in d["items"]:
+            ph = [(it.get("image") or {}).get("imageUrl")] + [a.get("imageUrl") for a in (it.get("additionalImages") or [])]
+            out[it.get("itemId")] = [x for x in ph if x][:MAX_PHOTOS]
+    print(f"bulk photo lookup: {len(out)} of {len(ids)} listings", file=sys.stderr)
+    return out
+
+
 def photos_for(iid, H):
     d = get("https://api.ebay.com/buy/browse/v1/item/" + urllib.parse.quote(iid, safe=""), H) or {}
     ph = [(d.get("image") or {}).get("imageUrl")] + [i.get("imageUrl") for i in (d.get("additionalImages") or [])]
@@ -345,10 +378,29 @@ def main():
         json.dump({"generated": NOW.isoformat(timespec="minutes"), "error": "could not read that eBay listing (ended, private or not an eBay link)", "listings": {}},
                   open(os.path.join(OUT, "checks.json"), "w"), indent=1)
         print("listing not found"); return
+    PREV, PREV_GEN, kept = {}, None, 0
+    if not manual and not seller:
+        PREV, PREV_GEN = prev_checks()
+        need = [i for i, c in cands.items() if len(c["photos"]) < 2]
+        got = photos_bulk(need, H_) if need else {}
+        for i in need:
+            if got.get(i):
+                cands[i]["photos"] = got[i]
     for iid, c in cands.items():
         photos = c["photos"]
         if len(photos) < 2:
             photos, _ = photos_for(iid, H_)
+        if not photos and (PREV.get(iid) or {}).get("photos"):
+            # eBay gave no photos this run (usually its daily allowance is used up): keep the last good check and its sheet
+            # instead of publishing an empty one over it (Dec 1: evening runs were wiping the morning's results).
+            p_ = dict(PREV[iid]); p_.setdefault("carried", PREV_GEN)
+            if p_.get("sheet"):
+                try:
+                    urllib.request.urlretrieve(PREV_URL + p_["sheet"], os.path.join(OUT, p_["sheet"]))
+                except Exception:
+                    p_.pop("sheet", None)
+            res[iid] = p_; kept += 1
+            continue
         rows, info = [], {"src": c["src"], "wantId": c["wantId"], "title": c["title"], "url": c["url"], "photos": len(photos),
                           **{k: c[k] for k in ("price", "condition", "seller") if c.get(k)},
                           "backs": [], "fronts": [], "flags": []}
@@ -435,9 +487,15 @@ def main():
             info["sheet"] = "sheets/" + fn
         res[iid] = info
         time.sleep(0.3)
-    json.dump({"generated": NOW.isoformat(timespec="minutes"), "graderError": GRADER_ERR, "rubric": "docs/nm_rubric.md on main", "listings": res},
+    from scan_ebay_wants import STATS
+    nop = sum(1 for v in res.values() if not v.get("photos"))
+    err = GRADER_ERR
+    if STATS["refused"] and nop:      # shows up in the daily email's data notes (it prints graderError)
+        err = (err + "; " if err else "") + f"eBay refused the photo lookup for {nop} of {len(res)} listings (daily request allowance used up; resets midnight PT)"
+    json.dump({"generated": NOW.isoformat(timespec="minutes"), "graderError": err, "ebayRefused": STATS["refused"], "carried": kept,
+               "rubric": "docs/nm_rubric.md on main", "listings": res},
               open(os.path.join(OUT, "checks.json"), "w"), indent=1, ensure_ascii=False)
-    print(len(res), "listings checked;", sum(1 for v in res.values() if v["flags"]), "with flags")
+    print(len(res), "listings checked;", kept, "kept from the last good run;", nop, "with no photos;", sum(1 for v in res.values() if v["flags"]), "with flags")
 
 
 if __name__ == "__main__":

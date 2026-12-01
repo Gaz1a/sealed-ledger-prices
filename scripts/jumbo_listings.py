@@ -22,6 +22,26 @@ SET_WORD = re.compile(r"\b(box|boxes|collection|tin|tins|set|display|booster|bun
 LANGS = {"english": r"\benglish\b", "japanese": r"japan|\bjp\b|日本|ポケモン", "korean": r"korea|한국|포켓몬", "french": r"fran[cç]ais|french|\bfr\b", "portuguese": r"portugu|\bpt\b|\bbr\b", "german": r"deutsch|german", "italian": r"italian|italiano", "spanish": r"espa[nñ]ol|spanish|castellano", "chinese": r"chinese|中文|繁體|简体"}
 GENERIC = {"box", "collection", "premium", "special", "pokemon", "the", "and", "card", "cards", "set", "jumbo", "display", "booster", "case", "promo", "pack"}
 RL = {"hit": False}; DIAG = {"calls": 0, "errors": {}}
+RESERVE_MIN, RESERVE_DAY = 250, 3400     # calls kept back for the other scans: a floor, plus their estimated need per full day
+DEADLINE = [None]; ALLOW = {}
+def apply_allowance(auth):
+    """Take only what is left of eBay's daily Browse allowance (5,000 calls, resets midnight PT) after keeping a reserve for
+    the scans still to run before the reset. Dec 1 2026: GitHub runs this sweep hours late (around midday PT) and it was
+    using the allowance up, so the flash, wants, sold-price and photo-check runs after it were refused until midnight."""
+    global MAX_CALLS
+    try:
+        u = "https://api.ebay.com/developer/analytics/v1_beta/rate_limit/?api_context=buy&api_name=browse"
+        with urllib.request.urlopen(urllib.request.Request(u, headers={"Authorization": auth}), timeout=30) as r: d = json.load(r)
+        rate = [x for api in d.get("rateLimits", []) for res in api.get("resources", []) if res.get("name") == "buy.browse" for x in res.get("rates", [])][0]
+        reset = datetime.datetime.strptime(rate["reset"][:19], "%Y-%m-%dT%H:%M:%S")
+        hrs = max(0.0, (reset - datetime.datetime.utcnow()).total_seconds() / 3600)
+        reserve = int(RESERVE_MIN + RESERVE_DAY * min(hrs, 24) / 24)
+        cap = max(0, min(MAX_CALLS, int(rate["remaining"]) - reserve))
+        ALLOW.update({"remaining": rate["remaining"], "limit": rate["limit"], "hoursToReset": round(hrs, 1), "reserve": reserve, "asked": MAX_CALLS, "budget": cap})
+        MAX_CALLS = cap; DEADLINE[0] = reset - datetime.timedelta(minutes=2)
+    except Exception as e:
+        MAX_CALLS = min(MAX_CALLS, 800); ALLOW.update({"error": type(e).__name__, "budget": MAX_CALLS})
+    print("eBay allowance:", ALLOW)
 def ld(n, d):
     try: return json.load(open(os.path.join(ROOT, n)))
     except Exception: return d
@@ -142,11 +162,12 @@ def main():
     old = ld("jumbo_listings.json", {"listings": []}); keep = {r["itemId"]: r for r in old.get("listings", [])}
     if not (CID and CSEC): print("no eBay credentials"); return
     load_fx(); H0 = {"Authorization": "Bearer " + token(), **SHIP_TO}
+    apply_allowance(H0["Authorization"])
     st = cov.setdefault("entries", {})
     order = sorted(ents, key=lambda e: (st.get(e["id"], {}).get("lastChecked") or "", e.get("price") is not None, -(e.get("price") or 0), e["id"]))      # least recently swept first; within that, unpriced entries, then highest price first
     swept = []
     for ent in order:
-        if RL["hit"] or DIAG["calls"] >= MAX_CALLS: break
+        if RL["hit"] or DIAG["calls"] >= MAX_CALLS or (DEADLINE[0] and datetime.datetime.utcnow() > DEADLINE[0]): break
         eid = ent["id"]; lang = ent.get("lang") or langs.get(eid) or (cats.get(eid) or {}).get("lang")
         ent.setdefault("title", (cats.get(eid) or {}).get("title"))
         orig = ent.get("orig"); term = orig if isinstance(orig, str) and orig.strip() else ((ent.get("title") or "") + " pokemon")
@@ -179,7 +200,7 @@ def main():
     nohit = [i for i in ids if (st.get(i, {}).get("lastHit") or "") < cutoff and (st.get(i, {}).get("lastChecked"))]
     never = [i for i in ids if not st.get(i, {}).get("lastChecked")]
     live = {r["id"] for r in listings}
-    cov.update({"checkedAt": TODAY, "status": "rate limited (eBay 429): sweep stopped early, remaining entries rotate to the next run" if RL["hit"] else "ok", "entriesTotal": len(ids),
+    cov.update({"checkedAt": TODAY, "status": "rate limited (eBay 429): sweep stopped early, remaining entries rotate to the next run" if RL["hit"] else "skipped: eBay allowance too low after the reserve for other scans; entries rotate to the next run" if MAX_CALLS == 0 else "ok", "allowance": ALLOW, "entriesTotal": len(ids),
                 "entriesChecked": len(ids) - len(never), "entriesCheckedThisRun": len(swept), "entriesWithLiveListing": len(live & ids), "entriesNoHitIn14Days": len(nohit), "neverChecked": len(never),
                 "noHit14DayIds": sorted(nohit), "markets": "by language: English US/GB/CA/AU; French FR/DE/IT/ES; others all 8", "apiCalls": DIAG["calls"], "errors": DIAG["errors"], "perMarket": DIAG.get("perMarket"), "drops": DIAG.get("drops"), "noPrice": DIAG.get("noPrice"), "fxSource": DIAG.get("fxSource"), "fxErrors": DIAG.get("fxErrors"), "maxCalls": MAX_CALLS})
     streak = fx_streak(cov)

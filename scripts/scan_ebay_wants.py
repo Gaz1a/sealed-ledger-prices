@@ -47,14 +47,50 @@ def load(n, d):
     p = os.path.join(ROOT, n)
     return json.load(open(p)) if os.path.exists(p) else d
 
+STATS = {"calls": 0, "refused": 0}     # eBay API calls made by this run / refused with HTTP 429 (daily allowance used up)
+
 def get(url, h=None, tries=3):
+    ebay = "api.ebay.com" in url
     for i in range(tries):
         try:
+            if ebay: STATS["calls"] += 1
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA, **(h or {})}), timeout=25) as r:
                 return json.load(r)
         except Exception as e:
+            if ebay and getattr(e, "code", None) == 429:
+                # Dec 1: eBay's daily Browse allowance (5,000 calls, resets midnight PT) was running out every afternoon.
+                # A refused call cannot succeed on a retry, so stop at once and count it.
+                STATS["refused"] += 1
+                if STATS["refused"] <= 5: print("FAIL", url[:100], e, file=sys.stderr)
+                return None
             if i == tries - 1: print("FAIL", url[:100], e, file=sys.stderr); return None
             time.sleep(2 * (i + 1))
+
+def allowance(H=None):
+    """eBay's own report for the Browse API: {"limit", "remaining", "reset" (ISO, UTC), "hours" (to reset)} or None.
+    Uses the Developer Analytics API, which does not count against the Browse allowance."""
+    try:
+        H = H or {"Authorization": "Bearer " + token()}
+        d = get("https://api.ebay.com/developer/analytics/v1_beta/rate_limit/?api_context=buy&api_name=browse", H, tries=1) or {}
+        STATS["calls"] -= 1
+        for api in d.get("rateLimits") or []:
+            for res in api.get("resources") or []:
+                if res.get("name") == "buy.browse":
+                    r = (res.get("rates") or [{}])[0]
+                    reset = datetime.datetime.fromisoformat(r["reset"].replace("Z", "+00:00"))
+                    hrs = max(0.0, (reset - datetime.datetime.now(datetime.timezone.utc)).total_seconds() / 3600)
+                    return {"limit": r.get("limit"), "remaining": r.get("remaining"), "reset": r.get("reset"), "hours": round(hrs, 2)}
+    except Exception:
+        pass
+    return None
+
+def _summary():
+    if STATS["calls"] or STATS["refused"]:
+        a = allowance() if CID and CSEC else None
+        print(f"eBay calls this run: {STATS['calls']} made, {STATS['refused']} refused (429)"
+              + (f"; allowance now {a['remaining']} of {a['limit']}, resets in {a['hours']}h" if a else ""), file=sys.stderr)
+
+import atexit; atexit.register(_summary)
 
 def token():
     if not CID or not CSEC: sys.exit("EBAY_CLIENT_ID / EBAY_CLIENT_SECRET not set")

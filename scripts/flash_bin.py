@@ -134,9 +134,15 @@ def main():
 
     new.sort(key=lambda x: -x["pctUnderTarget"])
     hits = new + hits
-    json.dump({"generated": NOW.isoformat(timespec="minutes"), "queries": nq, "wants": len(rows), "hits": hits},
+    from scan_ebay_wants import STATS
+    refused = STATS["refused"]
+    full = NOW.isoformat(timespec="minutes") if not refused else old.get("lastFullScan")
+    json.dump({"generated": NOW.isoformat(timespec="minutes"), "queries": nq, "wants": len(rows),
+               "refused": refused, "lastFullScan": full,
+               **({"error": f"eBay refused {refused} of this run's searches (daily request allowance used up; resets midnight PT)"} if refused else {}),
+               "hits": hits},
               open(os.path.join(ROOT, "flash.json"), "w"), indent=1, ensure_ascii=False)
-    print(f"{nq} queries, {len(new)} new hits, {len(hits)} in the last {KEEP_DAYS} days")
+    print(f"{nq} queries, {refused} refused by eBay, {len(new)} new hits, {len(hits)} in the last {KEEP_DAYS} days")
 
     # Raw cards are condition-sensitive and seller-stated "NM" is often wrong, so card hits are NOT
     # pushed as alerts: the morning Buy Hunter checks every photo (front and back) first.
