@@ -15,9 +15,11 @@ OUT = "ebay_quota.json"
 
 def read():
     H = {"Authorization": "Bearer " + token()}
-    d = get("https://api.ebay.com/developer/analytics/v1_beta/rate_limit/?api_context=buy", H) or {}
+    d = get("https://api.ebay.com/developer/analytics/v1_beta/rate_limit/", H) or {}     # every API this app can call
     rows = []
     for api in d.get("rateLimits") or []:
+        if api.get("apiContext") not in ("buy", "developer"):
+            continue
         for res in api.get("resources") or []:
             for r in res.get("rates") or []:
                 rows.append({"api": api.get("apiName"), "resource": res.get("name"), "limit": r.get("limit"),
