@@ -18,6 +18,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from scan_ebay_wants import (NOISE, variant_ok, UNGRADED, get, has_num, nm_check, parse, price_of,  # noqa: E402
                              search, seller_ok, ship_of, token)
 from scan_ebay_sealed import BAD_WORDS, NEW_CONDITION  # noqa: E402
+import lang_check  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TAX = 1.00          # Gaz pays no sales tax on most purchases (Oct 28); taxed buys are logged with taxRate
@@ -109,7 +110,7 @@ def main():
                 if ptype(title) and ptype(t) != ptype(title):
                     continue
             else:
-                if NOISE.search(t) and "[JP]" not in title:
+                if NOISE.search(t) and not lang_check.langs(wtext):
                     continue
                 if name.lower() not in t.lower() or (num and not has_num(t, num)):
                     continue
@@ -121,6 +122,10 @@ def main():
                 continue
             if cond == "nm" and nm_check(iid, H) is not True:
                 continue
+            if cond == "sealed":   # sealed hits notify Gaz at once, so read the item's own Language field first
+                asp = lang_check.aspect_language(get("https://api.ebay.com/buy/browse/v1/item/" + urllib.parse.quote(iid, safe=""), H) or {})
+                if asp and not lang_check.listing_ok(wtext, asp):
+                    continue
             seen.add(iid)
             new.append({"itemId": iid, "found": NOW.isoformat(timespec="minutes"), "wantId": wid, "want": title,
                         "cond": cond, "listing": t, "url": h.get("itemWebUrl"), "price": price, "shipping": sh,

@@ -15,6 +15,8 @@ change) for the cheapest live listings of the exact product, and picks:
 Writes best_listings.json (compact; the Tracker copies it into the ledger DB as meta/listings).
 """
 import json, os, re, sys, time, urllib.request, datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import lang_check  # noqa: E402
 
 API = 'https://mp-search-api.tcgplayer.com/v1/product/{pid}/listings'
 MIN_RATING, MIN_SALES = 99.0, 1000
@@ -141,6 +143,9 @@ def main():
             continue
         if v.get('landed') is None or not str(v.get('url', '')).startswith('https://www.ebay.com/itm/'):
             continue
+        if v.get('wrongLang') or (ref in wa and not str(ref).startswith(('bk-', 'jumbo-', 'j-')) and
+                                  lang_check.why_not(f"{wa[ref].get('title') or ''} {wa[ref].get('set') or ''}", v.get('title') or '')):
+            continue   # another language version of the product: never an eBay pick for this row
         if v.get('format') == 'auction' and v.get('ends'):
             try:  # an auction that has already ended is not a live listing, however fresh the scan says it is
                 if datetime.datetime.fromisoformat(str(v['ends']).replace('Z', '+00:00')) <= datetime.datetime.now(datetime.timezone.utc):

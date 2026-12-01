@@ -10,6 +10,7 @@ Landed: US seller price + ship (Gaz pays no sales tax); foreign price x 1.15 + s
 import datetime, json, os, re, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from scan_ebay_wants import get, token  # noqa: E402
+import lang_check  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NOW = datetime.datetime.now(datetime.timezone.utc)
@@ -85,6 +86,16 @@ def candidates():
 
 
 LIVE_SELLERS = {x.lower() for x in load("data/live_sellers.json", [])}
+WANTS = load("wants_auto.json", {}).get("items", {})
+
+
+def want_text(c):
+    """Title + set of the ledger want behind a flash, sealed or single candidate (they name its language)."""
+    ref = str(c.get("ref") or "")
+    if c.get("src") not in ("flash", "sealed", "single") or ref.startswith(("bk-", "jumbo-", "j-")) or ref not in WANTS:
+        return None          # booklets and jumbos have their own language rules; unknown refs are left alone
+    w = WANTS[ref]
+    return f"{w.get('title') or ''} {w.get('set') or ''}"
 
 
 def check(i, c, H):
@@ -112,6 +123,18 @@ def check(i, c, H):
          "returns": (d.get("returnTerms") or {}).get("returnsAccepted"), "condition": d.get("condition"), "country": country,
          "photos": 1 + len(d.get("additionalImages") or []), "title": d.get("title"), "url": d.get("itemWebUrl"),
          "target": c["target"], "src": c["src"], "ref": c["ref"]}
+    asp = lang_check.aspect_language(d)
+    if asp:
+        r["lang"] = asp
+    wt = want_text(c)
+    if wt is not None:
+        bad = lang_check.why_not(wt, r["title"] or "") or (asp and lang_check.why_not(wt, asp))
+        if bad:
+            # Another language version of the product (cheaper, so it looks like a bargain). Same handling as an
+            # eBay Live item: not buyable for this want, so the Buy Hunter and the ledger picks skip it.
+            r["wrongLang"] = True
+            r["live"] = False
+            r["note"] = bad
     if (r["seller"] or "").lower() in LIVE_SELLERS:
         # eBay Live show seller: the API shows a normal Buy It Now, but the item is held for a scheduled live show
         # (usually re-auctioned from $1). Gaz does not do eBay Live, so treat it as not live.

@@ -12,6 +12,8 @@ search/getItem are public-data endpoints under this grant). Requires repo
 secrets EBAY_CLIENT_ID / EBAY_CLIENT_SECRET (Production keys, not Sandbox) —
 the same ones scan_ebay_kanto.py already uses. Stdlib only."""
 import json, os, re, sys, time, base64, datetime, urllib.request, urllib.parse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import lang_check  # noqa: E402  (one language rule for every scan)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today()
@@ -92,7 +94,8 @@ def build_queries():
     for x in (load("data/extra_sealed.json", {}).get("queries") or []):
         if x.get("q"):
             seen_titles.add(x["q"].lower()); extra_ids.add(x.get("ledgerId"))
-            queries.append({"q": x["q"], "source": x.get("source", "want"), "ledgerId": x.get("ledgerId"), "target": x.get("target")})
+            queries.append({"q": x["q"], "source": x.get("source", "want"), "ledgerId": x.get("ledgerId"), "target": x.get("target"),
+                            "wtext": f"{x['q']} {x.get('lang') or ''}"})
 
     wa = load("wants_auto.json", {})
     fresh = False
@@ -115,7 +118,7 @@ def build_queries():
             if not q or q.lower() in seen_titles:
                 continue
             seen_titles.add(q.lower())
-            queries.append({"q": q, "source": "want", "ledgerId": lid, "target": v.get("target")})
+            queries.append({"q": q, "source": "want", "ledgerId": lid, "target": v.get("target"), "wtext": f"{title} {set_name}"})
     tracked = {} if fresh else load("tracked.json", {})
     # Many ledger titles are generic ("Elite Trainer Box", "Booster Box (36
     # packs)") shared across several sets — item_sets.json gives the set
@@ -132,7 +135,7 @@ def build_queries():
         if key in seen_titles:
             continue
         seen_titles.add(key)
-        queries.append({"q": q, "source": "tracked", "ledgerId": lid})
+        queries.append({"q": q, "source": "tracked", "ledgerId": lid, "wtext": f"{title} {set_name}"})
 
     radar = load("radar.json", {}).get("candidates", [])
     for c in radar:
@@ -143,7 +146,7 @@ def build_queries():
         if not title or key in seen_titles:
             continue
         seen_titles.add(key)
-        queries.append({"q": title, "source": "radar", "pid": c.get("pid")})
+        queries.append({"q": title, "source": "radar", "pid": c.get("pid"), "wtext": f"{title} {c.get('set') or ''} {c.get('cat') or ''}"})
 
     return queries[:MAX_QUERIES]
 
@@ -174,14 +177,19 @@ def main():
     candidates = []
     now = datetime.datetime.now(datetime.timezone.utc)
 
+    wrong_lang = 0
     for query in queries:
         hits = search_auctions(query["q"], token)
         if not hits:
             continue
+        wtext = query.get("wtext") or query["q"]   # the want's own words: they name its language (none = English)
         filtered = []
         for h in hits:
             title = h.get("title", "")
             if BAD_WORDS.search(title):
+                continue
+            if not lang_check.listing_ok(wtext, title):   # another language version: cheaper, so it would sort to the top
+                wrong_lang += 1
                 continue
             is_auction = "AUCTION" in (h.get("buyingOptions") or [])
             end_raw = h.get("itemEndDate")
@@ -229,6 +237,12 @@ def main():
             seen_ids.add(c["itemId"])
             detail = get_item_detail(c["itemId"], token)
             time.sleep(0.3)
+            asp = lang_check.aspect_language(detail)
+            if asp and not lang_check.listing_ok(wtext, asp):   # the item's own Language field says another version
+                wrong_lang += 1
+                continue
+            if asp:
+                c["language"] = asp
             if detail:
                 imgs = [detail.get("image", {}).get("imageUrl")] if detail.get("image") else []
                 imgs += [i.get("imageUrl") for i in (detail.get("additionalImages") or [])]
@@ -251,7 +265,8 @@ def main():
         if _jk: out["jumbo"] = _jk
     except Exception: pass
     json.dump(out, open(os.path.join(ROOT, "ebay_sealed.json"), "w"), indent=1, ensure_ascii=False)
-    print(f"scanned {len(queries)} queries, {len(candidates)} sealed candidates (auction + buy-it-now) written")
+    print(f"scanned {len(queries)} queries, {len(candidates)} sealed candidates (auction + buy-it-now) written; "
+          f"{wrong_lang} dropped as another language version")
 
 
 if __name__ == "__main__":

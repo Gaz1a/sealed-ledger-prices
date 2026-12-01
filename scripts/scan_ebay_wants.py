@@ -6,6 +6,8 @@ Raw singles only: eBay condition Ungraded, and each kept listing is checked for 
 Finds (1) single listings at/near each wanted card's max price and (2) lots that name wanted cards.
 Mechanical matching only; Claude judges photos, condition and value. Writes ebay_wants.json."""
 import json, os, re, sys, time, base64, datetime, html, urllib.request, urllib.parse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import lang_check  # noqa: E402  (one language rule for every scan)
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CID, CSEC = os.environ.get("EBAY_CLIENT_ID"), os.environ.get("EBAY_CLIENT_SECRET")
 UA = "sealed-ledger-wants-scout/1.0"
@@ -157,8 +159,9 @@ def variant_ok(want, listing):
     for m in SPECIAL:   # special prints: cosmos holo, stamped, prerelease, staff, error
         if bool(re.search(m, w)) != bool(re.search(m, l)):
             return False
-    jp_w = bool(re.search(r"\[jp\]|japanese", w))
-    if bool(LANG.search(l)) != jp_w:
+    # Same language version as the want. Before Dec 1 a non-English want accepted ANY language word,
+    # so a Chinese listing passed for a Japanese want, and "Pokemon Japan" rows were read as English.
+    if not lang_check.listing_ok(want, listing, need_marker=True):
         return False
     return True
 
@@ -193,8 +196,11 @@ def main():
         for h in search(q, H, filt, 40, 0, "price"):
             t = h.get("title", "")
             noise = NOISE_J if is_j(wid) else NOISE
-            if "[JP]" in w["title"]:   # Japanese prints are wanted: do not drop listings for saying "japanese"
-                noise = re.compile(noise.pattern.replace(r"\bjapanese\b|", ""), re.I)
+            if is_j(wid):
+                if "[JP]" in w["title"]:   # Japanese prints are wanted: do not drop listings for saying "japanese"
+                    noise = re.compile(noise.pattern.replace(r"\bjapanese\b|", ""), re.I)
+            elif lang_check.langs(w["title"]):   # non-English want: variant_ok decides the language, not the noise list
+                noise = re.compile(noise.pattern.replace(r"\bjapanese\b|\bkorean\b|\bchinese\b|", ""), re.I)
             if h["itemId"] in seen or noise.search(t) or not seller_ok(h): continue
             if is_j(wid) and not re.search(r"jumbo|oversize", t, re.I): continue
             if w["name"].lower() not in t.lower(): continue

@@ -10,6 +10,8 @@ search/getItem are public-data endpoints under this grant). Requires repo
 secrets EBAY_CLIENT_ID / EBAY_CLIENT_SECRET (Production keys, not Sandbox).
 Stdlib only."""
 import json, os, re, sys, time, base64, datetime, urllib.request, urllib.parse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import lang_check  # noqa: E402  (one language rule for every scan)
 
 ROOT = "."
 TODAY = datetime.date.today()
@@ -157,6 +159,7 @@ def main():
             elif "lot" not in title.lower():
                 continue
             if bw.search(title): stats["badWords"] += 1; continue
+            if not lang_check.listing_ok("", title): stats["language"] = stats.get("language", 0) + 1; continue   # Kanto wants are English prints
             seller = h.get("seller", {}) or {}
             score = seller.get("feedbackScore", 0) or 0
             pct = float(seller.get("feedbackPercentage", 0) or 0)

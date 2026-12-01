@@ -7,6 +7,8 @@ Covers fixed-price AND auction listings (auction price = current bid; bids shown
 Rotation: each run takes the MAX_Q least-recently-queried tasks (state lives in the output file), stops at the first eBay 429.
 Output ebay_jumbo.json keyed by jumbo id; a summary is mirrored into ebay_wants.json['jumbo'] and ebay_sealed.json['jumbo']."""
 import json, os, re, sys, time, base64, datetime, urllib.request, urllib.parse, urllib.error
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import lang_check  # noqa: E402  (one language rule for every scan)
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CID, CSEC = os.environ.get("EBAY_CLIENT_ID"), os.environ.get("EBAY_CLIENT_SECRET")
 MAX_Q = int(os.environ.get("MAX_Q", "120"))
@@ -81,6 +83,7 @@ if CID and CSEC:
             t = h.get("title", "")
             s = h.get("seller") or {}
             if NOISE.search(t) or (s.get("feedbackScore") or 0) < MIN_FB or float(s.get("feedbackPercentage") or 0) < MIN_PCT: continue
+            if not lang_check.listing_ok(f"{nm} {(ids.get(jid) or {}).get('lang') or ''}", t): continue   # jumbo wants carry their language in jumbo_ids.json
             if not all(w in t.lower() for w in ws): continue
             if not kind.startswith("sealed") and (not re.search(r"jumbo|oversize", t, re.I) or (num and not has_num(t, num))): continue
             pr = (h.get("currentBidPrice") or h.get("price") or {}).get("value")
