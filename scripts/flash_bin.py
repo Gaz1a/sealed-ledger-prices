@@ -129,7 +129,8 @@ def main():
                         "tcgUrl": tcg_url(pid, cond), "seller": (h.get("seller") or {}).get("username"),
                         "feedbackPct": (h.get("seller") or {}).get("feedbackPercentage"),
                         "feedbackScore": (h.get("seller") or {}).get("feedbackScore"),
-                        "listed": h.get("itemCreationDate"), "image": (h.get("image") or {}).get("imageUrl")})
+                        "listed": h.get("itemCreationDate"), "image": (h.get("image") or {}).get("imageUrl"),
+                        "photos": [x for x in [(h.get("image") or {}).get("imageUrl")] + [a.get("imageUrl") for a in (h.get("additionalImages") or [])] if x][:12]})
         time.sleep(0.2)
 
     new.sort(key=lambda x: -x["pctUnderTarget"])

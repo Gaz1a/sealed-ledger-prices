@@ -216,7 +216,8 @@ def main():
                 "bids": h.get("bidCount"), "itemEndDate": h.get("itemEndDate"), "condition": h.get("condition"), "nmVerified": nm,
                 "itemLocation": (h.get("itemLocation") or {}).get("country"),
                 "seller": h.get("seller", {}).get("username"), "feedbackPct": h.get("seller", {}).get("feedbackPercentage"),
-                "feedbackScore": h.get("seller", {}).get("feedbackScore"), "image": (h.get("image") or {}).get("imageUrl")})
+                "feedbackScore": h.get("seller", {}).get("feedbackScore"), "image": (h.get("image") or {}).get("imageUrl"),
+                "photos": [x for x in [(h.get("image") or {}).get("imageUrl")] + [a.get("imageUrl") for a in (h.get("additionalImages") or [])] if x][:12]})
         time.sleep(0.25)
     names = {w["name"].lower() for w in W.values() if w["name"]}
     cands = {}

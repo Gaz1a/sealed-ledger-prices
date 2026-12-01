@@ -67,7 +67,7 @@ def candidates():
         except Exception:
             age = 99
         if age <= 40:
-            out[h["itemId"]] = {"src": "flash", "wantId": h.get("wantId"), "title": h.get("listing"), "url": h.get("url"), "photos": []}
+            out[h["itemId"]] = {"src": "flash", "wantId": h.get("wantId"), "title": h.get("listing"), "url": h.get("url"), "photos": h.get("photos") or []}
     ew = load("ebay_wants.json", {})
     for s in ew.get("singles", []):
         if s.get("nmVerified") is False or not s.get("allIn") or not s.get("target"):
@@ -77,7 +77,7 @@ def candidates():
         iid = re.search(r"/itm/(\d+)", s.get("url") or "")
         if iid:
             key = "v1|" + iid.group(1) + "|0"
-            out.setdefault(key, {"src": "wants", "wantId": s.get("wantId"), "title": s.get("title"), "url": s.get("url"), "photos": []})
+            out.setdefault(key, {"src": "wants", "wantId": s.get("wantId"), "title": s.get("title"), "url": s.get("url"), "photos": s.get("photos") or []})
     for l in ew.get("lots", [])[:10]:
         out.setdefault(l["itemId"], {"src": "lot", "wantId": ",".join(l.get("matchedIds") or [])[:80], "title": l.get("title"),
                                       "url": l.get("url"), "photos": l.get("photos") or []})
@@ -139,25 +139,6 @@ def prev_checks():
         return (L if isinstance(L, dict) else {}), d.get("generated")
     except Exception:
         return {}, None
-
-
-def photos_bulk(ids, H):
-    """Photos for up to 20 listings per call through eBay's bulk item lookup. It has its own daily allowance, separate from
-    the Browse allowance the searches use (which was running out every afternoon). Returns {itemId: [urls]}; empty when the
-    app may not use it, and the caller then falls back to one call per listing."""
-    out = {}
-    for i in range(0, len(ids), 20):
-        chunk = ids[i:i + 20]
-        d = get("https://api.ebay.com/buy/browse/v1/item/?item_ids=" + urllib.parse.quote(",".join(chunk), safe=","), H, tries=1)
-        if not d or not d.get("items"):
-            if i == 0:
-                break
-            continue
-        for it in d["items"]:
-            ph = [(it.get("image") or {}).get("imageUrl")] + [a.get("imageUrl") for a in (it.get("additionalImages") or [])]
-            out[it.get("itemId")] = [x for x in ph if x][:MAX_PHOTOS]
-    print(f"bulk photo lookup: {len(out)} of {len(ids)} listings", file=sys.stderr)
-    return out
 
 
 def photos_for(iid, H):
@@ -381,11 +362,6 @@ def main():
     PREV, PREV_GEN, kept = {}, None, 0
     if not manual and not seller:
         PREV, PREV_GEN = prev_checks()
-        need = [i for i, c in cands.items() if len(c["photos"]) < 2]
-        got = photos_bulk(need, H_) if need else {}
-        for i in need:
-            if got.get(i):
-                cands[i]["photos"] = got[i]
     for iid, c in cands.items():
         photos = c["photos"]
         if len(photos) < 2:
