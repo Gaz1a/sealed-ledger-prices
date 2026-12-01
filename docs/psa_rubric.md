@@ -8,7 +8,7 @@ standards (psacard.com/resources/cardgradingstandards, read 1 Dec 2026). A photo
 | Grade | Front centering | Back centering | Corners | Surface and print | Staining |
 |---|---|---|---|---|---|
 | PSA 10 Gem Mint | about 55/45 (PSA's page gives 55/45 to 60/40) | about 75/25 | four perfectly sharp corners | sharp focus, full original gloss; one slight print imperfection is tolerated if it does not hurt the look | none of any kind |
-| PSA 9 Mint | about 60/40 to 65/35 or better | 90/10 or better | sharp; one minor flaw at most | one minor flaw only: a very slight print imperfection, or slightly off-white borders | one very slight wax stain on the back |
+| PSA 9 Mint | about 60/40 to 65/35 or better | 90/10 or better | not spelled out by PSA; treat as sharp to the eye | one minor flaw only: a very slight print imperfection, or slightly off-white borders | one very slight wax stain on the back |
 | PSA 8 NM-MT | about 65/35 to 70/30 or better | 90/10 or better | slightest fraying at one or two corners | a minor print imperfection; slightly off-white borders | a very slight wax stain on the back |
 | PSA 7 NM | about 70/30 to 75/25 or better | 90/10 or better | slight fraying on some corners | slight surface wear visible on close inspection; most gloss retained; picture slightly out of register | slight wax stain on the back only |
 
