@@ -1,0 +1,26 @@
+name: eBay request allowance (usage log)
+# Hourly for now, to see which scans use up eBay's daily allowance. Costs nothing; safe to slow down later.
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python scripts/ebay_quota.py hourly
+        env:
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+      - run: |
+          git config user.name "price-bot"
+          git config user.email "price-bot@users.noreply.github.com"
+          git add ebay_quota.json
+          git diff --cached --quiet || git commit -qm "eBay allowance $(date -u +%FT%H:%M)"
+          git pull -q --rebase && git push -q
