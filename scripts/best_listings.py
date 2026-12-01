@@ -20,6 +20,9 @@ API = 'https://mp-search-api.tcgplayer.com/v1/product/{pid}/listings'
 MIN_RATING, MIN_SALES = 99.0, 1000
 SIZE = 25
 LIMIT = int(os.environ.get('BL_LIMIT', '400'))
+# BL_TCG=0 pauses every TCGplayer lookup (no request is sent to TCGplayer at all); eBay picks still come from verified.json.
+# Paused 2026-12-01 on Gaz's OK: TCGplayer's terms need its permission for automated collection, and we have none.
+TCG_ON = os.environ.get('BL_TCG', '1') == '1'
 
 
 def sales_num(v):
@@ -85,7 +88,7 @@ def main():
         ver = {}
     rows = [(i, w) for i, w in wa.items() if str(w.get('tcgProductId') or '').isdigit()]
     rows.sort(key=lambda x: -(float(x[1].get('market') or 0)))
-    rows = rows[:LIMIT]
+    rows = rows[:LIMIT] if TCG_ON else []
     items, offers, errors = {}, {}, 0
     for n, (i, w) in enumerate(rows):
         pid = int(w['tcgProductId'])
@@ -135,6 +138,11 @@ def main():
             continue
         if v.get('landed') is None or not str(v.get('url', '')).startswith('https://www.ebay.com/itm/'):
             continue
+        if not TCG_ON:
+            # no TCGplayer pick to compare against while paused: keep an eBay pick only at or under the row's market price
+            mkt = float((wa.get(ref) or {}).get('market') or 0)
+            if mkt > 0 and float(v['landed']) > mkt:
+                continue
         cur = items.setdefault(ref, {}).get('ebay')
         if cur is None or v['landed'] < cur['a']:
             items[ref]['ebay'] = {'a': round(float(v['landed']), 2), 'url': v['url'], 'fmt': v.get('format'),
@@ -173,6 +181,9 @@ def main():
     out = {'generated': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'),
            'rule': 'TCGplayer: cheapest price+shipping from sellers with 99%+ rating and 1000+ sales; NM English for cards',
            'checked': len(rows), 'errors': errors, 'items': items, 'baskets': baskets[:8]}
+    if not TCG_ON:
+        out['tcgPaused'] = True
+        out['rule'] = 'TCGplayer seller picks paused 2026-12-01; eBay picks only, kept when at or under market price'
     json.dump(out, open('best_listings.json', 'w'), separators=(',', ':'))
     print(f"checked {len(rows)}, errors {errors}, with tcg pick {sum(1 for v in items.values() if v.get('tcg'))}, "
           f"with ebay {sum(1 for v in items.values() if v.get('ebay'))}, baskets {len(baskets)}, "

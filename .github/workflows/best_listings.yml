@@ -1,11 +1,14 @@
-name: Best listings (TCGplayer pick + eBay + seller baskets)
+name: Best listings (eBay picks; TCGplayer seller picks paused)
+# TCGplayer lookups PAUSED 2026-12-01 on Gaz's OK: TCGplayer's terms need its permission for automated
+# collection, and we have none. With BL_TCG "0" the script sends no request to TCGplayer at all and only
+# carries the eBay picks from verified.json. To resume the seller picks, set BL_TCG to "1" below.
 on:
   schedule:
     - cron: "40 15 * * *"   # daily 15:40 UTC (7:40am PT), after the eBay verify run and before the Tracker (8:47am PT)
   workflow_dispatch:
     inputs:
       limit:
-        description: "Max rows to check (default 400)"
+        description: "Max rows to check when TCGplayer lookups are on (default 400)"
         required: false
 permissions:
   contents: write
@@ -19,6 +22,7 @@ jobs:
         with: { python-version: "3.12" }
       - run: python scripts/best_listings.py
         env:
+          BL_TCG: "0"
           BL_LIMIT: ${{ github.event.inputs.limit || '400' }}
           BL_DEBUG: ${{ github.event.inputs.limit && '1' || '' }}
       - if: always()
