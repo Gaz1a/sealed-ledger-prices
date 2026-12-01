@@ -63,12 +63,26 @@ def ptype(text):
     return None
 
 
+def pick_best(mine, n=2):
+    """At most n hits per want per run. Dec 1: one run flagged 19 near-identical listings of one box.
+    Among listings within 3% of the cheapest, the seller with the most feedback goes first."""
+    if len(mine) <= n:
+        return mine, []
+    lo = min(x["allIn"] for x in mine)
+    mine = sorted(mine, key=lambda x: (x["allIn"] > lo * 1.03, -(x.get("feedbackScore") or 0), x["allIn"]))
+    mine[0]["alsoListed"] = len(mine) - n     # how many similar listings were left out
+    return mine[:n], mine[n:]
+
+
 def main():
     wa = load("wants_auto.json", {}).get("items", {})
     prices = load("prices.json", {}).get("prices", {})
     old = load("flash.json", {})
     hits = [h for h in old.get("hits", []) if (NOW - datetime.datetime.fromisoformat(h["found"])).days < KEEP_DAYS]
-    seen = {h["itemId"] for h in hits}
+    # listings left out as extra copies of a hit (see pick_best): remembered so they are not "new" again next run
+    skipped = {k: v for k, v in (old.get("skipped") or {}).items()
+               if (NOW - datetime.datetime.fromisoformat(v)).days < KEEP_DAYS}
+    seen = {h["itemId"] for h in hits} | set(skipped)
     H = {"Authorization": "Bearer " + token(), "X-EBAY-C-MARKETPLACE-ID": "EBAY_US"}
 
     rows = [(k, v) for k, v in wa.items()
@@ -98,6 +112,7 @@ def main():
             filt = f"price:[{lo}..{hi}],priceCurrency:USD,buyingOptions:{{FIXED_PRICE}},conditionIds:{{{UNGRADED}}},itemLocationCountry:US"
             need = None
         nq += 1
+        mine = []
         for h in search(q, H, filt, 25, 0, "newlyListed"):
             iid, t = h.get("itemId"), h.get("title", "")
             if not iid or iid in seen or not seller_ok(h):
@@ -127,7 +142,7 @@ def main():
                 if asp and not lang_check.listing_ok(wtext, asp):
                     continue
             seen.add(iid)
-            new.append({"itemId": iid, "found": NOW.isoformat(timespec="minutes"), "wantId": wid, "want": title,
+            mine.append({"itemId": iid, "found": NOW.isoformat(timespec="minutes"), "wantId": wid, "want": title,
                         "cond": cond, "listing": t, "url": h.get("itemWebUrl"), "price": price, "shipping": sh,
                         "allIn": all_in, "target": tgt, "market": market,
                         "pctUnderTarget": round(100 * (1 - all_in / tgt), 1),
@@ -136,6 +151,10 @@ def main():
                         "feedbackScore": (h.get("seller") or {}).get("feedbackScore"),
                         "listed": h.get("itemCreationDate"), "image": (h.get("image") or {}).get("imageUrl"),
                         "photos": [x for x in [(h.get("image") or {}).get("imageUrl")] + [a.get("imageUrl") for a in (h.get("additionalImages") or [])] if x][:12]})
+        keep, extra = pick_best(mine)
+        for x in extra:
+            skipped[x["itemId"]] = x["found"]
+        new += keep
         time.sleep(0.2)
 
     new.sort(key=lambda x: -x["pctUnderTarget"])
@@ -146,7 +165,7 @@ def main():
     json.dump({"generated": NOW.isoformat(timespec="minutes"), "queries": nq, "wants": len(rows),
                "refused": refused, "lastFullScan": full,
                **({"error": f"eBay refused {refused} of this run's searches (daily request allowance used up; resets midnight PT)"} if refused else {}),
-               "hits": hits},
+               "hits": hits, "skipped": skipped},
               open(os.path.join(ROOT, "flash.json"), "w"), indent=1, ensure_ascii=False)
     print(f"{nq} queries, {refused} refused by eBay, {len(new)} new hits, {len(hits)} in the last {KEEP_DAYS} days")
 
