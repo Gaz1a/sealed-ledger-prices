@@ -23,6 +23,7 @@ import lang_check  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TAX = 1.00          # Gaz pays no sales tax on most purchases (Oct 28); taxed buys are logged with taxRate
 MIN_TARGET = 10
+ALERT_MIN_PCT, ALERT_MIN_FB = 99.0, 500   # seller bar for the GitHub alert only; every hit is still recorded
 KEEP_DAYS = 7
 NOW = datetime.datetime.now(datetime.timezone.utc)
 
@@ -172,7 +173,10 @@ def main():
     # Raw cards are condition-sensitive and seller-stated "NM" is often wrong, so card hits are NOT
     # pushed as alerts: the morning Buy Hunter checks every photo (front and back) first.
     # Sealed product is pushed straight away.
-    new = [x for x in new if x["cond"] == "sealed"]
+    # Alert only for sellers Gaz would buy from on sight (99%+ and 500+ feedback). Hits from smaller sellers stay in
+    # flash.json for the Buy Hunter to judge (Dec 1: one alert carried 19 copies of a box from sellers under 100 feedback).
+    new = [x for x in new if x["cond"] == "sealed"
+           and float(x.get("feedbackPct") or 0) >= ALERT_MIN_PCT and int(x.get("feedbackScore") or 0) >= ALERT_MIN_FB]
     if new and os.environ.get("GH_TOKEN"):
         top = new[0]
         head = f"Bargain: {top['want'][:60]} ${top['allIn']:.2f} all-in (target ${top['target']:.2f})"
