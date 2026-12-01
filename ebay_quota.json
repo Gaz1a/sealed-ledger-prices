@@ -4,98 +4,15 @@
    "t": "2026-12-01T06:31Z",
    "remaining": 0,
    "label": "hourly"
+  },
+  {
+   "t": "2026-12-01T06:44Z",
+   "remaining": 0,
+   "label": "hourly"
   }
  ],
- "generated": "2026-12-01T06:31Z",
+ "generated": "2026-12-01T06:44Z",
  "resources": [
-  {
-   "api": "Feed",
-   "resource": "buy.feed",
-   "limit": 10000,
-   "remaining": 10000,
-   "reset": "2026-12-01T08:00:00.000Z",
-   "window": 86400
-  },
-  {
-   "api": "Follow",
-   "resource": "userSavedSearches",
-   "limit": 5000,
-   "remaining": 5000,
-   "reset": "2026-12-01T08:00:00.000Z",
-   "window": 86400
-  },
-  {
-   "api": "Follow",
-   "resource": "userSavedSellers",
-   "limit": 5000,
-   "remaining": 5000,
-   "reset": "2026-12-01T08:00:00.000Z",
-   "window": 86400
-  },
-  {
-   "api": "Item Commitment",
-   "resource": "commitToPurchase",
-   "limit": 10000,
-   "remaining": 10000,
-   "reset": "2026-12-01T08:00:00.000Z",
-   "window": 86400
-  },
-  {
-   "api": "Offer",
-   "resource": "buyerNegotiationHistory",
-   "limit": 4000000,
-   "remaining": 4000000,
-   "reset": "2026-12-01T08:00:00.000Z",
-   "window": 86400
-  },
-  {
-   "api": "Offer",
-   "resource": "makeOffer",
-   "limit": 10000,
-   "remaining": 10000,
-   "reset": "2026-12-01T08:00:00.000Z",
-   "window": 86400
-  },
-  {
-   "api": "Watch List",
-   "resource": "userWatchList",
-   "limit": 5000,
-   "remaining": 5000,
-   "reset": "2026-12-01T08:00:00.000Z",
-   "window": 86400
-  },
-  {
-   "api": "Watch List",
-   "resource": "addToWatchList",
-   "limit": 5000,
-   "remaining": 5000,
-   "reset": "2026-12-01T08:00:00.000Z",
-   "window": 86400
-  },
-  {
-   "api": "Watch List",
-   "resource": "userCustomLists",
-   "limit": 5000,
-   "remaining": 5000,
-   "reset": "2026-12-01T08:00:00.000Z",
-   "window": 86400
-  },
-  {
-   "api": "Watch List",
-   "resource": "removeAllFromWatchList",
-   "limit": 5000,
-   "remaining": 5000,
-   "reset": "2026-12-01T08:00:00.000Z",
-   "window": 86400
-  },
-  {
-   "api": "Watch List",
-   "resource": "removeFromWatchList",
-   "limit": 5000,
-   "remaining": 5000,
-   "reset": "2026-12-01T08:00:00.000Z",
-   "window": 86400
-  },
   {
    "api": "Browse",
    "resource": "buy.browse",
@@ -165,6 +82,22 @@
    "resource": "buy.offer.bidding",
    "limit": 5000,
    "remaining": 5000,
+   "reset": "2026-12-01T08:00:00.000Z",
+   "window": 86400
+  },
+  {
+   "api": "Analytics",
+   "resource": "developer.analytics.app_rate_limit",
+   "limit": 5000,
+   "remaining": 4999,
+   "reset": "2026-12-01T08:00:00.000Z",
+   "window": 86400
+  },
+  {
+   "api": "Registration",
+   "resource": "developer.registration.v1",
+   "limit": 3000,
+   "remaining": 3000,
    "reset": "2026-12-01T08:00:00.000Z",
    "window": 86400
   }
