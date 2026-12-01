@@ -1,7 +1,10 @@
 {
- "generated": "2026-12-01T05:52+00:00",
+ "generated": "2026-12-01T06:44+00:00",
  "queries": 73,
  "wants": 92,
+ "refused": 73,
+ "lastFullScan": null,
+ "error": "eBay refused 73 of this run's searches (daily request allowance used up; resets midnight PT)",
  "hits": [
   {
    "itemId": "v1|407398102467|0",
