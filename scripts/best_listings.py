@@ -138,6 +138,12 @@ def main():
             continue
         if v.get('landed') is None or not str(v.get('url', '')).startswith('https://www.ebay.com/itm/'):
             continue
+        if v.get('format') == 'auction' and v.get('ends'):
+            try:  # an auction that has already ended is not a live listing, however fresh the scan says it is
+                if datetime.datetime.fromisoformat(str(v['ends']).replace('Z', '+00:00')) <= datetime.datetime.now(datetime.timezone.utc):
+                    continue
+            except Exception:
+                pass
         if not TCG_ON:
             # no TCGplayer pick to compare against while paused: keep an eBay pick only at or under the row's market price
             mkt = float((wa.get(ref) or {}).get('market') or 0)
