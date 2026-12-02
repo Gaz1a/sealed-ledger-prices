@@ -5,6 +5,9 @@ name: Best listings (eBay picks; TCGplayer seller picks paused)
 on:
   schedule:
     - cron: "40 15 * * *"   # daily 15:40 UTC (7:40am PT), after the eBay verify run and before the Tracker (8:47am PT)
+  workflow_run:   # the eBay picks come from verified.json, so rebuild them whenever the live check finishes
+    workflows: ["Verify buy candidates (eBay API)"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       limit:
