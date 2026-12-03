@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T08:25Z",
+ "generated": "2026-12-03T08:27Z",
  "date": "2026-12-03",
  "source": "tcgcsv.com (TCGplayer market prices); MSRPs from data/msrp_kinds.json; headlines from restock_news.json",
  "method": "Worth at MSRP = the lower of the presale price and what the same product from earlier sets of the same type sells for now. LINE UP = 1.5x MSRP or more and $15+ a unit. ONLY IF EASY = 1.2x. English sets only.",
@@ -485,6 +485,22 @@
   }
  ],
  "leads": [
+  {
+   "type": "retail",
+   "set": null,
+   "product": null,
+   "kind": null,
+   "price": null,
+   "market": null,
+   "msrp": null,
+   "underMarket": null,
+   "published": "2026-12-02",
+   "fresh": true,
+   "source": "Mashable",
+   "headline": "Best Buy is selling two Pokémon TCG boxes at their true MSRPs: How it works",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mc0c4bUlmMWxnQnlJbnhTdWlCR1dWRTJWODBNYnpPWWxDWnRmSWYtNUUtSlZvTWR0MFhhMW5nWEJXUWJ6Q3BIUGVrQ1E1ajlGYTlfYTlNYVpGcGxveWFkUTBIVTBac3JLbm5naXpaYjl5YzhYbFJUNzJWeDQ?oc=5",
+   "tcgUrl": null
+  },
   {
    "type": "price",
    "set": "30th Celebration",
@@ -1049,12 +1065,17 @@
    "url": "https://www.tcgplayer.com/product/735049"
   },
   {
+   "line": "AT RETAIL in the news (Mashable, Wed Dec 2): Best Buy is selling two Pokémon TCG boxes at their true MSRPs: How it works.",
+   "label": "Article:",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mc0c4bUlmMWxnQnlJbnhTdWlCR1dWRTJWODBNYnpPWWxDWnRmSWYtNUUtSlZvTWR0MFhhMW5nWEJXUWJ6Q3BIUGVrQ1E1ajlGYTlfYTlNYVpGcGxveWFkUTBIVTBac3JLbm5naXpaYjl5YzhYbFJUNzJWeDQ?oc=5"
+  },
+  {
    "line": "RETAIL PRICE in the news (Mashable, Wed Dec 2): 30th Celebration Booster Bundle at $31.99, 50% under the TCGplayer market of $63.63. Stock goes fast: check it is still there.",
    "label": "Article:",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeGYxSmFXZ3puZ2VVa05WWmxTYnFyMC1KajZSc3VZU3dJSkRUYTI3dU14Q2xucnZsN0xLdXBaTXVuc0c4di1tcjFCOWtDNE9TdFlmaU9zNHdjV1ZCX2dkT1BOZDVwbzN3RDdFM0l0ZkRIM2h6eV9ObEEtT2c4T3V3OUpqQzJ4dm1MQUx6SVhleFAxNXM1bS1wY2tB?oc=5"
   },
   {
-   "line": "QUEUE OR INVITE in the news (PokeBeach, Wed Dec 2): 30th Celebration Ultra-Premium Collection, TCGplayer market $304.52. Enter if it is still open.",
+   "line": "QUEUE OR INVITE in the news (PokeBeach, Wed Dec 2): 30th Celebration Ultra-Premium Collection, MSRP $179.99, TCGplayer market $305. Enter if it is still open.",
    "label": "Article:",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNzZtRDdSUW9lTFdHZG9yVGVJTXR6OXphYW5zWlZIMlJPa2FnTjdYd0JLd28yVVRSdE9GV1FMVXM2UUdfQmdGWG9VZ0FnSW5lMHVTeWhKd2puWWJvQmF3d1RYdFNiYmIxZXY0YW1WTnF3V1RKRkUyRWhGS2FpOHVkQlJndm9VT01jMGYxbDlDTi1TemQ3ZDAwR0Utekdob1h5RE1MRmkzczhFTlhEVUZPUzFMelluX05KZ1BYbjBTME0waHVvcUE?oc=5"
   }
