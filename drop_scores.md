@@ -6,8 +6,8 @@ Worth at MSRP = the lower of the presale price and what the same product from ea
 
 | Set | Date | Product | MSRP | Price now | x MSRP | Track | Worth at MSRP | Gain | Verdict |
 |---|---|---|---|---|---|---|---|---|---|
-| 30th Celebration | 2026-12-04 | [Binder Collection](https://www.tcgplayer.com/product/704169) | $31.99 | $89.18 | 2.79 | -x (0 sets) | $60.62 | $28.63 | LINE UP |
-| 30th Celebration | 2026-12-04 | [ex Tin](https://www.tcgplayer.com/product/704150) | $22.00 | $58.26 | 2.65 | -x (0 sets) | $40.15 | $18.15 | LINE UP |
+| 30th Celebration | 2026-12-04 | [Binder Collection](https://www.tcgplayer.com/product/704169) | $31.99 | $89.18 | 2.79 | no earlier set | $60.62 | $28.63 | LINE UP |
+| 30th Celebration | 2026-12-04 | [ex Tin](https://www.tcgplayer.com/product/704150) | $22.00 | $58.26 | 2.65 | no earlier set | $40.15 | $18.15 | LINE UP |
 | Flowing Fists | 2027-02-06 | [Pokemon Center ETB](https://www.tcgplayer.com/product/735049) | $59.99 | $395.00 | 6.58 | 1.88x (4 sets) | $112.78 | $52.79 | LINE UP |
 | Flowing Fists | 2027-02-06 | [Elite Trainer Box](https://www.tcgplayer.com/product/735050) | $49.99 | $130.92 | 2.62 | 1.46x (4 sets) | $72.99 | $23.00 | ONLY IF EASY |
 | Flowing Fists | 2027-02-06 | [Build & Battle Box](https://www.tcgplayer.com/product/735069) | $21.99 | $58.69 | 2.67 | 1.58x (4 sets) | $34.74 | $12.75 | ONLY IF EASY |
@@ -25,9 +25,9 @@ Worth at MSRP = the lower of the presale price and what the same product from ea
 | Delta Reign | 2026-11-20 | [Build & Battle Box](https://www.tcgplayer.com/product/712101) | $21.99 | $32.74 | 1.49 | 1.58x (4 sets) | $32.77 | $10.78 | ONLY IF EASY |
 | Delta Reign | 2026-11-06 | [Booster Box](https://www.tcgplayer.com/product/712094) | $161.64 | $198.21 | 1.23 | 1.06x (4 sets) | $171.34 | $9.70 | SKIP |
 | Delta Reign | 2026-11-06 | [3-pack blister](https://www.tcgplayer.com/product/712093) | $13.99 | $21.03 | 1.5 | 1.42x (4 sets) | $19.87 | $5.88 | ONLY IF EASY |
-| 30th Celebration | 2026-11-06 | [Ultra-Premium Collection](https://www.tcgplayer.com/product/704190) | $179.99 | $304.52 | 1.69 | -x (0 sets) | $304.18 | $124.19 | LINE UP |
-| 30th Celebration | 2026-11-06 | [Ditto Premium Collection](https://www.tcgplayer.com/product/704189) | $40.00 | $77.99 | 1.95 | -x (0 sets) | $78.00 | $38.00 | LINE UP |
-| 30th Celebration | 2026-11-06 | [Figure Collection](https://www.tcgplayer.com/product/704194) | $30.00 | $63.93 | 2.13 | -x (0 sets) | $63.90 | $33.90 | LINE UP |
+| 30th Celebration | 2026-11-06 | [Ultra-Premium Collection](https://www.tcgplayer.com/product/704190) | $179.99 | $304.52 | 1.69 | no earlier set | $304.18 | $124.19 | LINE UP |
+| 30th Celebration | 2026-11-06 | [Ditto Premium Collection](https://www.tcgplayer.com/product/704189) | $40.00 | $77.99 | 1.95 | no earlier set | $78.00 | $38.00 | LINE UP |
+| 30th Celebration | 2026-11-06 | [Figure Collection](https://www.tcgplayer.com/product/704194) | $30.00 | $63.93 | 2.13 | no earlier set | $63.90 | $33.90 | LINE UP |
 
 ## Track record by product (sets out 8 to 60 weeks)
 
