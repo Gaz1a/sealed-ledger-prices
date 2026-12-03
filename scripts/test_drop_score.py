@@ -16,6 +16,8 @@ FAILS = []
 D.MSRP = {"pc_etb": {"label": "Pokemon Center ETB", "msrp": 59.99}, "etb": {"label": "Elite Trainer Box", "msrp": 49.99},
           "box": {"label": "Booster Box", "msrp": 161.64}, "bundle": {"label": "Booster Bundle", "msrp": 26.94},
           "bnb": {"label": "Build & Battle Box", "msrp": 21.99}, "blister3": {"label": "3-pack blister", "msrp": 13.99}}
+D.CUSTOM = D.custom_kinds([{"match": "30th Celebration Ultra-Premium Collection", "label": "Ultra-Premium Collection", "msrp": 179.99},
+                           {"match": "30th Celebration ex Tin", "label": "ex Tin", "msrp": 22.0}])
 
 
 def check(name, got, want):
@@ -58,7 +60,11 @@ for name, want in [
     ("Costco Pokemon 30th Celebration 2-Pack Trainer Box and Booster Bundle", None),
     ("Delta Reign Booster Pack Art Bundle [Set of 4]", None),
     ("Delta Reign Booster Pack", None),
-    ("30th Celebration Ultra-Premium Collection [Night]", None),
+    ("30th Celebration Ultra-Premium Collection [Night]", "x:30th celebration ultra premium collection"),
+    ("30th Celebration Ultra-Premium Collection Case", None),
+    ("30th Celebration ex Tin [Sylveon ex] (International Version)", "x:30th celebration ex tin"),
+    ("30th Celebration ex Tin [Set of 2] (Retail Version)", None),
+    ("30th Celebration Mini Tin [Umbreon]", None),
     ("Flowing Fists Single Pack Blister [Tynamo]", None),
 ]:
     check(f"kind: {name}", D.kind_of(name), want)
@@ -133,10 +139,26 @@ check("scaled estimate", {p["kind"]: p for p in rep7["upcoming"][0]["products"]}
 g2, f2 = world([(24722, {"pid": 999001, "name": "30th Celebration Elite Trainer Box", "kind": "etb", "market": 90.0, "low": None, "rel": "2026-12-04", "presale": True})])
 rep8, _ = D.build(g2, f2, [], [], {}, TODAY)
 check("presale product of a released set counts as upcoming", [s["set"] for s in rep8["upcoming"]], ["30th Celebration", "Flowing Fists"])
-allg = [{"groupId": 600 + i, "name": f"Old {i}", "publishedOn": TODAY.isoformat()} for i in range(5)] + \
-       [{"groupId": 24000 + i, "name": f"New {i}", "publishedOn": "2026-06-01"} for i in range(90)]
+allg = [{"groupId": 2776, "name": "First Partner Pack", "publishedOn": "2026-12-01"}, {"groupId": 604, "name": "Base Set", "publishedOn": TODAY.isoformat()}] + \
+       [{"groupId": 24000 + i, "name": f"New {i}", "publishedOn": "2026-06-01"} for i in range(90)] + [{"groupId": 23000, "name": "Too old", "publishedOn": "2024-06-01"}]
 picked = D.pick_groups(allg, TODAY)
-check("old groups dated today are dropped, newest 80 ids kept", (len(picked), min(g["groupId"] for g in picked)), (80, 24010))
+check("old groups carrying a fresh date are dropped by their id", (len(picked), min(g["groupId"] for g in picked)), (90, 24000))
+
+# 6b. one-off products with their own MSRP; a set with a released version and a presale wave of the same product
+g3, f3 = world([(24722, {"pid": 999003, "name": "30th Celebration ex Tin [Sylveon ex] (International Version)", "kind": D.kind_of("30th Celebration ex Tin [Sylveon ex] (International Version)"),
+                         "market": 75.29, "low": None, "rel": "2026-12-04", "presale": True}),
+                (24722, {"pid": 999004, "name": "30th Celebration Ultra-Premium Collection [Day]", "kind": D.kind_of("30th Celebration Ultra-Premium Collection [Day]"),
+                         "market": 296.38, "low": None, "rel": "2026-11-06", "presale": False})])
+for r in f3[24722]:
+    r["kind"] = D.kind_of(r["name"])            # the saved catalogue rows, re-read with the one-off MSRPs on file
+rep10, calls10 = D.build(g3, f3, [], [], {}, TODAY)
+c30 = {s["set"]: s for s in rep10["upcoming"]}["30th Celebration"]
+tin = c30["products"][0]
+check("presale wave is scored apart from the released retail version", (tin["name"][-23:], tin["price"], c30["daysOut"]), ("(International Version)", 75.29, 2))
+check("one-off worth = MSRP plus half the presale premium", (tin["expectedX"], tin["verdict"], tin["trackX"]), (2.21, "LINE UP", None))
+upc = [p for s in rep10["recent"] if s["set"] == "30th Celebration" for p in s["products"] if p["label"] == "Ultra-Premium Collection"][0]
+check("just-out one-off is judged on today's price", (upc["price"], upc["expectedX"], upc["verdict"]), (296.38, 1.65, "LINE UP"))
+check("one-off line needs no track record", "ex Tin $22.00 (should settle near $49, +$27 each)" in rep10["email"][0]["line"], True)
 
 # 7. headlines -> retail leads (real headlines; market prices from the saved catalogue)
 NEWS = [

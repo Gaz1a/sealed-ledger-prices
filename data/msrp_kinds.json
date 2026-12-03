@@ -1,12 +1,21 @@
 {
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "note": "US MSRP by product kind for current English sets (Mega Evolution era, Sept 2025 on). Sources: PHD Games' Flowing Fists solicitation (booster display $161.64 for 36 packs; Booster Bundle case $673.50 for 25 = $26.94; Build & Battle display $219.90 for 10 = $21.99), PokeGuardian's Flowing Fists product list (Elite Trainer Box $49.99, Pokemon Center Elite Trainer Box $59.99, 3-pack blister $13.99) and NerdSnack's Delta Reign price table (same figures). Some retailers list above MSRP. Update here if Pokemon changes a price; scripts/drop_score.py reads this file.",
  "kinds": {
-  "pc_etb":   {"label": "Pokemon Center ETB", "msrp": 59.99},
-  "etb":      {"label": "Elite Trainer Box", "msrp": 49.99},
-  "box":      {"label": "Booster Box", "msrp": 161.64},
-  "bundle":   {"label": "Booster Bundle", "msrp": 26.94},
-  "bnb":      {"label": "Build & Battle Box", "msrp": 21.99},
+  "pc_etb": {"label": "Pokemon Center ETB", "msrp": 59.99},
+  "etb": {"label": "Elite Trainer Box", "msrp": 49.99},
+  "box": {"label": "Booster Box", "msrp": 161.64},
+  "bundle": {"label": "Booster Bundle", "msrp": 26.94},
+  "bnb": {"label": "Build & Battle Box", "msrp": 21.99},
   "blister3": {"label": "3-pack blister", "msrp": 13.99}
- }
+ },
+ "products": [
+  {"match": "30th Celebration Ultra-Premium Collection", "label": "Ultra-Premium Collection", "msrp": 179.99, "source": "Bill's Archive 30th Celebration MSRP table (Nov 18 2026); also Polkastarter and Zulus Games"},
+  {"match": "30th Celebration Binder Collection", "label": "Binder Collection", "msrp": 31.99, "source": "ICv2, Aug 31 2026: 'It will retail for $31.99'"},
+  {"match": "30th Celebration ex Tin", "label": "ex Tin", "msrp": 22.0, "source": "Player One price list ($22, a rounded figure)"},
+  {"match": "30th Celebration Ditto Premium Collection", "label": "Ditto Premium Collection", "msrp": 40.0, "source": "Player One price list ($40, a rounded figure)"},
+  {"match": "30th Celebration Figure Collection", "label": "Figure Collection", "msrp": 30.0, "source": "Player One price list ($30, a rounded figure)"},
+  {"match": "30th Celebration Poster Collection", "label": "Poster Collection", "msrp": 14.99, "source": "Bill's Archive 30th Celebration MSRP table (Nov 18 2026)"}
+ ],
+ "productsNote": "One-off products with their own MSRP. 'match' is the start of the TCGplayer product name. They have no earlier set to compare with, so their worth is estimated as MSRP plus half the presale premium. Add a line here when a new collection is announced with a sourced MSRP."
 }

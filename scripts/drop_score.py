@@ -32,7 +32,7 @@ CAT = 3                                    # Pokemon (English)
 AHEAD_DAYS = 270                           # look this far ahead
 RECENT_DAYS = 55                           # "just out": prices still falling from launch
 TRACK_MIN_DAYS, TRACK_MAX_DAYS = 56, 420   # settled sets that make the track record (8 to 60 weeks)
-NEWEST_GROUPS = 80                         # tcgcsv gives some old groups today's date; only recent group ids are read
+ID_SPAN = 2500                             # tcgcsv gives some old groups a fresh date; only group ids near the newest are read
 LINE_UP_X, LINE_UP_GAIN, EASY_X = 1.5, 15.0, 1.2
 LEAD_UNDER, LEAD_DAYS = 0.15, 2            # a retail price counts when 15%+ under market; headlines stay fresh 2 days
 COUNTDOWN = (14, 7, 3, 1)                  # days before release on which the email repeats the call
@@ -52,10 +52,14 @@ def norm(s):
 
 
 def kind_of(name):
-    """Which standard product a TCGplayer product name is, or None. Cases, displays and multi-unit sets are not one unit."""
+    """Which product a TCGplayer name is: a standard kind, a one-off with its own MSRP on file ('x:...'), or None.
+    Cases, displays and multi-unit sets are not one unit."""
     if not name or NOT_ONE_UNIT.search(name):
         return None
     n = norm(name)
+    for k, c in CUSTOM.items():
+        if n.startswith(c["match"]):
+            return k
     if "elite trainer box" in n:
         return "pc_etb" if "pokemon center" in n else "etb"
     if "booster bundle" in n:
@@ -79,12 +83,20 @@ def load(name, default):
 MSRP = load("data/msrp_kinds.json", {}).get("kinds", {})
 
 
+def custom_kinds(products):
+    """One-off products with their own MSRP: [{match, label, msrp, source}] -> {'x:<match>': {...}} (name must start with match)."""
+    return {"x:" + norm(c["match"]): dict(c, match=norm(c["match"])) for c in products or [] if c.get("match") and c.get("msrp")}
+
+
+CUSTOM = custom_kinds(load("data/msrp_kinds.json", {}).get("products"))
+
+
 def msrp_of(kind):
-    return (MSRP.get(kind) or {}).get("msrp")
+    return (MSRP.get(kind) or CUSTOM.get(kind) or {}).get("msrp")
 
 
 def label_of(kind):
-    return (MSRP.get(kind) or {}).get("label", kind)
+    return (MSRP.get(kind) or CUSTOM.get(kind) or {}).get("label", kind)
 
 
 def parse_day(s):
@@ -149,18 +161,16 @@ def fetch_group(g):
 
 
 def pick_groups(groups, today):
-    """Groups whose date falls in the window, newest group ids only, minus old groups that carry today's date."""
-    newest = sorted(groups, key=lambda g: g["groupId"], reverse=True)[:NEWEST_GROUPS]
-    top_ids = {g["groupId"] for g in newest[:10]}
+    """Groups whose date falls in the window. Old groups that carry a fresh date are dropped by their low id."""
+    if not groups:
+        return []
+    floor = max(g["groupId"] for g in groups) - ID_SPAN
     lo, hi = today - datetime.timedelta(days=TRACK_MAX_DAYS), today + datetime.timedelta(days=AHEAD_DAYS)
     out = []
-    for g in newest:
+    for g in sorted(groups, key=lambda g: g["groupId"], reverse=True):
         pub = parse_day(g.get("publishedOn"))
-        if not pub or not (lo <= pub <= hi):
-            continue
-        if pub == today and g["groupId"] not in top_ids:
-            continue
-        out.append(g)
+        if pub and lo <= pub <= hi and g["groupId"] >= floor:
+            out.append(g)
     return out
 
 
@@ -250,33 +260,6 @@ def build(groups, fetched, snaps, news, calls, today):
     """groups (tcgcsv), fetched {groupId: sealed rows}, snapshots, headlines, earlier calls -> (report, updated calls)."""
     calls = json.loads(json.dumps(calls or {}))
     factor, resolved = calibration(calls)
-    sets = []
-    for g in groups:
-        pub, rows = parse_day(g.get("publishedOn")), fetched.get(g["groupId"])
-        if not pub or not rows:
-            continue
-        best = {}
-        for p in rows:
-            k = p["kind"]
-            if not k or not msrp_of(k):
-                continue
-            price = p["market"] or p["low"]
-            cur = best.get(k)
-            if cur is None or (price is not None and (cur["price"] is None or price < cur["price"])):
-                best[k] = dict(p, price=price, basis=("market" if p["market"] else "lowest listing") if price else None,
-                               date=parse_day(p.get("rel")) or pub)
-        if not best:
-            continue
-        released = pub <= today
-        if "box" in best:
-            typ = "main"
-        elif released or len(best) >= 3:
-            typ = "special"
-        else:
-            typ = "unknown"                       # too early to tell: judged against sets of any type
-        sets.append({"gid": g["groupId"], "name": g["name"], "core": core_name(g["name"]), "pub": pub, "type": typ,
-                     "best": best, "rows": rows})
-
     def phase(p):
         age = (today - p["date"]).days
         if age < 0 or p.get("presale"):
@@ -285,12 +268,43 @@ def build(groups, fetched, snaps, news, calls, today):
             return "recent"
         return "track" if TRACK_MIN_DAYS <= age <= TRACK_MAX_DAYS else None
 
+    sets = []
+    for g in groups:
+        pub, rows = parse_day(g.get("publishedOn")), fetched.get(g["groupId"])
+        if not pub or not rows:
+            continue
+        best = {}                                 # (kind, phase) -> cheapest priced product
+        for p in rows:
+            k = p["kind"]
+            if not k or not msrp_of(k):
+                continue
+            price = p["market"] or p["low"]
+            c = dict(p, price=price, basis=("market" if p["market"] else "lowest listing") if price else None,
+                     date=parse_day(p.get("rel")) or pub)
+            key = (k, phase(c))
+            cur = best.get(key)
+            if cur is None or (price is not None and (cur["price"] is None or price < cur["price"])):
+                best[key] = c
+        if not best:
+            continue
+        kinds = {k for k, _ in best}
+        if "box" in kinds:
+            typ = "main"
+        elif pub <= today or len(kinds & set(STD_MAIN)) >= 3:
+            typ = "special"
+        else:
+            typ = "unknown"                       # too early to tell: judged against sets of any type
+        sets.append({"gid": g["groupId"], "name": g["name"], "core": core_name(g["name"]), "pub": pub, "type": typ,
+                     "best": best, "kinds": kinds, "rows": rows})
+
     # track record: settled sets, by product kind and set type; and how far presale prices fell
     by, slides = {}, {}
     for s in sets:
-        for k, p in s["best"].items():
-            ph, x = phase(p), (p["market"] / msrp_of(k) if p["market"] else None)
+        for (k, ph), p in s["best"].items():
+            x = p["market"] / msrp_of(k) if p["market"] else None
             age = (today - p["date"]).days
+            if k not in STD_MAIN:
+                continue                          # one-off products have no earlier set to compare with
             if ph == "track" and x and 0.3 <= x <= 30:
                 row = {"set": s["core"], "weeks": round(age / 7), "now": p["market"], "x": round(x, 2)}
                 by.setdefault(k, {}).setdefault(s["type"], []).append(row)
@@ -329,13 +343,12 @@ def build(groups, fetched, snaps, news, calls, today):
     upcoming, recent = [], []
     for s in sets:
         rows = {"upcoming": [], "recent": []}
-        for k, p in s["best"].items():
-            ph = phase(p)
+        for (k, ph), p in s["best"].items():
             if ph in rows:
                 rows[ph].append(judge(s, k, p, ph))
         if s["pub"] > today and s["type"] in ("main", "special"):
             for k in (STD_MAIN if s["type"] == "main" else STD_SPECIAL):      # not listed on TCGplayer yet: judged on the track record
-                if k not in s["best"] and msrp_of(k):
+                if k not in s["kinds"] and msrp_of(k):
                     ghost = {"pid": None, "name": f"{s['core']} {label_of(k)} (not on TCGplayer yet)", "price": None, "basis": None,
                              "date": s["pub"], "presale": True}
                     rows["upcoming"].append(judge(s, k, ghost, "upcoming"))
@@ -375,8 +388,8 @@ def build(groups, fetched, snaps, news, calls, today):
                 c.update(pid=p["pid"] or c.get("pid"), release=p["date"], rawX=p["rawX"], expectedX=p["expectedX"], presaleX=p["priceX"])
     now_x = {}
     for s in sets:
-        for k, p in s["best"].items():
-            if p["market"]:
+        for (k, ph), p in s["best"].items():
+            if p["market"] and ph != "upcoming":
                 now_x[f"{s['gid']}:{k}"] = round(p["market"] / msrp_of(k), 2)
     for key, c in calls.items():
         rel = parse_day(c.get("release"))
@@ -458,13 +471,13 @@ def news_leads(news, sets, today, days=7):
             continue
         s = hits[0]
         k = headline_kind(t)
-        if k and k in s["best"]:
-            p, label, msrp = s["best"][k], label_of(k), msrp_of(k)
-            market = p["price"]
+        p = next((s["best"][(k, ph)] for ph in ("recent", "track", None, "upcoming") if (k, ph) in s["best"]), None) if k else None
+        if p:
+            label, msrp, market = label_of(k), msrp_of(k), p["price"]
         else:
             tails = {}
             for r in s["rows"]:
-                if r["kind"] or NOT_ONE_UNIT.search(r["name"]):
+                if r["kind"] in STD_MAIN or NOT_ONE_UNIT.search(r["name"]):
                     continue
                 tail = product_tail(r["name"], s["core"])
                 if len(tail) >= 6 and re.search(r"\b" + re.escape(tail) + r"s?\b", t) and (r["market"] or r["low"]):
@@ -473,7 +486,8 @@ def news_leads(news, sets, today, days=7):
                 continue
             tail = max(tails, key=len)
             p = min(tails[tail], key=lambda r: r["market"] or r["low"])
-            label, msrp, market, k = tail.title(), None, p["market"] or p["low"], None
+            k = p["kind"]
+            label, msrp, market = (label_of(k) if k else tail.title()), (msrp_of(k) if k else None), p["market"] or p["low"]
         if not market:
             continue
         price = headline_price(head)
@@ -508,7 +522,7 @@ def set_line(s, calls, tag=""):
     good = [p for p in s["products"] if p["verdict"] == "LINE UP"]
     easy = [p["label"] for p in s["products"] if p["verdict"] == "ONLY IF EASY"]
     skip = [p["label"] for p in s["products"] if p["verdict"] == "SKIP"]
-    when = f"out {day_text(s['date'])} ({s['daysOut']} days)" if s["daysOut"] > 0 else "later wave on presale now"
+    when = f"out {day_text(s['date'])} ({s['daysOut']} day{'' if s['daysOut'] == 1 else 's'})" if s["daysOut"] > 0 else "later wave on presale now"
     out = f"{tag}{s['set']}, {when}. "
     if good:
         out += "Line up at MSRP: " + "; ".join(f"{p['label']} {money(p['msrp'])} (should settle near {usd(p['worth'])}, +{usd(p['gainAtMsrp'])} each)" for p in good) + ". "
@@ -518,9 +532,9 @@ def set_line(s, calls, tag=""):
         out += "Only if easy: " + ", ".join(easy) + ". "
     if skip:
         out += "No edge at MSRP: " + ", ".join(skip) + ". "
-    hot = [p for p in s["products"] if p["priceX"] and p["expectedX"] and p["priceX"] >= 1.3 * p["expectedX"]]
+    hot = [p for p in s["products"] if p["priceX"] and p["trackX"] and p["priceX"] >= 1.3 * p["trackX"]]
     if hot:
-        p = max(hot, key=lambda p: p["priceX"] / p["expectedX"])
+        p = max(hot, key=lambda p: p["priceX"] / p["trackX"])
         out += f"Do not pay presale prices: the {p['label']} is {usd(p['price'])} now; {p['trackHow']} (about {usd(p['msrp'] * p['trackX'])})."
     if s.get("reprintNews"):
         out += f" Caution, reprint talk: {s['reprintNews'][:100]}."
@@ -621,8 +635,12 @@ def main():
         print(f"  {g['groupId']} {g['name']} {(g.get('publishedOn') or '')[:10]}: {len(rows)} sealed, "
               f"{sorted({r['kind'] for r in rows if r['kind']})} presale {sum(1 for r in rows if r['presale'])}", file=sys.stderr)
     print(f"{len(rep['upcoming'])} upcoming sets, {len(rep['recent'])} just out, {len(rep['leads'])} retail leads, {len(calls)} calls logged")
-    for s in rep["upcoming"] + rep["recent"]:
+    for s in rep["upcoming"]:
         print(" ", set_line(s, calls))
+    for s in rep["recent"]:
+        print(f"  just out: {s['set']} ({s['date']}): " + ", ".join(f"{p['label']} {p['verdict']} ({money(p['price'])}, {p['priceX']}x)" for p in s["products"]))
+    for x in rep["presaleNoMsrp"]:
+        print(f"  no MSRP on file: {x['date']} {x['name']} {money(x['price'])}")
     print("email today:", len(rep["email"]), "line(s)")
     for e in rep["email"]:
         print("  -", e["line"])
