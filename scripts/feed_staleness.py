@@ -3,7 +3,7 @@ Writes feed_staleness.json, adds a `feedStaleness` list to prices.json (the dail
 import json, os, datetime
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 NOW = datetime.datetime.now(datetime.timezone.utc)
-FEEDS = {"untracked_sealed.json": 7}          # file -> max age in days; add more feeds here
+FEEDS = {"untracked_sealed.json": 7, "drop_scores.json": 3}          # file -> max age in days; add more feeds here
 def parse(v):
     try:
         d = datetime.datetime.fromisoformat(str(v).replace("Z", "+00:00"))
