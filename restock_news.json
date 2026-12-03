@@ -1,12 +1,128 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "note": "Headlines and links from public RSS feeds. News signal only; verify at the source. No retailer pages are scraped.",
  "feedStatus": {
   "pokebeach": "failed: HTTPError 500",
-  "googlenews-reprint": "ok (37 entries, 0 new matches)",
+  "googlenews-reprint": "ok (33 entries, 3 new matches)",
+  "googlenews-retail": "ok (25 entries, 11 new matches)",
   "pokemon-com-news": "disabled"
  },
  "items": [
+  {
+   "id": "5621bd826121",
+   "feed": "googlenews-reprint",
+   "title": "Best Buy is selling two Pokémon TCG boxes at their true MSRPs: How it works - Mashable",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mc0c4bUlmMWxnQnlJbnhTdWlCR1dWRTJWODBNYnpPWWxDWnRmSWYtNUUtSlZvTWR0MFhhMW5nWEJXUWJ6Q3BIUGVrQ1E1ajlGYTlfYTlNYVpGcGxveWFkUTBIVTBac3JLbm5naXpaYjl5YzhYbFJUNzJWeDQ?oc=5",
+   "published": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "classes": [
+    "price"
+   ],
+   "matched": [
+    "msrp"
+   ]
+  },
+  {
+   "id": "4590a69f9425",
+   "feed": "googlenews-reprint",
+   "title": "The Pokémon TCG 30th Celebration Booster Bundle is way under market price — shop for $31.99 on Black Friday - Mashable",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeGYxSmFXZ3puZ2VVa05WWmxTYnFyMC1KajZSc3VZU3dJSkRUYTI3dU14Q2xucnZsN0xLdXBaTXVuc0c4di1tcjFCOWtDNE9TdFlmaU9zNHdjV1ZCX2dkT1BOZDVwbzN3RDdFM0l0ZkRIM2h6eV9ObEEtT2c4T3V3OUpqQzJ4dm1MQUx6SVhleFAxNXM1bS1wY2tB?oc=5",
+   "published": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "classes": [],
+   "matched": [
+    "30th celebration"
+   ]
+  },
+  {
+   "id": "a526bd9d0ba7",
+   "feed": "googlenews-retail",
+   "title": "Best Buy is selling two Pokémon TCG boxes at their true MSRPs: How it works - Mashable",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mc0c4bUlmMWxnQnlJbnhTdWlCR1dWRTJWODBNYnpPWWxDWnRmSWYtNUUtSlZvTWR0MFhhMW5nWEJXUWJ6Q3BIUGVrQ1E1ajlGYTlfYTlNYVpGcGxveWFkUTBIVTBac3JLbm5naXpaYjl5YzhYbFJUNzJWeDQ?oc=5",
+   "published": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "classes": [
+    "price"
+   ],
+   "matched": [
+    "msrp"
+   ]
+  },
+  {
+   "id": "87ac33e514b6",
+   "feed": "googlenews-retail",
+   "title": "The Pokémon TCG 30th Celebration Booster Bundle is way under market price — shop for $31.99 on Black Friday - Mashable",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeGYxSmFXZ3puZ2VVa05WWmxTYnFyMC1KajZSc3VZU3dJSkRUYTI3dU14Q2xucnZsN0xLdXBaTXVuc0c4di1tcjFCOWtDNE9TdFlmaU9zNHdjV1ZCX2dkT1BOZDVwbzN3RDdFM0l0ZkRIM2h6eV9ObEEtT2c4T3V3OUpqQzJ4dm1MQUx6SVhleFAxNXM1bS1wY2tB?oc=5",
+   "published": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "classes": [],
+   "matched": [
+    "30th celebration"
+   ]
+  },
+  {
+   "id": "5c57b17a6064",
+   "feed": "googlenews-retail",
+   "title": "Pokemon Center Sending Out Invitations to Purchase \"30th Celebration\" Ultra-Premium Collections! - PokeBeach",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNzZtRDdSUW9lTFdHZG9yVGVJTXR6OXphYW5zWlZIMlJPa2FnTjdYd0JLd28yVVRSdE9GV1FMVXM2UUdfQmdGWG9VZ0FnSW5lMHVTeWhKd2puWWJvQmF3d1RYdFNiYmIxZXY0YW1WTnF3V1RKRkUyRWhGS2FpOHVkQlJndm9VT01jMGYxbDlDTi1TemQ3ZDAwR0Utekdob1h5RE1MRmkzczhFTlhEVUZPUzFMelluX05KZ1BYbjBTME0waHVvcUE?oc=5",
+   "published": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "classes": [
+    "queue"
+   ],
+   "matched": [
+    "30th celebration"
+   ]
+  },
+  {
+   "id": "0809c9d0aff1",
+   "feed": "googlenews-retail",
+   "title": "Pokémon 30th Celebration Binder Collection Review - Cardlines",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQczVnUkZseDZ5WDFDQjRjQ1FaeG5jSk85cFRJZG5DOGp5S2lpaVlwbXNrSWZoZU50SE1BU0FwZ3hHVmRZa3VmcE5vWHc4b2pnZnRrOE5KNVYwcGk5QmNJNXdkeElRWUxnWGNtQVFha1lZZUV0ZXJhc1ZTZ2VrU3NOOWRnOUZtQ09xNndHT3BRNmRnWVl4TS1QMDlwbw?oc=5",
+   "published": "2026-12-01",
+   "firstSeen": "2026-12-03",
+   "classes": [],
+   "matched": [
+    "30th celebration"
+   ]
+  },
+  {
+   "id": "17f8439f3aaa",
+   "feed": "googlenews-retail",
+   "title": "Best Pokémon TCG deal: 30th Celebration ETB close to market price at Walmart - Mashable",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT1JUZ1psS2JOcUhhdjNPZ1BMVVZPYUdKZERfZWJUOElWTUNidUFzdkNfbkE5YnM3WE5nT0ZhSVFhTUNXMW9rWlJiMzdiVGJvTHBvd0tvUmQ5UENVWWlEaGNYZHQ4Mlp5b2hRVG5XdEF3WDZLVmlMUGYwc3RqeVgyMDNrSWtOckl2NkdhWHhmc1lKNG5TNXBaTjJpVXNKZw?oc=5",
+   "published": "2026-12-01",
+   "firstSeen": "2026-12-03",
+   "classes": [],
+   "matched": [
+    "30th celebration"
+   ]
+  },
+  {
+   "id": "d32097d0efc1",
+   "feed": "googlenews-retail",
+   "title": "The best Cyber Monday Pokémon deals: Last chance to save on 30th Celebration, Delta Reign, and more - Mashable",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NOHZOU1JsRHFURWhkZ09nejktLUpvdmdCeEZMWVJKM3hEU2tJYi1PUEo4Z1E2R2ttSDlkbDdxR3F3X0lIVklWQmxyQVNEMlNrS1R3Zm5ybTNUcDVfZ1pDdWFTdFFfY21ENUZDaURETS1JWng0c2c?oc=5",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-03",
+   "classes": [],
+   "matched": [
+    "delta reign",
+    "30th celebration"
+   ]
+  },
+  {
+   "id": "944a2ade2955",
+   "feed": "googlenews-retail",
+   "title": "Pokemon Black Friday and Cyber Monday Deals 2026: TCG Booster Boxes, ETBs, Packs - CNET",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FdXQ3dlMzQVA1YlpoNThQTnBJM191MWotMWpyOTJVamtpWks0ZzdZLW1LWXIwYmpYSFh1V2w5MGRic0VmbU13MF94ZllWbFFxYXE3VDNFSnQ2MTRMbmlnQUp5S2xMMWdHcFhtZi1TeDI4aGRyaVE4?oc=5",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-03",
+   "classes": [],
+   "matched": [
+    "booster box"
+   ]
+  },
   {
    "id": "932d183cf28a",
    "feed": "googlenews-reprint",
@@ -33,6 +149,64 @@
    ],
    "matched": [
     "release date"
+   ]
+  },
+  {
+   "id": "f3329af93529",
+   "feed": "googlenews-retail",
+   "title": "The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock for Black Friday: Buy at market price - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1ltM0lqSFIwUGhoeGM1RHdhTjFSSzFEaUJSSDBuZkFQT3RKYnoxeC1id2hkRXpxUVBQVzZGcDNDWnVzbGZZOF91WkFRTlExdDBJMXphS2RtV3dRdHN5QVJuX0tkS0tvNXM5UTZ6Nkx6Qi1Pb3RJT05KMjh1b1VZV0NlU3ZCSnhVNkhHNDRR?oc=5",
+   "published": "2026-11-27",
+   "firstSeen": "2026-12-03",
+   "classes": [
+    "restock"
+   ],
+   "matched": [
+    "back in stock",
+    "elite trainer",
+    "30th celebration"
+   ]
+  },
+  {
+   "id": "9140c7eb8d2f",
+   "feed": "googlenews-retail",
+   "title": "The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock for Black Friday: Buy at market price - Mashable",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYnlFcEpCRFNHNW5MMWVBbW1reWhjQ0U4ZUFlSGUxWjRIdXR2M3o2X3FzQ2dtYUx0V1Z6clJ1N0Z3Yk9XemJTZEx3dVJETk5BREx1cXhhRFVvVE0tUGlpc0xSNFEzQUtTYU5QZDBnWWNCdC1MREo2QnVmZ1hGcFNHRU5hVFVlbjl6dFFJbjEycFZscDRUMlNwbTI1SVJCUQ?oc=5",
+   "published": "2026-11-27",
+   "firstSeen": "2026-12-03",
+   "classes": [
+    "restock"
+   ],
+   "matched": [
+    "back in stock",
+    "elite trainer",
+    "30th celebration"
+   ]
+  },
+  {
+   "id": "d68a1aa2e159",
+   "feed": "googlenews-retail",
+   "title": "The best Black Friday Pokémon deals: 30th Celebration, Delta Reign, and more on sale - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaXZxT1N0c3Q3aUx2OWxCaUd0c3kydkZ3bEZoTXA3aWxhc1NzNDZIeEd0M0VISkZFTDNiT3VVM0JHQW55NEtsMGFaLWtuTVgzck1VRmpXcHJrZ3NvTFdCeDdueThkcUQ5N0ctUHYtNDNWRmk5anAtWndfcEU5VlJpSVNET0g2aHdxUUE?oc=5",
+   "published": "2026-11-27",
+   "firstSeen": "2026-12-03",
+   "classes": [],
+   "matched": [
+    "delta reign",
+    "30th celebration"
+   ]
+  },
+  {
+   "id": "e77e07d20ac2",
+   "feed": "googlenews-retail",
+   "title": "Pokémon TCG 30th Celebration Elite Trainer Box Returns to Amazon for $164.99, With Cheaper Walmart Listings - SSBCrack",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMDFVRnFGNl92cEEwWWZ4Y2lPaVJHQ3hDTFBScmt3TnB0SU9QTjk1ZUFYVW9TTGs5Q2FXNTFGRFE1eUFjdjkzTmlySmtKd1BoMGdqY1JoOWQwNTg4LThkbU1LWUdCMl9ObGZES2tYemNabFl4cjNTSWY0Y0poMG50VU5GUk13TlVlWjZoY3pWV0RiZVRRVW9tSl9tNTJwUEJ4SC1KRWM3b2pPU2ZGbVczTENjSjNDQm5TeHh2SmhyNnpQMEhKTndldm9wMXE?oc=5",
+   "published": "2026-11-27",
+   "firstSeen": "2026-12-03",
+   "classes": [],
+   "matched": [
+    "elite trainer",
+    "30th celebration"
    ]
   },
   {
@@ -125,6 +299,18 @@
    "classes": [],
    "matched": [
     "30th celebration"
+   ]
+  },
+  {
+   "id": "2437f4ad8a8f",
+   "feed": "googlenews-reprint",
+   "title": "Pokémon TCG Flowing Fists expansion arrives February 6, 2027 - GGRecon",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94bUxYdkk2OGp5VEFtaVA4ODVtaE55WFF1RzFGalhZQmlwWlVmXzd6QmVCR3I5bzhFWmhSQTdTSXVidlB4S21aWXRfOXl2UFdLa2t3RUFmN1J1X3FRaUFlUkdaOWl4NGhvTU40VzN2WU15b0l5Yk5xcUlkdWI?oc=5",
+   "published": "2026-11-20",
+   "firstSeen": "2026-12-03",
+   "classes": [],
+   "matched": [
+    "flowing fists"
    ]
   },
   {
