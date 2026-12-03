@@ -414,6 +414,8 @@ def build(groups, fetched, snaps, news, calls, today):
 
 # ---------------------------------------------------------------- retail leads from headlines
 QUEUE = re.compile(r"\binvit(e|ation)|\blotter(y|ies)|\braffle|\bdrawing\b|\bwait ?list|\bqueue\b|\bearly access|\breserv(e|ation)", re.I)
+RETAILERS = re.compile(r"\b(best buy|target|walmart|amazon|costco|sam'?s club|gamestop|pokemon center)\b")
+MSRP_WORDS = re.compile(r"\bmsrps?\b|\bretail price\b")
 NOT_A_PRICE_BEFORE = re.compile(r"sav(e|es|ing)|\boff\b|discount|cheaper|\bby\s*$|\bover\s*$|\bdown\s*$", re.I)
 
 
@@ -468,6 +470,12 @@ def news_leads(news, sets, today, days=7):
         if len(hits) > 1:
             hits = [s for s in hits if norm(s["core"]) not in ERA_NAMES]
         if len(hits) != 1:
+            # no single set named: still worth a line when a retailer is selling at MSRP or running a queue
+            if not hits and "pokemon" in t and RETAILERS.search(t) and (MSRP_WORDS.search(t) or QUEUE.search(head)) and ("retail", t[:60]) not in seen:
+                seen.add(("retail", t[:60]))
+                out.append({"type": "retail", "set": None, "product": None, "kind": None, "price": None, "market": None, "msrp": None,
+                            "underMarket": None, "published": pub, "fresh": pub >= fresh_cut, "source": src.strip() or None,
+                            "headline": head.strip(), "link": n.get("link"), "tcgUrl": None})
             continue
         s = hits[0]
         k = headline_kind(t)
@@ -571,9 +579,11 @@ def email_items(rep, calls, today):
         if not L["fresh"]:
             continue
         src = f"{L['source']}, " if L.get("source") else ""
-        if L["type"] == "queue":
-            price = f" at {money(L['price'])}" if L["price"] else ""
-            line = f"QUEUE OR INVITE in the news ({src}{day_text(L['published'])}): {L['product']}{price}, TCGplayer market {money(L['market'])}. Enter if it is still open."
+        if L["type"] == "retail":
+            line = f"AT RETAIL in the news ({src}{day_text(L['published'])}): {L['headline']}."
+        elif L["type"] == "queue":
+            price = f" at {money(L['price'])}" if L["price"] else (f", MSRP {money(L['msrp'])}" if L.get("msrp") else "")
+            line = f"QUEUE OR INVITE in the news ({src}{day_text(L['published'])}): {L['product']}{price}, TCGplayer market {usd(L['market'])}. Enter if it is still open."
         else:
             line = (f"RETAIL PRICE in the news ({src}{day_text(L['published'])}): {L['product']} at {money(L['price'])}, "
                     f"{round(L['underMarket'] * 100)}% under the TCGplayer market of {money(L['market'])}. Stock goes fast: check it is still there.")
@@ -604,7 +614,8 @@ def markdown(rep, today):
     if rep["leads"]:
         L += ["## Retail leads from headlines (last 7 days)", ""]
         for x in rep["leads"]:
-            L.append(f"- {x['published']} {x['type']}: {x['product']} {money(x['price']) if x['price'] else ''} vs market {money(x['market'])}: [{x['headline'][:110]}]({x['link']})")
+            what = f"{x['product']} {money(x['price']) if x['price'] else ''} vs market {money(x['market'])}: " if x["product"] else ""
+            L.append(f"- {x['published']} {x['type']}: {what}[{x['headline'][:110]}]({x['link']})")
         L.append("")
     if rep.get("presaleNoMsrp"):
         L += ["## On presale with no MSRP on file (not scored)", ""]

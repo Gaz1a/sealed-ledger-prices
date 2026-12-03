@@ -174,14 +174,21 @@ NEWS = [
     item("Grab the Pokémon TCG Prismatic Evolutions ETB for under $140 in Amazon's Black Friday deal - Mashable", "2026-12-01"),
     item("Pokémon TCG Mega Evolution Flowing Fists: Release date, Z Mega Evolution cards, early access - Mashable", "2026-12-01"),
     item("Pokémon TCG Mega Evolution preorder guide - Mashable", "2026-12-01"),
+    item("Best Buy is selling two Pokémon TCG boxes at their true MSRPs: How it works - Mashable", "2026-12-03"),
+    item("Amazon Has Restocked Loads of Pokémon Cards for Black Friday - IGN", "2026-12-03"),
+    item('Pokemon Center Sending Out Invitations to Purchase "30th Celebration" Ultra-Premium Collections! - PokeBeach', "2026-12-03"),
 ]
 rep9, _ = D.build(groups, fetched, [], NEWS, calls, TODAY + datetime.timedelta(days=2))
 leads = {(L["product"], L["type"]): L for L in rep9["leads"]}
-check("leads found", sorted(leads), [("30th Celebration Elite Trainer Box", "queue"), ("Ascended Heroes Elite Trainer Box", "queue"), ("Delta Reign Booster Bundle", "price")])
+check("leads found", sorted(k for k in leads if k[0]), [("30th Celebration Elite Trainer Box", "queue"), ("30th Celebration Ultra-Premium Collection", "queue"),
+                                                        ("Ascended Heroes Elite Trainer Box", "queue"), ("Delta Reign Booster Bundle", "price")])
+check("a retailer selling at MSRP with no set named still makes a line", [L["headline"][:40] for L in rep9["leads"] if L["type"] == "retail"], ["Best Buy is selling two Pokémon TCG boxe"])
 check("bundle at $32 against a $42.20 market", (leads[("Delta Reign Booster Bundle", "price")]["price"], leads[("Delta Reign Booster Bundle", "price")]["underMarket"]), (32.0, 0.242))
 check("'save $30' and '$20 below market' are not prices", [D.headline_price(n["title"]) for n in NEWS[2:5]], [None, None, None])
-check("only fresh leads reach the email", [e["line"][:15] for e in rep9["email"]], ["QUEUE OR INVITE"])
-check("lead carries the article link apart from the text", (rep9["email"][0]["label"], rep9["email"][0]["url"]), ("Article:", "https://example.com/a"))
+check("only fresh leads reach the email", sorted(e["line"][:15] for e in rep9["email"]), ["AT RETAIL in th", "QUEUE OR INVITE", "QUEUE OR INVITE"])
+upc_line = [e for e in rep9["email"] if "Ultra-Premium" in e["line"]][0]
+check("invite line gives MSRP and market", "30th Celebration Ultra-Premium Collection, MSRP $179.99, TCGplayer market $296. Enter if it is still open." in upc_line["line"], True)
+check("lead carries the article link apart from the text", (upc_line["label"], upc_line["url"]), ("Article:", "https://example.com/a"))
 check("era name alone does not pick a set", D.news_leads([NEWS[11]], [], TODAY), [])
 
 print("\nALL PASS" if not FAILS else f"\n{len(FAILS)} FAILED: {FAILS}")
