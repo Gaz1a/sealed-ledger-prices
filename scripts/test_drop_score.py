@@ -158,7 +158,7 @@ check("presale wave is scored apart from the released retail version", (tin["nam
 check("one-off worth = MSRP plus half the presale premium", (tin["expectedX"], tin["verdict"], tin["trackX"]), (2.21, "LINE UP", None))
 upc = [p for s in rep10["recent"] if s["set"] == "30th Celebration" for p in s["products"] if p["label"] == "Ultra-Premium Collection"][0]
 check("just-out one-off is judged on today's price", (upc["price"], upc["expectedX"], upc["verdict"]), (296.38, 1.65, "LINE UP"))
-check("one-off line needs no track record", "ex Tin $22.00 (should settle near $49, +$27 each)" in rep10["email"][0]["line"], True)
+check("one-off line says it is a rough guess", "ex Tin $22.00 (no earlier set to compare, rough guess $49, +$27 each)" in rep10["email"][0]["line"], True)
 
 # 7. headlines -> retail leads (real headlines; market prices from the saved catalogue)
 NEWS = [

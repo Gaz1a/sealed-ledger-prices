@@ -525,7 +525,9 @@ def set_line(s, calls, tag=""):
     when = f"out {day_text(s['date'])} ({s['daysOut']} day{'' if s['daysOut'] == 1 else 's'})" if s["daysOut"] > 0 else "later wave on presale now"
     out = f"{tag}{s['set']}, {when}. "
     if good:
-        out += "Line up at MSRP: " + "; ".join(f"{p['label']} {money(p['msrp'])} (should settle near {usd(p['worth'])}, +{usd(p['gainAtMsrp'])} each)" for p in good) + ". "
+        out += "Line up at MSRP: " + "; ".join(
+            f"{p['label']} {money(p['msrp'])} ({'should settle near' if p['trackX'] else 'no earlier set to compare, rough guess'} {usd(p['worth'])}, +{usd(p['gainAtMsrp'])} each)"
+            for p in good) + ". "
     else:
         out += "Nothing is worth lining up for. "
     if easy:
@@ -586,8 +588,9 @@ def markdown(rep, today):
         for s in rep[key]:
             for p in s["products"]:
                 name = f"[{p['label']}]({p['url']})" if p["url"] else f"{p['label']} (not listed yet)"
+                trk = f"{p['trackX']}x ({p['trackSets']} sets)" if p["trackX"] else "no earlier set"
                 L.append(f"| {s['set']} | {p['date']} | {name} | {money(p['msrp'])} | {money(p['price'])} | {p['priceX'] or '-'} | "
-                         f"{p['trackX'] or '-'}x ({p['trackSets']} sets) | {money(p['worth'])} | {money(p['gainAtMsrp'])} | {p['verdict']} |")
+                         f"{trk} | {money(p['worth'])} | {money(p['gainAtMsrp'])} | {p['verdict']} |")
         L.append("")
     L += ["## Track record by product (sets out 8 to 60 weeks)", "", "| Product | MSRP | Main sets: median x MSRP (range) | Special sets | Fall from presale high |", "|---|---|---|---|---|"]
     for k, t in rep["track"].items():
