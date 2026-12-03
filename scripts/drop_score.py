@@ -34,7 +34,7 @@ RECENT_DAYS = 55                           # "just out": prices still falling fr
 TRACK_MIN_DAYS, TRACK_MAX_DAYS = 56, 420   # settled sets that make the track record (8 to 60 weeks)
 ID_SPAN = 2500                             # tcgcsv gives some old groups a fresh date; only group ids near the newest are read
 LINE_UP_X, LINE_UP_GAIN, EASY_X = 1.5, 15.0, 1.2
-LEAD_UNDER, LEAD_DAYS = 0.15, 2            # a retail price counts when 15%+ under market; headlines stay fresh 2 days
+LEAD_UNDER, LEAD_MAX_AGE = 0.15, 3         # a retail price counts when 15%+ under market; a headline older than 3 days is not news
 COUNTDOWN = (14, 7, 3, 1)                  # days before release on which the email repeats the call
 SETTLE_DAYS, MIN_RESOLVED = 56, 4          # a call is scored 8 weeks after release; scaling starts at 4 scored calls
 STD_MAIN = ("pc_etb", "etb", "box", "bundle", "bnb", "blister3")
@@ -97,6 +97,14 @@ def msrp_of(kind):
 
 def label_of(kind):
     return (MSRP.get(kind) or CUSTOM.get(kind) or {}).get("label", kind)
+
+
+def email_day(now=None):
+    """The Pacific date of the next daily email (10:22am PT). The report is written as of that day, so a new call or a
+    retail lead appears in exactly one email, whenever GitHub happens to run this job."""
+    from zoneinfo import ZoneInfo
+    now = now or datetime.datetime.now(ZoneInfo("America/Los_Angeles"))
+    return now.date() if (now.hour, now.minute) < (10, 22) else now.date() + datetime.timedelta(days=1)
 
 
 def parse_day(s):
@@ -256,14 +264,17 @@ def reprint_headline(core, news, today):
     return None
 
 
-def build(groups, fetched, snaps, news, calls, today):
-    """groups (tcgcsv), fetched {groupId: sealed rows}, snapshots, headlines, earlier calls -> (report, updated calls)."""
+def build(groups, fetched, snaps, news, calls, today, shown=None):
+    """groups (tcgcsv), fetched {groupId: sealed rows}, snapshots, headlines, earlier calls, leads already emailed
+    -> (report, updated calls, updated shown). 'today' is the day of the email the report is for."""
     calls = json.loads(json.dumps(calls or {}))
+    shown = json.loads(json.dumps(shown or {}))
+    shown.setdefault("leads", {})
     factor, resolved = calibration(calls)
     def phase(p):
         age = (today - p["date"]).days
-        if age < 0 or p.get("presale"):
-            return "upcoming"                     # presale flag with a past date: a later wave of a set that is out
+        if age < 0 or (p.get("presale") and not p.get("rel")):
+            return "upcoming"                     # presale with no date of its own: a later wave of a set that is out
         if age <= RECENT_DAYS:
             return "recent"
         return "track" if TRACK_MIN_DAYS <= age <= TRACK_MAX_DAYS else None
@@ -397,7 +408,9 @@ def build(groups, fetched, snaps, news, calls, today):
             c["outcome"] = {"date": t_iso, "weeks": round((today - rel).days / 7), "x": now_x[key]}
     done = [c for c in calls.values() if c.get("outcome")]
     lined = [c for c in done if c.get("firstVerdict") == "LINE UP"]
-    leads = news_leads(news, sets, today)
+    leads = news_leads(news, sets, today, shown["leads"])
+    old = (today - datetime.timedelta(days=45)).isoformat()
+    shown["leads"] = {k: v for k, v in shown["leads"].items() if v >= old}
     rep = {"generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "date": t_iso,
            "source": "tcgcsv.com (TCGplayer market prices); MSRPs from data/msrp_kinds.json; headlines from restock_news.json",
            "method": "Worth at MSRP = the lower of the presale price and what the same product from earlier sets of the same type sells "
@@ -409,7 +422,7 @@ def build(groups, fetched, snaps, news, calls, today):
            "upcoming": upcoming, "recent": recent, "leads": leads, "track": track,
            "presaleNoMsrp": sorted(no_msrp, key=lambda x: (x["date"], -x["price"]))[:40]}
     rep["email"] = email_items(rep, calls, today)
-    return rep, calls
+    return rep, calls, shown
 
 
 # ---------------------------------------------------------------- retail leads from headlines
@@ -453,14 +466,24 @@ def product_tail(name, core):
     return re.sub(r"[^a-z0-9& ]", "", t).strip()
 
 
-def news_leads(news, sets, today, days=7):
+def news_leads(news, sets, today, shown=None, days=7):
+    """Headlines that name a product at a retail price well under market, a queue or invite, or a retailer at MSRP.
+    'shown' remembers the email day each lead first went out, so a lead is fresh for one email only."""
+    shown = {} if shown is None else shown
     cut = (today - datetime.timedelta(days=days)).isoformat()
-    fresh_cut = (today - datetime.timedelta(days=LEAD_DAYS)).isoformat()
+    recent_cut, t_iso = (today - datetime.timedelta(days=LEAD_MAX_AGE)).isoformat(), today.isoformat()
+
+    def is_fresh(key, seen_day):
+        if seen_day < recent_cut:
+            return False
+        return shown.setdefault(key, t_iso) == t_iso
+
     names = [(norm(s["core"]), s) for s in sets if len(norm(s["core"])) >= 5]
     out, seen = [], set()
     for n in sorted(news, key=lambda n: n.get("published") or n.get("firstSeen") or "", reverse=True):
         pub = (n.get("published") or n.get("firstSeen") or "")[:10]
-        if pub < cut:
+        seen_day = max(pub, (n.get("firstSeen") or "")[:10])       # a story our feeds only just picked up still counts as news
+        if seen_day < cut:
             continue
         title = n.get("title") or ""
         head, _, src = title.rpartition(" - ")
@@ -474,7 +497,7 @@ def news_leads(news, sets, today, days=7):
             if not hits and "pokemon" in t and RETAILERS.search(t) and (MSRP_WORDS.search(t) or QUEUE.search(head)) and ("retail", t[:60]) not in seen:
                 seen.add(("retail", t[:60]))
                 out.append({"type": "retail", "set": None, "product": None, "kind": None, "price": None, "market": None, "msrp": None,
-                            "underMarket": None, "published": pub, "fresh": pub >= fresh_cut, "source": src.strip() or None,
+                            "underMarket": None, "published": pub, "fresh": is_fresh("retail|" + t[:60], seen_day), "source": src.strip() or None,
                             "headline": head.strip(), "link": n.get("link"), "tcgUrl": None})
             continue
         s = hits[0]
@@ -514,7 +537,8 @@ def news_leads(news, sets, today, days=7):
             continue
         seen.add(key)
         out.append({"type": typ, "set": s["core"], "product": f"{s['core']} {label}", "kind": k, "price": price, "market": market,
-                    "msrp": msrp, "underMarket": under, "published": pub, "fresh": pub >= fresh_cut, "source": src.strip() or None,
+                    "msrp": msrp, "underMarket": under, "published": pub, "fresh": is_fresh(f"{typ}|{s['gid']}|{label}|{price}", seen_day),
+                    "source": src.strip() or None,
                     "headline": head.strip(), "link": n.get("link"),
                     "tcgUrl": f"https://www.tcgplayer.com/product/{p['pid']}" if p.get("pid") else None})
     return out
@@ -553,7 +577,7 @@ def set_line(s, calls, tag=""):
 
 def email_items(rep, calls, today):
     """[{line, label?, url?}] for the daily email: new or changed calls, countdown days, fresh retail leads, Monday roundup."""
-    fresh = {today.isoformat(), (today - datetime.timedelta(days=1)).isoformat()}
+    fresh = {today.isoformat()}
     monday, out = today.weekday() == 0, []
     for s in rep["upcoming"]:
         if not any(p["verdict"] != "NO PRICE YET" for p in s["products"]):
@@ -571,10 +595,15 @@ def email_items(rep, calls, today):
         out.append(item)
     for s in rep["recent"]:
         good = [p for p in s["products"] if p["verdict"] == "LINE UP"]
-        if good and (monday or s["daysOut"] == 0):
-            lead = f"OUT TODAY: {s['set']}. Buy at MSRP only: " if s["daysOut"] == 0 else f"{s['set']} (out {day_text(s['date'])}): still worth MSRP on a restock: "
-            out.append({"line": lead + "; ".join(f"{p['label']} {money(p['msrp'])} (sells at {usd(p['price'])})" for p in good)
-                                + ". Never pay the secondary price in the first 6 weeks."})
+        out_today = [p for p in good if p["date"] == today.isoformat()]      # per product: a later wave has its own release day
+        if out_today:
+            rows, lead = out_today, f"OUT TODAY: {s['set']}. Buy at MSRP only: "
+        elif good and monday:
+            rows, lead = good, f"{s['set']} (out {day_text(min(p['date'] for p in good))}): still worth MSRP on a restock: "
+        else:
+            continue
+        out.append({"line": lead + "; ".join(f"{p['label']} {money(p['msrp'])} (sells at {usd(p['price'])})" for p in rows)
+                            + ". Never pay the secondary price in the first 6 weeks."})
     for L in rep["leads"]:
         if not L["fresh"]:
             continue
@@ -625,7 +654,7 @@ def markdown(rep, today):
 
 
 def main():
-    today = datetime.date.today()
+    today = email_day()
     d = get(f"{BASE}/{CAT}/groups")
     groups = pick_groups((d or {}).get("results", []), today)
     if not groups:
@@ -640,9 +669,11 @@ def main():
     if not fetched:
         print("::warning::drop score: no products fetched; keeping the previous files")
         return
-    rep, calls = build(groups, fetched, snapshots(), load("restock_news.json", {}).get("items", []), load("data/drop_calls.json", {}), today)
+    rep, calls, shown = build(groups, fetched, snapshots(), load("restock_news.json", {}).get("items", []), load("data/drop_calls.json", {}),
+                              today, load("data/drop_shown.json", {}))
     json.dump(rep, open(os.path.join(ROOT, "drop_scores.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     json.dump(calls, open(os.path.join(ROOT, "data/drop_calls.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False, sort_keys=True)
+    json.dump(shown, open(os.path.join(ROOT, "data/drop_shown.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False, sort_keys=True)
     open(os.path.join(ROOT, "drop_scores.md"), "w", encoding="utf-8").write(markdown(rep, today))
     for g in groups:
         rows = fetched.get(g["groupId"]) or []
