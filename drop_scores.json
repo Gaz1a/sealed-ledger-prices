@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-03T08:13Z",
+ "generated": "2026-12-03T08:17Z",
  "date": "2026-12-03",
  "source": "tcgcsv.com (TCGplayer market prices); MSRPs from data/msrp_kinds.json; headlines from restock_news.json",
  "method": "Worth at MSRP = the lower of the presale price and what the same product from earlier sets of the same type sells for now. LINE UP = 1.5x MSRP or more and $15+ a unit. ONLY IF EASY = 1.2x. English sets only.",
- "msrpChecked": "2026-12-02",
+ "msrpChecked": "2026-12-03",
  "calibration": {
   "factor": 1.0,
   "callsScored": 0,
@@ -12,6 +12,67 @@
   "note": "Each call is scored against the real price 8 weeks after release; from 4 scored calls on, new estimates are scaled by the factor."
  },
  "upcoming": [
+  {
+   "set": "30th Celebration",
+   "group": "ME: 30th Celebration",
+   "groupId": 24722,
+   "type": "special",
+   "date": "2026-12-04",
+   "daysOut": 1,
+   "reprintNews": null,
+   "products": [
+    {
+     "key": "24722:x:30th celebration binder collection",
+     "pid": 704169,
+     "name": "30th Celebration Binder Collection",
+     "kind": "x:30th celebration binder collection",
+     "label": "Binder Collection",
+     "msrp": 31.99,
+     "price": 89.18,
+     "priceBasis": "market",
+     "priceX": 2.79,
+     "trackX": null,
+     "trackSets": 0,
+     "trackHow": "no track record yet",
+     "rawX": 1.895,
+     "expectedX": 1.9,
+     "expectedHow": "half the presale premium (no track record)",
+     "worth": 60.62,
+     "gainAtMsrp": 28.63,
+     "verdict": "LINE UP",
+     "date": "2026-12-04",
+     "daysOut": 1,
+     "presalePeak": 109.68,
+     "sincePeak": -0.187,
+     "url": "https://www.tcgplayer.com/product/704169"
+    },
+    {
+     "key": "24722:x:30th celebration ex tin",
+     "pid": 704150,
+     "name": "30th Celebration ex Tin [Greninja ex] (International Version)",
+     "kind": "x:30th celebration ex tin",
+     "label": "ex Tin",
+     "msrp": 22.0,
+     "price": 58.26,
+     "priceBasis": "market",
+     "priceX": 2.65,
+     "trackX": null,
+     "trackSets": 0,
+     "trackHow": "no track record yet",
+     "rawX": 1.825,
+     "expectedX": 1.82,
+     "expectedHow": "half the presale premium (no track record)",
+     "worth": 40.15,
+     "gainAtMsrp": 18.15,
+     "verdict": "LINE UP",
+     "date": "2026-12-04",
+     "daysOut": 1,
+     "presalePeak": 58.55,
+     "sincePeak": -0.005,
+     "url": "https://www.tcgplayer.com/product/704150"
+    }
+   ]
+  },
   {
    "set": "Flowing Fists",
    "group": "ME07: Flowing Fists",
@@ -333,6 +394,92 @@
      "presalePeak": 48.68,
      "sincePeak": -0.568,
      "url": "https://www.tcgplayer.com/product/712093"
+    }
+   ]
+  },
+  {
+   "set": "30th Celebration",
+   "group": "ME: 30th Celebration",
+   "groupId": 24722,
+   "type": "special",
+   "date": "2026-11-06",
+   "daysOut": -27,
+   "reprintNews": null,
+   "products": [
+    {
+     "key": "24722:x:30th celebration ultra premium collection",
+     "pid": 704190,
+     "name": "30th Celebration Ultra-Premium Collection [Day]",
+     "kind": "x:30th celebration ultra premium collection",
+     "label": "Ultra-Premium Collection",
+     "msrp": 179.99,
+     "price": 304.52,
+     "priceBasis": "market",
+     "priceX": 1.69,
+     "trackX": null,
+     "trackSets": 0,
+     "trackHow": "no track record yet",
+     "rawX": 1.69,
+     "expectedX": 1.69,
+     "expectedHow": "today's price",
+     "worth": 304.18,
+     "gainAtMsrp": 124.19,
+     "verdict": "LINE UP",
+     "date": "2026-11-06",
+     "daysOut": null,
+     "presalePeak": 566.32,
+     "sincePeak": -0.462,
+     "url": "https://www.tcgplayer.com/product/704190"
+    },
+    {
+     "key": "24722:x:30th celebration ditto premium collection",
+     "pid": 704189,
+     "name": "30th Celebration Ditto Premium Collection",
+     "kind": "x:30th celebration ditto premium collection",
+     "label": "Ditto Premium Collection",
+     "msrp": 40.0,
+     "price": 77.99,
+     "priceBasis": "market",
+     "priceX": 1.95,
+     "trackX": null,
+     "trackSets": 0,
+     "trackHow": "no track record yet",
+     "rawX": 1.95,
+     "expectedX": 1.95,
+     "expectedHow": "today's price",
+     "worth": 78.0,
+     "gainAtMsrp": 38.0,
+     "verdict": "LINE UP",
+     "date": "2026-11-06",
+     "daysOut": null,
+     "presalePeak": 193.98,
+     "sincePeak": -0.598,
+     "url": "https://www.tcgplayer.com/product/704189"
+    },
+    {
+     "key": "24722:x:30th celebration figure collection",
+     "pid": 704194,
+     "name": "30th Celebration Figure Collection [Mewtwo]",
+     "kind": "x:30th celebration figure collection",
+     "label": "Figure Collection",
+     "msrp": 30.0,
+     "price": 63.93,
+     "priceBasis": "market",
+     "priceX": 2.13,
+     "trackX": null,
+     "trackSets": 0,
+     "trackHow": "no track record yet",
+     "rawX": 2.13,
+     "expectedX": 2.13,
+     "expectedHow": "today's price",
+     "worth": 63.9,
+     "gainAtMsrp": 33.9,
+     "verdict": "LINE UP",
+     "date": "2026-11-06",
+     "daysOut": null,
+     "presalePeak": 163.02,
+     "sincePeak": -0.608,
+     "url": "https://www.tcgplayer.com/product/704194"
     }
    ]
   }
@@ -856,30 +1003,13 @@
    "presaleFallSets": 0
   }
  },
- "presaleNoMsrp": [
+ "presaleNoMsrp": [],
+ "email": [
   {
-   "set": "30th Celebration",
-   "name": "30th Celebration Binder Collection",
-   "price": 89.18,
-   "date": "2026-12-04",
+   "line": "NEW CALL: 30th Celebration, out Fri Dec 4 (1 day). Line up at MSRP: Binder Collection $31.99 (should settle near $61, +$29 each); ex Tin $22.00 (should settle near $40, +$18 each).",
+   "label": "TCGplayer (today's price, not where to buy):",
    "url": "https://www.tcgplayer.com/product/704169"
   },
-  {
-   "set": "30th Celebration",
-   "name": "30th Celebration ex Tin [Sylveon ex] (International Version)",
-   "price": 75.29,
-   "date": "2026-12-04",
-   "url": "https://www.tcgplayer.com/product/704149"
-  },
-  {
-   "set": "30th Celebration",
-   "name": "30th Celebration ex Tin [Greninja ex] (International Version)",
-   "price": 58.26,
-   "date": "2026-12-04",
-   "url": "https://www.tcgplayer.com/product/704150"
-  }
- ],
- "email": [
   {
    "line": "NEW CALL: Flowing Fists, out Sat Feb 6 (65 days). Line up at MSRP: Pokemon Center ETB $59.99 (should settle near $113, +$53 each). Only if easy: Elite Trainer Box, Build & Battle Box, Booster Bundle, 3-pack blister. No edge at MSRP: Booster Box. Do not pay presale prices: the Pokemon Center ETB is $395 now; the last 4 main sets sell at 1.88x MSRP now (about $113).",
    "label": "TCGplayer (today's price, not where to buy):",
