@@ -44,3 +44,8 @@ Worth at MSRP = the lower of the presale price and what the same product from ea
 
 0 calls scored so far; 0 of 0 LINE UP calls still sold at 1.2x MSRP or more 8 weeks after release. Scaling factor on new estimates: 1.0.
 
+## Retail leads from headlines (last 7 days)
+
+- 2026-12-02 price: 30th Celebration Booster Bundle $31.99 vs market $63.63: [The Pokémon TCG 30th Celebration Booster Bundle is way under market price — shop for $31.99 on Black Friday](https://news.google.com/rss/articles/CBMimgFBVV95cUxOeGYxSmFXZ3puZ2VVa05WWmxTYnFyMC1KajZSc3VZU3dJSkRUYTI3dU14Q2xucnZsN0xLdXBaTXVuc0c4di1tcjFCOWtDNE9TdFlmaU9zNHdjV1ZCX2dkT1BOZDVwbzN3RDdFM0l0ZkRIM2h6eV9ObEEtT2c4T3V3OUpqQzJ4dm1MQUx6SVhleFAxNXM1bS1wY2tB?oc=5)
+- 2026-12-02 queue: 30th Celebration Ultra-Premium Collection  vs market $304.52: [Pokemon Center Sending Out Invitations to Purchase "30th Celebration" Ultra-Premium Collections!](https://news.google.com/rss/articles/CBMixgFBVV95cUxQNzZtRDdSUW9lTFdHZG9yVGVJTXR6OXphYW5zWlZIMlJPa2FnTjdYd0JLd28yVVRSdE9GV1FMVXM2UUdfQmdGWG9VZ0FnSW5lMHVTeWhKd2puWWJvQmF3d1RYdFNiYmIxZXY0YW1WTnF3V1RKRkUyRWhGS2FpOHVkQlJndm9VT01jMGYxbDlDTi1TemQ3ZDAwR0Utekdob1h5RE1MRmkzczhFTlhEVUZPUzFMelluX05KZ1BYbjBTME0waHVvcUE?oc=5)
+
