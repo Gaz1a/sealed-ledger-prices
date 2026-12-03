@@ -1,0 +1,1089 @@
+{
+"asOf": "2026-11-30",
+"note": "Real TCGplayer catalogue names and market prices (via tcgcsv.com) for the English sets from Mega Evolution to Flowing Fists, saved 2026-11-30 from untracked_sealed.json. Used by scripts/test_drop_score.py so the drop score is tested on real product names.",
+"sets": [
+{
+"groupId": 24380,
+"name": "ME01: Mega Evolution",
+"released": "2025-09-26",
+"products": [
+[
+648394,
+"Mega Evolution Elite Trainer Box [Mega Lucario]",
+118.12
+],
+[
+644279,
+"Mega Evolution Elite Trainer Box [Mega Gardevoir]",
+107.03
+],
+[
+644282,
+"Mega Evolution Pokemon Center Elite Trainer Box (Exclusive) [Mega Lucario]",
+188.02
+],
+[
+648415,
+"Mega Evolution Pokemon Center Elite Trainer Box (Exclusive) [Mega Gardevoir]",
+174.01
+],
+[
+644298,
+"Mega Evolution Booster Box",
+290.36
+],
+[
+644300,
+"Mega Evolution Enhanced Booster Box",
+275.7
+],
+[
+644362,
+"Mega Evolution Booster Bundle",
+62.24
+],
+[
+644731,
+"Mega Evolution Booster Box Case",
+1954.77
+],
+[
+646173,
+"Mega Evolution Enhanced Booster Case",
+1750.29
+],
+[
+644730,
+"Mega Evolution Booster Bundle Case",
+1368.97
+],
+[
+644727,
+"Mega Evolution Elite Trainer Box Case",
+1139.33
+],
+[
+644733,
+"Mega Evolution Build & Battle Box Display",
+479.21
+],
+[
+649392,
+"Mega Heroes Mini Tin Display",
+226.88
+],
+[
+644363,
+"Mega Evolution Build & Battle Box",
+62.11
+],
+[
+644357,
+"Mega Evolution 3 Pack Blister [Psyduck]",
+43.18
+],
+[
+657875,
+"Mega Evolution Booster Pack Art Bundle [Set of 4]",
+38.03
+],
+[
+644356,
+"Mega Evolution 3 Pack Blister [Golduck]",
+37.27
+],
+[
+644360,
+"Mega Evolution Premium Checklane Blister [Tyranitar]",
+34.35
+],
+[
+644361,
+"Mega Evolution Premium Checklane Blister [Meowscarada]",
+27.58
+],
+[
+649397,
+"Mega Heroes Mini Tin [Mega Latias]",
+25.28
+],
+[
+649400,
+"Mega Heroes Mini Tin [Mega Lucario]",
+22.44
+],
+[
+649401,
+"Mega Heroes Mini Tin [Mega Venusaur]",
+21.71
+],
+[
+649394,
+"Mega Heroes Mini Tin [Mega Gardevoir]",
+21.44
+],
+[
+649395,
+"Mega Heroes Mini Tin [Mega Kangaskhan]",
+20.86
+],
+[
+657489,
+"Mega Evolution Single Pack Blister [Wailord]",
+15.88
+],
+[
+657490,
+"Mega Evolution Single Pack Blister [Lycanroc]",
+13.81
+],
+[
+644358,
+"Mega Evolution Single Pack Blister [Drifloon]",
+13.18
+],
+[
+644359,
+"Mega Evolution Single Pack Blister [Drifblim",
+13.01
+],
+[
+644352,
+"Mega Evolution Booster Pack",
+8.89
+]
+]
+},
+{
+"groupId": 24448,
+"name": "ME02: Phantasmal Flames",
+"released": "2025-11-14",
+"products": [
+[
+654136,
+"Phantasmal Flames Elite Trainer Box",
+143.81
+],
+[
+654135,
+"Phantasmal Flames Pokemon Center Elite Trainer Box (Exclusive)",
+236.88
+],
+[
+654137,
+"Phantasmal Flames Booster Box",
+359.51
+],
+[
+654160,
+"Phantasmal Flames Booster Bundle",
+78.63
+],
+[
+655281,
+"Phantasmal Flames Booster Box Case",
+2149.4
+],
+[
+654162,
+"Phantasmal Flames Booster Bundle Case",
+2099.99
+],
+[
+654170,
+"Phantasmal Flames Elite Trainer Box Case",
+1509.39
+],
+[
+654164,
+"Phantasmal Flames Build & Battle Box Display",
+510.35
+],
+[
+662725,
+"Phantasmal Flames Build & Battle Box",
+64.69
+],
+[
+654174,
+"Phantasmal Flames Booster Pack Art Bundle [Set of 4]",
+46.92
+],
+[
+654156,
+"Phantasmal Flames 3 Pack Blister [Weavile]",
+41.95
+],
+[
+654154,
+"Phantasmal Flames 3 Pack Blister [Sneasel]",
+40.9
+],
+[
+654147,
+"Phantasmal Flames Premium Checklane Blister [Blaziken]",
+30.56
+],
+[
+654146,
+"Phantasmal Flames Premium Checklane Blister [Hydrapple]",
+30.29
+],
+[
+672588,
+"Phantasmal Flames Premium Checklane Blister [Ethan's Magcargo]",
+16.0
+],
+[
+668931,
+"Phantasmal Flames Premium Checklane Blister [Arven's Greedent]",
+13.86
+],
+[
+654150,
+"Phantasmal Flames Single Pack Blister [Whimsicott]",
+13.43
+],
+[
+654151,
+"Phantasmal Flames Single Pack Blister [Cottonee]",
+12.76
+],
+[
+654144,
+"Phantasmal Flames Booster Pack",
+11.54
+],
+[
+715708,
+"Phantasmal Flames Fun Pack",
+7.69
+]
+]
+},
+{
+"groupId": 24541,
+"name": "ME: Ascended Heroes",
+"released": "2026-01-30",
+"products": [
+[
+668496,
+"Ascended Heroes Elite Trainer Box",
+128.09
+],
+[
+668497,
+"Ascended Heroes Pokemon Center Elite Trainer Box (Exclusive)",
+298.44
+],
+[
+668541,
+"Ascended Heroes Booster Bundle",
+74.14
+],
+[
+692362,
+"Ascended Heroes Booster Bundle Display",
+2023.99
+],
+[
+681339,
+"Ascended Heroes Booster Bundle Case",
+1991.18
+],
+[
+679558,
+"Ascended Heroes Elite Trainer Box Case",
+1570.41
+],
+[
+689031,
+"Ascended Heroes Mini Tin Display Case",
+1293.7
+],
+[
+685000,
+"Premium Poster Collection Case",
+975.41
+],
+[
+685195,
+"Mega Evolution: Ascended Heroes Collection case",
+768.12
+],
+[
+681333,
+"Mega Evolution: Ascended Heroes Tech Sticker Collection Case",
+677.14
+],
+[
+672392,
+"Ascended Heroes First Partners Deluxe Pin Collection Case",
+407.41
+],
+[
+672737,
+"Ascended Heroes Mega ex Boxes Case",
+351.07
+],
+[
+679556,
+"Ascended Heroes Mini Tin Display",
+266.99
+],
+[
+702501,
+"Ascended Heroes Tin Case",
+234.04
+],
+[
+706959,
+"Ascended Heroes Focused Fighters Premium Collection (Sam's Club)",
+166.73
+],
+[
+702500,
+"Ascended Heroes Tin [Set of 3]",
+123.63
+],
+[
+668537,
+"Premium Poster Collection: Mega Gardevoir",
+120.69
+],
+[
+668536,
+"Premium Poster Collection: Mega Lucario",
+119.75
+],
+[
+668530,
+"Ascended Heroes Mini Tins 5-Pack",
+98.27
+],
+[
+672391,
+"Ascended Heroes First Partners Deluxe Pin Collection",
+53.62
+],
+[
+702497,
+"Ascended Heroes Tin [Mega Feraligatr ex]",
+39.49
+],
+[
+702496,
+"Ascended Heroes Tin [Mega Emboar ex]",
+39.46
+],
+[
+702498,
+"Ascended Heroes Tin [Mega Meganium ex]",
+38.21
+],
+[
+668534,
+"Ascended Heroes Mini Tin [Togepi & Totodile]",
+32.34
+],
+[
+668535,
+"Ascended Heroes Mini Tin [Clefairy & Chikorita]",
+31.46
+],
+[
+668532,
+"Ascended Heroes Mini Tin [Riolu & Darumaka]",
+30.85
+],
+[
+666908,
+"Mega Evolution: Ascended Heroes Tech Sticker Collection - Charmander",
+29.87
+],
+[
+668533,
+"Ascended Heroes Mini Tin [Zorua & Cramorant]",
+29.49
+],
+[
+666909,
+"Mega Evolution: Ascended Heroes Tech Sticker Collection - Gastly",
+29.42
+],
+[
+668531,
+"Ascended Heroes Mini Tin [Pikachu & Tepig]",
+28.57
+],
+[
+672434,
+"Ascended Heroes Booster Pack",
+10.97
+]
+]
+},
+{
+"groupId": 24587,
+"name": "ME03: Perfect Order",
+"released": "2026-03-27",
+"products": [
+[
+672401,
+"Perfect Order Elite Trainer Box",
+61.98
+],
+[
+672404,
+"Perfect Order Pokemon Center Elite Trainer Box",
+108.8
+],
+[
+672394,
+"Perfect Order Booster Box",
+168.69
+],
+[
+672396,
+"Perfect Order Booster Bundle",
+36.65
+],
+[
+672395,
+"Perfect Order Booster Box Case",
+977.98
+],
+[
+672397,
+"Perfect Order Booster Bundle Case",
+919.79
+],
+[
+672402,
+"Perfect Order Elite Trainer Box Case",
+673.94
+],
+[
+690172,
+"Perfect Order Build & Battle Box Display",
+303.4
+],
+[
+672400,
+"Perfect Order Build & Battle Box",
+35.06
+],
+[
+672399,
+"Perfect Order Booster Pack Art Bundle [Set of 4]",
+23.9
+],
+[
+672393,
+"Perfect Order 3 Pack Blister [Chikorita]",
+18.21
+],
+[
+672406,
+"Perfect Order Premium Checklane Blister [Meganium Line]",
+16.61
+],
+[
+672407,
+"Perfect Order Premium Checklane Blister [Cinderace Line]",
+15.52
+],
+[
+672408,
+"Perfect Order Premium Checklane Blister [Steelix Line]",
+14.76
+],
+[
+672409,
+"Perfect Order Premium Checklane Blister [Clawitzer Line]",
+13.96
+],
+[
+672410,
+"Perfect Order Single Pack Blister [Makuhita]",
+7.23
+],
+[
+672398,
+"Perfect Order Booster Pack",
+5.68
+]
+]
+},
+{
+"groupId": 24655,
+"name": "ME04: Chaos Rising",
+"released": "2026-05-22",
+"products": [
+[
+684450,
+"Chaos Rising Elite Trainer Box",
+72.15
+],
+[
+684452,
+"Chaos Rising Pokemon Center Elite Trainer Box",
+113.82
+],
+[
+684444,
+"Chaos Rising Booster Box",
+169.91
+],
+[
+684456,
+"Chaos Rising Booster Bundle",
+37.64
+],
+[
+684445,
+"Chaos Rising Booster Box Case",
+1004.32
+],
+[
+688949,
+"Chaos Rising Booster Bundle Case",
+805.44
+],
+[
+684451,
+"Chaos Rising Elite Trainer Box Case",
+696.61
+],
+[
+684455,
+"Chaos Rising Build & Battle Display",
+346.62
+],
+[
+684454,
+"Chaos Rising Build & Battle Box",
+35.07
+],
+[
+684447,
+"Chaos Rising Booster Pack Art Bundle [Set of 4]",
+25.75
+],
+[
+684458,
+"Chaos Rising 3-Pack Blister [Charmeleon]",
+20.5
+],
+[
+696150,
+"Chaos Rising Single Pack Blister [Reshiram/Moltres]",
+15.74
+],
+[
+684460,
+"Chaos Rising Premium Checklane Blister [Flygon Line]",
+14.43
+],
+[
+684459,
+"Chaos Rising Premium Checklane Blister [Pawmot Line]",
+13.98
+],
+[
+696144,
+"Chaos Rising Single Pack Blister [Zacian/Mimikyu]",
+13.66
+],
+[
+684457,
+"Chaos Rising Single Pack Blister [Toxel]",
+6.1
+],
+[
+684446,
+"Chaos Rising Booster Pack",
+5.58
+]
+]
+},
+{
+"groupId": 24688,
+"name": "ME05: Pitch Black",
+"released": "2026-07-17",
+"products": [
+[
+692947,
+"Pitch Black Elite Trainer Box",
+71.13
+],
+[
+692949,
+"Pitch Black Pokemon Center Elite Trainer Box (Exclusive)",
+111.14
+],
+[
+692939,
+"Pitch Black Booster Box",
+172.07
+],
+[
+692942,
+"Pitch Black Booster Bundle",
+38.77
+],
+[
+692941,
+"Pitch Black Booster Box Case",
+1005.97
+],
+[
+692943,
+"Pitch Black Booster Bundle Case",
+885.79
+],
+[
+692948,
+"Pitch Black Elite Trainer Box Case",
+741.67
+],
+[
+693589,
+"Pitch Black 3-Pack Blister Case",
+511.41
+],
+[
+693586,
+"Pitch Black Build & Battle Box Display",
+302.71
+],
+[
+692946,
+"Pitch Black Build & Battle Box",
+34.3
+],
+[
+692945,
+"Pitch Black Booster Pack Art Bundle [Set of 4]",
+24.71
+],
+[
+692951,
+"Pitch Black Premium Checklane Blister [Gengar Line]",
+22.48
+],
+[
+692938,
+"Pitch Black 3-Pack Blister [Binacle]",
+19.17
+],
+[
+692952,
+"Pitch Black Premium Checklane Blister [Luxray Line]",
+17.18
+],
+[
+692954,
+"Pitch Black Premium Checklane Blister [Amaura, Aurorus] (Target Exclusive)",
+15.83
+],
+[
+692953,
+"Pitch Black Premium Checklane Blister [Tyrunt, Tyrantrum] (Target Exclusive)",
+15.4
+],
+[
+692955,
+"Pitch Black Single Pack Blister [Slowpoke]",
+8.3
+],
+[
+692944,
+"Pitch Black Booster Pack",
+5.46
+]
+]
+},
+{
+"groupId": 24722,
+"name": "ME: 30th Celebration",
+"released": "2026-09-16",
+"products": [
+[
+704143,
+"30th Celebration Elite Trainer Box",
+117.23
+],
+[
+704144,
+"30th Celebration Pokemon Center Elite Trainer Box",
+264.56
+],
+[
+729930,
+"Costco Pokemon 30th Celebration 2-Pack Trainer Box and Booster Bundle",
+177.38
+],
+[
+704171,
+"30th Celebration Booster Bundle",
+61.23
+],
+[
+709017,
+"30th Celebration Booster Bundle Case",
+1532.78
+],
+[
+709029,
+"30th Celebration Ultra-Premium Collection Case",
+1228.72
+],
+[
+709036,
+"30th Celebration Elite Trainer Box Case",
+1118.34
+],
+[
+709030,
+"30th Celebration Mini Tin Display Case",
+964.89
+],
+[
+709018,
+"30th Celebration Ditto Premium Collection Case",
+542.01
+],
+[
+709035,
+"30th Celebration Knock Out Collection Case",
+468.79
+],
+[
+709031,
+"30th Celebration ex Tin Case (International Version)",
+448.6
+],
+[
+709034,
+"30th Celebration Tech Sticker Collection Case",
+378.57
+],
+[
+709019,
+"30th Celebration Figure Collection Case",
+309.51
+],
+[
+709037,
+"30th Celebration ex Box Case",
+221.86
+],
+[
+704186,
+"30th Celebration Mini Tin Display",
+181.17
+],
+[
+709033,
+"30th Celebration Poster Collection Case",
+150.76
+],
+[
+709016,
+"30th Celebration Battle Deck Case",
+118.28
+],
+[
+704191,
+"30th Celebration Ultra-Premium Collection [Night]",
+345.51
+],
+[
+704190,
+"30th Celebration Ultra-Premium Collection [Day]",
+296.38
+],
+[
+704151,
+"30th Celebration ex Tin [Set of 2] (International Version)",
+127.52
+],
+[
+718675,
+"30th Celebration ex Tin [Set of 2] (Retail Version)",
+113.98
+],
+[
+704169,
+"30th Celebration Binder Collection",
+89.52
+],
+[
+704189,
+"30th Celebration Ditto Premium Collection",
+82.39
+],
+[
+704149,
+"30th Celebration ex Tin [Sylveon ex] (International Version)",
+73.96
+],
+[
+704147,
+"30th Celebration Tech Sticker Collection [Set of 2]",
+69.89
+],
+[
+704148,
+"30th Celebration 2-Pack Blister",
+64.56
+],
+[
+704194,
+"30th Celebration Figure Collection [Mewtwo]",
+62.86
+],
+[
+704193,
+"30th Celebration Figure Collection [Mew]",
+62.11
+],
+[
+704150,
+"30th Celebration ex Tin [Greninja ex] (International Version)",
+58.55
+],
+[
+718673,
+"30th Celebration ex Tin [Greninja ex] (Retail Version)",
+55.81
+],
+[
+718674,
+"30th Celebration ex Tin [Sylveon ex] (Retail Version)",
+55.12
+],
+[
+726826,
+"30th Celebration Battle Deck: Umbreon ex/Espeon ex [Set of two]",
+54.73
+],
+[
+704146,
+"30th Celebration Tech Sticker Collection [Lucario]",
+34.85
+],
+[
+704145,
+"30th Celebration Tech Sticker Collection [Alolan Exeggutor]",
+33.72
+],
+[
+704153,
+"30th Celebration Poster Collection",
+30.75
+],
+[
+704188,
+"30th Celebration Battle Deck [Umbreon ex]",
+28.88
+],
+[
+704187,
+"30th Celebration Battle Deck [Espeon ex]",
+26.8
+],
+[
+704182,
+"30th Celebration Mini Tin [Umbreon]",
+24.62
+],
+[
+704176,
+"30th Celebration Mini Tin [Espeon]",
+24.24
+],
+[
+704184,
+"30th Celebration Mini Tin [Night Pikachu]",
+23.56
+],
+[
+704180,
+"30th Celebration Mini Tin [Moltres]",
+23.14
+],
+[
+704177,
+"30th Celebration Mini Tin [Day Pikachu]",
+22.99
+],
+[
+704178,
+"30th Celebration Mini Tin [Mew]",
+22.76
+],
+[
+704181,
+"30th Celebration Mini Tin [Zapdos]",
+22.41
+],
+[
+704183,
+"30th Celebration Mini Tin [Mewtwo]",
+22.35
+],
+[
+704179,
+"30th Celebration Mini Tin [Lapras]",
+22.34
+],
+[
+704185,
+"30th Celebration Mini Tin [Greninja]",
+20.9
+],
+[
+696613,
+"30th Celebration Booster Pack",
+9.53
+]
+]
+},
+{
+"groupId": 24831,
+"name": "ME06: Delta Reign",
+"released": "2026-11-06",
+"products": [
+[
+712102,
+"Delta Reign Elite Trainer Box",
+83.81
+],
+[
+712104,
+"Delta Reign Pokemon Center Elite Trainer Box (Exclusive)",
+150.12
+],
+[
+712094,
+"Delta Reign Booster Box",
+197.69
+],
+[
+712097,
+"Delta Reign Booster Bundle",
+42.2
+],
+[
+712096,
+"Delta Reign Booster Box Case",
+1097.12
+],
+[
+712098,
+"Delta Reign Booster Bundle Case",
+823.29
+],
+[
+712103,
+"Delta Reign Elite Trainer Box Case",
+691.64
+],
+[
+712101,
+"Delta Reign Build & Battle Box",
+33.59
+],
+[
+712100,
+"Delta Reign Booster Pack Art Bundle [Set of 4]",
+32.84
+],
+[
+712106,
+"Delta Reign Premium Checklane Blister [Ampharos Line]",
+22.23
+],
+[
+712093,
+"Delta Reign 3 Pack Blister [Seel]",
+21.32
+],
+[
+712107,
+"Delta Reign Premium Checklane Blister [Delphox Line]",
+18.56
+],
+[
+712109,
+"Delta Reign Single Pack Blister (Target Exclusive) [Keldeo]",
+16.69
+],
+[
+712110,
+"Delta Reign Single Pack Blister (Target Exclusive) [Xerneas]",
+14.74
+],
+[
+712108,
+"Delta Reign Single Pack Blister [Spritzee]",
+10.11
+],
+[
+712099,
+"Delta Reign Booster Pack",
+6.32
+]
+]
+},
+{
+"groupId": 24955,
+"name": "ME07: Flowing Fists",
+"released": "2027-02-06",
+"products": [
+[
+735050,
+"Flowing Fists Elite Trainer Box",
+132.7
+],
+[
+735045,
+"Flowing Fists Booster Box",
+207.4
+],
+[
+735066,
+"Flowing Fists Booster Bundle",
+67.68
+],
+[
+735044,
+"Flowing Fists Booster Box Case",
+1577.27
+],
+[
+735069,
+"Flowing Fists Build & Battle Box",
+58.72
+],
+[
+735058,
+"Flowing Fists 3-Pack Blister [Wimpod]",
+35.92
+],
+[
+735046,
+"Flowing Fists Booster Pack",
+19.99
+],
+[
+735060,
+"Flowing Fists Single Pack Blister [Tynamo]",
+19.98
+]
+]
+}
+]
+}

@@ -1,0 +1,12 @@
+{
+ "checked": "2026-12-02",
+ "note": "US MSRP by product kind for current English sets (Mega Evolution era, Sept 2025 on). Sources: PHD Games' Flowing Fists solicitation (booster display $161.64 for 36 packs; Booster Bundle case $673.50 for 25 = $26.94; Build & Battle display $219.90 for 10 = $21.99), PokeGuardian's Flowing Fists product list (Elite Trainer Box $49.99, Pokemon Center Elite Trainer Box $59.99, 3-pack blister $13.99) and NerdSnack's Delta Reign price table (same figures). Some retailers list above MSRP. Update here if Pokemon changes a price; scripts/drop_score.py reads this file.",
+ "kinds": {
+  "pc_etb":   {"label": "Pokemon Center ETB", "msrp": 59.99},
+  "etb":      {"label": "Elite Trainer Box", "msrp": 49.99},
+  "box":      {"label": "Booster Box", "msrp": 161.64},
+  "bundle":   {"label": "Booster Bundle", "msrp": 26.94},
+  "bnb":      {"label": "Build & Battle Box", "msrp": 21.99},
+  "blister3": {"label": "3-pack blister", "msrp": 13.99}
+ }
+}

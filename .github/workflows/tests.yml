@@ -1,0 +1,24 @@
+name: Tests
+on:
+  push:
+    branches: [main]
+    paths: ["scripts/**", "tests/**", "data/msrp_kinds.json", ".github/workflows/tests.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Language filter (wrong-version listings)
+        run: python scripts/test_lang_check.py
+      - name: Drop score
+        run: python scripts/test_drop_score.py
+      - name: Card grader measurements
+        run: |
+          pip install --quiet opencv-python-headless numpy
+          python scripts/grader/test_grade_card.py "$RUNNER_TEMP/grader"

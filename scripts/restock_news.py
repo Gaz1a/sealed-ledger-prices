@@ -6,7 +6,8 @@ import xml.etree.ElementTree as ET
 TODAY = datetime.date.today()
 UA = "sealed-ledger-news/1.0 (personal research; RSS reader)"
 CLASSES = {"reprint": r"reprint|print run|overprint", "restock": r"restock|re-stock|back in stock|in stock|sold out|allocation|limit per",
-           "preorder": r"pre-?order", "delay": r"delay", "release": r"release date|launch", "price": r"price (increase|hike)|msrp"}
+           "preorder": r"pre-?order", "delay": r"delay", "release": r"release date|launch", "price": r"price (increase|hike)|msrp",
+           "queue": r"invit(e|ation)|lotter(y|ies)|raffle|drawing|wait ?list|queue|early access"}
 def load(p, d):
     try: return json.load(open(p))
     except Exception: return d
@@ -28,6 +29,8 @@ def fetch(url):
 def main():
     cfg = load("restock_feeds.json", {"feeds": [], "keywords": []})
     kws = [k.lower() for k in cfg["keywords"]]
+    ds = load("drop_scores.json", {})          # upcoming and just-out set names from the drop score, so new sets need no edit here
+    kws += [x["set"].lower() for x in ds.get("upcoming", []) + ds.get("recent", []) if x.get("set") and x["set"].lower() not in kws]
     prev = load("restock_news.json", {}); items = {i["id"]: i for i in prev.get("items", []) if re.search(r"pok[eé]mon|\btcg\b", i["title"].lower())}
     status = {}; new = 0
     for f in cfg["feeds"]:
