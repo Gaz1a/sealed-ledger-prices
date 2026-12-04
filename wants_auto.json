@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "source": "Pokémon TCG Ledger, synced daily by the Tracker task via the Ledger sync form",
  "items": {
   "bs-maintenance": {
@@ -1014,12 +1014,12 @@
   },
   "k-141": {
    "title": "Kabutops 9/62 (holo)",
-   "kind": "kanto",
+   "cond": "nm",
    "set": "Fossil",
+   "target": 40.56,
+   "kind": "kanto",
    "tcgProductId": "106525",
    "market": 39.48,
-   "target": 36.23,
-   "cond": "nm",
    "status": "want"
   },
   "kg-141250": {
@@ -1884,12 +1884,12 @@
   },
   "k-097": {
    "title": "Hypno 8/62 (holo)",
-   "kind": "kanto",
+   "cond": "nm",
    "set": "Fossil",
+   "target": 32.45,
+   "kind": "kanto",
    "tcgProductId": "106524",
    "market": 40.97,
-   "target": 37.12,
-   "cond": "nm",
    "status": "want"
   },
   "mk-gym-challenge-misty-s-88-132": {
@@ -2504,12 +2504,12 @@
   },
   "k-127": {
    "title": "Pinsir 9/64 (holo)",
-   "kind": "kanto",
+   "cond": "nm",
    "set": "Jungle",
+   "target": 32.62,
+   "kind": "kanto",
    "tcgProductId": "45135",
    "market": 41.81,
-   "target": 36.92,
-   "cond": "nm",
    "status": "want"
   },
   "kg-573474": {
@@ -3352,6 +3352,6 @@
    "set": "Japanese Vending Series 1 (1998)"
   }
  },
- "payloadDate": "2026-12-02",
- "batch": "20261202-0853"
+ "payloadDate": "2026-12-04",
+ "batch": "20261204-0850"
 }
