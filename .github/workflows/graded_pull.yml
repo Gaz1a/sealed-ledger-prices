@@ -17,8 +17,20 @@ jobs:
           PPT_KEY: ${{ secrets.PPT_KEY }}
       - run: python scripts/graded_premium.py
       - run: |
+          # graded.json is also rewritten daily by PriceCharting (graded_premium.py), so a
+          # long pull often meets a newer main. Keep this run's files whole, rebuild the
+          # premium fields on top of the latest main, and retry the push a few times.
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add graded.json graded_watch.json
-          git diff --cached --quiet || git commit -m "graded pull"
-          git pull --rebase && git push
+          mkdir -p "$RUNNER_TEMP/gp"
+          cp graded.json graded_watch.json "$RUNNER_TEMP/gp/"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp "$RUNNER_TEMP/gp/graded.json" "$RUNNER_TEMP/gp/graded_watch.json" .
+            python scripts/graded_premium.py
+            git add graded.json graded_watch.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "graded pull" && git push && exit 0
+            sleep $((15 * i))
+          done
+          exit 1

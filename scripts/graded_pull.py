@@ -52,6 +52,8 @@ def slim(g):
         "trend": pick(g, "trend", "marketTrend"),
     }
 
+RL = {"429": 0}
+
 def fetch(pid, lang=None):
     url = f"https://www.pokemonpricetracker.com/api/v2/cards?tcgPlayerId={pid}&includeEbay=true&limit=1" + (f"&language={lang}" if lang else "")
     for a in range(3):
@@ -59,7 +61,7 @@ def fetch(pid, lang=None):
             r = urllib.request.Request(url, headers={"Authorization": f"Bearer {KEY}"})
             return json.load(urllib.request.urlopen(r, timeout=40))
         except urllib.error.HTTPError as e:
-            if e.code == 429: time.sleep(20 * (a + 1)); continue
+            if e.code == 429: RL["429"] += 1; time.sleep(20 * (a + 1)); continue
             return {"error": e.code}
         except Exception as e:
             time.sleep(3)
@@ -88,4 +90,4 @@ for c in watch:
                              "history": hist, "ok": bool(grades)}
     time.sleep(1.2)
 json.dump(res, open("graded.json", "w"), indent=1)
-print(sum(1 for v in res["cards"].values() if v["ok"]), "of", len(res["cards"]), "cards with graded data")
+print(sum(1 for v in res["cards"].values() if v["ok"]), "of", len(res["cards"]), "cards with graded data;", RL["429"], "rate-limit (429) replies")
