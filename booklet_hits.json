@@ -135,7 +135,7 @@
  },
  "retailerInStock": [],
  "retailerCheck": {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "sites": {
    "devir.pt": {
     "robots": "DISALLOWED (skipped)",
@@ -178,7 +178,7 @@
   "productsChecked": 11,
   "note": "in-stock retail copies under EUR 30 are listed here first; sites marked DISALLOWED/JS-only are skipped, not worked around"
  },
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "label": "unverified: asking prices, not sold; import cost is an ESTIMATE",
  "assumptions": {
   "importEstimatePct": 0.12,
@@ -193,8 +193,10 @@
   ]
  },
  "diagnostics": {
-  "calls": 951,
-  "errors": {},
+  "calls": 953,
+  "errors": {
+   "500 api.ebay.com": 1
+  },
   "watchCheck": {
    "800795730845": "NOT FLAGGED",
    "287654059500": "NOT FLAGGED"
@@ -252,6 +254,48 @@
    "bidCount": 0,
    "itemEndDate": null,
    "originCountry": "US",
+   "marketplace": "EBAY_IT",
+   "capUSD": null,
+   "capBasis": null,
+   "capLabel": "no cap: market tracking, every live sealed listing flagged",
+   "reasons": [
+    "no cap: live sealed Portuguese listing"
+   ],
+   "new": false,
+   "allInUSD": 134.67,
+   "allInStatus": "known",
+   "itemOnlyLowerBoundUSD": 119.71,
+   "maxShippingForCapUSD": null,
+   "itemUSD": 119.71,
+   "shippingUSD": 14.96,
+   "importEstUSD": 0.0,
+   "title": "Mazzo Mezzo Tema Pokémon Portoghese EX Forze Invisibili 2006 HOOH - Sigillato in fabbrica",
+   "seller": "teamrocketgiovanni",
+   "feedbackPct": "100.0",
+   "feedbackScore": 26276,
+   "itemLocation": "US",
+   "sealedBasis": "title says sealed/new",
+   "url": "https://www.ebay.it/itm/287654058533",
+   "reference": {
+    "allInUSD": 109.9,
+    "itemUSD": 99.95,
+    "date": "2026-11-28",
+    "url": "https://www.ebay.com/itm/336756608947",
+    "title": "HO-OH HOLO UNSEEN FORCES Theme Deck Sealed ex forcas ocultas PORTUGESE POKEMON"
+   },
+   "readyToBuy": true,
+   "readyNote": "ships to US (eBay deliveryCountry:US filter) with known shipping",
+   "sellerNote": null
+  },
+  {
+   "id": "bk-hooh",
+   "name": "Ho-Oh",
+   "kind": "buy-it-now",
+   "noCap": true,
+   "usBased": true,
+   "bidCount": 0,
+   "itemEndDate": null,
+   "originCountry": "US",
    "marketplace": "EBAY_US",
    "capUSD": null,
    "capBasis": null,
@@ -283,48 +327,6 @@
    },
    "readyToBuy": false,
    "readyNote": "NOT ready: shipping cost unknown - confirm it ships to the US and the cost first",
-   "sellerNote": null
-  },
-  {
-   "id": "bk-hooh",
-   "name": "Ho-Oh",
-   "kind": "buy-it-now",
-   "noCap": true,
-   "usBased": true,
-   "bidCount": 0,
-   "itemEndDate": null,
-   "originCountry": "US",
-   "marketplace": "EBAY_IT",
-   "capUSD": null,
-   "capBasis": null,
-   "capLabel": "no cap: market tracking, every live sealed listing flagged",
-   "reasons": [
-    "no cap: live sealed Portuguese listing"
-   ],
-   "new": false,
-   "allInUSD": 164.6,
-   "allInStatus": "known",
-   "itemOnlyLowerBoundUSD": 149.64,
-   "maxShippingForCapUSD": null,
-   "itemUSD": 149.64,
-   "shippingUSD": 14.96,
-   "importEstUSD": 0.0,
-   "title": "Mazzo Mezzo Tema Pokémon Portoghese EX Forze Invisibili 2006 HOOH - Sigillato in fabbrica",
-   "seller": "teamrocketgiovanni",
-   "feedbackPct": "100.0",
-   "feedbackScore": 26185,
-   "itemLocation": "US",
-   "sealedBasis": "title says sealed/new",
-   "url": "https://www.ebay.it/itm/287654058533",
-   "reference": {
-    "allInUSD": 109.9,
-    "itemUSD": 99.95,
-    "date": "2026-11-28",
-    "url": "https://www.ebay.com/itm/336756608947",
-    "title": "HO-OH HOLO UNSEEN FORCES Theme Deck Sealed ex forcas ocultas PORTUGESE POKEMON"
-   },
-   "readyToBuy": true,
-   "readyNote": "ships to US (eBay deliveryCountry:US filter) with known shipping",
    "sellerNote": null
   },
   {
@@ -606,7 +608,7 @@
    "title": "Pokemon Portuguese EX Unseen Forces Ho-Oh! Picture Book Half Deck Rare Sealed",
    "seller": "discoverycards",
    "feedbackPct": "100.0",
-   "feedbackScore": 36,
+   "feedbackScore": 37,
    "itemLocation": "BR",
    "sealedBasis": "title says sealed/new",
    "url": "https://www.ebay.com/itm/366761998610",
@@ -638,13 +640,13 @@
     "no cap: live sealed Portuguese listing"
    ],
    "new": false,
-   "allInUSD": 223.99,
+   "allInUSD": 218.39,
    "allInStatus": "known",
-   "itemOnlyLowerBoundUSD": 223.99,
+   "itemOnlyLowerBoundUSD": 218.39,
    "maxShippingForCapUSD": null,
-   "itemUSD": 199.99,
+   "itemUSD": 194.99,
    "shippingUSD": 0.0,
-   "importEstUSD": 24.0,
+   "importEstUSD": 23.4,
    "title": "2006 Portuguese EX Unseen Forces Ho-Oh Half Deck - Factory Sealed - Small Dent",
    "seller": "binderbeforebills",
    "feedbackPct": "100.0",
@@ -942,7 +944,7 @@
    "title": "2006 POKEMON RALTS EX Ruby & Sapphire Half Deck Book Portuguese Portugal SEALED",
    "seller": "freedom_collectibles-26",
    "feedbackPct": "100.0",
-   "feedbackScore": 25,
+   "feedbackScore": 27,
    "itemLocation": "US",
    "sealedBasis": "title says sealed/new",
    "url": "https://www.ebay.com/itm/820397952226",
@@ -1104,13 +1106,13 @@
    "allInStatus": "known",
    "shippingUSD": 37.79,
    "importEstUSD": 9.07,
-   "itemEndDate": "2026-12-05T23:48:19.000Z",
+   "itemEndDate": "2026-12-12T23:48:27.000Z",
    "title": "Pokemon Ralts Illustrated Booklet EX Ruby Sapphire Portuguese Sealed 2006",
    "seller": "jevpuma",
    "feedbackPct": "100.0",
    "feedbackScore": 3,
    "itemLocation": "PT",
-   "url": "https://www.ebay.it/itm/377685249919",
+   "url": "https://www.ebay.it/itm/377707596353",
    "readyToBuy": false,
    "readyNote": "auction: place a bid at or below maxWinningBidUSD; not a buy-now",
    "sellerNote": null
@@ -1262,13 +1264,13 @@
    "allInStatus": "known",
    "shippingUSD": 37.79,
    "importEstUSD": 7.77,
-   "itemEndDate": "2026-12-05T23:47:56.000Z",
+   "itemEndDate": "2026-12-12T23:48:04.000Z",
    "title": "2006 Pokemon Treecko Illustrated Booklet EX Ruby & Sapphire Portuguese SEALED",
    "seller": "jevpuma",
    "feedbackPct": "100.0",
    "feedbackScore": 3,
    "itemLocation": "PT",
-   "url": "https://www.ebay.it/itm/377685249773",
+   "url": "https://www.ebay.it/itm/377707596082",
    "readyToBuy": false,
    "readyNote": "auction: place a bid at or below maxWinningBidUSD; not a buy-now",
    "sellerNote": null
@@ -2006,7 +2008,7 @@
      "sealedBasis": "unconfirmed",
      "seller": "pana-de",
      "feedbackPct": "100.0",
-     "feedbackScore": 255
+     "feedbackScore": 256
     },
     {
      "title": "HO-OH HOLO UNSEEN FORCES Theme Deck Sealed ex forcas ocultas PORTUGESE POKEMON",
@@ -2051,6 +2053,27 @@
      "feedbackScore": 257
     },
     {
+     "title": "Mazzo Mezzo Tema Pokémon Portoghese EX Forze Invisibili 2006 HOOH - Sigillato in fabbrica",
+     "url": "https://www.ebay.it/itm/287654058533",
+     "marketplace": "EBAY_IT",
+     "itemUSD": 119.71,
+     "shippingUSD": 14.96,
+     "shipUnknown": false,
+     "importEstUSD": 0.0,
+     "allInUSD": 134.67,
+     "originCountry": "US",
+     "condition": "New/Factory Sealed",
+     "itemEndDate": null,
+     "sealed": true,
+     "auction": false,
+     "bidCount": 0,
+     "matchedBy": "isbn-gtin",
+     "sealedBasis": "title says sealed/new",
+     "seller": "teamrocketgiovanni",
+     "feedbackPct": "100.0",
+     "feedbackScore": 26276
+    },
+    {
      "title": "2006 Pokemon Portuguese EX Unseen Forces Ho-Oh Half Theme Deck - Factory Sealed ",
      "url": "https://www.ebay.com/itm/377660163176",
      "marketplace": "EBAY_US",
@@ -2093,27 +2116,6 @@
      "feedbackScore": 4
     },
     {
-     "title": "Mazzo Mezzo Tema Pokémon Portoghese EX Forze Invisibili 2006 HOOH - Sigillato in fabbrica",
-     "url": "https://www.ebay.it/itm/287654058533",
-     "marketplace": "EBAY_IT",
-     "itemUSD": 149.64,
-     "shippingUSD": 14.96,
-     "shipUnknown": false,
-     "importEstUSD": 0.0,
-     "allInUSD": 164.6,
-     "originCountry": "US",
-     "condition": "New/Factory Sealed",
-     "itemEndDate": null,
-     "sealed": true,
-     "auction": false,
-     "bidCount": 0,
-     "matchedBy": "isbn-gtin",
-     "sealedBasis": "title says sealed/new",
-     "seller": "teamrocketgiovanni",
-     "feedbackPct": "100.0",
-     "feedbackScore": 26185
-    },
-    {
      "title": "Pokemon Portuguese EX Unseen Forces Ho-Oh! Picture Book Half Deck Rare Sealed",
      "url": "https://www.ebay.com/itm/366761998610",
      "marketplace": "EBAY_US",
@@ -2132,7 +2134,7 @@
      "sealedBasis": "title says sealed/new",
      "seller": "discoverycards",
      "feedbackPct": "100.0",
-     "feedbackScore": 36
+     "feedbackScore": 37
     },
     {
      "title": "Portuguese Pokemon Gengar Ho-oh Lugia Deck Sealed",
@@ -2159,11 +2161,11 @@
      "title": "2006 Portuguese EX Unseen Forces Ho-Oh Half Deck - Factory Sealed - Small Dent",
      "url": "https://www.ebay.com/itm/366794824796",
      "marketplace": "EBAY_US",
-     "itemUSD": 199.99,
+     "itemUSD": 194.99,
      "shippingUSD": 0.0,
      "shipUnknown": false,
-     "importEstUSD": 24.0,
-     "allInUSD": 223.99,
+     "importEstUSD": 23.4,
+     "allInUSD": 218.39,
      "originCountry": "PT",
      "condition": "New/Factory Sealed",
      "itemEndDate": null,
@@ -2237,7 +2239,7 @@
      "sealedBasis": "unconfirmed",
      "seller": "milner1426",
      "feedbackPct": "100.0",
-     "feedbackScore": 62
+     "feedbackScore": 60
     }
    ],
    "auctions": []
@@ -2326,7 +2328,7 @@
      "sealedBasis": "unconfirmed",
      "seller": "lcmgtradingcards",
      "feedbackPct": "100.0",
-     "feedbackScore": 16545
+     "feedbackScore": 16564
     },
     {
      "title": "Portuguese Pokemon Gengar Ho-oh Lugia Deck Sealed",
@@ -2502,17 +2504,17 @@
      "title": "Pokémon EX Unseen Forces Deck Box Lugia Artwork Rare Portuguese 2006 Variant",
      "url": "https://www.ebay.it/itm/198835095292",
      "marketplace": "EBAY_IT",
-     "itemUSD": 1.84,
+     "itemUSD": 46.25,
      "shippingUSD": 10.8,
      "shipUnknown": false,
-     "importEstUSD": 1.52,
-     "allInUSD": 14.16,
+     "importEstUSD": 6.85,
+     "allInUSD": 63.9,
      "originCountry": "IT",
      "condition": "Sigillato/Nuovo",
      "itemEndDate": "2026-12-07T11:31:03.000Z",
      "sealed": false,
      "auction": true,
-     "bidCount": 2,
+     "bidCount": 7,
      "matchedBy": "broad",
      "sealedBasis": "unconfirmed",
      "seller": "min-line_09",
@@ -2592,7 +2594,7 @@
      "sealedBasis": "unconfirmed",
      "seller": "samwil5360",
      "feedbackPct": "98.3",
-     "feedbackScore": 536
+     "feedbackScore": 537
     },
     {
      "title": "Ruby & Sapphire (EX Rubi & Safira) Ralts  Theme Deck Portuguese Devir Livraria",
@@ -2634,7 +2636,7 @@
      "sealedBasis": "title says sealed/new",
      "seller": "freedom_collectibles-26",
      "feedbackPct": "100.0",
-     "feedbackScore": 25
+     "feedbackScore": 27
     },
     {
      "title": "Pokémon Livro Ilustrado Ralts EX Rubi & Safira IMBALLO ORIGINALE 30 carte Brasile raro",
@@ -2655,7 +2657,7 @@
      "sealedBasis": "unconfirmed",
      "seller": "pana-de",
      "feedbackPct": "100.0",
-     "feedbackScore": 255
+     "feedbackScore": 256
     },
     {
      "title": "2006 POKEMON RALTS EX Libro Mezzo Mazzo Rubino e Zaffiro Portoghese Portogallo",
@@ -2724,7 +2726,7 @@
    "auctions": [
     {
      "title": "Pokemon Ralts Illustrated Booklet EX Ruby Sapphire Portuguese Sealed 2006",
-     "url": "https://www.ebay.it/itm/377685249919",
+     "url": "https://www.ebay.it/itm/377707596353",
      "marketplace": "EBAY_IT",
      "itemUSD": 37.8,
      "shippingUSD": 37.79,
@@ -2733,7 +2735,7 @@
      "allInUSD": 84.66,
      "originCountry": "PT",
      "condition": "Nuevo/Precintado de fábrica",
-     "itemEndDate": "2026-12-05T23:48:19.000Z",
+     "itemEndDate": "2026-12-12T23:48:27.000Z",
      "sealed": true,
      "auction": true,
      "bidCount": 0,
@@ -2850,7 +2852,7 @@
      "sealedBasis": "unconfirmed",
      "seller": "kalondro",
      "feedbackPct": "99.6",
-     "feedbackScore": 3827
+     "feedbackScore": 3828
     },
     {
      "title": "POKEMON TREECKO EX Ruby & Sapphire Half Deck Book Portuguese 2006",
@@ -2877,7 +2879,7 @@
    "auctions": [
     {
      "title": "2006 Pokemon Treecko Illustrated Booklet EX Ruby & Sapphire Portuguese SEALED",
-     "url": "https://www.ebay.it/itm/377685249773",
+     "url": "https://www.ebay.it/itm/377707596082",
      "marketplace": "EBAY_IT",
      "itemUSD": 27.0,
      "shippingUSD": 37.79,
@@ -2886,7 +2888,7 @@
      "allInUSD": 72.56,
      "originCountry": "PT",
      "condition": "Nuevo/Precintado de fábrica",
-     "itemEndDate": "2026-12-05T23:47:56.000Z",
+     "itemEndDate": "2026-12-12T23:48:04.000Z",
      "sealed": true,
      "auction": true,
      "bidCount": 0,
@@ -3109,11 +3111,11 @@
      "title": "2006 Pokémon Portuguese EX Legend Maker Gengar Half Theme Deck- Factory Sealed",
      "url": "https://www.ebay.com/itm/287654071447",
      "marketplace": "EBAY_US",
-     "itemUSD": 270.0,
+     "itemUSD": 250.0,
      "shippingUSD": 15.0,
      "shipUnknown": false,
      "importEstUSD": 0.0,
-     "allInUSD": 285.0,
+     "allInUSD": 265.0,
      "originCountry": "US",
      "condition": "New/Factory Sealed",
      "itemEndDate": null,
@@ -3124,7 +3126,7 @@
      "sealedBasis": "title says sealed/new",
      "seller": "teamrocketgiovanni",
      "feedbackPct": "100.0",
-     "feedbackScore": 26184
+     "feedbackScore": 26276
     },
     {
      "title": "PORTUGUESE GENGAR ILLUSTRATED BOOKLET/HALF DECK EX LEGEND MAKER FOREIGN POKEMON",
@@ -3285,7 +3287,7 @@
     "liveSealed": 10,
     "askItemUSD": {
      "low": 21.6,
-     "median": 135.0,
+     "median": 119.71,
      "high": 518.28
     },
     "cardmarketId": 755664,
@@ -3299,10 +3301,10 @@
    },
    "bk-lugia": {
     "name": "Lugia",
-    "liveListings": 13,
-    "liveSealed": 6,
+    "liveListings": 12,
+    "liveSealed": 5,
     "askItemUSD": {
-     "low": 1.84,
+     "low": 40.0,
      "median": 168.59,
      "high": 249.99
     },
@@ -3311,8 +3313,8 @@
     "cardmarketTrendUSD": 48.59,
     "target85OfTrend": 41.3,
     "targetNote": null,
-    "impliedSales": 3,
-    "impliedSaleMedianUSD": 225.16,
+    "impliedSales": 4,
+    "impliedSaleMedianUSD": 225.08,
     "everSeen": 24
    },
    "bk-machamp": {
@@ -3353,11 +3355,11 @@
    },
    "bk-ralts": {
     "name": "Ralts",
-    "liveListings": 10,
-    "liveSealed": 5,
+    "liveListings": 11,
+    "liveSealed": 6,
     "askItemUSD": {
      "low": 30.24,
-     "median": 59.83,
+     "median": 49.67,
      "high": 174.58
     },
     "cardmarketId": 755666,
@@ -3367,15 +3369,15 @@
     "targetNote": null,
     "impliedSales": 3,
     "impliedSaleMedianUSD": 33.47,
-    "everSeen": 33
+    "everSeen": 34
    },
    "bk-treecko": {
     "name": "Treecko",
-    "liveListings": 7,
-    "liveSealed": 4,
+    "liveListings": 8,
+    "liveSealed": 5,
     "askItemUSD": {
      "low": 27.0,
-     "median": 57.23,
+     "median": 56.72,
      "high": 69.9
     },
     "cardmarketId": 755665,
@@ -3385,7 +3387,7 @@
     "targetNote": null,
     "impliedSales": 2,
     "impliedSaleMedianUSD": 55.0,
-    "everSeen": 37
+    "everSeen": 38
    },
    "bk-exploud": {
     "name": "Exploud",
