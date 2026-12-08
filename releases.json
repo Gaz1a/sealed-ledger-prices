@@ -1,45 +1,18 @@
 {
- "generated": "2026-12-01T04:42:04+00:00",
+ "generated": "2026-12-08T03:31:40+00:00",
  "note": "Upcoming and recent (last 30 days) Pokemon TCG releases. confirmed = official or TCGplayer catalog; news items are reported dates, verify.",
  "sources": {
-  "tcgplayer-en": "ok (3 in window)",
+  "tcgplayer-en": "ok (1 in window)",
   "tcgplayer-jp": "ok (3 in window)",
-  "serebii-en": "ok (2 in window)",
+  "serebii-en": "ok (1 in window)",
   "serebii-jp": "ok (1 in window)",
-  "pokemon-news": "ok (1 dated)",
+  "pokemon-news": "ok (0 dated)",
   "googlenews-release": "ok (2 dated)",
   "googlenews-preorder": "ok (0 dated)",
   "googlenews-jp": "ok (0 dated)",
   "pokemon-card-jp": "ok (0 dated)"
  },
  "items": [
-  {
-   "date": "2026-11-06",
-   "name": "McDonald's Promos 2026",
-   "lang": "EN",
-   "kind": "set",
-   "source": "TCGplayer catalog",
-   "url": "https://www.tcgplayer.com/search/pokemon/M26",
-   "confirmed": true
-  },
-  {
-   "date": "2026-11-06",
-   "name": "ME06: Delta Reign",
-   "lang": "EN",
-   "kind": "set",
-   "source": "TCGplayer catalog",
-   "url": "https://www.tcgplayer.com/search/pokemon/DLR",
-   "confirmed": true
-  },
-  {
-   "date": "2026-11-06",
-   "name": "Delta Reign",
-   "lang": "EN",
-   "kind": "set",
-   "source": "Serebii",
-   "url": "https://www.serebii.net/card/english.shtml",
-   "confirmed": false
-  },
   {
    "date": "2026-11-13",
    "name": "mG: Mega Feraligatr ex, Mega Dragonite ex, and Mega Gengar ex Special Deck Set",
@@ -68,7 +41,7 @@
    "confirmed": false
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "name": "Limited Collection Master Battle Set",
    "lang": "JP",
    "kind": "set",
@@ -83,15 +56,6 @@
    "kind": "set",
    "source": "TCGplayer catalog",
    "url": "https://www.tcgplayer.com/search/pokemon/FLO",
-   "confirmed": true
-  },
-  {
-   "date": "2027-02-06",
-   "name": "November 20, 2026 Pokémon Trading Card Game The Pokémon TCG: Mega Evolution—Flowing Fists Expansion Arrives",
-   "lang": "EN",
-   "kind": "news",
-   "source": "pokemon.com news",
-   "url": "https://www.pokemon.com/us/pokemon-news",
    "confirmed": true
   },
   {
