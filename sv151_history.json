@@ -2026,6 +2026,14 @@
    "lines": 360,
    "gaps": 0,
    "partial": false
+  },
+  {
+   "date": "2026-12-10",
+   "total": 1653.6,
+   "linesPriced": 360,
+   "lines": 360,
+   "gaps": 0,
+   "partial": false
   }
  ],
  "note": "one row per day; partial=true means some lines had no price that day (excluded from total, never zero-filled). Backfill rows (source=ppt-backfill) come from PokemonPriceTracker NM history and stay partial until every card is fetched."
