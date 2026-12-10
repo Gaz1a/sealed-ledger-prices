@@ -1,13 +1,27 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "note": "Headlines and links from public RSS feeds. News signal only; verify at the source. No retailer pages are scraped.",
  "feedStatus": {
   "pokebeach": "failed: HTTPError 500",
-  "googlenews-reprint": "ok (38 entries, 0 new matches)",
-  "googlenews-retail": "ok (33 entries, 8 new matches)",
+  "googlenews-reprint": "ok (34 entries, 2 new matches)",
+  "googlenews-retail": "ok (28 entries, 2 new matches)",
   "pokemon-com-news": "disabled"
  },
  "items": [
+  {
+   "id": "cccf1e8fa6fc",
+   "feed": "googlenews-retail",
+   "title": "Pokémon Eevee Release Officially Returns, Available for Preorder Now - Comic Book Resources",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM0lfVm8xYjdPSTRIVEN4VkFGQldnSFVQVFlWNDFtMnBpS1VjVW9oM1BsQ1ZCT3B1dXBuUXhRS05uN3lTeGRDYjZkMFpiRkNUeUdzcXI5TUFuNkhmLTJlUnFwN0lJSm5CVDBVMzVlenljM184UUU5ay1kWWlqbXg2OHdSSWkyQlNVbkFjaw?oc=5",
+   "published": "2026-12-10",
+   "firstSeen": "2026-12-10",
+   "classes": [
+    "preorder"
+   ],
+   "matched": [
+    "preorder"
+   ]
+  },
   {
    "id": "79bf6d8ef8cb",
    "feed": "googlenews-retail",
@@ -22,6 +36,31 @@
     "back in stock",
     "elite trainer",
     "30th celebration"
+   ]
+  },
+  {
+   "id": "ca3e7598e02e",
+   "feed": "googlenews-reprint",
+   "title": "Pokémon Center Drops 30th Celebration Bundles for the Holidays - Joseph Writer Anderson",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNk91VkF2cGJFLUxnRUJwVktvaS1kSXZjdHltN0lzT2M2c200bUhVOGdENW9vWGxpTXBQaGxWTjE1ZWhRRGVxbGJud1JZeUtUNWk2QjNROVpPcUVzOExFNjdBZmt1aGJhVnY3ZTNRSnlMdnpvZmF0eUp0Q3hiSEhEMHlyY2Vkakp2dWpMSERMNF9VTmtkRjZ3X2N0U1JxS1RDVjNGOFVB?oc=5",
+   "published": "2026-12-09",
+   "firstSeen": "2026-12-10",
+   "classes": [],
+   "matched": [
+    "30th celebration"
+   ]
+  },
+  {
+   "id": "b1daeea0895c",
+   "feed": "googlenews-retail",
+   "title": "The rare Pokémon TCG Ascended Heroes Elite Trainer Box is at a record-low Black Friday price — save $75 - Mashable",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOazRhNklKTktjM1BnX01JY1dWdEhnb2l4N1E1VldmNUtJODlVaWhNWkhGeDdJOGpZTXE3azd1UUhZMGlQaW5WdnZvNXhtcVJkcVZSTDhHcDNtZFZ5RTJ5TDNRTmhROFhneUNFWGxwNnVUZEtsbmhMNDRXZUJLWEFGNzJJYkFTaWdSSmZVSE5aZ09pYUtZOVhKN09MVDE?oc=5",
+   "published": "2026-12-09",
+   "firstSeen": "2026-12-10",
+   "classes": [],
+   "matched": [
+    "elite trainer",
+    "ascended heroes"
    ]
   },
   {
@@ -454,6 +493,20 @@
    "matched": [
     "elite trainer",
     "30th celebration"
+   ]
+  },
+  {
+   "id": "ce99d97b31e6",
+   "feed": "googlenews-reprint",
+   "title": "Pokemon Anime Fuels Winds And Wave Release Date Theory - TheGamer",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSU5paFczSUNXdUhUSHhVeGlhZFlvNkY0V0x1T3RvWGJzYW5CSGtkQ0RacGF0V2I5bjBqTHYzNlYzZVdQNmJJSjh1V3A1V0I5SUFHMXJOYlNvU3FraFZ6YklxS1hTdWV2MGdtZU4tWUh3elcxUEVWaFZoZEhNZndvNw?oc=5",
+   "published": "2026-11-27",
+   "firstSeen": "2026-12-10",
+   "classes": [
+    "release"
+   ],
+   "matched": [
+    "release date"
    ]
   },
   {
