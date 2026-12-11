@@ -1,4 +1,4 @@
-# Drop scores 2026-12-10
+# Drop scores 2026-12-11
 
 Worth at MSRP = the lower of the presale price and what the same product from earlier sets of the same type sells for now. LINE UP = 1.5x MSRP or more and $15+ a unit. ONLY IF EASY = 1.2x. English sets only.
 
@@ -7,46 +7,40 @@ Worth at MSRP = the lower of the presale price and what the same product from ea
 | Set | Date | Product | MSRP | Price now | x MSRP | Track | Worth at MSRP | Gain | Verdict |
 |---|---|---|---|---|---|---|---|---|---|
 | Flowing Fists | 2027-02-06 | [Pokemon Center ETB](https://www.tcgplayer.com/product/735049) | $59.99 | $395.00 | 6.58 | 1.9x (4 sets) | $113.98 | $53.99 | LINE UP |
-| Flowing Fists | 2027-02-06 | [Elite Trainer Box](https://www.tcgplayer.com/product/735050) | $49.99 | $93.21 | 1.86 | 1.46x (4 sets) | $72.99 | $23.00 | LINE UP |
-| Flowing Fists | 2027-02-06 | [Booster Bundle](https://www.tcgplayer.com/product/735066) | $26.94 | $54.68 | 2.03 | 1.48x (4 sets) | $39.87 | $12.93 | ONLY IF EASY |
-| Flowing Fists | 2027-02-06 | [Build & Battle Box](https://www.tcgplayer.com/product/735069) | $21.99 | $58.68 | 2.67 | 1.58x (4 sets) | $34.74 | $12.75 | ONLY IF EASY |
-| Flowing Fists | 2027-02-06 | [Booster Box](https://www.tcgplayer.com/product/735045) | $161.64 | $172.79 | 1.07 | 1.08x (4 sets) | $172.95 | $11.31 | SKIP |
+| Flowing Fists | 2027-02-06 | [Elite Trainer Box](https://www.tcgplayer.com/product/735050) | $49.99 | $86.84 | 1.74 | 1.43x (4 sets) | $71.49 | $21.50 | LINE UP |
+| Flowing Fists | 2027-02-06 | [Booster Bundle](https://www.tcgplayer.com/product/735066) | $26.94 | $48.99 | 1.82 | 1.49x (4 sets) | $40.14 | $13.20 | ONLY IF EASY |
+| Flowing Fists | 2027-02-06 | [Build & Battle Box](https://www.tcgplayer.com/product/735069) | $21.99 | $58.49 | 2.66 | 1.58x (4 sets) | $34.74 | $12.75 | ONLY IF EASY |
+| Flowing Fists | 2027-02-06 | [Booster Box](https://www.tcgplayer.com/product/735045) | $161.64 | $170.60 | 1.06 | 1.08x (4 sets) | $171.34 | $9.70 | SKIP |
 | Flowing Fists | 2027-02-06 | [3-pack blister](https://www.tcgplayer.com/product/735058) | $13.99 | $34.80 | 2.49 | 1.4x (4 sets) | $19.59 | $5.60 | ONLY IF EASY |
 
 ## Out in the last 8 weeks
 
 | Set | Date | Product | MSRP | Price now | x MSRP | Track | Worth at MSRP | Gain | Verdict |
 |---|---|---|---|---|---|---|---|---|---|
-| Delta Reign | 2026-11-06 | [Pokemon Center ETB](https://www.tcgplayer.com/product/712104) | $59.99 | $141.70 | 2.36 | 1.9x (4 sets) | $113.98 | $53.99 | LINE UP |
-| Delta Reign | 2026-11-06 | [Elite Trainer Box](https://www.tcgplayer.com/product/712102) | $49.99 | $73.66 | 1.47 | 1.46x (4 sets) | $72.99 | $23.00 | ONLY IF EASY |
-| Delta Reign | 2026-11-06 | [Booster Box](https://www.tcgplayer.com/product/712094) | $161.64 | $186.31 | 1.15 | 1.08x (4 sets) | $174.57 | $12.93 | SKIP |
-| Delta Reign | 2026-11-06 | [Booster Bundle](https://www.tcgplayer.com/product/712097) | $26.94 | $39.01 | 1.45 | 1.48x (4 sets) | $39.06 | $12.12 | ONLY IF EASY |
-| Delta Reign | 2026-11-20 | [Build & Battle Box](https://www.tcgplayer.com/product/712101) | $21.99 | $33.36 | 1.52 | 1.58x (4 sets) | $33.42 | $11.43 | ONLY IF EASY |
-| Delta Reign | 2026-11-06 | [3-pack blister](https://www.tcgplayer.com/product/712093) | $13.99 | $22.55 | 1.61 | 1.4x (4 sets) | $19.59 | $5.60 | ONLY IF EASY |
-| 30th Celebration | 2026-11-06 | [Ultra-Premium Collection](https://www.tcgplayer.com/product/704190) | $179.99 | $269.36 | 1.5 | no earlier set | $269.99 | $90.00 | LINE UP |
-| 30th Celebration | 2026-11-06 | [Ditto Premium Collection](https://www.tcgplayer.com/product/704189) | $40.00 | $83.40 | 2.08 | no earlier set | $83.20 | $43.20 | LINE UP |
-| 30th Celebration | 2026-11-06 | [Figure Collection](https://www.tcgplayer.com/product/704193) | $30.00 | $56.45 | 1.88 | no earlier set | $56.40 | $26.40 | LINE UP |
-| 30th Celebration | 2026-12-04 | [Binder Collection](https://www.tcgplayer.com/product/704169) | $31.99 | $53.89 | 1.68 | no earlier set | $53.74 | $21.75 | LINE UP |
-| 30th Celebration | 2026-12-04 | [ex Tin](https://www.tcgplayer.com/product/704149) | $22.00 | $38.43 | 1.75 | no earlier set | $38.50 | $16.50 | LINE UP |
+| Delta Reign | 2026-11-06 | [Pokemon Center ETB](https://www.tcgplayer.com/product/712104) | $59.99 | $140.42 | 2.34 | 1.9x (4 sets) | $113.98 | $53.99 | LINE UP |
+| Delta Reign | 2026-11-06 | [Elite Trainer Box](https://www.tcgplayer.com/product/712102) | $49.99 | $72.56 | 1.45 | 1.43x (4 sets) | $71.49 | $21.50 | ONLY IF EASY |
+| Delta Reign | 2026-11-06 | [Booster Box](https://www.tcgplayer.com/product/712094) | $161.64 | $179.84 | 1.11 | 1.08x (4 sets) | $174.57 | $12.93 | SKIP |
+| Delta Reign | 2026-11-20 | [Build & Battle Box](https://www.tcgplayer.com/product/712101) | $21.99 | $33.42 | 1.52 | 1.58x (4 sets) | $33.42 | $11.43 | ONLY IF EASY |
+| Delta Reign | 2026-11-06 | [Booster Bundle](https://www.tcgplayer.com/product/712097) | $26.94 | $36.48 | 1.35 | 1.49x (4 sets) | $36.37 | $9.43 | ONLY IF EASY |
+| Delta Reign | 2026-11-06 | [3-pack blister](https://www.tcgplayer.com/product/712093) | $13.99 | $21.87 | 1.56 | 1.4x (4 sets) | $19.59 | $5.60 | ONLY IF EASY |
+| 30th Celebration | 2026-11-06 | [Ultra-Premium Collection](https://www.tcgplayer.com/product/704190) | $179.99 | $294.82 | 1.64 | no earlier set | $295.18 | $115.19 | LINE UP |
+| 30th Celebration | 2026-11-06 | [Ditto Premium Collection](https://www.tcgplayer.com/product/704189) | $40.00 | $80.47 | 2.01 | no earlier set | $80.40 | $40.40 | LINE UP |
+| 30th Celebration | 2026-11-06 | [Figure Collection](https://www.tcgplayer.com/product/704193) | $30.00 | $54.07 | 1.8 | no earlier set | $54.00 | $24.00 | LINE UP |
+| 30th Celebration | 2026-12-04 | [ex Tin](https://www.tcgplayer.com/product/704149) | $22.00 | $38.25 | 1.74 | no earlier set | $38.28 | $16.28 | LINE UP |
+| 30th Celebration | 2026-12-04 | [Binder Collection](https://www.tcgplayer.com/product/704169) | $31.99 | $47.91 | 1.5 | no earlier set | $47.98 | $15.99 | LINE UP |
 
 ## Track record by product (sets out 8 to 60 weeks)
 
 | Product | MSRP | Main sets: median x MSRP (range) | Special sets | Fall from presale high |
 |---|---|---|---|---|
-| Elite Trainer Box | $49.99 | 1.46x (1.26 to 3.07, 4 sets) | 2.54x (2.49 to 2.58, 2 sets) | -46% (1 sets) |
-| Pokemon Center ETB | $59.99 | 1.9x (1.84 to 3.93, 4 sets) | 4.7x (4.45 to 4.95, 2 sets) | -76% (1 sets) |
-| Booster Bundle | $26.94 | 1.48x (1.32 to 2.99, 4 sets) | 2.49x (2.3 to 2.68, 2 sets) | -51% (2 sets) |
-| 3-pack blister | $13.99 | 1.4x (1.26 to 2.86, 4 sets) | - | -54% (1 sets) |
-| Booster Box | $161.64 | 1.08x (1.07 to 2.22, 4 sets) | - | -29% (1 sets) |
+| Elite Trainer Box | $49.99 | 1.43x (1.25 to 3.01, 4 sets) | 2.55x (2.46 to 2.65, 2 sets) | -47% (1 sets) |
+| Pokemon Center ETB | $59.99 | 1.9x (1.84 to 3.93, 4 sets) | 4.66x (4.37 to 4.95, 2 sets) | -77% (1 sets) |
+| Booster Bundle | $26.94 | 1.49x (1.37 to 3.14, 4 sets) | 2.52x (2.33 to 2.7, 2 sets) | -52% (2 sets) |
+| 3-pack blister | $13.99 | 1.4x (1.27 to 2.85, 4 sets) | - | -55% (1 sets) |
+| Booster Box | $161.64 | 1.08x (1.07 to 2.23, 4 sets) | - | -32% (1 sets) |
 | Build & Battle Box | $21.99 | 1.58x (1.43 to 2.95, 4 sets) | - | -56% (1 sets) |
 
 ## How the calls have done
 
 0 calls scored so far; 0 of 0 LINE UP calls still sold at 1.2x MSRP or more 8 weeks after release. Scaling factor on new estimates: 1.0.
-
-## Retail leads from headlines (last 7 days)
-
-- 2026-12-02 retail: [Best Buy is selling two Pokémon TCG boxes at their true MSRPs: How it works](https://news.google.com/rss/articles/CBMifEFVX3lxTE5mc0c4bUlmMWxnQnlJbnhTdWlCR1dWRTJWODBNYnpPWWxDWnRmSWYtNUUtSlZvTWR0MFhhMW5nWEJXUWJ6Q3BIUGVrQ1E1ajlGYTlfYTlNYVpGcGxveWFkUTBIVTBac3JLbm5naXpaYjl5YzhYbFJUNzJWeDQ?oc=5)
-- 2026-12-02 price: 30th Celebration Booster Bundle $31.99 vs market $61.83: [The Pokémon TCG 30th Celebration Booster Bundle is way under market price — shop for $31.99 on Black Friday](https://news.google.com/rss/articles/CBMimgFBVV95cUxOeGYxSmFXZ3puZ2VVa05WWmxTYnFyMC1KajZSc3VZU3dJSkRUYTI3dU14Q2xucnZsN0xLdXBaTXVuc0c4di1tcjFCOWtDNE9TdFlmaU9zNHdjV1ZCX2dkT1BOZDVwbzN3RDdFM0l0ZkRIM2h6eV9ObEEtT2c4T3V3OUpqQzJ4dm1MQUx6SVhleFAxNXM1bS1wY2tB?oc=5)
-- 2026-12-02 queue: 30th Celebration Ultra-Premium Collection  vs market $269.36: [Pokemon Center Sending Out Invitations to Purchase "30th Celebration" Ultra-Premium Collections!](https://news.google.com/rss/articles/CBMixgFBVV95cUxQNzZtRDdSUW9lTFdHZG9yVGVJTXR6OXphYW5zWlZIMlJPa2FnTjdYd0JLd28yVVRSdE9GV1FMVXM2UUdfQmdGWG9VZ0FnSW5lMHVTeWhKd2puWWJvQmF3d1RYdFNiYmIxZXY0YW1WTnF3V1RKRkUyRWhGS2FpOHVkQlJndm9VT01jMGYxbDlDTi1TemQ3ZDAwR0Utekdob1h5RE1MRmkzczhFTlhEVUZPUzFMelluX05KZ1BYbjBTME0waHVvcUE?oc=5)
 
