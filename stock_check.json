@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "label": "unverified: retailer pages, stock can change within the day",
  "sites": {
   "devir.pt": {
@@ -110,8 +110,16 @@
    "name": "Gengar",
    "url": "https://americana.pt/pt/produtos/brinquedos/jogos/pokemon-origem-das-lendas-gengar---cartas-+-livro-ilustrado",
    "site": "americana.pt",
-   "http": "TimeoutError",
-   "status": "skipped: HTTP TimeoutError (blocked or missing)"
+   "http": 200,
+   "isbnOnPage": false,
+   "isbnsOnPage": [],
+   "ref": [],
+   "stock": "out_of_stock",
+   "price": 8.99,
+   "currency": "EUR",
+   "title": "Pokémon Origem das Lendas Gengar - Americana.pt",
+   "expectedIsbn": "9788575322611",
+   "isbnMatchesExpected": null
   },
   {
    "id": "bk-machamp",
@@ -125,8 +133,18 @@
    "name": "Machamp",
    "url": "https://americana.pt/pt/produtos/brinquedos/jogos/pokemon-origem-das-lendas-machamp---cartas-+-livro-ilustrado",
    "site": "americana.pt",
-   "http": "TimeoutError",
-   "status": "skipped: HTTP TimeoutError (blocked or missing)"
+   "http": 200,
+   "isbnOnPage": false,
+   "isbnsOnPage": [],
+   "ref": [
+    "PKLIVLM11"
+   ],
+   "stock": "out_of_stock",
+   "price": 8.99,
+   "currency": "EUR",
+   "title": "Pokémon Origem das Lendas Machamp - cartas + livro ilustrado | Brinquedos | Americana.pt",
+   "expectedIsbn": "9788575322604",
+   "isbnMatchesExpected": null
   },
   {
    "id": "bk-machamp",
@@ -211,52 +229,52 @@
   {
    "id": "bk-golem",
    "url": "https://americana.pt/pt/produtos/brinquedos/jogos/pokemon-origem-das-lendas-golem---cartas-+-livro-ilustrado",
-   "http": "TimeoutError"
+   "http": 404
   },
   {
    "id": "bk-hooh",
    "url": "https://americana.pt/pt/produtos/brinquedos/jogos/pokemon-origem-das-lendas-ho-oh---cartas-+-livro-ilustrado",
-   "http": "TimeoutError"
+   "http": 404
   },
   {
    "id": "bk-lugia",
    "url": "https://americana.pt/pt/produtos/brinquedos/jogos/pokemon-origem-das-lendas-lugia---cartas-+-livro-ilustrado",
-   "http": "TimeoutError"
+   "http": 404
   },
   {
    "id": "bk-omastar",
    "url": "https://americana.pt/pt/produtos/brinquedos/jogos/pokemon-origem-das-lendas-omastar---cartas-+-livro-ilustrado",
-   "http": "TimeoutError"
+   "http": 404
   },
   {
    "id": "bk-ralts",
    "url": "https://americana.pt/pt/produtos/brinquedos/jogos/pokemon-origem-das-lendas-ralts---cartas-+-livro-ilustrado",
-   "http": "TimeoutError"
+   "http": 404
   },
   {
    "id": "bk-treecko",
    "url": "https://americana.pt/pt/produtos/brinquedos/jogos/pokemon-origem-das-lendas-treecko---cartas-+-livro-ilustrado",
-   "http": "TimeoutError"
+   "http": 404
   },
   {
    "id": "bk-exploud",
    "url": "https://americana.pt/pt/produtos/brinquedos/jogos/pokemon-origem-das-lendas-exploud---cartas-+-livro-ilustrado",
-   "http": "TimeoutError"
+   "http": 404
   },
   {
    "id": "bk-mudkip",
    "url": "https://americana.pt/pt/produtos/brinquedos/jogos/pokemon-origem-das-lendas-mudkip---cartas-+-livro-ilustrado",
-   "http": "TimeoutError"
+   "http": 404
   },
   {
    "id": "bk-rayquaza",
    "url": "https://americana.pt/pt/produtos/brinquedos/jogos/pokemon-origem-das-lendas-rayquaza---cartas-+-livro-ilustrado",
-   "http": "TimeoutError"
+   "http": 404
   },
   {
    "id": "bk-torchic",
    "url": "https://americana.pt/pt/produtos/brinquedos/jogos/pokemon-origem-das-lendas-torchic---cartas-+-livro-ilustrado",
-   "http": "TimeoutError"
+   "http": 404
   }
  ],
  "devirBrasilIsbn": {
