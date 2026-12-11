@@ -1,13 +1,26 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "note": "Headlines and links from public RSS feeds. News signal only; verify at the source. No retailer pages are scraped.",
  "feedStatus": {
   "pokebeach": "failed: HTTPError 500",
-  "googlenews-reprint": "ok (34 entries, 2 new matches)",
-  "googlenews-retail": "ok (28 entries, 2 new matches)",
+  "googlenews-reprint": "ok (34 entries, 1 new matches)",
+  "googlenews-retail": "ok (31 entries, 5 new matches)",
   "pokemon-com-news": "disabled"
  },
  "items": [
+  {
+   "id": "0706755027aa",
+   "feed": "googlenews-retail",
+   "title": "Best Black Friday Pokemon deal: Mega Evolution Pitch Black Booster Bundle is just $49.99 - Mashable",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDRFM3BCM3kxenhlejBVdHVoTjlBaTFqX1FMa3J5bEdmT0ZrcEhISEMyZWs2RlpNa2YyRlBOcWFqdGRPbjhJdWRvTnFyUWxYbnRDZHdXRm1XdzRJRTA4aS1mekJTcmlQUTNIMkV5aUdZcnRZQjZCbnlFTWpGbmNUUnBpcFVrNUF6a0VWREZVOTVIcXlieEh2eVNwOGF6bFRCTkE?oc=5",
+   "published": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "classes": [],
+   "matched": [
+    "pitch black",
+    "mega evolution"
+   ]
+  },
   {
    "id": "cccf1e8fa6fc",
    "feed": "googlenews-retail",
@@ -20,6 +33,45 @@
    ],
    "matched": [
     "preorder"
+   ]
+  },
+  {
+   "id": "a3c4d15ac7fd",
+   "feed": "googlenews-retail",
+   "title": "The Pokémon TCG: 30th Celebration Mini Tin is 26% off at Amazon right now - Mashable",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KNU90dmlCTVpfMkxieDZuaFdFSXd0NnlVaUliWFp3WU5VZ3pucTlyVDgzM2c0RlRsTUJEdU00QzVLazNVVEZHeWprSFlZWFFTX3I4V0ZzaVEzd3dsUTJyOWdncUh1dkpVTlZCMW4tVQ?oc=5",
+   "published": "2026-12-10",
+   "firstSeen": "2026-12-11",
+   "classes": [],
+   "matched": [
+    "30th celebration"
+   ]
+  },
+  {
+   "id": "01006c1ef84f",
+   "feed": "googlenews-retail",
+   "title": "The Pokémon TCG 30th Celebration Poster Collection is under $41 on Amazon (19% off) - Mashable",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMGFaV2EtUmkyMXhpdlFidHpmVmZ0eW9lbHpuLWtUUTJuTXN5Vm5fdGpKSWdaUmd3UktUVVRlc1VhOTdvQ3lNNlB6UjY3YXE1YkM4OVpZYUVRVW9fWFR3WWJSLVFjM0xJV3dLUkZBdFV2UG4wYjY4Vkd1OURmQlNqcnhNdWN5VGtwVUZvSA?oc=5",
+   "published": "2026-12-10",
+   "firstSeen": "2026-12-11",
+   "classes": [],
+   "matched": [
+    "30th celebration"
+   ]
+  },
+  {
+   "id": "738e163a5517",
+   "feed": "googlenews-retail",
+   "title": "The Pokémon TCG 30th Celebration Binder Collection is back in stock and under market price: Shop now at Amazon - Mashable",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdjhXUVVMdXhSTlAxU1cxM2ZSc1o0akRsX3lhYkdWbG5zQW5TeW1rZVhWMUItRDhlNUVQel9ERUxBN0Vfbk5TTElxdloyWW9iejRpQmFyT1hfOU9hbnNwVzFQTnluNjEzU01uekc3M3ZkT2p1UWpJd3VQYlNtNVYzMURhNjhHQU9Gem00?oc=5",
+   "published": "2026-12-10",
+   "firstSeen": "2026-12-11",
+   "classes": [
+    "restock"
+   ],
+   "matched": [
+    "back in stock",
+    "30th celebration"
    ]
   },
   {
@@ -179,6 +231,20 @@
    ],
    "matched": [
     "invite"
+   ]
+  },
+  {
+   "id": "b97df59290b6",
+   "feed": "googlenews-retail",
+   "title": "Naruto Mythos TCG Set 3 Akatsuki Torai Now Available For Preorder - ADV - IGN Nordic",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDI5MmdfQ1JjVmo4ckowRjBjRTRKMkdSSjZHbHFZLVBzdHdZV1lvbFhUWUE2amVWMlRmRnlMTUk1WFl1ZzV6TTRoakVmem1IRTg5aHhMNEpLT2ZManhhVHJ5N0ZuNnlnZ0taM1IxTVIzTFJ6RERFYWxNTWxQdmhrOXpuV1o0VHcwajdVRUxHR2xvUkRKT1JINzduLXpzU3kwWGFHQ0R5cGxLUQ?oc=5",
+   "published": "2026-12-04",
+   "firstSeen": "2026-12-11",
+   "classes": [
+    "preorder"
+   ],
+   "matched": [
+    "preorder"
    ]
   },
   {
@@ -349,6 +415,18 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT1JUZ1psS2JOcUhhdjNPZ1BMVVZPYUdKZERfZWJUOElWTUNidUFzdkNfbkE5YnM3WE5nT0ZhSVFhTUNXMW9rWlJiMzdiVGJvTHBvd0tvUmQ5UENVWWlEaGNYZHQ4Mlp5b2hRVG5XdEF3WDZLVmlMUGYwc3RqeVgyMDNrSWtOckl2NkdhWHhmc1lKNG5TNXBaTjJpVXNKZw?oc=5",
    "published": "2026-12-01",
    "firstSeen": "2026-12-03",
+   "classes": [],
+   "matched": [
+    "30th celebration"
+   ]
+  },
+  {
+   "id": "6e1e5a1956c8",
+   "feed": "googlenews-reprint",
+   "title": "Pokémon 30th Celebration Binder Collection Review - Cardlines",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQczVnUkZseDZ5WDFDQjRjQ1FaeG5jSk85cFRJZG5DOGp5S2lpaVlwbXNrSWZoZU50SE1BU0FwZ3hHVmRZa3VmcE5vWHc4b2pnZnRrOE5KNVYwcGk5QmNJNXdkeElRWUxnWGNtQVFha1lZZUV0ZXJhc1ZTZ2VrU3NOOWRnOUZtQ09xNndHT3BRNmRnWVl4TS1QMDlwbw?oc=5",
+   "published": "2026-12-01",
+   "firstSeen": "2026-12-11",
    "classes": [],
    "matched": [
     "30th celebration"
