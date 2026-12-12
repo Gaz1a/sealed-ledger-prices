@@ -43,6 +43,17 @@
         "format": "json",
         "contentType": "application/json",
         "extract": "searchalgolia.lots",
+        "pick": [
+          "title",
+          "price=current_price",
+          "bids=number_of_bids",
+          "ends=end_timestamp",
+          "status",
+          "lot=lot_number",
+          "auction=auction_type",
+          "premiumPct=buyer_premium",
+          "slug=meta_slug"
+        ],
         "shape": {
           "searchalgolia": "object",
           "searchalgolia.lots": "array",
@@ -83,7 +94,7 @@
       "readOnly": true,
       "minTier": 1,
       "learnedLoggedIn": true,
-      "learnedAt": "2026-12-12T08:15:31.424Z"
+      "learnedAt": "2026-12-12T08:17:53.703Z"
     }
   ]
 }
