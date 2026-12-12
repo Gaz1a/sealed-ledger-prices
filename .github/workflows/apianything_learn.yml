@@ -1,0 +1,34 @@
+name: API Anything learn
+on:
+  workflow_dispatch:
+    inputs:
+      script: { description: "script to run", default: "apianything/learn.sh" }
+permissions: { contents: write }
+concurrency: { group: apianything, cancel-in-progress: false }
+jobs:
+  learn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      API_ANYTHING_HOME: ${{ github.workspace }}/.aa-home
+      API_ANYTHING_LOCAL_ONLY: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Bring learned ops into the home
+        run: mkdir -p .aa-home/sites && cp -r apianything/sites/. .aa-home/sites/ 2>/dev/null || true
+      - run: bash "${{ inputs.script }}"
+      - name: Export learned ops (specs only)
+        run: |
+          mkdir -p apianything/sites
+          cp -r .aa-home/sites/. apianything/sites/ 2>/dev/null || true
+          ls -la apianything/sites apianything/runs || true
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add apianything
+          git diff --cached --quiet && exit 0
+          git commit -m "api-anything: ${{ inputs.script }} $(date -u +%FT%H:%M)"
+          git pull --rebase && git push
