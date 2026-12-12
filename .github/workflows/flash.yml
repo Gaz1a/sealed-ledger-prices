@@ -17,6 +17,7 @@ jobs:
       - run: gh label create bargain --color FF5A36 --description "Buy-it-now at or under target" 2>/dev/null || true
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
       - run: python scripts/flash_bin.py
+      - run: python scripts/listing_risk.py flash.json   # fake/scam risk score on each listing
         env:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
