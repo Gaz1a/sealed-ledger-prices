@@ -1,0 +1,142 @@
+{
+  "name": "tcgplayer",
+  "baseUrl": "https://www.tcgplayer.com",
+  "operations": [
+    {
+      "name": "searchProducts",
+      "request": {
+        "method": "POST",
+        "url": "https://mp-search-api.tcgplayer.com/v1/search/request?q=umbreon+ex+161&isList=false&mpfev=5831",
+        "headers": {
+          "accept": "application/json, text/plain, */*",
+          "accept-language": "en-US,en;q=0.9",
+          "content-type": "application/json",
+          "origin": "https://www.tcgplayer.com",
+          "priority": "u=1, i",
+          "referer": "https://www.tcgplayer.com/search/all/product?q=umbreon+ex+161&view=grid",
+          "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"",
+          "sec-ch-ua-mobile": "?0",
+          "sec-ch-ua-platform": "\"Linux\"",
+          "sec-fetch-dest": "empty",
+          "sec-fetch-mode": "cors",
+          "sec-fetch-site": "same-site",
+          "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        },
+        "body": "{\"algorithm\":\"sales_dismax\",\"from\":0,\"size\":24,\"filters\":{\"term\":{},\"range\":{},\"match\":{}},\"listingSearch\":{\"context\":{\"cart\":{\"packages\":{}}},\"filters\":{\"term\":{\"sellerStatus\":\"Live\",\"channelId\":0},\"range\":{\"quantity\":{\"gte\":1}},\"exclude\":{\"channelExclusion\":0}}},\"context\":{\"cart\":{\"packages\":{}},\"shippingCountry\":\"US\",\"userProfile\":{}},\"settings\":{\"useFuzzySearch\":true,\"didYouMean\":{}},\"sort\":{}}"
+      },
+      "slots": [
+        {
+          "param": "q",
+          "at": [
+            "query:q"
+          ]
+        },
+        {
+          "param": "q",
+          "at": [
+            "header:referer"
+          ],
+          "template": "https://www.tcgplayer.com/search/all/product?q={q}&view=grid"
+        }
+      ],
+      "volatile": [],
+      "trigger": {
+        "url": "https://www.tcgplayer.com/search/pokemon/product?q={q}"
+      },
+      "match": {
+        "host": "mp-search-api.tcgplayer.com"
+      },
+      "response": {
+        "format": "json",
+        "contentType": "application/json; charset=utf-8",
+        "extract": "results[0].results[0].listings[0].sellerPrograms",
+        "shape": {
+          "errors": "array",
+          "results": "array",
+          "results[]": "object",
+          "results[].aggregations": "object",
+          "results[].aggregations.setName": "array",
+          "results[].aggregations.setName[]": "object",
+          "results[].aggregations.setName[].urlValue": "string",
+          "results[].aggregations.setName[].isActive": "boolean",
+          "results[].aggregations.setName[].value": "string",
+          "results[].aggregations.setName[].count": "number",
+          "results[].aggregations.productTypeName": "array",
+          "results[].aggregations.productTypeName[]": "object",
+          "results[].aggregations.productTypeName[].urlValue": "string",
+          "results[].aggregations.productTypeName[].isActive": "boolean",
+          "results[].aggregations.productTypeName[].value": "string",
+          "results[].aggregations.productTypeName[].count": "number",
+          "results[].aggregations.productLineName": "array",
+          "results[].aggregations.productLineName[]": "object",
+          "results[].aggregations.productLineName[].urlValue": "string",
+          "results[].aggregations.productLineName[].isActive": "boolean",
+          "results[].aggregations.productLineName[].value": "string",
+          "results[].aggregations.productLineName[].count": "number",
+          "results[].results": "array",
+          "results[].results[]": "object",
+          "results[].results[].listings": "array",
+          "results[].results[].listings[]": "object",
+          "results[].results[].shippingCategoryId": "number",
+          "results[].results[].duplicate": "boolean",
+          "results[].results[].productLineUrlName": "string",
+          "results[].results[].productUrlName": "string",
+          "results[].results[].productTypeId": "number",
+          "results[].results[].rarityName": "string",
+          "results[].results[].sealed": "boolean",
+          "results[].results[].marketPrice": "number",
+          "results[].results[].customAttributes": "object",
+          "results[].results[].customAttributes.description": "string",
+          "results[].results[].customAttributes.attack2": "string",
+          "results[].results[].customAttributes.stage": "string",
+          "results[].results[].customAttributes.energyType": "array",
+          "results[].results[].customAttributes.releaseDate": "string",
+          "results[].results[].customAttributes.number": "string",
+          "results[].results[].customAttributes.cardType": "array",
+          "results[].results[].customAttributes.retreatCost": "string",
+          "results[].results[].customAttributes.cardTypeB": "string",
+          "results[].results[].customAttributes.resistance": "null",
+          "results[].results[].customAttributes.rarityDbName": "string",
+          "results[].results[].customAttributes.weakness": "string",
+          "results[].results[].customAttributes.flavorText": "string",
+          "results[].results[].customAttributes.attack1": "string",
+          "results[].results[].customAttributes.hp": "string",
+          "results[].results[].customAttributes.attack3": "null",
+          "results[].results[].customAttributes.attack4": "null",
+          "results[].results[].lowestPriceWithShipping": "number",
+          "results[].results[].productName": "string",
+          "results[].results[].setId": "number",
+          "results[].results[].setCode": "string",
+          "results[].results[].productId": "number",
+          "results[].results[].score": "number",
+          "results[].results[].setName": "string",
+          "results[].results[].foilOnly": "boolean",
+          "results[].results[].setUrlName": "string",
+          "results[].results[].sellerListable": "boolean",
+          "results[].results[].totalListings": "number",
+          "results[].results[].productLineId": "number",
+          "results[].results[].productStatusId": "number",
+          "results[].results[].productLineName": "string",
+          "results[].results[].maxFulfillableQuantity": "number",
+          "results[].results[].lowestPrice": "number",
+          "results[].algorithm": "string",
+          "results[].searchType": "string",
+          "results[].totalResults": "number",
+          "results[].resultId": "string"
+        }
+      },
+      "params": [
+        {
+          "name": "q",
+          "type": "string",
+          "required": true,
+          "example": "umbreon ex 161"
+        }
+      ],
+      "readOnly": true,
+      "minTier": 1,
+      "learnedLoggedIn": false,
+      "learnedAt": "2026-12-12T08:16:09.100Z"
+    }
+  ]
+}

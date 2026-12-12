@@ -1,0 +1,89 @@
+{
+  "name": "goldin",
+  "baseUrl": "https://goldin.co",
+  "operations": [
+    {
+      "name": "searchLots",
+      "request": {
+        "method": "POST",
+        "url": "https://d1wu47wucybvr3.cloudfront.net/api/lots_v2",
+        "headers": {
+          "accept": "application/json, text/plain, */*",
+          "accept-language": "en-US,en;q=0.9",
+          "content-type": "application/json",
+          "origin": "https://goldin.co",
+          "referer": "https://goldin.co/",
+          "sec-fetch-dest": "empty",
+          "sec-fetch-mode": "cors",
+          "sec-fetch-site": "cross-site",
+          "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"",
+          "sec-ch-ua-mobile": "?0",
+          "sec-ch-ua-platform": "\"Linux\""
+        },
+        "body": "{\n  \"search\": {\n    \"queryType\": \"Featured\",\n    \"keyword\": \"umbreon\",\n    \"size\": 24,\n    \"from\": 0\n  }\n}"
+      },
+      "slots": [
+        {
+          "param": "search",
+          "at": [
+            "body",
+            "json:/search/keyword"
+          ]
+        }
+      ],
+      "volatile": [],
+      "trigger": {
+        "url": "https://goldin.co/buy?search={search}"
+      },
+      "match": {
+        "host": "d1wu47wucybvr3.cloudfront.net"
+      },
+      "response": {
+        "format": "json",
+        "contentType": "application/json",
+        "extract": "searchalgolia.lots",
+        "shape": {
+          "searchalgolia": "object",
+          "searchalgolia.lots": "array",
+          "searchalgolia.lots[]": "object",
+          "searchalgolia.lots[].auction_id": "string",
+          "searchalgolia.lots[].auction_type": "string",
+          "searchalgolia.lots[].buyer_premium": "number",
+          "searchalgolia.lots[].company_id": "string",
+          "searchalgolia.lots[].current_price": "number",
+          "searchalgolia.lots[].end_timestamp": "string",
+          "searchalgolia.lots[].lot_id": "string",
+          "searchalgolia.lots[].lot_number": "number",
+          "searchalgolia.lots[].meta_slug": "string",
+          "searchalgolia.lots[].min_bid_price": "number",
+          "searchalgolia.lots[].number_of_bids": "number",
+          "searchalgolia.lots[].primary_image_name": "string",
+          "searchalgolia.lots[].reserve_amount": "number",
+          "searchalgolia.lots[].start_timestamp": "string",
+          "searchalgolia.lots[].status": "string",
+          "searchalgolia.lots[].title": "string",
+          "searchalgolia.facets": "array",
+          "searchalgolia.facets[]": "object",
+          "searchalgolia.facets[].title": "string",
+          "searchalgolia.facets[].buckets": "array",
+          "searchalgolia.total": "number",
+          "searchalgolia.queryId": "string",
+          "searchalgolia.indexName": "string"
+        }
+      },
+      "params": [
+        {
+          "name": "search",
+          "type": "string",
+          "required": true,
+          "example": "umbreon"
+        }
+      ],
+      "readOnly": true,
+      "minTier": 1,
+      "learnedLoggedIn": true,
+      "learnedAt": "2026-12-12T08:15:31.424Z"
+    }
+  ]
+}
