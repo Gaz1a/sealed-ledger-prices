@@ -1,0 +1,1 @@
+api-anything: sessions and captures are stored unsealed (0600 plaintext JSON): secret-tool is not installed. Set API_ANYTHING_KEY to a passphrase to seal them, or API_ANYTHING_PLAINTEXT=1 to keep plaintext without this warning.
