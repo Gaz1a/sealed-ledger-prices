@@ -10,30 +10,8 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 31.04,
-    "queriedAt": "2026-12-10T03:42:32Z",
+    "queriedAt": "2026-12-13T22:05:06Z",
     "hits": [
-     {
-      "title": "OVERSIZED JUMBO Pikachu 58/102 Promo First Partner Pack Pokemon TCG NM",
-      "url": "https://www.ebay.com/itm/128190025446?_skw=Pikachu+jumbo+58%2F102&hash=item1dd8b88ee6:g:Re8AAeSwjllq9UjQ",
-      "price": 9.5,
-      "shipping": 0.0,
-      "shipUnknown": false,
-      "allIn": 9.5,
-      "underTarget": true,
-      "auction": false,
-      "bids": null,
-      "itemEndDate": null,
-      "condition": "Ungraded",
-      "seller": "goingbrokecollectibles",
-      "feedbackPct": "100.0",
-      "feedbackScore": 3991,
-      "image": "https://i.ebayimg.com/images/g/Re8AAeSwjllq9UjQ/s-l225.jpg",
-      "risk": {
-       "score": 0,
-       "band": "low",
-       "flags": []
-      }
-     },
      {
       "title": "Pikachu 58/102 JUMBO Promo First Partner Pack Pokemon TCG NM",
       "url": "https://www.ebay.com/itm/307272253918?_skw=Pikachu+jumbo+58%2F102&hash=item478ada81de:g:Cn0AAeSw8N5q7~G~",
@@ -48,7 +26,7 @@
       "condition": "Ungraded",
       "seller": "grillztcgworld",
       "feedbackPct": "100.0",
-      "feedbackScore": 1049,
+      "feedbackScore": 1066,
       "image": "https://i.ebayimg.com/images/g/Cn0AAeSw8N5q7~G~/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -77,6 +55,28 @@
        "band": "low",
        "flags": []
       }
+     },
+     {
+      "title": "Pikachu 58/102 JUMBO 25th Anniversary Pok\u00e9mon Card NM",
+      "url": "https://www.ebay.com/itm/820472596075?_skw=Pikachu+jumbo+58%2F102&hash=itembf07fa466b:g:5lAAAeSwAVhqgg~F",
+      "price": 9.99,
+      "shipping": null,
+      "shipUnknown": true,
+      "allIn": 9.99,
+      "underTarget": true,
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
+      "condition": "Ungraded",
+      "seller": "ryanscardvault",
+      "feedbackPct": "100.0",
+      "feedbackScore": 1497,
+      "image": "https://i.ebayimg.com/images/g/5lAAAeSwAVhqgg~F/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
      }
     ]
    }
@@ -91,8 +91,41 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.85,
     "targetUSD": 136.0,
-    "queriedAt": "2026-12-10T03:42:34Z",
+    "queriedAt": "2026-12-13T22:05:09Z",
     "hits": []
+   },
+   "card_210845": {
+    "productId": 210845,
+    "query": "Feraligatr jumbo 2/12",
+    "refMarketUSD": 99.99,
+    "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
+    "targetPct": 0.9,
+    "targetUSD": 89.99,
+    "queriedAt": "2026-12-13T22:04:26Z",
+    "hits": [
+     {
+      "title": "*HH* Pokemon Card Jumbo Feraligatr 2/12 Legendary Expedition Cards ENG Pokemon",
+      "url": "https://www.ebay.com/itm/326342317033?_skw=Feraligatr+jumbo+2%2F12&hash=item4bfb8493e9:g:NCsAAOSwKxdnOhl7",
+      "price": 52.85,
+      "shipping": 37.75,
+      "shipUnknown": false,
+      "allIn": 90.6,
+      "underTarget": false,
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
+      "condition": "Non gradata",
+      "seller": "numismatica-hobby",
+      "feedbackPct": "100.0",
+      "feedbackScore": 3101,
+      "image": "https://i.ebayimg.com/images/g/NCsAAOSwKxdnOhl7/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
+     }
+    ]
    }
   },
   "j-2003-skyridge-booster-display-en": {
@@ -105,7 +138,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.85,
     "targetUSD": 164.04,
-    "queriedAt": "2026-12-10T03:42:35Z",
+    "queriedAt": "2026-12-13T22:05:09Z",
     "hits": []
    }
   },
@@ -119,15 +152,15 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 40.5,
-    "queriedAt": "2026-12-10T03:42:36Z",
+    "queriedAt": "2026-12-13T22:05:10Z",
     "hits": [
      {
       "title": "Pokemon TCG Darkrai Lv.50 DP24 - Jumbo Card - MP",
       "url": "https://www.ebay.com/itm/206578549065?_skw=Darkrai+jumbo+DP24&hash=item30190a8149:g:QZkAAeSwa3NqtMLx",
       "price": 20.0,
-      "shipping": 0.0,
+      "shipping": 3.5,
       "shipUnknown": false,
-      "allIn": 20.0,
+      "allIn": 23.5,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -135,7 +168,7 @@
       "condition": "Ungraded",
       "seller": "slothxshop",
       "feedbackPct": "100.0",
-      "feedbackScore": 92,
+      "feedbackScore": 93,
       "image": "https://i.ebayimg.com/images/g/QZkAAeSwa3NqtMLx/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -168,10 +201,10 @@
      {
       "title": "Darkrai LV. 50 DP24  Pokemon Oversized Jumbo Promo",
       "url": "https://www.ebay.com/itm/307252598013?_skw=Darkrai+jumbo+DP24&hash=item4789ae94fd:g:DSYAAeSwP1pq4TGH",
-      "price": 19.99,
+      "price": 19.81,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 19.99,
+      "allIn": 19.81,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -179,7 +212,7 @@
       "condition": "Ungraded",
       "seller": "wowthatscheapca",
       "feedbackPct": "100.0",
-      "feedbackScore": 3659,
+      "feedbackScore": 3669,
       "image": "https://i.ebayimg.com/images/g/DSYAAeSwP1pq4TGH/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -196,11 +229,11 @@
    "card": {
     "productId": 211429,
     "query": "Dialga jumbo DP26",
-    "refMarketUSD": 13.95,
+    "refMarketUSD": 11.48,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 12.55,
-    "queriedAt": "2026-12-10T03:42:37Z",
+    "targetUSD": 10.33,
+    "queriedAt": "2026-12-13T22:05:11Z",
     "hits": [
      {
       "title": "Dialga Dp26 (DP Black Star Promos) Jumbo\u00a0",
@@ -216,7 +249,7 @@
       "condition": "Ungraded",
       "seller": "qscollectibles98",
       "feedbackPct": "99.8",
-      "feedbackScore": 2699,
+      "feedbackScore": 2706,
       "image": "https://i.ebayimg.com/images/g/OdkAAeSwjvNqRe8j/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -238,7 +271,7 @@
       "condition": "Ungraded",
       "seller": "andgr938",
       "feedbackPct": "100.0",
-      "feedbackScore": 195,
+      "feedbackScore": 199,
       "image": "https://i.ebayimg.com/images/g/vAYAAeSwrndqWqDT/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -259,7 +292,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 15.3,
-    "queriedAt": "2026-12-10T03:42:38Z",
+    "queriedAt": "2026-12-13T22:05:12Z",
     "hits": [
      {
       "title": "Pokemon JUMBO Palkia LV.67 #DP27 Diamond & Pearl Black Star Holofoil Promo",
@@ -275,7 +308,7 @@
       "condition": "Ungraded",
       "seller": "gvillar08",
       "feedbackPct": "100.0",
-      "feedbackScore": 1142,
+      "feedbackScore": 1145,
       "image": "https://i.ebayimg.com/images/g/Re4AAeSw7Vdq47wk/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -286,10 +319,10 @@
      {
       "title": "Pokemon - Promo - Jumbo Palkia #DP27 (HP)",
       "url": "https://www.ebay.com/itm/235777611927?_skw=Palkia+jumbo+DP27&hash=item36e570d897:g:YHEAAOSw3ThnBYPY",
-      "price": 5.61,
+      "price": 5.56,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 5.61,
+      "allIn": 5.56,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -297,7 +330,7 @@
       "condition": "Ungraded",
       "seller": "dnccollectables",
       "feedbackPct": "100.0",
-      "feedbackScore": 577,
+      "feedbackScore": 581,
       "image": "https://i.ebayimg.com/images/g/YHEAAOSw3ThnBYPY/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -318,14 +351,14 @@
       "itemEndDate": null,
       "condition": "Ungraded",
       "seller": "johnryan11",
-      "feedbackPct": "97.2",
-      "feedbackScore": 205,
+      "feedbackPct": "97.3",
+      "feedbackScore": 207,
       "image": "https://i.ebayimg.com/images/g/OHAAAeSwDC9nyaat/s-l225.jpg",
       "risk": {
        "score": 8,
        "band": "low",
        "flags": [
-        "feedback +8: 97.2% positive feedback"
+        "feedback +8: 97.3% positive feedback"
        ]
       }
      }
@@ -342,7 +375,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 55.07,
-    "queriedAt": "2026-12-10T03:42:39Z",
+    "queriedAt": "2026-12-13T22:05:13Z",
     "hits": [
      {
       "title": "Arceus - (DP Black Star Promos) DP50 Jumbo Cards Holo",
@@ -358,7 +391,7 @@
       "condition": "Ungraded",
       "seller": "ohiovideogames",
       "feedbackPct": "99.2",
-      "feedbackScore": 11956,
+      "feedbackScore": 11971,
       "image": "https://i.ebayimg.com/images/g/6YsAAeSwJr1pZXSr/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -391,10 +424,10 @@
      {
       "title": "JUMBO - Arceus (DP Black Star Promos) Promo Jumbo Cards DP50",
       "url": "https://www.ebay.com/itm/840200262593?_skw=Arceus+jumbo+DP50&hash=itemc39fd693c1:g:rB4AAeSwwTtrFtEr",
-      "price": 24.55,
+      "price": 24.33,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 24.55,
+      "allIn": 24.33,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -402,7 +435,7 @@
       "condition": "Ungraded",
       "seller": "jstrcollects",
       "feedbackPct": "100.0",
-      "feedbackScore": 2304,
+      "feedbackScore": 2320,
       "image": "https://i.ebayimg.com/images/g/rB4AAeSwwTtrFtEr/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -423,15 +456,15 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 89.87,
-    "queriedAt": "2026-12-10T03:42:40Z",
+    "queriedAt": "2026-12-13T22:05:14Z",
     "hits": [
      {
       "title": "JUMBO - Darkrai & Cresselia Legend - 99/102 & 100/102 Promo Jumbo Cards",
       "url": "https://www.ebay.com/itm/840200262587?_skw=Darkrai+%26+Cresselia+Legend+jumbo+99%2F102+%26+100%2F102&hash=itemc39fd693bb:g:CJkAAeSwueNrFtEn",
-      "price": 56.13,
+      "price": 55.62,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 56.13,
+      "allIn": 55.62,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -439,7 +472,7 @@
       "condition": "Ungraded",
       "seller": "jstrcollects",
       "feedbackPct": "100.0",
-      "feedbackScore": 2304,
+      "feedbackScore": 2320,
       "image": "https://i.ebayimg.com/images/g/CJkAAeSwueNrFtEn/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -456,7 +489,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.85,
     "targetUSD": 254.99,
-    "queriedAt": "2026-12-10T03:42:40Z",
+    "queriedAt": "2026-12-13T22:05:15Z",
     "hits": []
    }
   },
@@ -470,31 +503,8 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 49.46,
-    "queriedAt": "2026-12-10T03:42:41Z",
-    "hits": [
-     {
-      "title": "______'s Oshawott N/A Pokemon TCG Jumbo Cards MP",
-      "url": "https://www.ebay.com/itm/377539825283?_skw=______%27s+Oshawott+jumbo&hash=item57e7208e83:g:veAAAeSwhp5qwFP5",
-      "price": 49.08,
-      "shipping": null,
-      "shipUnknown": true,
-      "allIn": 49.08,
-      "underTarget": true,
-      "auction": false,
-      "bids": null,
-      "itemEndDate": null,
-      "condition": "Ungraded",
-      "seller": "yizzh-43",
-      "feedbackPct": "100.0",
-      "feedbackScore": 657,
-      "image": "https://i.ebayimg.com/images/g/veAAAeSwhp5qwFP5/s-l225.jpg",
-      "risk": {
-       "score": 0,
-       "band": "low",
-       "flags": []
-      }
-     }
-    ]
+    "queriedAt": "2026-12-13T22:05:16Z",
+    "hits": []
    }
   },
   "j-2011-super-snivy-box-en": {
@@ -507,7 +517,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 45.67,
-    "queriedAt": "2026-12-10T03:42:43Z",
+    "queriedAt": "2026-12-13T22:05:18Z",
     "hits": [
      {
       "title": "JUMBO ___\u2019s Snivy BW Promo LP - Pokemon TCG",
@@ -523,7 +533,7 @@
       "condition": "Ungraded",
       "seller": "reuniclusfan",
       "feedbackPct": "100.0",
-      "feedbackScore": 56,
+      "feedbackScore": 64,
       "image": "https://i.ebayimg.com/images/g/cp4AAeSwaXZrBLKz/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -562,19 +572,19 @@
    "card": {
     "productId": 211419,
     "query": "______'s Tepig jumbo",
-    "refMarketUSD": 46.67,
+    "refMarketUSD": 46.5,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 42.0,
-    "queriedAt": "2026-12-10T03:42:44Z",
+    "targetUSD": 41.85,
+    "queriedAt": "2026-12-13T22:05:18Z",
     "hits": [
      {
       "title": "______\u2018s Terrific Tepig Box Jumbo Oversized Promo Pok\u00e9mon Card Lenticular LP",
       "url": "https://www.ebay.com/itm/317893657363?_skw=______%27s+Tepig+jumbo&hash=item4a03f04313:g:27gAAeSwz0BpjfQJ",
-      "price": 29.6,
+      "price": 29.35,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 29.6,
+      "allIn": 29.35,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -621,11 +631,11 @@
    "card": {
     "productId": 211457,
     "query": "Keldeo EX jumbo 49/99",
-    "refMarketUSD": 16.95,
+    "refMarketUSD": 13.95,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 15.25,
-    "queriedAt": "2026-12-10T03:42:45Z",
+    "targetUSD": 12.55,
+    "queriedAt": "2026-12-13T22:05:20Z",
     "hits": [
      {
       "title": "Keldeo EX - 49/99 Holo Promo Jumbo Cards 049/099 NM",
@@ -640,14 +650,14 @@
       "itemEndDate": null,
       "condition": "Ungraded",
       "seller": "techtcgreal",
-      "feedbackPct": "97.4",
-      "feedbackScore": 186,
+      "feedbackPct": "97.5",
+      "feedbackScore": 189,
       "image": "https://i.ebayimg.com/images/g/racAAeSwJg5qMs4E/s-l225.jpg",
       "risk": {
        "score": 8,
        "band": "low",
        "flags": [
-        "feedback +8: 97.4% positive feedback"
+        "feedback +8: 97.5% positive feedback"
        ]
       }
      }
@@ -664,7 +674,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 26.5,
-    "queriedAt": "2026-12-10T03:42:46Z",
+    "queriedAt": "2026-12-13T22:05:21Z",
     "hits": [
      {
       "title": "Mewtwo EX - 54/99 Holo Promo Jumbo Cards 054/099 MP",
@@ -680,7 +690,7 @@
       "condition": "Ungraded",
       "seller": "midnightfangcollectibles",
       "feedbackPct": "100.0",
-      "feedbackScore": 893,
+      "feedbackScore": 889,
       "image": "https://i.ebayimg.com/images/g/F3YAAeSwGjJqa8L9/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -702,7 +712,7 @@
       "condition": "Ungraded",
       "seller": "1stfloorauctions",
       "feedbackPct": "100.0",
-      "feedbackScore": 5524,
+      "feedbackScore": 5578,
       "image": "https://i.ebayimg.com/images/g/2JYAAeSweA9q-oz4/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -713,10 +723,10 @@
      {
       "title": "Mewtwo EX - JUMBO Pokemon Card - Next Destinies 54/99 Black White - Ungraded",
       "url": "https://www.ebay.com/itm/267189294319?_skw=Mewtwo+EX+jumbo+54%2F99&hash=item3e35b914ef:g:mQsAAOSwD6Bn1Kw3",
-      "price": 7.72,
-      "shipping": 17.54,
+      "price": 7.65,
+      "shipping": 17.38,
       "shipUnknown": false,
-      "allIn": 25.26,
+      "allIn": 25.03,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -745,7 +755,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 28.35,
-    "queriedAt": "2026-12-10T03:42:46Z",
+    "queriedAt": "2026-12-13T22:05:21Z",
     "hits": [
      {
       "title": "MP Pok\u00e9mon TCG Deoxys EX Holo Rare Card 53/116 JUMBO Pokemon Card",
@@ -761,7 +771,7 @@
       "condition": "Ungraded",
       "seller": "sgtnorris",
       "feedbackPct": "99.9",
-      "feedbackScore": 11912,
+      "feedbackScore": 11928,
       "image": "https://i.ebayimg.com/images/g/KHgAAeSwZPBqmJsd/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -783,7 +793,7 @@
       "condition": "Ungraded",
       "seller": "1stfloorauctions",
       "feedbackPct": "100.0",
-      "feedbackScore": 5524,
+      "feedbackScore": 5578,
       "image": "https://i.ebayimg.com/images/g/jgYAAeSwcrJq-oyc/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -792,21 +802,21 @@
       }
      },
      {
-      "title": "Deoxys EX 53/116 JUMBO Oversized Plasma Freeze Promo Pokemon TCG LP",
-      "url": "https://www.ebay.com/itm/920195587776?_skw=Deoxys+EX+jumbo+53%2F116&hash=itemd63fee5ec0:g:hucAAeSw5qVrCy-i",
-      "price": 29.99,
-      "shipping": 0.0,
+      "title": "maxi card POKEMON JUMBO FOIL DEOXYS EX 53/116",
+      "url": "https://www.ebay.com/itm/164208788136?_skw=Deoxys+EX+jumbo+53%2F116&hash=item263b9b42a8:g:GaEAAOSwiuVew6KI",
+      "price": 5.28,
+      "shipping": 24.7,
       "shipUnknown": false,
-      "allIn": 29.99,
+      "allIn": 29.98,
       "underTarget": false,
       "auction": false,
       "bids": null,
       "itemEndDate": null,
-      "condition": "Ungraded",
-      "seller": "infiniflips",
-      "feedbackPct": "99.7",
-      "feedbackScore": 2046,
-      "image": "https://i.ebayimg.com/images/g/hucAAeSw5qVrCy-i/s-l225.jpg",
+      "condition": "Nuovo",
+      "seller": "fumettopolis",
+      "feedbackPct": "99.8",
+      "feedbackScore": 67957,
+      "image": "https://i.ebayimg.com/images/g/GaEAAOSwiuVew6KI/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -826,8 +836,31 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 26.73,
-    "queriedAt": "2026-12-10T03:42:47Z",
-    "hits": []
+    "queriedAt": "2026-12-13T22:05:22Z",
+    "hits": [
+     {
+      "title": "2013 Pok\u00e9mon Darkrai BW73 Black & White Promo Full Art JUMBO CARD ",
+      "url": "https://www.ebay.com/itm/257887207940?_skw=Darkrai+jumbo+BW73&hash=item3c0b468204:g:n9wAAeSwnKNrFLF5",
+      "price": 29.99,
+      "shipping": null,
+      "shipUnknown": true,
+      "allIn": 29.99,
+      "underTarget": false,
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
+      "condition": "Ungraded",
+      "seller": "lotsofweridstuff",
+      "feedbackPct": "100.0",
+      "feedbackScore": 364,
+      "image": "https://i.ebayimg.com/images/g/n9wAAeSwnKNrFLF5/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
+     }
+    ]
    }
   },
   "j-2014-charizard-ex-box-en": {
@@ -840,15 +873,15 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 14.4,
-    "queriedAt": "2026-12-10T03:42:48Z",
+    "queriedAt": "2026-12-13T22:05:23Z",
     "hits": [
      {
       "title": "JUMBO OVERSIZED Charizard EX (XY17) - Pokemon Card - HP",
       "url": "https://www.ebay.com/itm/165928496819?_skw=Charizard+EX+jumbo+XY17&hash=item26a21beeb3:g:46UAAOSwk8Bj40~5",
-      "price": 12.96,
-      "shipping": 1.05,
+      "price": 12.84,
+      "shipping": 1.04,
       "shipUnknown": false,
-      "allIn": 14.01,
+      "allIn": 13.88,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -856,7 +889,7 @@
       "condition": "Ungraded",
       "seller": "porkercon",
       "feedbackPct": "99.2",
-      "feedbackScore": 10416,
+      "feedbackScore": 10417,
       "image": "https://i.ebayimg.com/images/g/46UAAOSwk8Bj40~5/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -900,7 +933,7 @@
       "condition": "Ungraded",
       "seller": "sdgcollectibles",
       "feedbackPct": "100.0",
-      "feedbackScore": 899,
+      "feedbackScore": 900,
       "image": "https://i.ebayimg.com/images/g/n0MAAeSwQrJpD2G0/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -921,7 +954,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 6.31,
-    "queriedAt": "2026-12-10T03:42:48Z",
+    "queriedAt": "2026-12-13T22:05:24Z",
     "hits": [
      {
       "title": "Garchomp EX XY09 - XY Black Star Promo - Promo Jumbo Cards",
@@ -937,7 +970,7 @@
       "condition": "Ungraded",
       "seller": "pokemonfrommichigan",
       "feedbackPct": "100.0",
-      "feedbackScore": 830,
+      "feedbackScore": 834,
       "image": "https://i.ebayimg.com/images/g/FJ8AAeSwbiNqfMvI/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -983,7 +1016,7 @@
       "condition": "Ungraded",
       "seller": "reblan25",
       "feedbackPct": "99.9",
-      "feedbackScore": 3342,
+      "feedbackScore": 3360,
       "image": "https://i.ebayimg.com/images/g/RZgAAeSwcM9p-loE/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1004,7 +1037,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 31.44,
-    "queriedAt": "2026-12-10T03:42:49Z",
+    "queriedAt": "2026-12-13T22:05:25Z",
     "hits": [
      {
       "title": "JUMBO Primal Groudon EX Oversized Promo Primal Clash 86/160 2014 Pok\u00e9mon HP",
@@ -1020,7 +1053,7 @@
       "condition": "Ungraded",
       "seller": "jumbovault",
       "feedbackPct": "99.9",
-      "feedbackScore": 4358,
+      "feedbackScore": 4375,
       "image": "https://i.ebayimg.com/images/g/e6oAAeSwx-RpuGy8/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1042,7 +1075,7 @@
       "condition": "Ungraded",
       "seller": "ryanscardvault",
       "feedbackPct": "100.0",
-      "feedbackScore": 1488,
+      "feedbackScore": 1497,
       "image": "https://i.ebayimg.com/images/g/SrgAAeSwYHhqsFlI/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1064,7 +1097,7 @@
       "condition": "Ungraded",
       "seller": "b.d.e_cards_and_games",
       "feedbackPct": "100.0",
-      "feedbackScore": 114,
+      "feedbackScore": 117,
       "image": "https://i.ebayimg.com/images/g/uW8AAeSwUtpq~liX/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1081,30 +1114,8 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 46.84,
-    "queriedAt": "2026-12-10T03:42:50Z",
+    "queriedAt": "2026-12-13T22:05:25Z",
     "hits": [
-     {
-      "title": "Primal Kyogre EX 55/160 Pok\u00e9mon JUMBO 2014 Oversized Promo Card MP",
-      "url": "https://www.ebay.com/itm/820447127516?_skw=Primal+Kyogre+EX+jumbo+55%2F160&hash=itembf0675a7dc:g:yMUAAeSwauFrFjQ3",
-      "price": 19.99,
-      "shipping": 0.0,
-      "shipUnknown": false,
-      "allIn": 19.99,
-      "underTarget": true,
-      "auction": false,
-      "bids": null,
-      "itemEndDate": null,
-      "condition": "Ungraded",
-      "seller": "ryanscardvault",
-      "feedbackPct": "100.0",
-      "feedbackScore": 1488,
-      "image": "https://i.ebayimg.com/images/g/yMUAAeSwauFrFjQ3/s-l225.jpg",
-      "risk": {
-       "score": 0,
-       "band": "low",
-       "flags": []
-      }
-     },
      {
       "title": "Pok\u00e9mon TCG Primal Kyogre EX Full Art Holo Card Ultra Rare 55/160 JUMBO",
       "url": "https://www.ebay.com/itm/206753779050?_skw=Primal+Kyogre+EX+jumbo+55%2F160&hash=item30237c4d6a:g:tNsAAeSwh95rFw1B",
@@ -1119,7 +1130,7 @@
       "condition": "Ungraded",
       "seller": "obesetoblessed_9",
       "feedbackPct": "99.4",
-      "feedbackScore": 1318,
+      "feedbackScore": 1320,
       "image": "https://i.ebayimg.com/images/g/tNsAAeSwh95rFw1B/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1141,8 +1152,30 @@
       "condition": "Ungraded",
       "seller": "poseidenvault",
       "feedbackPct": "99.1",
-      "feedbackScore": 347,
+      "feedbackScore": 353,
       "image": "https://i.ebayimg.com/images/g/Nr0AAeSwROhqZF5D/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
+     },
+     {
+      "title": "Primal Kyogre EX JUMBO 55/160 XY Primal Clash Oversized Pokemon Card HOLO PLAYED",
+      "url": "https://www.ebay.com/itm/157677894967?_skw=Primal+Kyogre+EX+jumbo+55%2F160&hash=item24b655bd37:g:xSIAAeSwtkBpjhH8",
+      "price": 27.02,
+      "shipping": 18.09,
+      "shipUnknown": false,
+      "allIn": 45.11,
+      "underTarget": true,
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
+      "condition": "Ungraded",
+      "seller": "whiteflame23",
+      "feedbackPct": "100.0",
+      "feedbackScore": 3640,
+      "image": "https://i.ebayimg.com/images/g/xSIAAeSwtkBpjhH8/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -1162,7 +1195,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 8.97,
-    "queriedAt": "2026-12-10T03:42:50Z",
+    "queriedAt": "2026-12-13T22:05:26Z",
     "hits": [
      {
       "title": "JUMBO Krookodile EX Oversized Card 2014 XY25 Promo Pokemon MP",
@@ -1178,7 +1211,7 @@
       "condition": "Ungraded",
       "seller": "jumbovault",
       "feedbackPct": "99.9",
-      "feedbackScore": 4358,
+      "feedbackScore": 4375,
       "image": "https://i.ebayimg.com/images/g/lLEAAeSwBf9puGyG/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1200,7 +1233,7 @@
       "condition": "Ungraded",
       "seller": "thevandras",
       "feedbackPct": "99.5",
-      "feedbackScore": 414,
+      "feedbackScore": 415,
       "image": "https://i.ebayimg.com/images/g/q2kAAeSwlZ9pcrGS/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1243,7 +1276,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 16.11,
-    "queriedAt": "2026-12-10T03:42:51Z",
+    "queriedAt": "2026-12-13T22:05:27Z",
     "hits": [
      {
       "title": "M Metagross EX XY35 Jumbo Cards Holo",
@@ -1281,7 +1314,7 @@
       "condition": "Ungraded",
       "seller": "iworld-co",
       "feedbackPct": "100.0",
-      "feedbackScore": 17178,
+      "feedbackScore": 17182,
       "image": "https://i.ebayimg.com/images/g/mFcAAeSwIwtq-eQD/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1303,7 +1336,7 @@
       "condition": "Ungraded",
       "seller": "toysyndicate",
       "feedbackPct": "99.6",
-      "feedbackScore": 4711,
+      "feedbackScore": 4724,
       "image": "https://i.ebayimg.com/images/g/9qkAAeSw~vdqmzfU/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1324,15 +1357,15 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 53.99,
-    "queriedAt": "2026-12-10T03:42:52Z",
+    "queriedAt": "2026-12-13T22:05:28Z",
     "hits": [
      {
       "title": "Pokemon - Jumbo (Oversized) 2014 Black Star Promo XY06 Yveltal",
       "url": "https://www.ebay.com/itm/167843371119?_skw=Yveltal+jumbo+XY06&hash=item27143e986f:g:1nQAAeSwwfdo5Qw6",
-      "price": 11.06,
+      "price": 10.98,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 11.06,
+      "allIn": 10.98,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -1351,10 +1384,10 @@
      {
       "title": "Pok\u00e9mon TCG Card - Yveltal (XY06) - Jumbo/Oversized Promo Holo",
       "url": "https://www.ebay.com/itm/880024789841?_skw=Yveltal+jumbo+XY06&hash=itemcce590a351:g:VU8AAeSwvXhq017H",
-      "price": 11.65,
+      "price": 11.57,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 11.65,
+      "allIn": 11.57,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -1362,7 +1395,7 @@
       "condition": "Ungraded",
       "seller": "madinah6",
       "feedbackPct": "100.0",
-      "feedbackScore": 839,
+      "feedbackScore": 840,
       "image": "https://i.ebayimg.com/images/g/VU8AAeSwvXhq017H/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1373,10 +1406,10 @@
      {
       "title": "Pok\u00e9mon TCG Yveltal XY06 Black Star Promo Holo Basic English 2014. Jumbo card",
       "url": "https://www.ebay.com/itm/407313260117?_skw=Yveltal+jumbo+XY06&hash=item5ed5c31e55:g:FPwAAeSwY-Fq3Jos",
-      "price": 13.02,
+      "price": 12.92,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 13.02,
+      "allIn": 12.92,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -1384,7 +1417,7 @@
       "condition": "Ungraded",
       "seller": "jacquta_4383",
       "feedbackPct": "100.0",
-      "feedbackScore": 110,
+      "feedbackScore": 116,
       "image": "https://i.ebayimg.com/images/g/FPwAAeSwY-Fq3Jos/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1405,7 +1438,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 10.62,
-    "queriedAt": "2026-12-10T03:42:53Z",
+    "queriedAt": "2026-12-13T22:05:29Z",
     "hits": [
      {
       "title": "Flygon EX XY61 Black Star Promo Oversized Jumbo Pokemon TCG Card ",
@@ -1421,7 +1454,7 @@
       "condition": "Ungraded",
       "seller": "kyle484848",
       "feedbackPct": "100.0",
-      "feedbackScore": 61,
+      "feedbackScore": 62,
       "image": "https://i.ebayimg.com/images/g/fiQAAeSwrIBpwdhI/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1443,7 +1476,7 @@
       "condition": "Ungraded",
       "seller": "goingbrokecollectibles",
       "feedbackPct": "100.0",
-      "feedbackScore": 3991,
+      "feedbackScore": 3997,
       "image": "https://i.ebayimg.com/images/g/lS0AAeSwKZRq9R8X/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1465,7 +1498,7 @@
       "condition": "Ungraded",
       "seller": "qualitysingles35",
       "feedbackPct": "100.0",
-      "feedbackScore": 911,
+      "feedbackScore": 914,
       "image": "https://i.ebayimg.com/images/g/Kr4AAeSwAPJpnHy1/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1486,7 +1519,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 6.06,
-    "queriedAt": "2026-12-10T03:42:53Z",
+    "queriedAt": "2026-12-13T22:05:30Z",
     "hits": [
      {
       "title": "Gallade EX (XY Black Star Promo) (Jumbo Card) - Artist PLANETA Holo XY45 HP",
@@ -1502,7 +1535,7 @@
       "condition": "Ungraded",
       "seller": "sleevethechaos",
       "feedbackPct": "100.0",
-      "feedbackScore": 3614,
+      "feedbackScore": 3629,
       "image": "https://i.ebayimg.com/images/g/PngAAeSwkg5qoImi/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1524,7 +1557,7 @@
       "condition": "Ungraded",
       "seller": "gearscape",
       "feedbackPct": "99.8",
-      "feedbackScore": 2490,
+      "feedbackScore": 2502,
       "image": "https://i.ebayimg.com/images/g/49YAAeSw8n5qOsnQ/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1546,7 +1579,7 @@
       "condition": "Ungraded",
       "seller": "gearscape",
       "feedbackPct": "99.8",
-      "feedbackScore": 2490,
+      "feedbackScore": 2502,
       "image": "https://i.ebayimg.com/images/g/SNEAAeSwbqtqOtBS/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1563,11 +1596,11 @@
    "card": {
     "productId": 106207,
     "query": "M Absol EX jumbo XY63",
-    "refMarketUSD": 12.22,
+    "refMarketUSD": 12.23,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 11.0,
-    "queriedAt": "2026-12-10T03:42:54Z",
+    "targetUSD": 11.01,
+    "queriedAt": "2026-12-13T22:05:30Z",
     "hits": [
      {
       "title": "JUMBO M Absol EX XY63 - Pok\u00e9mon Black Star Promo - MP/HP",
@@ -1594,10 +1627,10 @@
      {
       "title": "M Absol Ex XY63 JUMBO Oversized Pok\u00e9mon Card LP/NM",
       "url": "https://www.ebay.com/itm/358239334658?_skw=M+Absol+EX+jumbo+XY63&hash=item5368ba7102:g:JbEAAeSwG8RpmJ9j",
-      "price": 9.59,
+      "price": 8.99,
       "shipping": 0.0,
       "shipUnknown": false,
-      "allIn": 9.59,
+      "allIn": 8.99,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -1605,7 +1638,7 @@
       "condition": "Ungraded",
       "seller": "ryanscardvault",
       "feedbackPct": "100.0",
-      "feedbackScore": 1488,
+      "feedbackScore": 1497,
       "image": "https://i.ebayimg.com/images/g/JbEAAeSwG8RpmJ9j/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1627,7 +1660,7 @@
       "condition": "Ungraded",
       "seller": "kingkantotcg",
       "feedbackPct": "100.0",
-      "feedbackScore": 397,
+      "feedbackScore": 400,
       "image": "https://i.ebayimg.com/images/g/Y-YAAeSwhLdq-8wI/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1648,15 +1681,15 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 23.37,
-    "queriedAt": "2026-12-11T06:11:12Z",
+    "queriedAt": "2026-12-13T22:05:32Z",
     "hits": [
      {
       "title": "M Blaziken EX XY86 Pokemon Oversized Jumbo Card Small Crimp",
       "url": "https://www.ebay.com/itm/307111889136?_skw=M+Blaziken+EX+jumbo+XY86&hash=item47814b88f0:g:tcMAAeSwnu5qdTu5",
-      "price": 13.65,
+      "price": 13.66,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 13.65,
+      "allIn": 13.66,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -1664,7 +1697,7 @@
       "condition": "Ungraded",
       "seller": "wowthatscheapca",
       "feedbackPct": "100.0",
-      "feedbackScore": 3663,
+      "feedbackScore": 3669,
       "image": "https://i.ebayimg.com/images/g/tcMAAeSwnu5qdTu5/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1708,7 +1741,7 @@
       "condition": "Ungraded",
       "seller": "cosmiccards713",
       "feedbackPct": "100.0",
-      "feedbackScore": 174,
+      "feedbackScore": 190,
       "image": "https://i.ebayimg.com/images/g/TXoAAeSwSitrBjRr/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1729,7 +1762,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 13.47,
-    "queriedAt": "2026-12-11T06:11:13Z",
+    "queriedAt": "2026-12-13T22:05:32Z",
     "hits": [
      {
       "title": "Pok\u00e9mon Mega Diancie EX XY44 JUMBO Black Star Promo Card 2015 NM - OVERSIZED",
@@ -1745,7 +1778,7 @@
       "condition": "Ungraded",
       "seller": "ryanscardvault",
       "feedbackPct": "100.0",
-      "feedbackScore": 1490,
+      "feedbackScore": 1497,
       "image": "https://i.ebayimg.com/images/g/C6AAAeSwl2dpDUIp/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1767,7 +1800,7 @@
       "condition": "Ungraded",
       "seller": "reuniclusfan",
       "feedbackPct": "100.0",
-      "feedbackScore": 60,
+      "feedbackScore": 64,
       "image": "https://i.ebayimg.com/images/g/fqUAAeSwtTFrBLG9/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1789,7 +1822,7 @@
       "condition": "Ungraded",
       "seller": "jiggyjerseys",
       "feedbackPct": "100.0",
-      "feedbackScore": 896,
+      "feedbackScore": 899,
       "image": "https://i.ebayimg.com/images/g/QukAAeSwl3ppZD1l/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1810,7 +1843,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 30.73,
-    "queriedAt": "2026-12-11T06:11:14Z",
+    "queriedAt": "2026-12-13T22:05:34Z",
     "hits": [
      {
       "title": "M Swampert EX XY87 Jumbo Cards Holo",
@@ -1826,7 +1859,7 @@
       "condition": "Ungraded",
       "seller": "b4thegrade",
       "feedbackPct": "100.0",
-      "feedbackScore": 741,
+      "feedbackScore": 743,
       "image": "https://i.ebayimg.com/images/g/fnwAAeSwripqN4h0/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1848,7 +1881,7 @@
       "condition": "Ungraded",
       "seller": "ryanscardvault",
       "feedbackPct": "100.0",
-      "feedbackScore": 1490,
+      "feedbackScore": 1497,
       "image": "https://i.ebayimg.com/images/g/B1AAAeSw6V5rAdIO/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1870,7 +1903,7 @@
       "condition": "Ungraded",
       "seller": "adroz5856",
       "feedbackPct": "99.7",
-      "feedbackScore": 650,
+      "feedbackScore": 653,
       "image": "https://i.ebayimg.com/images/g/WpkAAeSwOoxquycz/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1891,7 +1924,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 20.93,
-    "queriedAt": "2026-12-11T06:11:15Z",
+    "queriedAt": "2026-12-13T22:05:35Z",
     "hits": [
      {
       "title": "JUMBO Rayquaza ex Oversized Promo Card XY66 Full Art Holo Pokemon",
@@ -1907,7 +1940,7 @@
       "condition": "Ungraded",
       "seller": "obesetoblessed_9",
       "feedbackPct": "99.4",
-      "feedbackScore": 1318,
+      "feedbackScore": 1320,
       "image": "https://i.ebayimg.com/images/g/81kAAeSwZo1rFw7j/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1940,10 +1973,10 @@
      {
       "title": "JUMBO - Rayquaza EX Promo Jumbo Cards XY66",
       "url": "https://www.ebay.com/itm/840200262600?_skw=Rayquaza+EX+jumbo+XY66&hash=itemc39fd693c8:g:9esAAeSwxQlrFtEq",
-      "price": 13.88,
+      "price": 13.9,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 13.88,
+      "allIn": 13.9,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -1951,7 +1984,7 @@
       "condition": "Ungraded",
       "seller": "jstrcollects",
       "feedbackPct": "100.0",
-      "feedbackScore": 2311,
+      "feedbackScore": 2320,
       "image": "https://i.ebayimg.com/images/g/9esAAeSwxQlrFtEq/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -1972,7 +2005,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 16.35,
-    "queriedAt": "2026-12-11T06:11:16Z",
+    "queriedAt": "2026-12-13T22:05:35Z",
     "hits": [
      {
       "title": "Jumbo Tyrantrum EX XY70 Promo Holo - Pokemon TCG XY 2015 180 HP English",
@@ -1988,7 +2021,7 @@
       "condition": "Ungraded",
       "seller": "wiseguyrelics",
       "feedbackPct": "97.8",
-      "feedbackScore": 257,
+      "feedbackScore": 262,
       "image": "https://i.ebayimg.com/images/g/kJ4AAeSwJDhrEyAU/s-l225.jpg",
       "risk": {
        "score": 8,
@@ -2012,7 +2045,7 @@
       "condition": "Ungraded",
       "seller": "legends_lugia",
       "feedbackPct": "100.0",
-      "feedbackScore": 28079,
+      "feedbackScore": 28156,
       "image": "https://i.ebayimg.com/images/g/GJkAAeSwcXdqUcQ2/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2034,7 +2067,7 @@
       "condition": "Ungraded",
       "seller": "ohiovideogames",
       "feedbackPct": "99.2",
-      "feedbackScore": 11959,
+      "feedbackScore": 11971,
       "image": "https://i.ebayimg.com/images/g/LdkAAeSwC4lpZ97O/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2055,7 +2088,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.8,
     "targetUSD": 358.38,
-    "queriedAt": "2026-12-11T06:11:16Z",
+    "queriedAt": "2026-12-13T22:05:36Z",
     "hits": [
      {
       "title": "2016 Pokemon Lunala 1.5\" Pin From Alola Collection Box Official TCG Accessory",
@@ -2070,31 +2103,9 @@
       "itemEndDate": null,
       "condition": "Used",
       "seller": "thebargainpug",
-      "feedbackPct": "99.9",
-      "feedbackScore": 8693,
+      "feedbackPct": "100.0",
+      "feedbackScore": 8727,
       "image": "https://i.ebayimg.com/images/g/A94AAeSwG2hqR7C~/s-l225.jpg",
-      "risk": {
-       "score": 0,
-       "band": "low",
-       "flags": []
-      }
-     },
-     {
-      "title": "POKEMON 2016 XY ALOLA LUNALA FIGURE COLLECTION BOX SEALED BREAKPOINT EVOLUTIONS",
-      "url": "https://www.ebay.com/itm/257889482158?_skw=Alola+Collection+%5BLunala%5D&hash=item3c0b6935ae:g:sX0AAeSwkjlrBh2j",
-      "price": 380.0,
-      "shipping": 0.0,
-      "shipUnknown": false,
-      "allIn": 380.0,
-      "underTarget": false,
-      "auction": true,
-      "bids": 2,
-      "itemEndDate": "2026-12-13T02:00:00.000Z",
-      "condition": "New/Factory Sealed",
-      "seller": "nichiki",
-      "feedbackPct": "99.9",
-      "feedbackScore": 5414,
-      "image": "https://i.ebayimg.com/images/g/sX0AAeSwkjlrBh2j/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -2115,7 +2126,7 @@
       "condition": "Used",
       "seller": "pincredible_pin",
       "feedbackPct": "100.0",
-      "feedbackScore": 3238,
+      "feedbackScore": 3251,
       "image": "https://i.ebayimg.com/images/g/mKcAAOSw9W5nniJZ/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2136,15 +2147,15 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.8,
     "targetUSD": 359.98,
-    "queriedAt": "2026-12-11T06:11:17Z",
+    "queriedAt": "2026-12-13T22:05:37Z",
     "hits": [
      {
       "title": "Pok\u00e9mon Official Solgaleo Sun & Moon Alola Collection Pin 2016",
       "url": "https://www.ebay.com/itm/187119706197?_skw=Alola+Collection+%5BSolgaleo%5D&hash=item2b91342055:g:j0AAAeSwWQ5n8tpG",
-      "price": 13.88,
+      "price": 13.9,
       "shipping": 5.56,
       "shipUnknown": false,
-      "allIn": 19.44,
+      "allIn": 19.46,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -2169,7 +2180,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 4.67,
-    "queriedAt": "2026-12-11T06:11:18Z",
+    "queriedAt": "2026-12-13T22:05:37Z",
     "hits": [
      {
       "title": "Pok\u00e9mon Solgaleo GX JUMBO 89/149 LP Holofoil English",
@@ -2185,7 +2196,7 @@
       "condition": "Ungraded",
       "seller": "newxon",
       "feedbackPct": "99.9",
-      "feedbackScore": 26091,
+      "feedbackScore": 26107,
       "image": "https://i.ebayimg.com/images/g/hXYAAeSwnn9qPVDP/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2207,7 +2218,7 @@
       "condition": "Ungraded",
       "seller": "mrwallstsilver",
       "feedbackPct": "99.6",
-      "feedbackScore": 2513,
+      "feedbackScore": 2518,
       "image": "https://i.ebayimg.com/images/g/z2MAAOSwrHliQ1Dm/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2229,7 +2240,7 @@
       "condition": "Ungraded",
       "seller": "farmershawncollectables",
       "feedbackPct": "100.0",
-      "feedbackScore": 1101,
+      "feedbackScore": 1103,
       "image": "https://i.ebayimg.com/images/g/W~8AAeSw4oNqaVY9/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2246,11 +2257,11 @@
    "card": {
     "productId": 141939,
     "query": "Ash-Greninja EX jumbo XY133",
-    "refMarketUSD": 12.36,
+    "refMarketUSD": 12.08,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 11.12,
-    "queriedAt": "2026-12-11T06:11:19Z",
+    "targetUSD": 10.87,
+    "queriedAt": "2026-12-13T22:05:38Z",
     "hits": [
      {
       "title": "Jumbo Pokemon Co. Ash-Greninja EX XY133 XY Holo Promo 170 HP Ninja Blade 130",
@@ -2277,10 +2288,10 @@
      {
       "title": "Ash-Greninja EX - (XY Black Star Promos) Holo Promo XY133 Jumbo Cards",
       "url": "https://www.ebay.com/itm/287418573154?_skw=Ash-Greninja+EX+jumbo+XY133&hash=item42eb7b6162:g:Z18AAeSw1WNqPWvX",
-      "price": 9.03,
+      "price": 9.04,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 9.03,
+      "allIn": 9.04,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -2288,7 +2299,7 @@
       "condition": "Ungraded",
       "seller": "funcollectables",
       "feedbackPct": "99.9",
-      "feedbackScore": 3138,
+      "feedbackScore": 3159,
       "image": "https://i.ebayimg.com/images/g/Z18AAeSw1WNqPWvX/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2331,7 +2342,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 16.16,
-    "queriedAt": "2026-12-11T06:11:19Z",
+    "queriedAt": "2026-12-13T22:05:39Z",
     "hits": [
      {
       "title": "Pok\u00e9mon TCG Aurorus EX Black Star Promos Holo Card XY102 Oversized Jumbo  NM",
@@ -2369,7 +2380,7 @@
       "condition": "Ungraded",
       "seller": "ryanscardvault",
       "feedbackPct": "100.0",
-      "feedbackScore": 1490,
+      "feedbackScore": 1497,
       "image": "https://i.ebayimg.com/images/g/-J0AAeSwl1FrFjRL/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2391,7 +2402,7 @@
       "condition": "Ungraded",
       "seller": "cardrushinc",
       "feedbackPct": "99.7",
-      "feedbackScore": 146742,
+      "feedbackScore": 146762,
       "image": "https://i.ebayimg.com/images/g/y9oAAOSwHbleH6sf/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2412,15 +2423,15 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 10.06,
-    "queriedAt": "2026-12-11T06:11:20Z",
+    "queriedAt": "2026-12-13T22:05:40Z",
     "hits": [
      {
       "title": "Empoleon Break XY134 - Pokemon Oversized Jumbo Card",
       "url": "https://www.ebay.com/itm/306832280469?_skw=Empoleon+BREAK+jumbo+XY134&hash=item4770a10b95:g:FKUAAeSwcRRpvLFQ",
-      "price": 6.94,
+      "price": 6.95,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 6.94,
+      "allIn": 6.95,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -2428,7 +2439,7 @@
       "condition": "Ungraded",
       "seller": "wowthatscheapca",
       "feedbackPct": "100.0",
-      "feedbackScore": 3663,
+      "feedbackScore": 3669,
       "image": "https://i.ebayimg.com/images/g/FKUAAeSwcRRpvLFQ/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2439,10 +2450,10 @@
      {
       "title": "Empoleon BREAK XY134 Black Star Promo Ultra Rare Jumbo HP",
       "url": "https://www.ebay.com/itm/196653211836?_skw=Empoleon+BREAK+jumbo+XY134&hash=item2dc971e0bc:g:0bUAAOSw~1Fm7Pgv",
-      "price": 9.95,
+      "price": 9.96,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 9.95,
+      "allIn": 9.96,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -2471,7 +2482,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 16.28,
-    "queriedAt": "2026-12-11T06:11:22Z",
+    "queriedAt": "2026-12-13T22:05:41Z",
     "hits": [
      {
       "title": "Pokemon Ho-Oh BREAK XY154 Jumbo Oversized Holo Black Star Promo W/ Top Loader!",
@@ -2487,30 +2498,8 @@
       "condition": "Ungraded",
       "seller": "tourhopefull26",
       "feedbackPct": "100.0",
-      "feedbackScore": 815,
+      "feedbackScore": 829,
       "image": "https://i.ebayimg.com/images/g/uqoAAeSw-Hdq~nS1/s-l225.jpg",
-      "risk": {
-       "score": 0,
-       "band": "low",
-       "flags": []
-      }
-     },
-     {
-      "title": "Ho-Oh BREAK - (XY Black Star Promo) XY154 Jumbo Cards Holo",
-      "url": "https://www.ebay.com/itm/406998427783?_skw=Ho-Oh+BREAK+jumbo+XY154&hash=item5ec2ff2887:g:CWkAAeSwhhBqLcDu",
-      "price": 17.0,
-      "shipping": null,
-      "shipUnknown": true,
-      "allIn": 17.0,
-      "underTarget": false,
-      "auction": false,
-      "bids": null,
-      "itemEndDate": null,
-      "condition": "Ungraded",
-      "seller": "titanw3",
-      "feedbackPct": "98.7",
-      "feedbackScore": 134,
-      "image": "https://i.ebayimg.com/images/g/CWkAAeSwhhBqLcDu/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -2531,8 +2520,30 @@
       "condition": "Ungraded",
       "seller": "cosmiccards713",
       "feedbackPct": "100.0",
-      "feedbackScore": 174,
+      "feedbackScore": 190,
       "image": "https://i.ebayimg.com/images/g/jP0AAeSw2qdrBjWN/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
+     },
+     {
+      "title": "Ho-Oh BREAK - (XY Black Star Promo) XY154 Jumbo Cards Holo",
+      "url": "https://www.ebay.com/itm/406998427783?_skw=Ho-Oh+BREAK+jumbo+XY154&hash=item5ec2ff2887:g:CWkAAeSwhhBqLcDu",
+      "price": 17.0,
+      "shipping": null,
+      "shipUnknown": true,
+      "allIn": 17.0,
+      "underTarget": false,
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
+      "condition": "Ungraded",
+      "seller": "titanw3",
+      "feedbackPct": "98.7",
+      "feedbackScore": 135,
+      "image": "https://i.ebayimg.com/images/g/CWkAAeSwhhBqLcDu/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -2552,7 +2563,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.8,
     "targetUSD": 285.52,
-    "queriedAt": "2026-12-11T06:11:23Z",
+    "queriedAt": "2026-12-13T22:05:42Z",
     "hits": [
      {
       "title": "2 X Charizard ex Paldean Fates Box + Tin TCG Live Code Pokemon Trading Card Game",
@@ -2568,7 +2579,7 @@
       "condition": "New",
       "seller": "whiteflame23",
       "feedbackPct": "100.0",
-      "feedbackScore": 3635,
+      "feedbackScore": 3640,
       "image": "https://i.ebayimg.com/images/g/QLEAAOSwnNVirdBP/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2612,7 +2623,7 @@
       "condition": "Ungraded",
       "seller": "essentialcards",
       "feedbackPct": "99.6",
-      "feedbackScore": 15286,
+      "feedbackScore": 15293,
       "image": "https://i.ebayimg.com/images/g/AaEAAOSwZf9lMt9j/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2629,7 +2640,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 12.94,
-    "queriedAt": "2026-12-11T06:11:24Z",
+    "queriedAt": "2026-12-13T22:05:44Z",
     "hits": [
      {
       "title": "*Jumbo* Charizard EX 11/106 Holo EX Rare Flashfire Pokemon MP",
@@ -2645,7 +2656,7 @@
       "condition": "Ungraded",
       "seller": "royalcardstcg",
       "feedbackPct": "100.0",
-      "feedbackScore": 639,
+      "feedbackScore": 638,
       "image": "https://i.ebayimg.com/images/g/CmcAAeSwwxtqJ-lI/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2667,7 +2678,7 @@
       "condition": "Ungraded",
       "seller": "mountainman1980",
       "feedbackPct": "100.0",
-      "feedbackScore": 1937,
+      "feedbackScore": 1943,
       "image": "https://i.ebayimg.com/images/g/pBEAAeSwoiNrDmCu/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2689,7 +2700,7 @@
       "condition": "Ungraded",
       "seller": "payzbcards",
       "feedbackPct": "100.0",
-      "feedbackScore": 294,
+      "feedbackScore": 295,
       "image": "https://i.ebayimg.com/images/g/oqwAAeSw131qmSmV/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2710,7 +2721,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 12.94,
-    "queriedAt": "2026-12-11T06:11:25Z",
+    "queriedAt": "2026-12-13T22:05:44Z",
     "hits": [
      {
       "title": "The Pok\u00e9mon Company Pok\u00e9mon TCG Dragonite EX 74/111 XY Furious Fists (JUMBO)",
@@ -2726,7 +2737,7 @@
       "condition": "Ungraded",
       "seller": "meatballcards2674",
       "feedbackPct": "100.0",
-      "feedbackScore": 64,
+      "feedbackScore": 65,
       "image": "https://i.ebayimg.com/images/g/uAYAAeSwrr1q3pde/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2770,7 +2781,7 @@
       "condition": "Ungraded",
       "seller": "zenrich_gaming",
       "feedbackPct": "99.7",
-      "feedbackScore": 1393,
+      "feedbackScore": 1401,
       "image": "https://i.ebayimg.com/images/g/viYAAeSwUGhqNZlI/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2791,7 +2802,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.8,
     "targetUSD": 575.58,
-    "queriedAt": "2026-12-11T06:11:26Z",
+    "queriedAt": "2026-12-13T22:05:45Z",
     "hits": [
      {
       "title": "Pokemon Kanto Power Collection: Dragonite EX & Pidgeot EX Online Promo Code",
@@ -2807,7 +2818,7 @@
       "condition": "Unspecified",
       "seller": "upstate_games",
       "feedbackPct": "100.0",
-      "feedbackScore": 11074,
+      "feedbackScore": 11081,
       "image": "https://i.ebayimg.com/images/g/pLYAAOSwlTpkEL1k/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2824,7 +2835,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 9.8,
-    "queriedAt": "2026-12-11T06:11:27Z",
+    "queriedAt": "2026-12-13T22:05:46Z",
     "hits": [
      {
       "title": "JUMBO Dragonite EX 72/108 - XY Evolutions OVERSIZED Holo Pok\u00e9mon Card",
@@ -2840,7 +2851,7 @@
       "condition": "Ungraded",
       "seller": "ryanscardvault",
       "feedbackPct": "100.0",
-      "feedbackScore": 1490,
+      "feedbackScore": 1497,
       "image": "https://i.ebayimg.com/images/g/rW8AAeSwRxtp96JO/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2862,7 +2873,7 @@
       "condition": null,
       "seller": "carriebear31",
       "feedbackPct": "99.9",
-      "feedbackScore": 14428,
+      "feedbackScore": 14450,
       "image": "https://i.ebayimg.com/images/g/CCUAAOSwgPtf7uEJ/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2884,7 +2895,7 @@
       "condition": "Unspecified",
       "seller": "cakedcollection",
       "feedbackPct": "99.8",
-      "feedbackScore": 7726,
+      "feedbackScore": 7751,
       "image": "https://i.ebayimg.com/images/g/oswAAOSwpN5js0ia/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -2901,34 +2912,12 @@
    "card": {
     "productId": 169940,
     "query": "Gengar EX jumbo 34/119",
-    "refMarketUSD": 24.67,
+    "refMarketUSD": 24.91,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 22.2,
-    "queriedAt": "2026-12-11T06:11:28Z",
+    "targetUSD": 22.42,
+    "queriedAt": "2026-12-13T22:05:47Z",
     "hits": [
-     {
-      "title": "(2) Jumbo Gengar EX Card 34/119 XY Phantom Forces Holo Pokemon cards ",
-      "url": "https://www.ebay.com/itm/137990128786?_skw=Gengar+EX+jumbo+34%2F119&hash=item2020da4492:g:z4YAAeSwYI5rFa6P",
-      "price": 11.0,
-      "shipping": 0.0,
-      "shipUnknown": false,
-      "allIn": 11.0,
-      "underTarget": true,
-      "auction": true,
-      "bids": 4,
-      "itemEndDate": "2026-12-13T18:51:21.000Z",
-      "condition": "Ungraded",
-      "seller": "tiva1",
-      "feedbackPct": "100.0",
-      "feedbackScore": 1321,
-      "image": "https://i.ebayimg.com/images/g/z4YAAeSwYI5rFa6P/s-l225.jpg",
-      "risk": {
-       "score": 0,
-       "band": "low",
-       "flags": []
-      }
-     },
      {
       "title": "Pok\u00e9mon TCG Gengar EX Ultra Rare Holo 34/119 OVERSIZED JUMBO",
       "url": "https://www.ebay.com/itm/407413569088?_skw=Gengar+EX+jumbo+34%2F119&hash=item5edbbdb640:g:0tMAAeSw-FFrBy7T",
@@ -2965,8 +2954,30 @@
       "condition": "Ungraded",
       "seller": "mclcardsncollectibles1",
       "feedbackPct": "99.7",
-      "feedbackScore": 1467,
+      "feedbackScore": 1480,
       "image": "https://i.ebayimg.com/images/g/5zUAAeSwMVFrDzgQ/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
+     },
+     {
+      "title": "Gengar EX Card 34/119 XY Jumbo Phantom Forces Holo Rare Oversize Card",
+      "url": "https://www.ebay.com/itm/227331321353?_skw=Gengar+EX+jumbo+34%2F119&hash=item34ee00ae09:g:0d0AAeSw5vBp-kZq",
+      "price": 12.44,
+      "shipping": null,
+      "shipUnknown": true,
+      "allIn": 12.44,
+      "underTarget": true,
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
+      "condition": "Ungraded",
+      "seller": "northernvintage101",
+      "feedbackPct": "99.9",
+      "feedbackScore": 1227,
+      "image": "https://i.ebayimg.com/images/g/0d0AAeSw5vBp-kZq/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -2996,7 +3007,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.8,
     "targetUSD": 279.92,
-    "queriedAt": "2026-12-11T06:11:28Z",
+    "queriedAt": "2026-12-13T22:05:48Z",
     "hits": [
      {
       "title": "Pokemon Mega Kangaskhan EX 025 Black Star Box Promo NM English",
@@ -3034,7 +3045,7 @@
       "condition": "Ungraded",
       "seller": "pokepokepenguin",
       "feedbackPct": "100.0",
-      "feedbackScore": 614,
+      "feedbackScore": 634,
       "image": "https://i.ebayimg.com/images/g/b~8AAeSw5etqxweb/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3043,21 +3054,21 @@
       }
      },
      {
-      "title": "POKEMON TCG Mega Kangaskhan ex Box  NEW SEALED Birthday Chirstmas Gift",
-      "url": "https://www.ebay.com/itm/287781776918?_skw=Kangaskhan+EX+Box&hash=item4301216e16:g:3b0AAeSw8sxqtilV",
-      "price": 13.5,
-      "shipping": 5.0,
+      "title": "Pokemon TCG ex Battle Deck - Kangaskhan ex - Factory Sealed Box 60 Card Deck Lv1",
+      "url": "https://www.ebay.com/itm/286840052487?_skw=Kangaskhan+EX+Box&hash=item42c8ffdb07:g:vD8AAeSw-ddo1W5~",
+      "price": 14.99,
+      "shipping": 4.99,
       "shipUnknown": false,
-      "allIn": 18.5,
+      "allIn": 19.98,
       "underTarget": true,
-      "auction": true,
-      "bids": 5,
-      "itemEndDate": "2026-12-12T17:13:51.000Z",
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
       "condition": "New/Factory Sealed",
-      "seller": "bubbagweni",
-      "feedbackPct": "99.8",
-      "feedbackScore": 4081,
-      "image": "https://i.ebayimg.com/images/g/3b0AAeSw8sxqtilV/s-l225.jpg",
+      "seller": "collectorscourtsarasota",
+      "feedbackPct": "100.0",
+      "feedbackScore": 910,
+      "image": "https://i.ebayimg.com/images/g/vD8AAeSw-ddo1W5~/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -3077,7 +3088,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 9.32,
-    "queriedAt": "2026-12-11T06:11:29Z",
+    "queriedAt": "2026-12-13T22:05:49Z",
     "hits": [
      {
       "title": "Jumbo M Aerodactyl EX XY98 Black Star Promo Pokemon Card Lightly Played",
@@ -3093,7 +3104,7 @@
       "condition": "Ungraded",
       "seller": "wildcardcyclone88",
       "feedbackPct": "99.7",
-      "feedbackScore": 44531,
+      "feedbackScore": 44645,
       "image": "https://i.ebayimg.com/images/g/iVEAAeSwadlpPK8f/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3115,7 +3126,7 @@
       "condition": "Ungraded",
       "seller": "adroz5856",
       "feedbackPct": "99.7",
-      "feedbackScore": 650,
+      "feedbackScore": 653,
       "image": "https://i.ebayimg.com/images/g/fGUAAeSwWORpHzpa/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3137,7 +3148,7 @@
       "condition": "Ungraded",
       "seller": "ryanscardvault",
       "feedbackPct": "100.0",
-      "feedbackScore": 1490,
+      "feedbackScore": 1497,
       "image": "https://i.ebayimg.com/images/g/jEoAAeSwpwZqdEqI/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3158,37 +3169,15 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 10.07,
-    "queriedAt": "2026-12-11T06:11:30Z",
+    "queriedAt": "2026-12-13T22:05:49Z",
     "hits": [
-     {
-      "title": "Pok\u00e9mon TCG M Beedrill EX XY158 Promo Holo Oversized Jumbo Card EN",
-      "url": "https://www.ebay.com/itm/800955985275?_skw=M+Beedrill+EX+jumbo+XY158&hash=itemba7cb26d7b:g:AowAAeSw76JrBC5u",
-      "price": 3.5,
-      "shipping": null,
-      "shipUnknown": true,
-      "allIn": 3.5,
-      "underTarget": true,
-      "auction": false,
-      "bids": null,
-      "itemEndDate": null,
-      "condition": "Ungraded",
-      "seller": "sigkund-0",
-      "feedbackPct": "100.0",
-      "feedbackScore": 378,
-      "image": "https://i.ebayimg.com/images/g/AowAAeSw76JrBC5u/s-l225.jpg",
-      "risk": {
-       "score": 0,
-       "band": "low",
-       "flags": []
-      }
-     },
      {
       "title": "M Beedrill EX - XY158 - Jumbo Oversized Pokemon - MP",
       "url": "https://www.ebay.com/itm/306800201210?_skw=M+Beedrill+EX+jumbo+XY158&hash=item476eb78dfa:g:EJMAAeSwIctppjhN",
-      "price": 7.35,
+      "price": 7.36,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 7.35,
+      "allIn": 7.36,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -3196,7 +3185,7 @@
       "condition": "Ungraded",
       "seller": "wowthatscheapca",
       "feedbackPct": "100.0",
-      "feedbackScore": 3663,
+      "feedbackScore": 3669,
       "image": "https://i.ebayimg.com/images/g/EJMAAeSwIctppjhN/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3207,10 +3196,10 @@
      {
       "title": "M Beedrill EX - XY158 - Jumbo Oversized Pokemon - MP",
       "url": "https://www.ebay.com/itm/306800201217?_skw=M+Beedrill+EX+jumbo+XY158&hash=item476eb78e01:g:FqYAAeSwdcVppjhv",
-      "price": 7.35,
+      "price": 7.36,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 7.35,
+      "allIn": 7.36,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -3218,8 +3207,30 @@
       "condition": "Ungraded",
       "seller": "wowthatscheapca",
       "feedbackPct": "100.0",
-      "feedbackScore": 3663,
+      "feedbackScore": 3669,
       "image": "https://i.ebayimg.com/images/g/FqYAAeSwdcVppjhv/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
+     },
+     {
+      "title": "M Beedrill EX XY158 Black Star Promo Pokemon TCG 2016 Jumbo Cards Near Mint NM",
+      "url": "https://www.ebay.com/itm/158338890572?_skw=M+Beedrill+EX+jumbo+XY158&hash=item24ddbbbb4c:g:hPUAAeSwok1qvqjn",
+      "price": 10.98,
+      "shipping": null,
+      "shipUnknown": true,
+      "allIn": 10.98,
+      "underTarget": false,
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
+      "condition": "Ungraded",
+      "seller": "magical_eh",
+      "feedbackPct": "100.0",
+      "feedbackScore": 431,
+      "image": "https://i.ebayimg.com/images/g/hPUAAeSwok1qvqjn/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -3239,15 +3250,15 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 31.06,
-    "queriedAt": "2026-12-11T06:11:31Z",
+    "queriedAt": "2026-12-13T22:05:50Z",
     "hits": [
      {
       "title": "Pok\u00e9mon TCG M Garchomp EX Black Star XY168 Promo JUMBO",
       "url": "https://www.ebay.com/itm/226976195676?_skw=M+Garchomp+EX+jumbo+XY168&hash=item34d8d5e45c:g:5DYAAeSwdCBoyHe2",
-      "price": 19.19,
+      "price": 19.2,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 19.19,
+      "allIn": 19.2,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -3288,10 +3299,10 @@
      {
       "title": "Mega M Garchomp EX  XY168 - Oversize JUMBO Card - Promo Holo",
       "url": "https://www.ebay.com/itm/168488530919?_skw=M+Garchomp+EX+jumbo+XY168&hash=item273ab2f3e7:g:cEQAAeSwvnVqO~UT",
-      "price": 25.81,
+      "price": 25.83,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 25.81,
+      "allIn": 25.83,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -3320,30 +3331,8 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 16.47,
-    "queriedAt": "2026-12-11T06:11:31Z",
+    "queriedAt": "2026-12-13T22:05:51Z",
     "hits": [
-     {
-      "title": "Pokemon TCG M Mawile EX XY104 JUMBO Black Star Promo Mega Fairy Near Mint NM!",
-      "url": "https://www.ebay.com/itm/168899019030?_skw=M+Mawile+EX+jumbo+XY104&hash=item27532a8116:g:Dp4AAeSwIgFrD18w",
-      "price": 11.5,
-      "shipping": 4.5,
-      "shipUnknown": false,
-      "allIn": 16.0,
-      "underTarget": true,
-      "auction": false,
-      "bids": null,
-      "itemEndDate": null,
-      "condition": "Ungraded",
-      "seller": "bonez_mccoy",
-      "feedbackPct": "100.0",
-      "feedbackScore": 1450,
-      "image": "https://i.ebayimg.com/images/g/Dp4AAeSwIgFrD18w/s-l225.jpg",
-      "risk": {
-       "score": 0,
-       "band": "low",
-       "flags": []
-      }
-     },
      {
       "title": "M Mawile EX XY104 JUMBO Black Star Promo Pok\u00e9mon NM",
       "url": "https://www.ebay.com/itm/820010840419?_skw=M+Mawile+EX+jumbo+XY104&hash=itembeec747163:g:vXUAAeSwP~VqgfxB",
@@ -3358,7 +3347,7 @@
       "condition": "Ungraded",
       "seller": "ryanscardvault",
       "feedbackPct": "100.0",
-      "feedbackScore": 1490,
+      "feedbackScore": 1497,
       "image": "https://i.ebayimg.com/images/g/vXUAAeSwP~VqgfxB/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3387,6 +3376,28 @@
        "band": "low",
        "flags": []
       }
+     },
+     {
+      "title": "M Mawile EX XY104 XY-P Promo Holo 190 HP Pokemon TCG English Jumbo",
+      "url": "https://www.ebay.com/itm/407428356941?_skw=M+Mawile+EX+jumbo+XY104&hash=item5edc9f5b4d:g:MfIAAeSw7-xrHOHu",
+      "price": 9.99,
+      "shipping": null,
+      "shipUnknown": true,
+      "allIn": 9.99,
+      "underTarget": true,
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
+      "condition": "Ungraded",
+      "seller": "rickster-123",
+      "feedbackPct": "100.0",
+      "feedbackScore": 318,
+      "image": "https://i.ebayimg.com/images/g/MfIAAeSw7-xrHOHu/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
      }
     ]
    }
@@ -3401,7 +3412,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 44.96,
-    "queriedAt": "2026-12-11T06:11:32Z",
+    "queriedAt": "2026-12-13T22:05:52Z",
     "hits": [
      {
       "title": "2015 Jumbo Cards M Salamence-EX #XY171 Promo Holo Full Art",
@@ -3417,7 +3428,7 @@
       "condition": "Ungraded",
       "seller": "brwh223026",
       "feedbackPct": "99.9",
-      "feedbackScore": 7402,
+      "feedbackScore": 7447,
       "image": "https://i.ebayimg.com/images/g/GucAAeSw4RJrAj2Q/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3439,7 +3450,7 @@
       "condition": "Ungraded",
       "seller": "ryanscardvault",
       "feedbackPct": "100.0",
-      "feedbackScore": 1490,
+      "feedbackScore": 1497,
       "image": "https://i.ebayimg.com/images/g/57kAAeSwj0lqqDZ8/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3461,7 +3472,7 @@
       "condition": "Ungraded",
       "seller": "peekaboocharles",
       "feedbackPct": "100.0",
-      "feedbackScore": 1756,
+      "feedbackScore": 1763,
       "image": "https://i.ebayimg.com/images/g/hMMAAeSwQKZqNC05/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3482,7 +3493,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 9.35,
-    "queriedAt": "2026-12-11T06:11:33Z",
+    "queriedAt": "2026-12-13T22:05:53Z",
     "hits": [
      {
       "title": "Mewtwo EX XY183 Holo Promo Jumbo Cards Pokemon HP",
@@ -3498,7 +3509,7 @@
       "condition": "Ungraded",
       "seller": "driftless_cards",
       "feedbackPct": "99.7",
-      "feedbackScore": 2452,
+      "feedbackScore": 2458,
       "image": "https://i.ebayimg.com/images/g/HE4AAeSwgk5rCfmZ/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3520,7 +3531,7 @@
       "condition": "Ungraded",
       "seller": "ryanscardvault",
       "feedbackPct": "100.0",
-      "feedbackScore": 1490,
+      "feedbackScore": 1497,
       "image": "https://i.ebayimg.com/images/g/kIYAAeSwhIJp3mcg/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3529,27 +3540,25 @@
       }
      },
      {
-      "title": "Mewtwo EX XY183 Jumbo Cards Holo",
-      "url": "https://www.ebay.com/itm/820123311907?_skw=Mewtwo+EX+jumbo+XY183&hash=itembef3289f23:g:tM0AAeSwsyhqTYkE",
-      "price": 10.0,
+      "title": "JUMBO Mewtwo EX Oversized Promo Card XY183 2016 Pok\u00e9mon HP",
+      "url": "https://www.ebay.com/itm/840215355156?_skw=Mewtwo+EX+jumbo+XY183&hash=itemc3a0bcdf14:g:XgMAAeSwU6xrHZUd",
+      "price": 9.95,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 10.0,
+      "allIn": 9.95,
       "underTarget": false,
       "auction": false,
       "bids": null,
       "itemEndDate": null,
       "condition": "Ungraded",
-      "seller": "jamesd50*",
-      "feedbackPct": "97.9",
-      "feedbackScore": 56,
-      "image": "https://i.ebayimg.com/images/g/tM0AAeSwsyhqTYkE/s-l225.jpg",
+      "seller": "jumbovault",
+      "feedbackPct": "99.9",
+      "feedbackScore": 4375,
+      "image": "https://i.ebayimg.com/images/g/XgMAAeSwU6xrHZUd/s-l225.jpg",
       "risk": {
-       "score": 8,
+       "score": 0,
        "band": "low",
-       "flags": [
-        "feedback +8: 97.9% positive feedback"
-       ]
+       "flags": []
       }
      }
     ]
@@ -3565,7 +3574,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 11.65,
-    "queriedAt": "2026-12-11T06:11:33Z",
+    "queriedAt": "2026-12-13T22:05:53Z",
     "hits": [
      {
       "title": "Snorlax GX SM05 JUMBO LP Pok\u00e9mon Black Star Promo Oversized Card",
@@ -3581,7 +3590,7 @@
       "condition": "Ungraded",
       "seller": "adroz5856",
       "feedbackPct": "99.7",
-      "feedbackScore": 650,
+      "feedbackScore": 653,
       "image": "https://i.ebayimg.com/images/g/2sAAAeSwYrZpybtZ/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3603,7 +3612,7 @@
       "condition": "Ungraded",
       "seller": "royalcardstcg",
       "feedbackPct": "100.0",
-      "feedbackScore": 639,
+      "feedbackScore": 640,
       "image": "https://i.ebayimg.com/images/g/~oEAAeSw6RNqJ-kN/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3625,7 +3634,7 @@
       "condition": "Ungraded",
       "seller": "zayzaycards",
       "feedbackPct": "100.0",
-      "feedbackScore": 1053,
+      "feedbackScore": 1058,
       "image": "https://i.ebayimg.com/images/g/950AAeSwR6Rq~3Bw/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3646,15 +3655,15 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 10.94,
-    "queriedAt": "2026-12-11T06:11:34Z",
+    "queriedAt": "2026-12-13T22:05:54Z",
     "hits": [
      {
       "title": "Pok\u00e9mon TCG Black Star Promos Alolan Raichu SM65 Jumbo Oversized Card MEW TAIL",
       "url": "https://www.ebay.com/itm/257714985455?_skw=Alolan+Raichu+jumbo+SM65&hash=item3c010299ef:g:pLQAAeSwfPFqle~g",
-      "price": 9.04,
+      "price": 9.05,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 9.04,
+      "allIn": 9.05,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -3683,7 +3692,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.85,
     "targetUSD": 236.27,
-    "queriedAt": "2026-12-11T06:11:35Z",
+    "queriedAt": "2026-12-13T22:05:55Z",
     "hits": [
      {
       "title": "1 X Bewear GX SM34 Promo Box TCGO Code Pokemon Trading Card Game Online",
@@ -3699,7 +3708,7 @@
       "condition": "New",
       "seller": "whiteflame23",
       "feedbackPct": "100.0",
-      "feedbackScore": 3635,
+      "feedbackScore": 3640,
       "image": "https://i.ebayimg.com/images/g/m6oAAOSwkB5b7y21/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3721,7 +3730,7 @@
       "condition": "Ungraded",
       "seller": "alternate_universes",
       "feedbackPct": "99.9",
-      "feedbackScore": 25692,
+      "feedbackScore": 25721,
       "image": "https://i.ebayimg.com/images/g/AlgAAeSwyMlrANGh/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3743,7 +3752,7 @@
       "condition": "Ungraded",
       "seller": "dollyscards",
       "feedbackPct": "99.2",
-      "feedbackScore": 60179,
+      "feedbackScore": 60187,
       "image": "https://i.ebayimg.com/images/g/7zAAAeSwLB5qqeNr/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3760,7 +3769,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 5.88,
-    "queriedAt": "2026-12-11T06:11:35Z",
+    "queriedAt": "2026-12-13T22:05:55Z",
     "hits": [
      {
       "title": "Bewear GX - SM34 - Oversized Promo Pokemon Jumbo Card VLP",
@@ -3776,7 +3785,7 @@
       "condition": "Used",
       "seller": "blakestoise",
       "feedbackPct": "99.8",
-      "feedbackScore": 21152,
+      "feedbackScore": 21183,
       "image": "https://i.ebayimg.com/images/g/SRwAAOSw-DpjE8af/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3798,7 +3807,7 @@
       "condition": "Ungraded",
       "seller": "c4auctionsuk",
       "feedbackPct": "98.7",
-      "feedbackScore": 1449,
+      "feedbackScore": 1450,
       "image": "https://i.ebayimg.com/images/g/6awAAeSwGFpqlyIh/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3841,7 +3850,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 24.53,
-    "queriedAt": "2026-12-11T06:11:36Z",
+    "queriedAt": "2026-12-13T22:05:56Z",
     "hits": [
      {
       "title": "Arcanine BREAK XY180 Pok\u00e9mon JUMBO 2017 Oversized Promo Card NM",
@@ -3857,7 +3866,7 @@
       "condition": "Ungraded",
       "seller": "ryanscardvault",
       "feedbackPct": "100.0",
-      "feedbackScore": 1490,
+      "feedbackScore": 1497,
       "image": "https://i.ebayimg.com/images/g/vqcAAeSwPWBrFjMR/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3866,21 +3875,21 @@
       }
      },
      {
-      "title": "Arcanine BREAK - (XY Black Star Promos) XY180 Jumbo Cards Holo",
-      "url": "https://www.ebay.com/itm/407422417059?_skw=Arcanine+BREAK+jumbo+XY180&hash=item5edc44b8a3:g:G-IAAeSwG8JrGYUf",
-      "price": 19.0,
-      "shipping": 6.5,
-      "shipUnknown": false,
-      "allIn": 25.5,
-      "underTarget": false,
+      "title": "JUMBO Arcanine BREAK Oversized Promo Card XY180 2017 Pok\u00e9mon LP #2",
+      "url": "https://www.ebay.com/itm/840215347001?_skw=Arcanine+BREAK+jumbo+XY180&hash=itemc3a0bcbf39:g:rG8AAeSw1xtrHZNI",
+      "price": 19.95,
+      "shipping": null,
+      "shipUnknown": true,
+      "allIn": 19.95,
+      "underTarget": true,
       "auction": false,
       "bids": null,
       "itemEndDate": null,
       "condition": "Ungraded",
-      "seller": "pokethemon007",
-      "feedbackPct": "99.4",
-      "feedbackScore": 331,
-      "image": "https://i.ebayimg.com/images/g/G-IAAeSwG8JrGYUf/s-l225.jpg",
+      "seller": "jumbovault",
+      "feedbackPct": "99.9",
+      "feedbackScore": 4375,
+      "image": "https://i.ebayimg.com/images/g/rG8AAeSw1xtrHZNI/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -3888,21 +3897,21 @@
       }
      },
      {
-      "title": "The Pok\u00e9mon Company Arcanine BREAK XY180 Jumbo Oversized Holo English 160 HP",
-      "url": "https://www.ebay.com/itm/840193302811?_skw=Arcanine+BREAK+jumbo+XY180&hash=itemc39f6c611b:g:-jUAAeSwks5rCkuh",
-      "price": 10.0,
+      "title": "JUMBO Arcanine BREAK Oversized Promo Card XY180 2017 Pok\u00e9mon LP #1",
+      "url": "https://www.ebay.com/itm/840215348041?_skw=Arcanine+BREAK+jumbo+XY180&hash=itemc3a0bcc349:g:Zb4AAeSw1pNrHZNz",
+      "price": 19.95,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 10.0,
+      "allIn": 19.95,
       "underTarget": true,
-      "auction": true,
-      "bids": 0,
-      "itemEndDate": "2026-12-12T03:34:56.000Z",
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
       "condition": "Ungraded",
-      "seller": "57drive-in",
-      "feedbackPct": "98.8",
-      "feedbackScore": 774,
-      "image": "https://i.ebayimg.com/images/g/-jUAAeSwks5rCkuh/s-l225.jpg",
+      "seller": "jumbovault",
+      "feedbackPct": "99.9",
+      "feedbackScore": 4375,
+      "image": "https://i.ebayimg.com/images/g/Zb4AAeSw1pNrHZNz/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -3922,7 +3931,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 23.38,
-    "queriedAt": "2026-12-11T06:11:37Z",
+    "queriedAt": "2026-12-13T22:05:57Z",
     "hits": [
      {
       "title": "Charizard GX SM60 JUMBO Black Star Promo Pok\u00e9mo Card Oversized",
@@ -3938,7 +3947,7 @@
       "condition": "Ungraded",
       "seller": "ryanscardvault",
       "feedbackPct": "100.0",
-      "feedbackScore": 1490,
+      "feedbackScore": 1497,
       "image": "https://i.ebayimg.com/images/g/2CAAAeSwe4RqdErc/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3960,7 +3969,7 @@
       "condition": "Ungraded",
       "seller": "metacardsco",
       "feedbackPct": "100.0",
-      "feedbackScore": 4026,
+      "feedbackScore": 4027,
       "image": "https://i.ebayimg.com/images/g/~8IAAeSwzWBqwsir/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -3971,10 +3980,10 @@
      {
       "title": "Pok\u00e9mon TCG Charizard GX SM60 Oversized Jumbo Full Art 2017 Black Star Promo LP",
       "url": "https://www.ebay.com/itm/227570550884?_skw=Charizard+GX+jumbo+SM60&hash=item34fc430864:g:BZUAAeSw60hqOCV0",
-      "price": 13.19,
-      "shipping": 6.26,
+      "price": 13.2,
+      "shipping": 6.27,
       "shipUnknown": false,
-      "allIn": 19.45,
+      "allIn": 19.47,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -3982,7 +3991,7 @@
       "condition": "Ungraded",
       "seller": "peeb3r",
       "feedbackPct": "99.7",
-      "feedbackScore": 507,
+      "feedbackScore": 508,
       "image": "https://i.ebayimg.com/images/g/BZUAAeSw60hqOCV0/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -4003,7 +4012,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 22.54,
-    "queriedAt": "2026-12-11T06:11:38Z",
+    "queriedAt": "2026-12-13T22:05:58Z",
     "hits": [
      {
       "title": "JUMBO Espeon GX Oversized Promo SM35 Full Art Holo 2017 Pok\u00e9mon NM Condition",
@@ -4041,7 +4050,7 @@
       "condition": "Ungraded",
       "seller": "pokecannons",
       "feedbackPct": "100.0",
-      "feedbackScore": 908,
+      "feedbackScore": 911,
       "image": "https://i.ebayimg.com/images/g/qxEAAeSwLoxpvjcS/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -4063,7 +4072,7 @@
       "condition": "Ungraded",
       "seller": "meatballcards2674",
       "feedbackPct": "100.0",
-      "feedbackScore": 64,
+      "feedbackScore": 65,
       "image": "https://i.ebayimg.com/images/g/dYIAAeSwgtRq3Vw0/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -4080,19 +4089,19 @@
    "card": {
     "productId": 169944,
     "query": "Ho-Oh GX jumbo SM80",
-    "refMarketUSD": 22.34,
+    "refMarketUSD": 22.5,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 20.11,
-    "queriedAt": "2026-12-11T06:11:38Z",
+    "targetUSD": 20.25,
+    "queriedAt": "2026-12-13T22:05:59Z",
     "hits": [
      {
       "title": "Ho-oh GX JUMBO SM80 PROMO Oversized Pokemon Card Shiny ULTRA RARE HOLO Exc",
       "url": "https://www.ebay.com/itm/960104999860?_skw=Ho-Oh+GX+jumbo+SM80&hash=itemdf8ab7abb4:g:ZrcAAeSwYONq21PB",
-      "price": 11.89,
-      "shipping": 7.1,
+      "price": 11.9,
+      "shipping": 7.11,
       "shipUnknown": false,
-      "allIn": 18.99,
+      "allIn": 19.01,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -4100,7 +4109,7 @@
       "condition": "Ungraded",
       "seller": "whiteflame23",
       "feedbackPct": "100.0",
-      "feedbackScore": 3635,
+      "feedbackScore": 3640,
       "image": "https://i.ebayimg.com/images/g/ZrcAAeSwYONq21PB/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -4122,7 +4131,7 @@
       "condition": "Ungraded",
       "seller": "mainephasehng",
       "feedbackPct": "99.1",
-      "feedbackScore": 319,
+      "feedbackScore": 322,
       "image": "https://i.ebayimg.com/images/g/m3gAAeSwxzFq96WG/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -4133,10 +4142,10 @@
      {
       "title": "Pokemon TCG - \"Ho-Oh GX\" SM80 JUMBO Promo - ENG",
       "url": "https://www.ebay.com/itm/167705219719?_skw=Ho-Oh+GX+jumbo+SM80&hash=item270c029287:g:OV4AAeSwI~tol6~v",
-      "price": 10.75,
+      "price": 10.77,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 10.75,
+      "allIn": 10.77,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -6425,15 +6434,15 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 5.4,
-    "queriedAt": "2026-12-10T03:42:41Z",
+    "queriedAt": "2026-12-13T22:05:16Z",
     "hits": [
      {
       "title": "Pok\u00e9mon Dusk Mane Necrozma GX JUMBO 90/156 MP Holofoil English",
       "url": "https://www.ebay.com/itm/327232108044?_skw=Dusk+Mane+Necrozma+GX+jumbo+90%2F156&hash=item4c308db60c:g:EboAAeSwcddqPVGR",
-      "price": 3.5,
+      "price": 3.47,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 3.5,
+      "allIn": 3.47,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -6441,7 +6450,7 @@
       "condition": "Ungraded",
       "seller": "newxon",
       "feedbackPct": "99.9",
-      "feedbackScore": 26080,
+      "feedbackScore": 26107,
       "image": "https://i.ebayimg.com/images/g/EboAAeSwcddqPVGR/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -6463,7 +6472,7 @@
       "condition": "Ungraded",
       "seller": "meatballcards2674",
       "feedbackPct": "100.0",
-      "feedbackScore": 61,
+      "feedbackScore": 65,
       "image": "https://i.ebayimg.com/images/g/ivsAAeSwWWtq44Uz/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -7924,7 +7933,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.8,
     "targetUSD": 679.2,
-    "queriedAt": "2026-12-11T06:11:23Z",
+    "queriedAt": "2026-12-13T22:05:43Z",
     "hits": [
      {
       "title": "ONIX 2019 BASIC POKEMON CARD COSMIC ECLIPSE #105/236 ALOLAN MAROWAK GX BOX! WOW!",
@@ -7940,7 +7949,7 @@
       "condition": "Used",
       "seller": "wilemonsportssuperstore",
       "feedbackPct": "99.9",
-      "feedbackScore": 13505,
+      "feedbackScore": 13514,
       "image": "https://i.ebayimg.com/images/g/WhsAAOSwF4df-jx7/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -14746,19 +14755,19 @@
    "card": {
     "productId": 449525,
     "query": "Deoxys VSTAR jumbo SWSH268",
-    "refMarketUSD": 5.81,
+    "refMarketUSD": 6.03,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 5.23,
-    "queriedAt": "2026-12-10T03:42:21Z",
+    "targetUSD": 5.43,
+    "queriedAt": "2026-12-13T22:04:54Z",
     "hits": [
      {
       "title": "Deoxys VSTAR SWSH268 JUMBO Holo Promo NM",
       "url": "https://www.ebay.com/itm/407413502557?_skw=Deoxys+VSTAR+jumbo+SWSH268&hash=item5edbbcb25d:g:YV8AAeSwrH1rFG9X",
-      "price": 4.2,
+      "price": 4.16,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 4.2,
+      "allIn": 4.16,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -14766,7 +14775,7 @@
       "condition": "Ungraded",
       "seller": "marwil899194",
       "feedbackPct": "99.9",
-      "feedbackScore": 2167,
+      "feedbackScore": 2175,
       "image": "https://i.ebayimg.com/images/g/YV8AAeSwrH1rFG9X/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -14777,10 +14786,10 @@
      {
       "title": "Pok\u00e9mon TCG JUMBO Deoxys VSTAR - SWSH268",
       "url": "https://www.ebay.com/itm/195534664277?_skw=Deoxys+VSTAR+jumbo+SWSH268&hash=item2d86c63255:g:AhUAAOSwrupjqyRB",
-      "price": 5.21,
+      "price": 5.17,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 5.21,
+      "allIn": 5.17,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -14803,14 +14812,14 @@
       "shipping": null,
       "shipUnknown": true,
       "allIn": 5.29,
-      "underTarget": false,
+      "underTarget": true,
       "auction": false,
       "bids": null,
       "itemEndDate": null,
       "condition": "Ungraded",
       "seller": "pondrboi",
       "feedbackPct": "99.6",
-      "feedbackScore": 2423,
+      "feedbackScore": 2432,
       "image": "https://i.ebayimg.com/images/g/DRUAAeSwiBtqamCL/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -17666,11 +17675,11 @@
    "sealed": {
     "productId": 516577,
     "query": "Roaring Moon ex Box",
-    "refMarketUSD": 50.69,
+    "refMarketUSD": 50.65,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 45.62,
-    "queriedAt": "2026-12-10T03:41:55Z",
+    "targetUSD": 45.59,
+    "queriedAt": "2026-12-13T22:04:27Z",
     "hits": [
      {
       "title": "Pok\u00e9mon Cards Roaring Moon SVP067 Collection Box Promo - (NM)",
@@ -17686,7 +17695,7 @@
       "condition": "Ungraded",
       "seller": "pkmntcgcollector",
       "feedbackPct": "100.0",
-      "feedbackScore": 6302,
+      "feedbackScore": 6298,
       "image": "https://i.ebayimg.com/images/g/icIAAeSwgDZoUDjM/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -17718,7 +17727,7 @@
      },
      {
       "title": "Cosmos Holo - Brute Bonnet (Roaring Moon ex Box exclusive) #123",
-      "url": "https://www.ebay.com/itm/860194302156?_skw=Roaring+Moon+ex+Box&hash=itemc8479368cc:g:D3EAAeSw6hxrDv~d",
+      "url": "https://www.ebay.com/itm/860225050351?_skw=Roaring+Moon+ex+Box&hash=itemc8496896ef:g:KtcAAeSwc99rHC9i",
       "price": 2.84,
       "shipping": 4.99,
       "shipUnknown": false,
@@ -17730,8 +17739,8 @@
       "condition": "Ungraded",
       "seller": "tcgbycomc",
       "feedbackPct": "98.8",
-      "feedbackScore": 15374,
-      "image": "https://i.ebayimg.com/images/g/D3EAAeSw6hxrDv~d/s-l225.jpg",
+      "feedbackScore": 15262,
+      "image": "https://i.ebayimg.com/images/g/KtcAAeSwc99rHC9i/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -17747,11 +17756,11 @@
    "sealed": {
     "productId": 575897,
     "query": "Bloodmoon Ursaluna ex Box",
-    "refMarketUSD": 40.83,
+    "refMarketUSD": 40.94,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 36.75,
-    "queriedAt": "2026-12-10T03:41:56Z",
+    "targetUSD": 36.85,
+    "queriedAt": "2026-12-13T22:04:28Z",
     "hits": [
      {
       "title": "Bloodmoon Ursaluna ex 177 Promo, Holo Pokemon Bloodmoon Ursaluna ex Box",
@@ -17767,7 +17776,7 @@
       "condition": "Ungraded",
       "seller": "nm_cleeetis_llc",
       "feedbackPct": "99.9",
-      "feedbackScore": 7501,
+      "feedbackScore": 7523,
       "image": "https://i.ebayimg.com/images/g/N3EAAeSwRjVqndj6/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -17832,7 +17841,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.85,
     "targetUSD": 103.16,
-    "queriedAt": "2026-12-10T03:41:57Z",
+    "queriedAt": "2026-12-13T22:04:29Z",
     "hits": [
      {
       "title": "Suicune ex 010/034 Pokemon Combined Powers Premium Collection Promo",
@@ -17848,7 +17857,7 @@
       "condition": "Ungraded",
       "seller": "bmccollectables",
       "feedbackPct": "99.9",
-      "feedbackScore": 8251,
+      "feedbackScore": 8255,
       "image": "https://i.ebayimg.com/images/g/3FkAAOSwWB9myAHQ/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -17870,7 +17879,7 @@
       "condition": "Ungraded",
       "seller": "larog6907",
       "feedbackPct": "100.0",
-      "feedbackScore": 3087,
+      "feedbackScore": 3096,
       "image": "https://i.ebayimg.com/images/g/GU4AAOSw3dNmEuOA/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -17892,7 +17901,7 @@
       "condition": "Ungraded",
       "seller": "hustletowntcg",
       "feedbackPct": "100.0",
-      "feedbackScore": 424,
+      "feedbackScore": 426,
       "image": "https://i.ebayimg.com/images/g/ThUAAOSwV~xn~Kgh/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -17909,11 +17918,11 @@
    "sealed": {
     "productId": 563307,
     "query": "Sea & Sky Premium Collection",
-    "refMarketUSD": 383.57,
+    "refMarketUSD": 389.69,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.8,
-    "targetUSD": 306.86,
-    "queriedAt": "2026-12-10T03:41:57Z",
+    "targetUSD": 311.75,
+    "queriedAt": "2026-12-13T22:04:30Z",
     "hits": [
      {
       "title": "Kyogre V Ultra Rare Crown Zenith 037/159 NM Sea and Sky Premium Collection",
@@ -17929,12 +17938,36 @@
       "condition": "Ungraded",
       "seller": "thunderstone_tcg",
       "feedbackPct": "99.1",
-      "feedbackScore": 3281,
+      "feedbackScore": 3296,
       "image": "https://i.ebayimg.com/images/g/t~cAAeSwyf9o2J79/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
        "flags": []
+      }
+     },
+     {
+      "title": "Pokemon 2024 Rayquaza SWSH029 Holo Sea Sky Premium (Collection) GEM MINT TAG 10",
+      "url": "https://www.ebay.com/itm/407425778034?_skw=Sea+%26+Sky+Premium+Collection&hash=item5edc780172:g:RiUAAeSwJlNrG2M7",
+      "price": 3.25,
+      "shipping": 6.99,
+      "shipUnknown": false,
+      "allIn": 10.24,
+      "underTarget": true,
+      "auction": true,
+      "bids": 2,
+      "itemEndDate": "2026-12-21T02:43:04.000Z",
+      "condition": "Graded",
+      "seller": "arizona_tcg",
+      "feedbackPct": "100.0",
+      "feedbackScore": 25608,
+      "image": "https://i.ebayimg.com/images/g/RiUAAeSwJlNrG2M7/s-l225.jpg",
+      "risk": {
+       "score": 8,
+       "band": "low",
+       "flags": [
+        "graded +8: a graded card with no cert number: ask for it and look it up on the grader's site (fake slabs exist) (soft flag)"
+       ]
       }
      },
      {
@@ -17951,30 +17984,8 @@
       "condition": "Ungraded",
       "seller": "awad.hassan777",
       "feedbackPct": "100.0",
-      "feedbackScore": 1000,
+      "feedbackScore": 1002,
       "image": "https://i.ebayimg.com/images/g/FuYAAeSwrd5qilRF/s-l225.jpg",
-      "risk": {
-       "score": 0,
-       "band": "low",
-       "flags": []
-      }
-     },
-     {
-      "title": "Protector For Pokemon Crown Zenith Sea & Sky Premium Collection",
-      "url": "https://www.ebay.com/itm/147337381132?_skw=Sea+%26+Sky+Premium+Collection&hash=item224dfe050c:g:n4wAAeSwrplrFdP5",
-      "price": 58.08,
-      "shipping": 0.0,
-      "shipUnknown": false,
-      "allIn": 58.08,
-      "underTarget": true,
-      "auction": false,
-      "bids": null,
-      "itemEndDate": null,
-      "condition": "New",
-      "seller": "katanatoyz",
-      "feedbackPct": "99.7",
-      "feedbackScore": 53220,
-      "image": "https://i.ebayimg.com/images/g/n4wAAeSwrplrFdP5/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -17990,11 +18001,11 @@
    "sealed": {
     "productId": 558746,
     "query": "Dark Powers ex Special Collection",
-    "refMarketUSD": 121.72,
+    "refMarketUSD": 123.38,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.85,
-    "targetUSD": 103.46,
-    "queriedAt": "2026-12-10T03:41:58Z",
+    "targetUSD": 104.87,
+    "queriedAt": "2026-12-13T22:04:30Z",
     "hits": [
      {
       "title": "Pokemon Dark Powers ex Special Collection Box",
@@ -18010,7 +18021,7 @@
       "condition": "New/Factory Sealed",
       "seller": "dacardworld",
       "feedbackPct": "99.9",
-      "feedbackScore": 207120,
+      "feedbackScore": 207624,
       "image": "https://i.ebayimg.com/images/g/JosAAeSwQvpq9Gkr/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -18031,37 +18042,15 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 13.49,
-    "queriedAt": "2026-12-10T03:41:59Z",
+    "queriedAt": "2026-12-13T22:04:31Z",
     "hits": [
-     {
-      "title": "Pok\u00e9mon Decidueye ex Jumbo Card Obsidian Flames 015/197 Canada Exclusive",
-      "url": "https://www.ebay.com/itm/187558260938?_skw=Decidueye+ex+jumbo+015%2F197&hash=item2bab57f0ca:g:XxQAAeSwOohowkh9",
-      "price": 13.33,
-      "shipping": 0.0,
-      "shipUnknown": false,
-      "allIn": 13.33,
-      "underTarget": true,
-      "auction": false,
-      "bids": null,
-      "itemEndDate": null,
-      "condition": "Ungraded",
-      "seller": "pokecodeca",
-      "feedbackPct": "99.2",
-      "feedbackScore": 560,
-      "image": "https://i.ebayimg.com/images/g/XxQAAeSwOohowkh9/s-l225.jpg",
-      "risk": {
-       "score": 0,
-       "band": "low",
-       "flags": []
-      }
-     },
      {
       "title": "Pokemon Card - Decidueye ex Jumbo Card Obsidian Flames 015/197 JUMBO PROMO 2023",
       "url": "https://www.ebay.com/itm/257855402649?_skw=Decidueye+ex+jumbo+015%2F197&hash=item3c09613299:g:yhAAAeSwMbpq-zyB",
-      "price": 15.18,
+      "price": 15.05,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 15.18,
+      "allIn": 15.05,
       "underTarget": false,
       "auction": false,
       "bids": null,
@@ -18098,6 +18087,28 @@
        "band": "low",
        "flags": []
       }
+     },
+     {
+      "title": "Pok\u00e9mon TCG - Canada Exclusive - Jumbo -Decidueye Ex 015/197 Oversized Card -",
+      "url": "https://www.ebay.com/itm/267230614913?_skw=Decidueye+ex+jumbo+015%2F197&hash=item3e382f9581:g:FlMAAeSwQlhoCnA8",
+      "price": 6.87,
+      "shipping": null,
+      "shipUnknown": true,
+      "allIn": 6.87,
+      "underTarget": true,
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
+      "condition": "Ungraded",
+      "seller": "r_p_m88",
+      "feedbackPct": "100.0",
+      "feedbackScore": 774,
+      "image": "https://i.ebayimg.com/images/g/FlMAAeSwQlhoCnA8/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
      }
     ]
    }
@@ -18112,30 +18123,8 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 41.76,
-    "queriedAt": "2026-12-10T03:41:59Z",
+    "queriedAt": "2026-12-13T22:04:32Z",
     "hits": [
-     {
-      "title": "Pokemon Grafaiai ex Box Factory Sealed",
-      "url": "https://www.ebay.com/itm/336934559364?_skw=Grafaiai+ex+Box&hash=item4e72dd5e84:g:uQ4AAeSwNpFrGHVU",
-      "price": 41.99,
-      "shipping": 0.0,
-      "shipUnknown": false,
-      "allIn": 41.99,
-      "underTarget": false,
-      "auction": false,
-      "bids": null,
-      "itemEndDate": null,
-      "condition": "New/Factory Sealed",
-      "seller": "jbnxcom",
-      "feedbackPct": "100.0",
-      "feedbackScore": 258,
-      "image": "https://i.ebayimg.com/images/g/uQ4AAeSwNpFrGHVU/s-l225.jpg",
-      "risk": {
-       "score": 0,
-       "band": "low",
-       "flags": []
-      }
-     },
      {
       "title": "Grafaiai Ex Box Collection Pok\u00e9mon OPEN Box Cards Intact See Pictures",
       "url": "https://www.ebay.com/itm/307179245308?_skw=Grafaiai+ex+Box&hash=item47854f4efc:g:5uEAAeSwTp9pB8Us",
@@ -18152,6 +18141,28 @@
       "feedbackPct": "99.3",
       "feedbackScore": 420,
       "image": "https://i.ebayimg.com/images/g/5uEAAeSwTp9pB8Us/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
+     },
+     {
+      "title": "Pokemon TCG Grafaiai ex Box 2024 Factory Sealed 4 Booster Packs Shroodle Promo",
+      "url": "https://www.ebay.com/itm/237246220992?_skw=Grafaiai+ex+Box&hash=item373cfa0ac0:g:YlYAAeSwm8prHsK~",
+      "price": 34.77,
+      "shipping": null,
+      "shipUnknown": true,
+      "allIn": 34.77,
+      "underTarget": true,
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
+      "condition": "New/Factory Sealed",
+      "seller": "jblaze576",
+      "feedbackPct": "100.0",
+      "feedbackScore": 854,
+      "image": "https://i.ebayimg.com/images/g/YlYAAeSwm8prHsK~/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -18193,7 +18204,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 45.39,
-    "queriedAt": "2026-12-10T03:42:00Z",
+    "queriedAt": "2026-12-13T22:04:33Z",
     "hits": []
    }
   },
@@ -18203,11 +18214,11 @@
    "sealed": {
     "productId": 561521,
     "query": "Houndstone ex Box",
-    "refMarketUSD": 45.9,
+    "refMarketUSD": 46.87,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 41.31,
-    "queriedAt": "2026-12-10T03:42:01Z",
+    "targetUSD": 42.18,
+    "queriedAt": "2026-12-13T22:04:34Z",
     "hits": [
      {
       "title": "Greavard | 100/197 | Cosmos Holo | Pokemon Houndstone ex Box",
@@ -18223,7 +18234,7 @@
       "condition": "Ungraded",
       "seller": "deiinvestmentsllc",
       "feedbackPct": "99.8",
-      "feedbackScore": 2652,
+      "feedbackScore": 2656,
       "image": "https://i.ebayimg.com/images/g/VlwAAOSwpLVnK59j/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -18234,11 +18245,11 @@
      {
       "title": "Pok\u00e9mon TCG: S&V | Houndstone ex Box - English",
       "url": "https://www.ebay.com/itm/366511143648?_skw=Houndstone+ex+Box&hash=item5555c43ae0:g:v1QAAeSw211qQqaC",
-      "price": 42.1,
+      "price": 41.71,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 42.1,
-      "underTarget": false,
+      "allIn": 41.71,
+      "underTarget": true,
       "auction": false,
       "bids": null,
       "itemEndDate": null,
@@ -18284,11 +18295,11 @@
    "sealed": {
     "productId": 594495,
     "query": "Legendary Warriors Premium Collection",
-    "refMarketUSD": 196.6,
+    "refMarketUSD": 198.04,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.85,
-    "targetUSD": 167.11,
-    "queriedAt": "2026-12-10T03:42:02Z",
+    "targetUSD": 168.33,
+    "queriedAt": "2026-12-13T22:04:35Z",
     "hits": [
      {
       "title": "Pok\u00e9mon TCG Legendary Warriors Premium Collection Zacian Zamazenta Box",
@@ -18304,7 +18315,7 @@
       "condition": "Open Box/Used",
       "seller": "callahansalesllc",
       "feedbackPct": "97.6",
-      "feedbackScore": 906,
+      "feedbackScore": 907,
       "image": "https://i.ebayimg.com/images/g/8mIAAeSwK7pqpbE1/s-l225.jpg",
       "risk": {
        "score": 8,
@@ -18327,15 +18338,15 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 35.53,
-    "queriedAt": "2026-12-10T03:42:02Z",
+    "queriedAt": "2026-12-13T22:04:35Z",
     "hits": [
      {
       "title": "4 X ex Box Mimikyu Koraidon Mabosstiff TCG Live Code Pokemon Trading Card Game",
       "url": "https://www.ebay.com/itm/157578784236?_skw=Mabosstiff+ex+Box&hash=item24b06d6dec:g:QLEAAOSwnNVirdBP",
-      "price": 1.29,
+      "price": 1.28,
       "shipping": 0.0,
       "shipUnknown": false,
-      "allIn": 1.29,
+      "allIn": 1.28,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -18343,7 +18354,7 @@
       "condition": "New",
       "seller": "whiteflame23",
       "feedbackPct": "100.0",
-      "feedbackScore": 3635,
+      "feedbackScore": 3640,
       "image": "https://i.ebayimg.com/images/g/QLEAAOSwnNVirdBP/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -18365,7 +18376,7 @@
       "condition": "Ungraded",
       "seller": "whatsontaptap",
       "feedbackPct": "99.8",
-      "feedbackScore": 1602,
+      "feedbackScore": 1604,
       "image": "https://i.ebayimg.com/images/g/zkMAAeSw0K9rDIlS/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -18386,8 +18397,8 @@
       "itemEndDate": null,
       "condition": "Ungraded",
       "seller": "mrcookiemon",
-      "feedbackPct": "99.0",
-      "feedbackScore": 277,
+      "feedbackPct": "99.1",
+      "feedbackScore": 295,
       "image": "https://i.ebayimg.com/images/g/tpYAAeSw-t9rGHUl/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -18408,7 +18419,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.85,
     "targetUSD": 120.7,
-    "queriedAt": "2026-12-10T03:42:03Z",
+    "queriedAt": "2026-12-13T22:04:36Z",
     "hits": [
      {
       "title": "Luxray ex - (Meddling Sparks Premium Collection) 068/167",
@@ -18424,7 +18435,7 @@
       "condition": "Ungraded",
       "seller": "evanerin509",
       "feedbackPct": "100.0",
-      "feedbackScore": 7276,
+      "feedbackScore": 7298,
       "image": "https://i.ebayimg.com/images/g/6mEAAeSwBXNq6mA9/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -18468,7 +18479,7 @@
       "condition": "Ungraded",
       "seller": "misty_mountains_cards",
       "feedbackPct": "99.7",
-      "feedbackScore": 950,
+      "feedbackScore": 971,
       "image": "https://i.ebayimg.com/images/g/CmIAAeSw1~FqwPGx/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -18489,7 +18500,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 42.55,
-    "queriedAt": "2026-12-10T03:42:04Z",
+    "queriedAt": "2026-12-13T22:04:37Z",
     "hits": [
      {
       "title": "Pok\u00e9mon Palafin ex Box - Pick Your Card! Promo Cosmos Holo NM",
@@ -18505,7 +18516,7 @@
       "condition": "Ungraded",
       "seller": "corndogsmugglercoalition",
       "feedbackPct": "100.0",
-      "feedbackScore": 169,
+      "feedbackScore": 170,
       "image": "https://i.ebayimg.com/images/g/y7gAAeSwyVVrA-Tm/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -18538,21 +18549,21 @@
       }
      },
      {
-      "title": "POKEMON: TCG PALAFIN EX BOX \"NEW\"",
-      "url": "https://www.ebay.com/itm/257480382419?_skw=Palafin+ex+Box&hash=item3bf306d7d3:g:LzEAAeSwcnFp8UHu",
-      "price": 38.0,
-      "shipping": 9.99,
-      "shipUnknown": false,
-      "allIn": 47.99,
+      "title": "PALAFIN EX BOX Pok\u00e9mon TCG \u2013 4 Booster Packs + 4 Foil Promo Cards \u2013 Sealed New",
+      "url": "https://www.ebay.com/itm/237208436579?_skw=Palafin+ex+Box&hash=item373ab97f63:g:fNYAAeSwNnNrB-ll",
+      "price": 44.99,
+      "shipping": null,
+      "shipUnknown": true,
+      "allIn": 44.99,
       "underTarget": false,
       "auction": false,
       "bids": null,
       "itemEndDate": null,
       "condition": "New/Factory Sealed",
-      "seller": "j.kincaid",
+      "seller": "collectorcoretcg",
       "feedbackPct": "100.0",
-      "feedbackScore": 147,
-      "image": "https://i.ebayimg.com/images/g/LzEAAeSwcnFp8UHu/s-l225.jpg",
+      "feedbackScore": 79,
+      "image": "https://i.ebayimg.com/images/g/fNYAAeSwNnNrB-ll/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -18572,15 +18583,15 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.85,
     "targetUSD": 216.52,
-    "queriedAt": "2026-12-10T03:42:04Z",
+    "queriedAt": "2026-12-13T22:04:38Z",
     "hits": [
      {
       "title": "Pokemon Scarlet & Violet Paldean Fates Meowscarada EX Premium Collection Sealed",
       "url": "https://www.ebay.com/itm/287633814132?_skw=Paldean+Fates+Premium+Collection+%5BMeowscarada+ex%5D&hash=item42f84fb274:g:j64AAeSw~hNqxqZX",
-      "price": 228.05,
+      "price": 225.98,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 228.05,
+      "allIn": 225.98,
       "underTarget": false,
       "auction": false,
       "bids": null,
@@ -18588,7 +18599,7 @@
       "condition": "New/Factory Sealed",
       "seller": "guackoflips",
       "feedbackPct": "100.0",
-      "feedbackScore": 1163,
+      "feedbackScore": 1165,
       "image": "https://i.ebayimg.com/images/g/j64AAeSw~hNqxqZX/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -18599,10 +18610,10 @@
      {
       "title": "Pokemon Paldean Fates Meowscarada EX Premium Collection NEW SEALED",
       "url": "https://www.ebay.com/itm/198678790246?_skw=Paldean+Fates+Premium+Collection+%5BMeowscarada+ex%5D&hash=item2e422dc066:g:tFwAAeSw1MxqKk-f",
-      "price": 228.74,
-      "shipping": 14.02,
+      "price": 226.66,
+      "shipping": 13.89,
       "shipUnknown": false,
-      "allIn": 242.76,
+      "allIn": 240.55,
       "underTarget": false,
       "auction": false,
       "bids": null,
@@ -18610,7 +18621,7 @@
       "condition": "New/Factory Sealed",
       "seller": "poke_canada",
       "feedbackPct": "99.4",
-      "feedbackScore": 48121,
+      "feedbackScore": 48217,
       "image": "https://i.ebayimg.com/images/g/tFwAAeSw1MxqKk-f/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -18621,10 +18632,10 @@
      {
       "title": "Pokemon TCG Paldean Fates Meowscarada EX Premium Collection Sealed English Original Packaging",
       "url": "https://www.ebay.com/itm/168297425228?_skw=Paldean+Fates+Premium+Collection+%5BMeowscarada+ex%5D&hash=item272f4ee94c:g:3iAAAeSw26hp15-V",
-      "price": 195.35,
-      "shipping": 48.89,
+      "price": 193.93,
+      "shipping": 48.53,
       "shipUnknown": false,
-      "allIn": 244.24,
+      "allIn": 242.46,
       "underTarget": false,
       "auction": false,
       "bids": null,
@@ -18632,7 +18643,7 @@
       "condition": "Sigillato/Nuovo",
       "seller": "cards4kidz",
       "feedbackPct": "100.0",
-      "feedbackScore": 11710,
+      "feedbackScore": 11726,
       "image": "https://i.ebayimg.com/images/g/3iAAAeSw26hp15-V/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -18645,28 +18656,28 @@
    "sealed_528080": {
     "productId": 528080,
     "query": "Paldean Fates Premium Collection [Skeledirge ex]",
-    "refMarketUSD": 246.67,
+    "refMarketUSD": 249.42,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.85,
-    "targetUSD": 209.67,
-    "queriedAt": "2026-12-10T03:42:06Z",
+    "targetUSD": 212.01,
+    "queriedAt": "2026-12-13T22:04:39Z",
     "hits": [
      {
-      "title": "Pok\u00e9mon TCG Paldean Fates Skeledirge ex Premium Collection Box NEW & SEALED x 1",
-      "url": "https://www.ebay.com/itm/287743796058?_skw=Paldean+Fates+Premium+Collection+%5BSkeledirge+ex%5D&hash=item42fedde35a:g:rK8AAeSwyFxrAFAf",
-      "price": 201.75,
-      "shipping": null,
-      "shipUnknown": true,
-      "allIn": 201.75,
-      "underTarget": true,
+      "title": "Pokemon TCG Paldean Fates Skeledirge EX Premium Collection Sealed English Original Packaging",
+      "url": "https://www.ebay.com/itm/168297409157?_skw=Paldean+Fates+Premium+Collection+%5BSkeledirge+ex%5D&hash=item272f4eaa85:g:xNkAAeSw88dp153P",
+      "price": 193.93,
+      "shipping": 48.53,
+      "shipUnknown": false,
+      "allIn": 242.46,
+      "underTarget": false,
       "auction": false,
       "bids": null,
       "itemEndDate": null,
-      "condition": "New/Factory Sealed",
-      "seller": "amircollects",
-      "feedbackPct": "99.9",
-      "feedbackScore": 11271,
-      "image": "https://i.ebayimg.com/images/g/rK8AAeSwyFxrAFAf/s-l225.jpg",
+      "condition": "Sigillato/Nuovo",
+      "seller": "cards4kidz",
+      "feedbackPct": "100.0",
+      "feedbackScore": 11726,
+      "image": "https://i.ebayimg.com/images/g/xNkAAeSw88dp153P/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -18676,10 +18687,10 @@
      {
       "title": "Pok\u00e9mon TCG Paldean Fates Skeledirge ex Premium Collection Box Promo 2024",
       "url": "https://www.ebay.com/itm/820284988199?_skw=Paldean+Fates+Premium+Collection+%5BSkeledirge+ex%5D&hash=itembefccb9b27:g:F3MAAeSwoMFq4Qhv",
-      "price": 201.76,
+      "price": 200.29,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 201.76,
+      "allIn": 200.29,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -18698,10 +18709,10 @@
      {
       "title": "Pokemon - Paldean Fates Skeledirge ex Premium Collection - New & Sealed",
       "url": "https://www.ebay.com/itm/860168158240?_skw=Paldean+Fates+Premium+Collection+%5BSkeledirge+ex%5D&hash=itemc846047c20:g:0mgAAeSwHrRrAzXs",
-      "price": 224.41,
+      "price": 222.78,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 224.41,
+      "allIn": 222.78,
       "underTarget": false,
       "auction": false,
       "bids": null,
@@ -18726,7 +18737,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.85,
     "targetUSD": 203.23,
-    "queriedAt": "2026-12-10T03:42:07Z",
+    "queriedAt": "2026-12-13T22:04:40Z",
     "hits": [
      {
       "title": "Protector For Quaquaval EX Pokemon Paldean Fates Premium Collection",
@@ -18742,30 +18753,8 @@
       "condition": "New",
       "seller": "katanatoyz",
       "feedbackPct": "99.7",
-      "feedbackScore": 53220,
+      "feedbackScore": 53297,
       "image": "https://i.ebayimg.com/images/g/uAUAAeSws9drFBIL/s-l225.jpg",
-      "risk": {
-       "score": 0,
-       "band": "low",
-       "flags": []
-      }
-     },
-     {
-      "title": "Pokemon Paldean Fates Quaquaval EX Premium Collection NEW SEALED",
-      "url": "https://www.ebay.com/itm/137989948752?_skw=Paldean+Fates+Premium+Collection+%5BQuaquaval+ex%5D&hash=item2020d78550:g:DAAAAeSwPwxq6p~U",
-      "price": 203.49,
-      "shipping": 12.63,
-      "shipUnknown": false,
-      "allIn": 216.12,
-      "underTarget": false,
-      "auction": true,
-      "bids": 0,
-      "itemEndDate": "2026-12-13T17:09:21.000Z",
-      "condition": "New/Factory Sealed",
-      "seller": "bigtcgstore",
-      "feedbackPct": "100.0",
-      "feedbackScore": 107,
-      "image": "https://i.ebayimg.com/images/g/DAAAAeSwPwxq6p~U/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -18775,19 +18764,41 @@
      {
       "title": "Pok\u00e9mon Paldean Fates Quaquaval ex Premium Collection Box Sealed",
       "url": "https://www.ebay.com/itm/336930717573?_skw=Paldean+Fates+Premium+Collection+%5BQuaquaval+ex%5D&hash=item4e72a2bf85:g:ORQAAeSw9h5rFKR2",
-      "price": 193.07,
+      "price": 187.37,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 193.07,
+      "allIn": 187.37,
       "underTarget": true,
       "auction": false,
       "bids": null,
       "itemEndDate": null,
       "condition": "New/Factory Sealed",
       "seller": "2026-ec",
-      "feedbackPct": "98.0",
-      "feedbackScore": 341,
+      "feedbackPct": "98.3",
+      "feedbackScore": 357,
       "image": "https://i.ebayimg.com/images/g/ORQAAeSw9h5rFKR2/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
+     },
+     {
+      "title": "Pok\u00e9mon TCG Paldean Fates Quaquaval ex Premium Collection Box NEW & SEALED x 1",
+      "url": "https://www.ebay.com/itm/287743799780?_skw=Paldean+Fates+Premium+Collection+%5BQuaquaval+ex%5D&hash=item42feddf1e4:g:i1MAAeSw7clrAFD5",
+      "price": 200.28,
+      "shipping": null,
+      "shipUnknown": true,
+      "allIn": 200.28,
+      "underTarget": true,
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
+      "condition": "New/Factory Sealed",
+      "seller": "amircollects",
+      "feedbackPct": "99.9",
+      "feedbackScore": 11350,
+      "image": "https://i.ebayimg.com/images/g/i1MAAeSw7clrAFD5/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -18807,7 +18818,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 8.4,
-    "queriedAt": "2026-12-10T03:42:08Z",
+    "queriedAt": "2026-12-13T22:04:40Z",
     "hits": [
      {
       "title": "Jumbo Raging Bolt ex 123/162 Temporal Forces Holo Double Rare English 2024",
@@ -18823,7 +18834,7 @@
       "condition": "Ungraded",
       "seller": "wiseguyrelics",
       "feedbackPct": "97.8",
-      "feedbackScore": 257,
+      "feedbackScore": 262,
       "image": "https://i.ebayimg.com/images/g/SqQAAeSwIChrEyaa/s-l225.jpg",
       "risk": {
        "score": 8,
@@ -18847,7 +18858,7 @@
       "condition": "Ungraded",
       "seller": "gearscape",
       "feedbackPct": "99.8",
-      "feedbackScore": 2490,
+      "feedbackScore": 2502,
       "image": "https://i.ebayimg.com/images/g/ZdEAAeSw-15qRUcf/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -18856,21 +18867,21 @@
       }
      },
      {
-      "title": "Nintendo Pok\u00e9mon JUMBO TCG Raging Bolt ex 123/162 Temporal Forces Holo ",
-      "url": "https://www.ebay.com/itm/960081814131?_skw=Raging+Bolt+ex+jumbo+123%2F162&hash=itemdf8955e273:g:7mIAAeSwyJFqdF3n",
-      "price": 8.35,
+      "title": "Raging Bolt ex 123/162 Temporal Forces Holo Double Rare JUMBO (English)",
+      "url": "https://www.ebay.com/itm/860133526791?_skw=Raging+Bolt+ex+jumbo+123%2F162&hash=itemc843f40d07:g:aBYAAeSwNTdq9CQ5",
+      "price": 9.0,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 8.35,
-      "underTarget": true,
+      "allIn": 9.0,
+      "underTarget": false,
       "auction": false,
       "bids": null,
       "itemEndDate": null,
       "condition": "Ungraded",
-      "seller": "morto_nic",
+      "seller": "acgcollectibles9",
       "feedbackPct": "100.0",
-      "feedbackScore": 204,
-      "image": "https://i.ebayimg.com/images/g/7mIAAeSwyJFqdF3n/s-l225.jpg",
+      "feedbackScore": 51,
+      "image": "https://i.ebayimg.com/images/g/aBYAAeSwNTdq9CQ5/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -18886,11 +18897,11 @@
    "sealed": {
     "productId": 583521,
     "query": "Paradox Wisdom Premium Collection",
-    "refMarketUSD": 71.45,
+    "refMarketUSD": 71.57,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 64.31,
-    "queriedAt": "2026-12-10T03:42:08Z",
+    "targetUSD": 64.41,
+    "queriedAt": "2026-12-13T22:04:41Z",
     "hits": [
      {
       "title": "Protector For The Pokemon Company Pokemon Paradox Wisdom Premium Collection",
@@ -18906,7 +18917,7 @@
       "condition": "New",
       "seller": "katanatoyz",
       "feedbackPct": "99.7",
-      "feedbackScore": 53220,
+      "feedbackScore": 53297,
       "image": "https://i.ebayimg.com/images/g/bl4AAeSwbN5rFuaU/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -18923,7 +18934,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 8.96,
-    "queriedAt": "2026-12-10T03:42:09Z",
+    "queriedAt": "2026-12-13T22:04:42Z",
     "hits": [
      {
       "title": "JUMBO Iron Crown EX 081/162 Temporal Forces Promo Eng 2024 Pokemon",
@@ -18939,7 +18950,7 @@
       "condition": "Ungraded",
       "seller": "akabeecher",
       "feedbackPct": "100.0",
-      "feedbackScore": 307,
+      "feedbackScore": 312,
       "image": "https://i.ebayimg.com/images/g/d1wAAeSwN85rBPoF/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -18960,7 +18971,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 7.78,
-    "queriedAt": "2026-12-10T03:42:10Z",
+    "queriedAt": "2026-12-13T22:04:42Z",
     "hits": [
      {
       "title": "Kingdra EX Holo Ultra Rare XY Fates Collide 73/124 Jumbo Card",
@@ -18976,7 +18987,7 @@
       "condition": "Ungraded",
       "seller": "vemoine",
       "feedbackPct": "99.7",
-      "feedbackScore": 1249,
+      "feedbackScore": 1250,
       "image": "https://i.ebayimg.com/images/g/2ggAAeSwu85qIJq6/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -19020,7 +19031,7 @@
       "condition": "Ungraded",
       "seller": "dsad2018",
       "feedbackPct": "99.9",
-      "feedbackScore": 7145,
+      "feedbackScore": 7195,
       "image": "https://i.ebayimg.com/images/g/KcUAAeSw3g5rBIoZ/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -19037,34 +19048,32 @@
    "sealed": {
     "productId": 609597,
     "query": "Blooming Waters Premium Collection",
-    "refMarketUSD": 315.66,
+    "refMarketUSD": 315.65,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.8,
-    "targetUSD": 252.53,
-    "queriedAt": "2026-12-10T03:42:10Z",
+    "targetUSD": 252.52,
+    "queriedAt": "2026-12-13T22:04:43Z",
     "hits": [
      {
       "title": "Set x 4 Pokemon TCG 151 Blooming Waters Premium Collection Promo Card Charizard",
       "url": "https://www.ebay.com/itm/168395402658?_skw=Blooming+Waters+Premium+Collection&hash=item273525eda2:g:JCsAAeSwxahqEP-I",
-      "price": 9.82,
-      "shipping": 2.8,
+      "price": 9.73,
+      "shipping": 2.77,
       "shipUnknown": false,
-      "allIn": 12.62,
+      "allIn": 12.5,
       "underTarget": true,
       "auction": false,
       "bids": null,
       "itemEndDate": null,
       "condition": "Ungraded",
       "seller": "playcanada",
-      "feedbackPct": "97.9",
-      "feedbackScore": 951,
+      "feedbackPct": "98.0",
+      "feedbackScore": 954,
       "image": "https://i.ebayimg.com/images/g/JCsAAeSwxahqEP-I/s-l225.jpg",
       "risk": {
-       "score": 8,
+       "score": 0,
        "band": "low",
-       "flags": [
-        "feedback +8: 97.9% positive feedback"
-       ]
+       "flags": []
       }
      },
      {
@@ -19081,7 +19090,7 @@
       "condition": "Ungraded",
       "seller": "chezrezresale",
       "feedbackPct": "99.7",
-      "feedbackScore": 3531,
+      "feedbackScore": 3526,
       "image": "https://i.ebayimg.com/images/g/WX8AAeSwYrtqcKuu/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -19103,7 +19112,7 @@
       "condition": "New",
       "seller": "katanatoyz",
       "feedbackPct": "99.7",
-      "feedbackScore": 53220,
+      "feedbackScore": 53297,
       "image": "https://i.ebayimg.com/images/g/kHEAAeSw8NdrGKGC/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -19120,12 +19129,35 @@
    "sealed": {
     "productId": 656955,
     "query": "Archaludon ex Box",
-    "refMarketUSD": 39.9,
+    "refMarketUSD": 39.73,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 35.91,
-    "queriedAt": "2026-12-10T03:42:11Z",
-    "hits": []
+    "targetUSD": 35.76,
+    "queriedAt": "2026-12-13T22:04:44Z",
+    "hits": [
+     {
+      "title": "Pokemon TCG Promo Collection Boxes Reshiram ex & Archaludon ex",
+      "url": "https://www.ebay.com/itm/366868936635?_skw=Archaludon+ex+Box&hash=item556b17b7bb:g:BlcAAeSwjdJrGHqL",
+      "price": 24.5,
+      "shipping": null,
+      "shipUnknown": true,
+      "allIn": 24.5,
+      "underTarget": true,
+      "auction": true,
+      "bids": 11,
+      "itemEndDate": "2026-12-14T02:34:01.000Z",
+      "condition": "New/Factory Sealed",
+      "seller": "outside57",
+      "feedbackPct": "100.0",
+      "feedbackScore": 270,
+      "image": "https://i.ebayimg.com/images/g/BlcAAeSwjdJrGHqL/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
+     }
+    ]
    }
   },
   "j-2025-black-kyurem-ex-box-en": {
@@ -19134,11 +19166,11 @@
    "sealed": {
     "productId": 662745,
     "query": "Black Kyurem ex Box",
-    "refMarketUSD": 39.06,
+    "refMarketUSD": 38.02,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 35.15,
-    "queriedAt": "2026-12-10T03:42:12Z",
+    "targetUSD": 34.22,
+    "queriedAt": "2026-12-13T22:04:45Z",
     "hits": [
      {
       "title": "Black Kyurem ex 048/191 Double Rare Surging Sparks Holo NM BOX15-9",
@@ -19153,8 +19185,8 @@
       "itemEndDate": null,
       "condition": "Ungraded",
       "seller": "mrcookiemon",
-      "feedbackPct": "99.0",
-      "feedbackScore": 277,
+      "feedbackPct": "99.1",
+      "feedbackScore": 295,
       "image": "https://i.ebayimg.com/images/g/vhUAAeSwWcVrGHVi/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -19176,7 +19208,7 @@
       "condition": "Ungraded",
       "seller": "hobby_singularity",
       "feedbackPct": "100.0",
-      "feedbackScore": 352,
+      "feedbackScore": 360,
       "image": "https://i.ebayimg.com/images/g/L3cAAeSwvpZp18DV/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -19219,7 +19251,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 6.81,
-    "queriedAt": "2026-12-10T03:42:13Z",
+    "queriedAt": "2026-12-13T22:04:45Z",
     "hits": []
    }
   },
@@ -19233,7 +19265,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 80.84,
-    "queriedAt": "2026-12-10T03:42:13Z",
+    "queriedAt": "2026-12-13T22:04:46Z",
     "hits": [
      {
       "title": "Blaziken ex & Volcanion ex Premium Collection: Amazon Exclusive 2025 Pokemon TCG",
@@ -19249,7 +19281,7 @@
       "condition": "New/Factory Sealed",
       "seller": "cardlatitude",
       "feedbackPct": "100.0",
-      "feedbackScore": 342,
+      "feedbackScore": 350,
       "image": "https://i.ebayimg.com/images/g/Gy0AAeSwrw5pwLSc/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -19258,21 +19290,21 @@
       }
      },
      {
-      "title": "Pok\u00e9mon Blaziken ex Volcanion ex Premium Collection TCG Amazon 2025 ",
-      "url": "https://www.ebay.com/itm/860118793094?_skw=Blaziken+ex+%26+Volcanion+ex+Premium+Collection&hash=itemc843133b86:g:v8wAAeSw-hpq7SVD",
-      "price": 75.71,
+      "title": "Pokemon TCG Blaziken ex Volcanion ex Premium Collection BRAND NEW SEALED AMAZON",
+      "url": "https://www.ebay.com/itm/267522785040?_skw=Blaziken+ex+%26+Volcanion+ex+Premium+Collection&hash=item3e4999bf10:g:f5IAAeSw~GZpTJki",
+      "price": 89.99,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 75.71,
-      "underTarget": true,
+      "allIn": 89.99,
+      "underTarget": false,
       "auction": false,
       "bids": null,
       "itemEndDate": null,
       "condition": "New/Factory Sealed",
-      "seller": "srcollectibles88",
+      "seller": "icemans_island_3",
       "feedbackPct": "100.0",
       "feedbackScore": 615,
-      "image": "https://i.ebayimg.com/images/g/v8wAAeSw-hpq7SVD/s-l225.jpg",
+      "image": "https://i.ebayimg.com/images/g/f5IAAeSw~GZpTJki/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -19280,21 +19312,21 @@
       }
      },
      {
-      "title": "Pokemon TCG Blaziken ex & Volcanion ex Premium Collection Sealed",
-      "url": "https://www.ebay.com/itm/820445183094?_skw=Blaziken+ex+%26+Volcanion+ex+Premium+Collection&hash=itembf0657fc76:g:sVsAAeSwhpdrFaQ0",
-      "price": 84.99,
+      "title": "Pokemon TCG Blaziken ex Volcanion ex Premium Collection 10 packs included in box",
+      "url": "https://www.ebay.com/itm/307285652231?_skw=Blaziken+ex+%26+Volcanion+ex+Premium+Collection&hash=item478ba6f307:g:mDwAAeSwUCdqL0kJ",
+      "price": 91.99,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 84.99,
+      "allIn": 91.99,
       "underTarget": false,
       "auction": false,
       "bids": null,
       "itemEndDate": null,
       "condition": "New/Factory Sealed",
-      "seller": "josan9477",
+      "seller": "kipkollects",
       "feedbackPct": "100.0",
-      "feedbackScore": 163,
-      "image": "https://i.ebayimg.com/images/g/sVsAAeSwhpdrFaQ0/s-l225.jpg",
+      "feedbackScore": 142,
+      "image": "https://i.ebayimg.com/images/g/mDwAAeSwUCdqL0kJ/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -19310,7 +19342,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 6.81,
-    "queriedAt": "2026-12-10T03:42:14Z",
+    "queriedAt": "2026-12-13T22:04:47Z",
     "hits": []
    }
   },
@@ -19320,11 +19352,11 @@
    "sealed": {
     "productId": 616305,
     "query": "Charizard ex Special Collection",
-    "refMarketUSD": 40.56,
+    "refMarketUSD": 39.62,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 36.5,
-    "queriedAt": "2026-12-10T03:42:15Z",
+    "targetUSD": 35.66,
+    "queriedAt": "2026-12-13T22:04:48Z",
     "hits": [
      {
       "title": "Charmeleon 008/091 - PAF - Cosmos Holo - Charizard ex Special Collection Promo",
@@ -19349,28 +19381,6 @@
       }
      },
      {
-      "title": "Pok\u00e9mon TCG \u201cCharizard EX Special Collection\u201d \u201cBlack Star\u201d \u201cPromo\u201d",
-      "url": "https://www.ebay.com/itm/920223835325?_skw=Charizard+ex+Special+Collection&hash=itemd6419d64bd:g:iVIAAeSwueNrFP0J",
-      "price": 2.0,
-      "shipping": null,
-      "shipUnknown": true,
-      "allIn": 2.0,
-      "underTarget": true,
-      "auction": true,
-      "bids": 0,
-      "itemEndDate": "2026-12-13T06:15:44.000Z",
-      "condition": "Ungraded",
-      "seller": "blakeshiddentreasures",
-      "feedbackPct": "100.0",
-      "feedbackScore": 120,
-      "image": "https://i.ebayimg.com/images/g/iVIAAeSwueNrFP0J/s-l225.jpg",
-      "risk": {
-       "score": 0,
-       "band": "low",
-       "flags": []
-      }
-     },
-     {
       "title": "Charmeleon Cosmos Holo Promo 008/091 Charizard ex Special Collection NM",
       "url": "https://www.ebay.com/itm/226846016663?_skw=Charizard+ex+Special+Collection&hash=item34d1138497:g:pY0AAeSwnTJoZdTr",
       "price": 2.99,
@@ -19384,8 +19394,30 @@
       "condition": "Ungraded",
       "seller": "deiinvestmentsllc",
       "feedbackPct": "99.8",
-      "feedbackScore": 2652,
+      "feedbackScore": 2656,
       "image": "https://i.ebayimg.com/images/g/pY0AAeSwnTJoZdTr/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
+     },
+     {
+      "title": "Charizard ex SVP196 Black Star Promo Pokemon TCG Holo Special Collection",
+      "url": "https://www.ebay.com/itm/377673302002?_skw=Charizard+ex+Special+Collection&hash=item57ef153ff2:g:e-IAAeSw9uxrBapy",
+      "price": 4.0,
+      "shipping": 1.36,
+      "shipUnknown": false,
+      "allIn": 5.36,
+      "underTarget": true,
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
+      "condition": "Ungraded",
+      "seller": "1saia97",
+      "feedbackPct": "100.0",
+      "feedbackScore": 224,
+      "image": "https://i.ebayimg.com/images/g/e-IAAeSw9uxrBapy/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -19401,11 +19433,11 @@
    "sealed": {
     "productId": 616303,
     "query": "Hop's Zacian ex Box",
-    "refMarketUSD": 31.59,
+    "refMarketUSD": 32.36,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 28.43,
-    "queriedAt": "2026-12-10T03:42:15Z",
+    "targetUSD": 29.12,
+    "queriedAt": "2026-12-13T22:04:49Z",
     "hits": [
      {
       "title": "Hop\u2019s Zacian Ex Box PROMOS",
@@ -19421,7 +19453,7 @@
       "condition": "Ungraded",
       "seller": "alexa_barri",
       "feedbackPct": "100.0",
-      "feedbackScore": 827,
+      "feedbackScore": 829,
       "image": "https://i.ebayimg.com/images/g/-1EAAeSwhKZqfcmU/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -19443,7 +19475,7 @@
       "condition": "Ungraded",
       "seller": "hitsmonleecardsandcollectibles",
       "feedbackPct": "100.0",
-      "feedbackScore": 123,
+      "feedbackScore": 129,
       "image": "https://i.ebayimg.com/images/g/3REAAeSwi-hrFewx/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -19465,7 +19497,7 @@
       "condition": "Ungraded",
       "seller": "big00799tcg",
       "feedbackPct": "99.9",
-      "feedbackScore": 3881,
+      "feedbackScore": 4026,
       "image": "https://i.ebayimg.com/images/g/caUAAeSwALdqlzkA/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -19482,27 +19514,49 @@
    "sealed": {
     "productId": 653199,
     "query": "Hydreigon ex & Dragapult ex Premium Collection",
-    "refMarketUSD": 103.09,
+    "refMarketUSD": 103.12,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.85,
-    "targetUSD": 87.63,
-    "queriedAt": "2026-12-10T03:42:16Z",
+    "targetUSD": 87.65,
+    "queriedAt": "2026-12-13T22:04:49Z",
     "hits": [
      {
-      "title": "Hydreigon ex & Dragapult ex Premium Collection Pokemon English TCG CCG Sealed",
-      "url": "https://www.ebay.com/itm/227456558311?_skw=Hydreigon+ex+%26+Dragapult+ex+Premium+Collection&hash=item34f577a4e7:g:YLwAAeSwwvJqbMdU",
-      "price": 89.99,
-      "shipping": null,
-      "shipUnknown": true,
-      "allIn": 89.99,
+      "title": "Pokemon Hydreigon EX & Dragapult EX Premium Collection Box SEALED 10 PACKS!",
+      "url": "https://www.ebay.com/itm/860228070923?_skw=Hydreigon+ex+%26+Dragapult+ex+Premium+Collection&hash=itemc84996ae0b:g:GEMAAeSwx2trHYuW",
+      "price": 85.0,
+      "shipping": 5.95,
+      "shipUnknown": false,
+      "allIn": 90.95,
       "underTarget": false,
       "auction": false,
       "bids": null,
       "itemEndDate": null,
       "condition": "New/Factory Sealed",
+      "seller": "drak3_mallard",
+      "feedbackPct": "100.0",
+      "feedbackScore": 52,
+      "image": "https://i.ebayimg.com/images/g/GEMAAeSwx2trHYuW/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
+     },
+     {
+      "title": "Hydreigon ex & Dragapult ex Premium Collection Pokemon English TCG CCG Sealed",
+      "url": "https://www.ebay.com/itm/227656062967?_skw=Hydreigon+ex+%26+Dragapult+ex+Premium+Collection&hash=item35015bd7f7:g:YLwAAeSwwvJqbMdU",
+      "price": 69.0,
+      "shipping": null,
+      "shipUnknown": true,
+      "allIn": 69.0,
+      "underTarget": true,
+      "auction": true,
+      "bids": 20,
+      "itemEndDate": "2026-12-21T02:00:00.000Z",
+      "condition": "New/Factory Sealed",
       "seller": "treasurehtx",
       "feedbackPct": "99.2",
-      "feedbackScore": 7224,
+      "feedbackScore": 7252,
       "image": "https://i.ebayimg.com/images/g/YLwAAeSwwvJqbMdU/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -19511,43 +19565,21 @@
       }
      },
      {
-      "title": "Hydreigon EX & Dragapult EX Premium Pok\u00e9mon Collection",
-      "url": "https://www.ebay.com/itm/357894363591?_skw=Hydreigon+ex+%26+Dragapult+ex+Premium+Collection&hash=item53542a99c7:g:Q-kAAeSwP2JpFUGA",
-      "price": 100.0,
+      "title": "Pok\u00e9mon TCG Hydreigon EX & Dragapult EX Premium Collection Box",
+      "url": "https://www.ebay.com/itm/366879288785?_skw=Hydreigon+ex+%26+Dragapult+ex+Premium+Collection&hash=item556bb5add1:g:ZIsAAeSwJlNrHrUi",
+      "price": 80.0,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 100.0,
-      "underTarget": false,
-      "auction": false,
-      "bids": null,
-      "itemEndDate": null,
+      "allIn": 80.0,
+      "underTarget": true,
+      "auction": true,
+      "bids": 0,
+      "itemEndDate": "2026-12-20T15:11:09.000Z",
       "condition": "New/Factory Sealed",
-      "seller": "congruentfien",
+      "seller": "sipati_0",
       "feedbackPct": "100.0",
-      "feedbackScore": 95,
-      "image": "https://i.ebayimg.com/images/g/Q-kAAeSwP2JpFUGA/s-l225.jpg",
-      "risk": {
-       "score": 0,
-       "band": "low",
-       "flags": []
-      }
-     },
-     {
-      "title": "Pok\u00e9mon TCG Hydreigon EX & Dragapult EX Premium Collection Box Ships Fast",
-      "url": "https://www.ebay.com/itm/397167370453?_skw=Hydreigon+ex+%26+Dragapult+ex+Premium+Collection&hash=item5c790520d5:g:REcAAeSwRklo8pK5",
-      "price": 100.0,
-      "shipping": null,
-      "shipUnknown": true,
-      "allIn": 100.0,
-      "underTarget": false,
-      "auction": false,
-      "bids": null,
-      "itemEndDate": null,
-      "condition": "New/Factory Sealed",
-      "seller": "jj_boss",
-      "feedbackPct": "100.0",
-      "feedbackScore": 171,
-      "image": "https://i.ebayimg.com/images/g/REcAAeSwRklo8pK5/s-l225.jpg",
+      "feedbackScore": 76,
+      "image": "https://i.ebayimg.com/images/g/ZIsAAeSwJlNrHrUi/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -19563,11 +19595,11 @@
    "sealed": {
     "productId": 664092,
     "query": "Incineroar ex and Torterra ex Special Collection",
-    "refMarketUSD": 74.63,
+    "refMarketUSD": 74.31,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 67.17,
-    "queriedAt": "2026-12-10T03:42:17Z",
+    "targetUSD": 66.88,
+    "queriedAt": "2026-12-13T22:04:50Z",
     "hits": [
      {
       "title": "Pokemon TCG: Incineroar ex and Torterra ex Special Collection Box",
@@ -19622,11 +19654,11 @@
    "sealed": {
     "productId": 648365,
     "query": "Prismatic Evolutions Lucario ex & Tyranitar ex Premium Collection",
-    "refMarketUSD": 188.12,
+    "refMarketUSD": 187.39,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.85,
-    "targetUSD": 159.9,
-    "queriedAt": "2026-12-10T03:42:18Z",
+    "targetUSD": 159.28,
+    "queriedAt": "2026-12-13T22:04:51Z",
     "hits": [
      {
       "title": "Pokemon Prismatic Evolutions Lucario ex & Tyranitar ex Premium Collection Promos",
@@ -19686,7 +19718,7 @@
       "condition": "Ungraded",
       "seller": "coloradokartendienst",
       "feedbackPct": "100.0",
-      "feedbackScore": 2412,
+      "feedbackScore": 2420,
       "image": "https://i.ebayimg.com/images/g/b7UAAeSwCeJo3ygU/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -19703,11 +19735,11 @@
    "sealed": {
     "productId": 655739,
     "query": "Lugia ex & Latias ex Premium Collection",
-    "refMarketUSD": 96.2,
+    "refMarketUSD": 97.51,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 86.58,
-    "queriedAt": "2026-12-10T03:42:19Z",
+    "targetUSD": 87.76,
+    "queriedAt": "2026-12-13T22:04:52Z",
     "hits": [
      {
       "title": "Pok\u00e9mon: Lugia ex & Latias ex Premium Collection (Promo Cards Only)",
@@ -19745,7 +19777,7 @@
       "condition": "New/Factory Sealed",
       "seller": "dan4patriots7",
       "feedbackPct": "99.3",
-      "feedbackScore": 240,
+      "feedbackScore": 242,
       "image": "https://i.ebayimg.com/images/g/LDUAAeSwkEhrFh6T/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -19784,19 +19816,41 @@
    "sealed": {
     "productId": 629647,
     "query": "Masks of Ogerpon Premium Collection",
-    "refMarketUSD": 90.22,
+    "refMarketUSD": 89.79,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 81.2,
-    "queriedAt": "2026-12-10T03:42:20Z",
+    "targetUSD": 80.81,
+    "queriedAt": "2026-12-13T22:04:53Z",
     "hits": [
+     {
+      "title": "Pokemon Masks of Ogerpon Premium Collection Box",
+      "url": "https://www.ebay.com/itm/327505268912?_skw=Masks+of+Ogerpon+Premium+Collection&hash=item4c40d5d0b0:g:jfcAAeSw8z1rHZuy",
+      "price": 80.99,
+      "shipping": 9.99,
+      "shipUnknown": false,
+      "allIn": 90.98,
+      "underTarget": false,
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
+      "condition": "New/Factory Sealed",
+      "seller": "elnino785",
+      "feedbackPct": "100.0",
+      "feedbackScore": 341,
+      "image": "https://i.ebayimg.com/images/g/jfcAAeSw8z1rHZuy/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
+     },
      {
       "title": "Pokemon TCG Masks of Ogerpon Premium Collection Box Sealed New",
       "url": "https://www.ebay.com/itm/366867050396?_skw=Masks+of+Ogerpon+Premium+Collection&hash=item556afaef9c:g:EvUAAeSwWUhqd-Ek",
-      "price": 84.2,
+      "price": 83.44,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 84.2,
+      "allIn": 83.44,
       "underTarget": false,
       "auction": false,
       "bids": null,
@@ -19804,7 +19858,7 @@
       "condition": "New/Factory Sealed",
       "seller": "allthingscollectible98",
       "feedbackPct": "99.2",
-      "feedbackScore": 294,
+      "feedbackScore": 295,
       "image": "https://i.ebayimg.com/images/g/EvUAAeSwWUhqd-Ek/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -19815,10 +19869,10 @@
      {
       "title": "Pok\u00e9mon Masks of Ogerpon Premium Collection NIB 10 booster packs Pokemon",
       "url": "https://www.ebay.com/itm/820106716245?_skw=Masks+of+Ogerpon+Premium+Collection&hash=itembef22b6455:g:dToAAeSwB7RqoXmQ",
-      "price": 91.22,
+      "price": 90.39,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 91.22,
+      "allIn": 90.39,
       "underTarget": false,
       "auction": false,
       "bids": null,
@@ -19826,7 +19880,7 @@
       "condition": "New/Factory Sealed",
       "seller": "pokewho",
       "feedbackPct": "100.0",
-      "feedbackScore": 9093,
+      "feedbackScore": 9100,
       "image": "https://i.ebayimg.com/images/g/dToAAeSwB7RqoXmQ/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -19843,11 +19897,11 @@
    "sealed": {
     "productId": 654211,
     "query": "Mega Kangaskhan ex Box",
-    "refMarketUSD": 36.53,
+    "refMarketUSD": 36.5,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 32.88,
-    "queriedAt": "2026-12-10T03:42:20Z",
+    "targetUSD": 32.85,
+    "queriedAt": "2026-12-13T22:04:54Z",
     "hits": [
      {
       "title": "Pokemon Mega Kangaskhan EX 025 Black Star Box Promo NM English",
@@ -19872,21 +19926,21 @@
       }
      },
      {
-      "title": "POKEMON TCG Mega Kangaskhan ex Box  NEW SEALED Birthday Chirstmas Gift",
-      "url": "https://www.ebay.com/itm/287781776918?_skw=Mega+Kangaskhan+ex+Box&hash=item4301216e16:g:3b0AAeSw8sxqtilV",
-      "price": 9.99,
-      "shipping": 5.0,
-      "shipUnknown": false,
-      "allIn": 14.99,
+      "title": "Pok\u00e9mon TCG Mega Kangaskhan ex Box 4 Booster Packs Promo Cards Factory Sealed",
+      "url": "https://www.ebay.com/itm/117567156843?_skw=Mega+Kangaskhan+ex+Box&hash=item1b5f8c726b:g:b~QAAeSw9HprHg9U",
+      "price": 24.99,
+      "shipping": null,
+      "shipUnknown": true,
+      "allIn": 24.99,
       "underTarget": true,
       "auction": true,
-      "bids": 1,
-      "itemEndDate": "2026-12-12T17:13:51.000Z",
+      "bids": 0,
+      "itemEndDate": "2026-12-23T04:17:25.000Z",
       "condition": "New/Factory Sealed",
-      "seller": "bubbagweni",
-      "feedbackPct": "99.8",
-      "feedbackScore": 4055,
-      "image": "https://i.ebayimg.com/images/g/3b0AAeSw8sxqtilV/s-l225.jpg",
+      "seller": "gcdi2020",
+      "feedbackPct": "99.9",
+      "feedbackScore": 1406,
+      "image": "https://i.ebayimg.com/images/g/b~QAAeSw9HprHg9U/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -19894,21 +19948,21 @@
       }
      },
      {
-      "title": "POKEMON TCG Mega Kangaskhan ex Box  NEW SEALED Birthday Chirstmas Gift",
-      "url": "https://www.ebay.com/itm/287780400497?_skw=Mega+Kangaskhan+ex+Box&hash=item43010c6d71:g:3b0AAeSw8sxqtilV",
-      "price": 15.5,
-      "shipping": 5.0,
+      "title": "Protector For Mega Kangaskhan EX Pokemon Box",
+      "url": "https://www.ebay.com/itm/147345161341?_skw=Mega+Kangaskhan+ex+Box&hash=item224e74bc7d:g:H7QAAeSwCmNrGyEP",
+      "price": 25.0,
+      "shipping": 0.0,
       "shipUnknown": false,
-      "allIn": 20.5,
+      "allIn": 25.0,
       "underTarget": true,
-      "auction": true,
-      "bids": 3,
-      "itemEndDate": "2026-12-12T00:23:22.000Z",
-      "condition": "New/Factory Sealed",
-      "seller": "bubbagweni",
-      "feedbackPct": "99.8",
-      "feedbackScore": 4055,
-      "image": "https://i.ebayimg.com/images/g/3b0AAeSw8sxqtilV/s-l225.jpg",
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
+      "condition": "New",
+      "seller": "katanatoyz",
+      "feedbackPct": "99.7",
+      "feedbackScore": 53297,
+      "image": "https://i.ebayimg.com/images/g/H7QAAeSwCmNrGyEP/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -19924,11 +19978,11 @@
    "sealed": {
     "productId": 654188,
     "query": "Mega Latias ex Box",
-    "refMarketUSD": 44.98,
+    "refMarketUSD": 45.06,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 40.48,
-    "queriedAt": "2026-12-10T03:42:22Z",
+    "targetUSD": 40.55,
+    "queriedAt": "2026-12-13T22:04:55Z",
     "hits": [
      {
       "title": "Mega Latias EX 011 Black Star Promo Pokemon TCG ME01 Box Fresh NEAR MINT HOLO",
@@ -19944,7 +19998,7 @@
       "condition": "Ungraded",
       "seller": "pokeshop_central",
       "feedbackPct": "100.0",
-      "feedbackScore": 289,
+      "feedbackScore": 293,
       "image": "https://i.ebayimg.com/images/g/HzQAAeSwLTxpzJhJ/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -19966,7 +20020,7 @@
       "condition": "Ungraded",
       "seller": "thepokemonstop",
       "feedbackPct": "99.8",
-      "feedbackScore": 4504,
+      "feedbackScore": 4517,
       "image": "https://i.ebayimg.com/images/g/tYEAAeSwYSBqG9D~/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -19988,7 +20042,7 @@
       "condition": "Used",
       "seller": "armydinosquad",
       "feedbackPct": "100.0",
-      "feedbackScore": 282,
+      "feedbackScore": 283,
       "image": "https://i.ebayimg.com/images/g/8sIAAeSwrzFqTKj4/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -20005,12 +20059,34 @@
    "sealed": {
     "productId": 656487,
     "query": "Mega Lucario ex Premium Figure Collection",
-    "refMarketUSD": 58.53,
+    "refMarketUSD": 59.33,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 52.68,
-    "queriedAt": "2026-12-10T03:42:23Z",
+    "targetUSD": 53.4,
+    "queriedAt": "2026-12-13T22:04:56Z",
     "hits": [
+     {
+      "title": "Pokemon TCG Mega Lucario ex Premium Figure Collection Box Factory Sealed",
+      "url": "https://www.ebay.com/itm/257892988614?_skw=Mega+Lucario+ex+Premium+Figure+Collection&hash=item3c0b9eb6c6:g:tzsAAeSwuLprGrlM",
+      "price": 23.99,
+      "shipping": null,
+      "shipUnknown": true,
+      "allIn": 23.99,
+      "underTarget": true,
+      "auction": true,
+      "bids": 1,
+      "itemEndDate": "2026-12-15T14:40:34.000Z",
+      "condition": "New/Factory Sealed",
+      "seller": "cardshopplus",
+      "feedbackPct": "100.0",
+      "feedbackScore": 322,
+      "image": "https://i.ebayimg.com/images/g/tzsAAeSwuLprGrlM/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
+     },
      {
       "title": "Pokemon TCG Mega Lucario ex Premium Figure Collection Box Factory Sealed",
       "url": "https://www.ebay.com/itm/306586719112?_skw=Mega+Lucario+ex+Premium+Figure+Collection&hash=item4761fe1388:g:FK8AAeSw7QlpDVIo",
@@ -20025,7 +20101,7 @@
       "condition": "New/Factory Sealed",
       "seller": "fern-525",
       "feedbackPct": "100.0",
-      "feedbackScore": 60,
+      "feedbackScore": 63,
       "image": "https://i.ebayimg.com/images/g/FK8AAeSw7QlpDVIo/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -20054,28 +20130,6 @@
        "band": "low",
        "flags": []
       }
-     },
-     {
-      "title": "Mega Lucario ex Premium Figure Collection",
-      "url": "https://www.ebay.com/itm/377700353636?_skw=Mega+Lucario+ex+Premium+Figure+Collection&hash=item57f0b20664:g:bC8AAeSwenFrEZSd",
-      "price": 54.99,
-      "shipping": null,
-      "shipUnknown": true,
-      "allIn": 54.99,
-      "underTarget": false,
-      "auction": false,
-      "bids": null,
-      "itemEndDate": null,
-      "condition": "New",
-      "seller": "tallgrassgrabs-2",
-      "feedbackPct": "100.0",
-      "feedbackScore": 307,
-      "image": "https://i.ebayimg.com/images/g/bC8AAeSwenFrEZSd/s-l225.jpg",
-      "risk": {
-       "score": 0,
-       "band": "low",
-       "flags": []
-      }
      }
     ]
    }
@@ -20086,12 +20140,35 @@
    "sealed": {
     "productId": 654212,
     "query": "Mega Venusaur ex Premium Collection",
-    "refMarketUSD": 66.06,
+    "refMarketUSD": 66.63,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 59.45,
-    "queriedAt": "2026-12-10T03:42:23Z",
-    "hits": []
+    "targetUSD": 59.97,
+    "queriedAt": "2026-12-13T22:04:57Z",
+    "hits": [
+     {
+      "title": "Pokemon Mega Venusaur ex Premium Collection New Sealed",
+      "url": "https://www.ebay.com/itm/366873058734?_skw=Mega+Venusaur+ex+Premium+Collection&hash=item556b569dae:g:rMsAAeSwN1lqpqOZ",
+      "price": 28.0,
+      "shipping": 9.0,
+      "shipUnknown": false,
+      "allIn": 37.0,
+      "underTarget": true,
+      "auction": true,
+      "bids": 12,
+      "itemEndDate": "2026-12-20T02:30:01.000Z",
+      "condition": "New/Factory Sealed",
+      "seller": "artisan_riot",
+      "feedbackPct": "99.8",
+      "feedbackScore": 792,
+      "image": "https://i.ebayimg.com/images/g/rMsAAeSwN1lqpqOZ/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
+     }
+    ]
    }
   },
   "j-2025-melmetal-ex-box-en": {
@@ -20100,11 +20177,11 @@
    "sealed": {
     "productId": 662750,
     "query": "Melmetal ex Box",
-    "refMarketUSD": 34.83,
+    "refMarketUSD": 35.36,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 31.35,
-    "queriedAt": "2026-12-10T03:42:24Z",
+    "targetUSD": 31.82,
+    "queriedAt": "2026-12-13T22:04:58Z",
     "hits": [
      {
       "title": "Jumbo Melmetal ex 105/142 Stellar Crown Stamped Melmetal Ex Box Promo Near Mint",
@@ -20142,7 +20219,7 @@
       "condition": "Ungraded",
       "seller": "hobby_singularity",
       "feedbackPct": "100.0",
-      "feedbackScore": 352,
+      "feedbackScore": 360,
       "image": "https://i.ebayimg.com/images/g/~DUAAeSw0rNp18i1/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -20164,7 +20241,7 @@
       "condition": "Ungraded",
       "seller": "megaz1132",
       "feedbackPct": "100.0",
-      "feedbackScore": 474,
+      "feedbackScore": 475,
       "image": "https://i.ebayimg.com/images/g/h2AAAeSwbzZpdNVo/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -20185,7 +20262,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.85,
     "targetUSD": 100.67,
-    "queriedAt": "2026-12-10T03:42:25Z",
+    "queriedAt": "2026-12-13T22:04:58Z",
     "hits": [
      {
       "title": "Alcremie ex (Mimikyu & Premium Collection) Pokemon Journey Together JTG #075",
@@ -20200,31 +20277,9 @@
       "itemEndDate": null,
       "condition": "Ungraded",
       "seller": "tcgbycomc",
-      "feedbackPct": "98.8",
-      "feedbackScore": 15374,
+      "feedbackPct": "98.9",
+      "feedbackScore": 15490,
       "image": "https://i.ebayimg.com/images/g/8-kAAeSw6WRrEaKI/s-l225.jpg",
-      "risk": {
-       "score": 0,
-       "band": "low",
-       "flags": []
-      }
-     },
-     {
-      "title": "NEW & SEALED Pokemon TCG: Mimikyu ex & Alcremie ex Premium Collection ",
-      "url": "https://www.ebay.com/itm/206731068920?_skw=Mimikyu+ex+%26+Alcremie+ex+Premium+Collection&hash=item302221c5f8:g:PbMAAeSw2zZq0bUY",
-      "price": 81.0,
-      "shipping": 5.49,
-      "shipUnknown": false,
-      "allIn": 86.49,
-      "underTarget": true,
-      "auction": true,
-      "bids": 28,
-      "itemEndDate": "2026-12-11T01:46:00.000Z",
-      "condition": "New/Factory Sealed",
-      "seller": "seamheadssportsllc",
-      "feedbackPct": "99.8",
-      "feedbackScore": 3063,
-      "image": "https://i.ebayimg.com/images/g/PbMAAeSw2zZq0bUY/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -20244,9 +20299,31 @@
       "itemEndDate": null,
       "condition": "Graded",
       "seller": "tcgbycomc",
-      "feedbackPct": "98.8",
-      "feedbackScore": 15374,
+      "feedbackPct": "98.9",
+      "feedbackScore": 15490,
       "image": "https://i.ebayimg.com/images/g/5iUAAeSw3ixrGVY3/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
+     },
+     {
+      "title": "Pokemon TCG: Mimikyu ex & Alcremie ex Premium Collection Box (Brand New/Sealed)",
+      "url": "https://www.ebay.com/itm/336915164941?_skw=Mimikyu+ex+%26+Alcremie+ex+Premium+Collection&hash=item4e71b56f0d:g:efwAAeSwhdprBhR8",
+      "price": 105.0,
+      "shipping": null,
+      "shipUnknown": true,
+      "allIn": 105.0,
+      "underTarget": false,
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
+      "condition": "New/Factory Sealed",
+      "seller": "hawksemp",
+      "feedbackPct": "100.0",
+      "feedbackScore": 1992,
+      "image": "https://i.ebayimg.com/images/g/efwAAeSwhdprBhR8/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -20258,27 +20335,27 @@
    "card": {
     "productId": 487439,
     "query": "Mimikyu ex jumbo",
-    "refMarketUSD": 5.96,
+    "refMarketUSD": 6.08,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 5.36,
-    "queriedAt": "2026-12-10T03:42:25Z",
+    "targetUSD": 5.47,
+    "queriedAt": "2026-12-13T22:04:59Z",
     "hits": [
      {
       "title": "Mimikyu ex 004 Holo Promo Scarlet & Violet Promo Pokemon NM Mint JUMBO OVERSIZED",
       "url": "https://www.ebay.com/itm/377716585585?_skw=Mimikyu+ex+jumbo&hash=item57f1a9b471:g:Hq8AAeSwB9NrDvGS",
-      "price": 1.25,
+      "price": 2.25,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 1.25,
+      "allIn": 2.25,
       "underTarget": true,
       "auction": true,
-      "bids": 2,
+      "bids": 4,
       "itemEndDate": "2026-12-16T02:40:18.000Z",
       "condition": "Ungraded",
       "seller": "ry-343844",
-      "feedbackPct": "99.2",
-      "feedbackScore": 127,
+      "feedbackPct": "99.3",
+      "feedbackScore": 135,
       "image": "https://i.ebayimg.com/images/g/Hq8AAeSwB9NrDvGS/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -20287,21 +20364,21 @@
       }
      },
      {
-      "title": "The Pok\u00e9mon Company Jumbo Oversized TCG Mimikyu ex 004 SV Promo Holo EN 190 HP",
-      "url": "https://www.ebay.com/itm/900146014572?_skw=Mimikyu+ex+jumbo&hash=itemd194e2296c:g:07gAAeSw7oNrEwQp",
-      "price": 1.08,
-      "shipping": null,
-      "shipUnknown": true,
-      "allIn": 1.08,
+      "title": "Mimikyu ex (Journey Together Stamped) 069/159 JUMBO CARD",
+      "url": "https://www.ebay.com/itm/801031437098?_skw=Mimikyu+ex+jumbo&hash=itemba8131bb2a:g:WR4AAeSwam1rHBNW",
+      "price": 1.25,
+      "shipping": 3.0,
+      "shipUnknown": false,
+      "allIn": 4.25,
       "underTarget": true,
       "auction": true,
-      "bids": 0,
-      "itemEndDate": "2026-12-13T19:30:01.000Z",
+      "bids": 2,
+      "itemEndDate": "2026-12-18T15:20:13.000Z",
       "condition": "Ungraded",
-      "seller": "cantseethelight",
-      "feedbackPct": "99.8",
-      "feedbackScore": 1158,
-      "image": "https://i.ebayimg.com/images/g/07gAAeSw7oNrEwQp/s-l225.jpg",
+      "seller": "aldorein4382",
+      "feedbackPct": "100.0",
+      "feedbackScore": 663,
+      "image": "https://i.ebayimg.com/images/g/WR4AAeSwam1rHBNW/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -20322,7 +20399,7 @@
       "condition": "Ungraded",
       "seller": "whateveritisllc",
       "feedbackPct": "99.8",
-      "feedbackScore": 5895,
+      "feedbackScore": 5913,
       "image": "https://i.ebayimg.com/images/g/BkoAAOSw4iFlVXri/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -20339,11 +20416,11 @@
    "sealed": {
     "productId": 666512,
     "query": "Reshiram ex Box",
-    "refMarketUSD": 43.2,
+    "refMarketUSD": 43.55,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 38.88,
-    "queriedAt": "2026-12-10T03:42:26Z",
+    "targetUSD": 39.2,
+    "queriedAt": "2026-12-13T22:05:00Z",
     "hits": [
      {
       "title": "Reshiram ex (White Flare Stamped) 020/086 Box Exclusive Promo Pokemon NM",
@@ -20359,8 +20436,30 @@
       "condition": "Ungraded",
       "seller": "swirlygirltcg",
       "feedbackPct": "100.0",
-      "feedbackScore": 1276,
+      "feedbackScore": 1332,
       "image": "https://i.ebayimg.com/images/g/~F8AAeSw~hxrA1oy/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
+     },
+     {
+      "title": "Reshiram ex 030/159 Journey Together Stamped Box Topper Promo SV09 JTG NM",
+      "url": "https://www.ebay.com/itm/168923205504?_skw=Reshiram+ex+Box&hash=item27549b8f80:g:4BsAAeSwVpZq-oC2",
+      "price": 3.56,
+      "shipping": 0.0,
+      "shipUnknown": false,
+      "allIn": 3.56,
+      "underTarget": true,
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
+      "condition": "Ungraded",
+      "seller": "patspokeshop",
+      "feedbackPct": "99.6",
+      "feedbackScore": 345,
+      "image": "https://i.ebayimg.com/images/g/4BsAAeSwVpZq-oC2/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -20381,30 +20480,8 @@
       "condition": "Ungraded",
       "seller": "sirnapalot",
       "feedbackPct": "100.0",
-      "feedbackScore": 934,
+      "feedbackScore": 939,
       "image": "https://i.ebayimg.com/images/g/rV0AAeSwt4dpeBO2/s-l225.jpg",
-      "risk": {
-       "score": 0,
-       "band": "low",
-       "flags": []
-      }
-     },
-     {
-      "title": "Jumbo Reshiram EX 030/159 Journey Together Stamped Reshiram Ex Box Promo",
-      "url": "https://www.ebay.com/itm/158267723706?_skw=Reshiram+ex+Box&hash=item24d97dcfba:g:2k0AAeSwB1xqRIN4",
-      "price": 5.0,
-      "shipping": null,
-      "shipUnknown": true,
-      "allIn": 5.0,
-      "underTarget": true,
-      "auction": false,
-      "bids": null,
-      "itemEndDate": null,
-      "condition": "Ungraded",
-      "seller": "mikeg33e",
-      "feedbackPct": "99.8",
-      "feedbackScore": 1175,
-      "image": "https://i.ebayimg.com/images/g/2k0AAeSwB1xqRIN4/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -20420,34 +20497,12 @@
    "sealed": {
     "productId": 662770,
     "query": "Snorlax ex & Blissey ex Special Collection",
-    "refMarketUSD": 83.87,
+    "refMarketUSD": 87.01,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 75.48,
-    "queriedAt": "2026-12-10T03:42:27Z",
+    "targetUSD": 78.31,
+    "queriedAt": "2026-12-13T22:05:01Z",
     "hits": [
-     {
-      "title": "Pokemon TCG: Snorlax ex & Blissey ex Special Collection Box New Sealed",
-      "url": "https://www.ebay.com/itm/900143927381?_skw=Snorlax+ex+%26+Blissey+ex+Special+Collection&hash=itemd194c25055:g:SswAAeSw6b5rEfwT",
-      "price": 83.99,
-      "shipping": 0.0,
-      "shipUnknown": false,
-      "allIn": 83.99,
-      "underTarget": false,
-      "auction": false,
-      "bids": null,
-      "itemEndDate": null,
-      "condition": "New/Factory Sealed",
-      "seller": "porkrinds4",
-      "feedbackPct": "99.9",
-      "feedbackScore": 7182,
-      "image": "https://i.ebayimg.com/images/g/SswAAeSw6b5rEfwT/s-l225.jpg",
-      "risk": {
-       "score": 0,
-       "band": "low",
-       "flags": []
-      }
-     },
      {
       "title": "Pokemon Trading Card Game Snorlax ex and Blissey ex Special Collection Box New",
       "url": "https://www.ebay.com/itm/366602088220?_skw=Snorlax+ex+%26+Blissey+ex+Special+Collection&hash=item555b2fef1c:g:r68AAeSwBUdqfR8W",
@@ -20471,21 +20526,43 @@
       }
      },
      {
-      "title": "Pokemon Trading Card Game Snorlax ex and Blissey ex Special Collection Box",
-      "url": "https://www.ebay.com/itm/267818719564?_skw=Snorlax+ex+%26+Blissey+ex+Special+Collection&hash=item3e5b3d594c:g:36kAAeSw9ONq10vj",
-      "price": 69.99,
-      "shipping": null,
-      "shipUnknown": true,
-      "allIn": 69.99,
-      "underTarget": true,
+      "title": "Pokemon Snorlax ex & Blissey ex Special Collection Box NEW SEALED/CLEAN 8 PACKS",
+      "url": "https://www.ebay.com/itm/117545593076?_skw=Snorlax+ex+%26+Blissey+ex+Special+Collection&hash=item1b5e4368f4:g:kDEAAeSwm4FrCa18",
+      "price": 86.0,
+      "shipping": 0.0,
+      "shipUnknown": false,
+      "allIn": 86.0,
+      "underTarget": false,
       "auction": false,
       "bids": null,
       "itemEndDate": null,
       "condition": "New/Factory Sealed",
-      "seller": "amf0803",
+      "seller": "storeclosings",
       "feedbackPct": "100.0",
-      "feedbackScore": 496,
-      "image": "https://i.ebayimg.com/images/g/36kAAeSw9ONq10vj/s-l225.jpg",
+      "feedbackScore": 19225,
+      "image": "https://i.ebayimg.com/images/g/kDEAAeSwm4FrCa18/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
+     },
+     {
+      "title": "Pokemon TCG Snorlax ex and Blissey ex Special Collection Factory Sealed 8 Packs",
+      "url": "https://www.ebay.com/itm/840203783164?_skw=Snorlax+ex+%26+Blissey+ex+Special+Collection&hash=itemc3a00c4bfc:g:Gh0AAeSwkiNrGF~q",
+      "price": 79.99,
+      "shipping": 9.99,
+      "shipUnknown": false,
+      "allIn": 89.98,
+      "underTarget": false,
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
+      "condition": "New/Factory Sealed",
+      "seller": "princesspea",
+      "feedbackPct": "100.0",
+      "feedbackScore": 78,
+      "image": "https://i.ebayimg.com/images/g/Gh0AAeSwkiNrGF~q/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -20501,11 +20578,11 @@
    "sealed": {
     "productId": 625695,
     "query": "Team Rocket's Mewtwo ex Box",
-    "refMarketUSD": 48.95,
+    "refMarketUSD": 48.02,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 44.06,
-    "queriedAt": "2026-12-10T03:42:27Z",
+    "targetUSD": 43.22,
+    "queriedAt": "2026-12-13T22:05:02Z",
     "hits": [
      {
       "title": "Mewtwo and Giovanni Photo Polaroid Pokemon TCG: Team Rocket's Mewtwo ex Box",
@@ -20543,7 +20620,7 @@
       "condition": "Ungraded",
       "seller": "gengarz_gallery",
       "feedbackPct": "100.0",
-      "feedbackScore": 245,
+      "feedbackScore": 248,
       "image": "https://i.ebayimg.com/images/g/icQAAeSwT7Rqs0EQ/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -20565,7 +20642,7 @@
       "condition": "Ungraded",
       "seller": "hankormyles",
       "feedbackPct": "100.0",
-      "feedbackScore": 751,
+      "feedbackScore": 753,
       "image": "https://i.ebayimg.com/images/g/cewAAeSwFYZpqPG9/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -20582,19 +20659,41 @@
    "sealed": {
     "productId": 668632,
     "query": "Unova Heavy Hitters Premium Collection",
-    "refMarketUSD": 116.81,
+    "refMarketUSD": 107.2,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.85,
-    "targetUSD": 99.29,
-    "queriedAt": "2026-12-10T03:42:28Z",
+    "targetUSD": 91.12,
+    "queriedAt": "2026-12-13T22:05:03Z",
     "hits": [
+     {
+      "title": "Pok\u00e9mon TCG Unova Heavy Hitters Premium Collection Stamped Promos: Zekrom,...",
+      "url": "https://www.ebay.com/itm/880201017284?_skw=Unova+Heavy+Hitters+Premium+Collection&hash=itemccf011a7c4:g:l9IAAeSwbIdrHZIf",
+      "price": 3.0,
+      "shipping": 1.36,
+      "shipUnknown": false,
+      "allIn": 4.36,
+      "underTarget": true,
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
+      "condition": "Ungraded",
+      "seller": "suomi91",
+      "feedbackPct": "100.0",
+      "feedbackScore": 365,
+      "image": "https://i.ebayimg.com/images/g/l9IAAeSwbIdrHZIf/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
+     },
      {
       "title": "Unova Heavy Hitters Premium Collection Stamped Promo Cards - Qty 4 Cards",
       "url": "https://www.ebay.com/itm/188091841787?_skw=Unova+Heavy+Hitters+Premium+Collection&hash=item2bcb25bcfb:g:Qj4AAeSw6sRpneqd",
-      "price": 6.31,
+      "price": 6.25,
       "shipping": 0.0,
       "shipUnknown": false,
-      "allIn": 6.31,
+      "allIn": 6.25,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -20602,7 +20701,7 @@
       "condition": "Ungraded",
       "seller": "pokecodeca",
       "feedbackPct": "99.2",
-      "feedbackScore": 560,
+      "feedbackScore": 561,
       "image": "https://i.ebayimg.com/images/g/Qj4AAeSw6sRpneqd/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -20624,30 +20723,8 @@
       "condition": "New",
       "seller": "cardsnmore69",
       "feedbackPct": "99.0",
-      "feedbackScore": 1492,
+      "feedbackScore": 1494,
       "image": "https://i.ebayimg.com/images/g/1lUAAeSw17tpmSfn/s-l225.jpg",
-      "risk": {
-       "score": 0,
-       "band": "low",
-       "flags": []
-      }
-     },
-     {
-      "title": "Pok\u00e9mon TCG Unova Heavy Hitters Premium Collection Stamped Promos",
-      "url": "https://www.ebay.com/itm/287788889011?_skw=Unova+Heavy+Hitters+Premium+Collection&hash=item43018df3b3:g:XZEAAeSwpN9rGRs2",
-      "price": 6.99,
-      "shipping": null,
-      "shipUnknown": true,
-      "allIn": 6.99,
-      "underTarget": true,
-      "auction": false,
-      "bids": null,
-      "itemEndDate": null,
-      "condition": "Ungraded",
-      "seller": "johnburger101",
-      "feedbackPct": "99.4",
-      "feedbackScore": 157,
-      "image": "https://i.ebayimg.com/images/g/XZEAAeSwpN9rGRs2/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -20663,12 +20740,34 @@
    "sealed": {
     "productId": 630615,
     "query": "Unova Victini Illustration Collection",
-    "refMarketUSD": 64.47,
+    "refMarketUSD": 63.74,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 58.02,
-    "queriedAt": "2026-12-10T03:42:29Z",
+    "targetUSD": 57.37,
+    "queriedAt": "2026-12-13T22:05:03Z",
     "hits": [
+     {
+      "title": "Victini 208 SVP Black Star Promo Unova Illustration Collection Pokemon NM",
+      "url": "https://www.ebay.com/itm/117565065703?_skw=Unova+Victini+Illustration+Collection&hash=item1b5f6c89e7:g:xq0AAeSwZYVrG3gz",
+      "price": 10.99,
+      "shipping": null,
+      "shipUnknown": true,
+      "allIn": 10.99,
+      "underTarget": true,
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
+      "condition": "Ungraded",
+      "seller": "jrwsoc",
+      "feedbackPct": "100.0",
+      "feedbackScore": 81,
+      "image": "https://i.ebayimg.com/images/g/xq0AAeSwZYVrG3gz/s-l225.jpg",
+      "risk": {
+       "score": 0,
+       "band": "low",
+       "flags": []
+      }
+     },
      {
       "title": "2025 Pokemon Black Star Promo Victini #208 Unova Victini Illustration Collection",
       "url": "https://www.ebay.com/itm/206708827480?_skw=Unova+Victini+Illustration+Collection&hash=item3020ce6558:g:mH4AAeSwzfhq~MLP",
@@ -20683,7 +20782,7 @@
       "condition": "Graded",
       "seller": "phillips2024",
       "feedbackPct": "100.0",
-      "feedbackScore": 289,
+      "feedbackScore": 291,
       "image": "https://i.ebayimg.com/images/g/mH4AAeSwzfhq~MLP/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -20700,11 +20799,11 @@
    "sealed": {
     "productId": 635621,
     "query": "Venusaur ex & Blastoise ex Premium Collection",
-    "refMarketUSD": 94.18,
+    "refMarketUSD": 95.89,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 84.76,
-    "queriedAt": "2026-12-10T03:42:30Z",
+    "targetUSD": 86.3,
+    "queriedAt": "2026-12-13T22:05:04Z",
     "hits": [
      {
       "title": "POKEMON UNUSED Venusaur&Blastoise ex Premium Collection ENVENBLAEXC ONLINE CODE",
@@ -20720,7 +20819,7 @@
       "condition": "Ungraded",
       "seller": "thepokedad",
       "feedbackPct": "100.0",
-      "feedbackScore": 4043,
+      "feedbackScore": 4046,
       "image": "https://i.ebayimg.com/images/g/6vgAAeSwHkZqUru4/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -20730,7 +20829,7 @@
      },
      {
       "title": "Protector For Venusaur ex & Blastoise ex Premium Collection Pokemon TCG Box",
-      "url": "https://www.ebay.com/itm/366685987985?_skw=Venusaur+ex+%26+Blastoise+ex+Premium+Collection&hash=item5560302491:g:WogAAeSwXuJrDjFq",
+      "url": "https://www.ebay.com/itm/366685987985?_skw=Venusaur+ex+%26+Blastoise+ex+Premium+Collection&hash=item5560302491:g:ungAAeSwLotrHfxX",
       "price": 29.04,
       "shipping": 0.0,
       "shipUnknown": false,
@@ -20742,8 +20841,8 @@
       "condition": "New",
       "seller": "katanatoyz",
       "feedbackPct": "99.7",
-      "feedbackScore": 53220,
-      "image": "https://i.ebayimg.com/images/g/WogAAeSwXuJrDjFq/s-l225.jpg",
+      "feedbackScore": 53297,
+      "image": "https://i.ebayimg.com/images/g/ungAAeSwLotrHfxX/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -20753,18 +20852,18 @@
      {
       "title": "Pokemon TGC: Venusaur ex and Blastoise ex Premium Collection GameStop",
       "url": "https://www.ebay.com/itm/327496125122?_skw=Venusaur+ex+%26+Blastoise+ex+Premium+Collection&hash=item4c404a4ac2:g:dtwAAeSwyfFrFiWq",
-      "price": 39.0,
+      "price": 57.0,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 39.0,
+      "allIn": 57.0,
       "underTarget": true,
       "auction": true,
-      "bids": 2,
+      "bids": 9,
       "itemEndDate": "2026-12-14T03:25:44.000Z",
       "condition": "New/Factory Sealed",
       "seller": "video007man",
       "feedbackPct": "100.0",
-      "feedbackScore": 258,
+      "feedbackScore": 262,
       "image": "https://i.ebayimg.com/images/g/dtwAAeSwyfFrFiWq/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -20781,11 +20880,11 @@
    "sealed": {
     "productId": 704168,
     "query": "30th Celebration Greninja ex Box",
-    "refMarketUSD": 47.07,
+    "refMarketUSD": 43.43,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 42.36,
-    "queriedAt": "2026-12-10T03:42:30Z",
+    "targetUSD": 39.09,
+    "queriedAt": "2026-12-13T22:05:05Z",
     "hits": [
      {
       "title": "Greninja ex Double Rare Collection Box Promo TCG ME: 30th Celebration NM 099",
@@ -20801,7 +20900,7 @@
       "condition": "Ungraded",
       "seller": "holyshirtpro",
       "feedbackPct": "100.0",
-      "feedbackScore": 877,
+      "feedbackScore": 912,
       "image": "https://i.ebayimg.com/images/g/rnoAAeSwIaVq1URf/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -20822,8 +20921,8 @@
       "itemEndDate": null,
       "condition": "Ungraded",
       "seller": "mrcookiemon",
-      "feedbackPct": "99.0",
-      "feedbackScore": 277,
+      "feedbackPct": "99.1",
+      "feedbackScore": 295,
       "image": "https://i.ebayimg.com/images/g/7xsAAeSwiRJrGHUa/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -20845,7 +20944,7 @@
       "condition": "Ungraded",
       "seller": "djbcollectiblez",
       "feedbackPct": "100.0",
-      "feedbackScore": 232,
+      "feedbackScore": 247,
       "image": "https://i.ebayimg.com/images/g/v-UAAeSwG1ZqwJsq/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -20862,11 +20961,11 @@
    "sealed": {
     "productId": 704155,
     "query": "30th Celebration Sylveon ex Box",
-    "refMarketUSD": 48.12,
+    "refMarketUSD": 46.71,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 43.31,
-    "queriedAt": "2026-12-10T03:42:31Z",
+    "targetUSD": 42.04,
+    "queriedAt": "2026-12-13T22:05:06Z",
     "hits": [
      {
       "title": "Sylveon ex 071/128 Holo Double Rare 30th Celebration NM BOX23-3",
@@ -20881,8 +20980,8 @@
       "itemEndDate": null,
       "condition": "Ungraded",
       "seller": "mrcookiemon",
-      "feedbackPct": "99.0",
-      "feedbackScore": 277,
+      "feedbackPct": "99.1",
+      "feedbackScore": 295,
       "image": "https://i.ebayimg.com/images/g/5rUAAeSw9u1rGHVn/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -20904,7 +21003,7 @@
       "condition": "Open Box/Used",
       "seller": "booksnstuff29",
       "feedbackPct": "99.8",
-      "feedbackScore": 3529,
+      "feedbackScore": 3562,
       "image": "https://i.ebayimg.com/images/g/-EkAAeSwbd9q75~y/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -20914,7 +21013,7 @@
      },
      {
       "title": "Protector For Sylveon ex Pokemon TCG 30th Celebration Box",
-      "url": "https://www.ebay.com/itm/366831468676?_skw=30th+Celebration+Sylveon+ex+Box&hash=item5568dc0084:g:CDgAAeSwKkFrDzWr",
+      "url": "https://www.ebay.com/itm/366831468676?_skw=30th+Celebration+Sylveon+ex+Box&hash=item5568dc0084:g:xTIAAeSwhpFrHvJf",
       "price": 25.0,
       "shipping": 0.0,
       "shipUnknown": false,
@@ -20926,8 +21025,8 @@
       "condition": "New",
       "seller": "katanatoyz",
       "feedbackPct": "99.7",
-      "feedbackScore": 53220,
-      "image": "https://i.ebayimg.com/images/g/CDgAAeSwKkFrDzWr/s-l225.jpg",
+      "feedbackScore": 53297,
+      "image": "https://i.ebayimg.com/images/g/xTIAAeSwhpFrHvJf/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -20943,11 +21042,11 @@
    "sealed": {
     "productId": 690660,
     "query": "Mega Greninja ex Premium Collection",
-    "refMarketUSD": 47.28,
+    "refMarketUSD": 46.02,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 42.55,
-    "queriedAt": "2026-12-10T03:42:33Z",
+    "targetUSD": 41.42,
+    "queriedAt": "2026-12-13T22:05:07Z",
     "hits": [
      {
       "title": "Mega Greninja ex Premium Collection PROMO Pokemon TCG MEP Holo Black Star 081",
@@ -20985,7 +21084,7 @@
       "condition": "Ungraded",
       "seller": "cbus0085",
       "feedbackPct": "99.9",
-      "feedbackScore": 2817,
+      "feedbackScore": 2828,
       "image": "https://i.ebayimg.com/images/g/jsoAAeSwEK9qxO7h/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -21024,11 +21123,11 @@
    "sealed": {
     "productId": 682939,
     "query": "Mega Zygarde ex Premium Collection",
-    "refMarketUSD": 46.49,
+    "refMarketUSD": 46.14,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
-    "targetUSD": 41.84,
-    "queriedAt": "2026-12-10T03:42:33Z",
+    "targetUSD": 41.53,
+    "queriedAt": "2026-12-13T22:05:08Z",
     "hits": [
      {
       "title": "Mega Zygarde EX Mega Zygarde EX Premium Collection 71 - Pokemon Mep EN-Me Black",
@@ -21044,7 +21143,7 @@
       "condition": "Ungraded",
       "seller": "feldnerpa",
       "feedbackPct": "100.0",
-      "feedbackScore": 447,
+      "feedbackScore": 459,
       "image": "https://i.ebayimg.com/images/g/EakAAeSwRWxqunGL/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -21066,7 +21165,7 @@
       "condition": "Ungraded",
       "seller": "boltbuszn",
       "feedbackPct": "99.8",
-      "feedbackScore": 684,
+      "feedbackScore": 688,
       "image": "https://i.ebayimg.com/images/g/5tYAAeSwx81qGjy1/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -21105,34 +21204,32 @@
    "sealed": {
     "productId": 665113,
     "query": "Paldean Fates Great Tusk ex & Iron Treads ex Premium Collection",
-    "refMarketUSD": 264.05,
+    "refMarketUSD": 266.42,
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.85,
-    "targetUSD": 224.44,
-    "queriedAt": "2026-12-10T03:42:37Z",
+    "targetUSD": 226.46,
+    "queriedAt": "2026-12-13T22:05:12Z",
     "hits": [
      {
       "title": "Set x 4 Paldean Fates Great Tusk Iron Treads Ex Premium Collection Pokemon TCG",
       "url": "https://www.ebay.com/itm/168395419642?_skw=Paldean+Fates+Great+Tusk+ex+%26+Iron+Treads+ex+Premium+Collection&hash=item2735262ffa:g:2hMAAeSwG3xqEQFi",
-      "price": 10.52,
-      "shipping": 2.8,
+      "price": 10.42,
+      "shipping": 2.77,
       "shipUnknown": false,
-      "allIn": 13.32,
+      "allIn": 13.19,
       "underTarget": true,
       "auction": false,
       "bids": null,
       "itemEndDate": null,
       "condition": "Ungraded",
       "seller": "playcanada",
-      "feedbackPct": "97.9",
-      "feedbackScore": 951,
+      "feedbackPct": "98.0",
+      "feedbackScore": 954,
       "image": "https://i.ebayimg.com/images/g/2hMAAeSwG3xqEQFi/s-l225.jpg",
       "risk": {
-       "score": 8,
+       "score": 0,
        "band": "low",
-       "flags": [
-        "feedback +8: 97.9% positive feedback"
-       ]
+       "flags": []
       }
      },
      {
@@ -21149,7 +21246,7 @@
       "condition": "Ungraded",
       "seller": "mcollects_1",
       "feedbackPct": "100.0",
-      "feedbackScore": 353,
+      "feedbackScore": 352,
       "image": "https://i.ebayimg.com/images/g/fcAAAeSwBXxqehyU/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -21171,7 +21268,7 @@
       "condition": "New/Factory Sealed",
       "seller": "pokeacrylic",
       "feedbackPct": "99.3",
-      "feedbackScore": 138,
+      "feedbackScore": 136,
       "image": "https://i.ebayimg.com/images/g/YV0AAeSwG2hqSFMQ/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -21192,7 +21289,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.85,
     "targetUSD": 169.99,
-    "queriedAt": "2026-12-11T06:11:13Z",
+    "queriedAt": "2026-12-13T22:05:33Z",
     "hits": []
    }
   },
@@ -21301,15 +21398,15 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 5.4,
-    "queriedAt": "2026-12-10T03:42:42Z",
+    "queriedAt": "2026-12-13T22:05:17Z",
     "hits": [
      {
       "title": "Pok\u00e9mon Dusk Mane Necrozma GX JUMBO 90/156 MP Holofoil English",
       "url": "https://www.ebay.com/itm/327232108044?_skw=Dusk+Mane+Necrozma+GX+jumbo+90%2F156&hash=item4c308db60c:g:EboAAeSwcddqPVGR",
-      "price": 3.5,
+      "price": 3.47,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 3.5,
+      "allIn": 3.47,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -21317,7 +21414,7 @@
       "condition": "Ungraded",
       "seller": "newxon",
       "feedbackPct": "99.9",
-      "feedbackScore": 26080,
+      "feedbackScore": 26107,
       "image": "https://i.ebayimg.com/images/g/EboAAeSwcddqPVGR/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -21339,7 +21436,7 @@
       "condition": "Ungraded",
       "seller": "meatballcards2674",
       "feedbackPct": "100.0",
-      "feedbackScore": 61,
+      "feedbackScore": 65,
       "image": "https://i.ebayimg.com/images/g/ivsAAeSwWWtq44Uz/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -21360,15 +21457,15 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 5.4,
-    "queriedAt": "2026-12-10T03:42:44Z",
+    "queriedAt": "2026-12-13T22:05:19Z",
     "hits": [
      {
       "title": "Pok\u00e9mon Dusk Mane Necrozma GX JUMBO 90/156 MP Holofoil English",
       "url": "https://www.ebay.com/itm/327232108044?_skw=Dusk+Mane+Necrozma+GX+jumbo+90%2F156&hash=item4c308db60c:g:EboAAeSwcddqPVGR",
-      "price": 3.5,
+      "price": 3.47,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 3.5,
+      "allIn": 3.47,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -21376,7 +21473,7 @@
       "condition": "Ungraded",
       "seller": "newxon",
       "feedbackPct": "99.9",
-      "feedbackScore": 26080,
+      "feedbackScore": 26107,
       "image": "https://i.ebayimg.com/images/g/EboAAeSwcddqPVGR/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -21398,7 +21495,7 @@
       "condition": "Ungraded",
       "seller": "meatballcards2674",
       "feedbackPct": "100.0",
-      "feedbackScore": 61,
+      "feedbackScore": 65,
       "image": "https://i.ebayimg.com/images/g/ivsAAeSwWWtq44Uz/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -21419,7 +21516,7 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.8,
     "targetUSD": 280.0,
-    "queriedAt": "2026-12-11T06:11:21Z",
+    "queriedAt": "2026-12-13T22:05:41Z",
     "hits": [
      {
       "title": "Wooded Charizard Base Set 1st Edition Jumbo Wooded Card 4/102",
@@ -21444,21 +21541,21 @@
       }
      },
      {
-      "title": "Pokemon Charizard 4/102 Jumbo CoroCoro Comic Promo 1999 Non Holo Vintage",
-      "url": "https://www.ebay.com/itm/900140296255?_skw=Charizard+jumbo+4%2F102&hash=itemd1948ae83f:g:XvIAAeSw5RdrEFBY",
-      "price": 32.83,
-      "shipping": 75.33,
+      "title": "1999 Pokemon CoroCoro Promo Jumbo Card Charizard #4/102",
+      "url": "https://www.ebay.com/itm/307323770229?_skw=Charizard+jumbo+4%2F102&hash=item478dec9575:g:w-IAAeSwaSprF2wQ",
+      "price": 106.65,
+      "shipping": 19.57,
       "shipUnknown": false,
-      "allIn": 108.16,
+      "allIn": 126.22,
       "underTarget": true,
       "auction": true,
-      "bids": 22,
-      "itemEndDate": "2026-12-13T19:40:01.000Z",
-      "condition": "Nicht bewertet",
-      "seller": "baseset",
-      "feedbackPct": "100.0",
-      "feedbackScore": 3179,
-      "image": "https://i.ebayimg.com/images/g/XvIAAeSw5RdrEFBY/s-l225.jpg",
+      "bids": 24,
+      "itemEndDate": "2026-12-19T02:30:00.000Z",
+      "condition": "Ungraded",
+      "seller": "manamarketau",
+      "feedbackPct": "99.9",
+      "feedbackScore": 17164,
+      "image": "https://i.ebayimg.com/images/g/w-IAAeSwaSprF2wQ/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -21466,21 +21563,21 @@
       }
      },
      {
-      "title": "Pokemon Charizard 4/102 Jumbo CoroCoro Comic Promo 1999 Non Holo Vintage",
-      "url": "https://www.ebay.com/itm/900140295129?_skw=Charizard+jumbo+4%2F102&hash=itemd1948ae3d9:g:t2oAAeSwuy5rEEz4",
-      "price": 33.9,
-      "shipping": 75.33,
+      "title": "Charizard 4/102 Special Jumbo Card CoroCoro Comic 1999 Promo Pokemon Card LP",
+      "url": "https://www.ebay.com/itm/920163466519?_skw=Charizard+jumbo+4%2F102&hash=itemd63e043d17:g:D2wAAeSw32NrAB3Y",
+      "price": 186.99,
+      "shipping": 11.0,
       "shipUnknown": false,
-      "allIn": 109.23,
+      "allIn": 197.99,
       "underTarget": true,
-      "auction": true,
-      "bids": 8,
-      "itemEndDate": "2026-12-13T19:35:01.000Z",
-      "condition": "Nicht bewertet",
-      "seller": "baseset",
+      "auction": false,
+      "bids": null,
+      "itemEndDate": null,
+      "condition": "Ungraded",
+      "seller": "kai_japan",
       "feedbackPct": "100.0",
-      "feedbackScore": 3179,
-      "image": "https://i.ebayimg.com/images/g/t2oAAeSwuy5rEEz4/s-l225.jpg",
+      "feedbackScore": 127,
+      "image": "https://i.ebayimg.com/images/g/D2wAAeSw32NrAB3Y/s-l225.jpg",
       "risk": {
        "score": 0,
        "band": "low",
@@ -21500,15 +21597,15 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 4.59,
-    "queriedAt": "2026-12-10T03:42:05Z",
+    "queriedAt": "2026-12-13T22:04:38Z",
     "hits": [
      {
       "title": "Pokemon - Lycanroc GX SM14 JUMBO Promo NM/M Card",
       "url": "https://www.ebay.com/itm/376686108631?_skw=Lycanroc+GX+jumbo+SM14&hash=item57b43ddfd7:g:SWAAAeSwiwxpEVdN",
-      "price": 5.26,
+      "price": 5.22,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 5.26,
+      "allIn": 5.22,
       "underTarget": false,
       "auction": false,
       "bids": null,
@@ -21537,15 +21634,15 @@
     "refSource": "ledger jumbo market (jumbo_prices.json, TCGplayer market, unverified)",
     "targetPct": 0.9,
     "targetUSD": 45.0,
-    "queriedAt": "2026-12-11T06:11:11Z",
+    "queriedAt": "2026-12-13T22:05:31Z",
     "hits": [
      {
       "title": "Pokemon Rainbow rare Dragonite Jumbo GX SM156 Promo Holo 2018 ",
       "url": "https://www.ebay.com/itm/820380071255?_skw=Dragonite+GX+jumbo+SM156&hash=itembf02767557:g:u9AAAeSwHv9rAWkg",
-      "price": 35.12,
+      "price": 35.15,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 35.12,
+      "allIn": 35.15,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -21553,7 +21650,7 @@
       "condition": "Ungraded",
       "seller": "adilizco",
       "feedbackPct": "100.0",
-      "feedbackScore": 1228,
+      "feedbackScore": 1229,
       "image": "https://i.ebayimg.com/images/g/u9AAAeSwHv9rAWkg/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -21564,10 +21661,10 @@
      {
       "title": "Dragonite GX SM156 Holo Promo Pok\u00e9mon TCG Card English JUMBO CARD ",
       "url": "https://www.ebay.com/itm/237240949821?_skw=Dragonite+GX+jumbo+SM156&hash=item373ca99c3d:g:hp8AAeSwwulrGz~F",
-      "price": 38.73,
+      "price": 38.77,
       "shipping": null,
       "shipUnknown": true,
-      "allIn": 38.73,
+      "allIn": 38.77,
       "underTarget": true,
       "auction": false,
       "bids": null,
@@ -21575,7 +21672,7 @@
       "condition": "Ungraded",
       "seller": "emporia_rey_collectables",
       "feedbackPct": "100.0",
-      "feedbackScore": 1315,
+      "feedbackScore": 1319,
       "image": "https://i.ebayimg.com/images/g/hp8AAeSwwulrGz~F/s-l225.jpg",
       "risk": {
        "score": 0,
@@ -21602,13 +21699,13 @@
   }
  },
  "generated": "2026-12-13",
- "eligibleQueries": 320,
- "queriedThisRun": 0,
+ "eligibleQueries": 321,
+ "queriedThisRun": 120,
  "maxPerRun": 120,
  "skipped": {
   "noId": 291,
   "under5": 115,
-  "noMarket": 128
+  "noMarket": 127
  },
  "rateLimited": false,
  "note": null,
