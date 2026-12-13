@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "label": "unverified: retailer pages, stock can change within the day",
  "sites": {
   "devir.pt": {
@@ -84,18 +84,8 @@
    "name": "Gengar",
    "url": "https://www.bertrand.pt/livro/pokemon-origem-das-lendas-volume-12-gengar-preto-/10723441",
    "site": "bertrand.pt",
-   "http": 200,
-   "isbnOnPage": true,
-   "isbnsOnPage": [
-    "9788575322611"
-   ],
-   "ref": [],
-   "stock": "unknown",
-   "price": 9.99,
-   "currency": "EUR",
-   "title": "Pokemon: Origem das Lendas - Volume 12 - Gengar (preto), de - Livro",
-   "expectedIsbn": "9788575322611",
-   "isbnMatchesExpected": true
+   "http": 403,
+   "status": "skipped: HTTP 403 (blocked or missing)"
   },
   {
    "id": "h-gengar-deck",
