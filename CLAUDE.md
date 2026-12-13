@@ -53,9 +53,10 @@ but must be reported; big changes need his OK.
 - Repo still public; no feeds rewired.
 
 ## Other tools on the Mac mini
-- API Anything (apianything/, local-only, reads only): Goldin + TCGplayer search learned on GitHub;
+- API Anything (apianything/, local-only, reads only): Goldin lot search learned on GitHub (no TCGplayer: paused Dec 1);
   eBay sold, Chrono24, WatchCharts, Fanatics need Gaz's home connection (see apianything/README.md).
 - Codex runs the Daybook hunt in Gaz1a/watchworks-dial-archive (its AGENTS.md); not this repo.
 
 ## Changelog
+- 2026-12-13 Removed API Anything's TCGplayer search (conflicted with the Dec 1 TCGplayer pause). Claude Code found the price feed lands after the Tracker's 8:47am run; timing fix in progress.
 - 2026-12-13 Created (Claude, chat): consolidated rules, tasks, branches and migration plan.
