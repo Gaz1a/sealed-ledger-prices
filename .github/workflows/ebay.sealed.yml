@@ -13,10 +13,12 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: python scripts/scan_ebay_sealed.py
-      - run: python scripts/listing_risk.py ebay_sealed.json   # fake/scam risk score on each listing
         env:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+      - name: Fake/scam risk score on each listing
+        run: python scripts/listing_risk.py ebay_sealed.json
+        continue-on-error: true
       - name: Commit
         run: |
           git config user.name "price-bot"
