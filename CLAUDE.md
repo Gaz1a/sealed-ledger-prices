@@ -51,6 +51,18 @@ but must be reported; big changes need his OK.
 - 2026-12-13: the one-off cloud migration build ran 6 minutes and changed nothing. Nothing has
   moved yet. Next: do the migration from Claude Code (see handoffs/2026-12-13_claude_to_claudecode.md).
 - Repo still public; no feeds rewired.
+- 2026-12-13: Mac mini morning timer on (see below). First full run Dec 14. GitHub's own schedules left as
+  they are for a week. **Dec 20: compare** the two (on-time runs, failures, eBay searches used by the
+  double runs), then decide with Gaz whether to remove the GitHub schedules.
+- 2026-12-13: skipped tracker_ready.json (saving too small); Tracker anomaly guard unchanged. Open question
+  for Gaz: do its Firecrawl product-page checks fall under the Dec 1 TCGplayer pause?
+
+## Mac mini morning timer (mac/README.md)
+- Starts, in order: prices 6:00am PT, then CardNexus, sealed, wants, jumbo (at least 3 min apart), flash
+  7:05am (8:05 in summer). Photo check and Verify listings follow flash on their own.
+- Log: ~/Library/Logs/sealed-ledger-timer.log (no alert on failure; read the log).
+- **After a restart, log in before 6am**: the Mac does not log in by itself, and the timer only runs while
+  Gaz is logged in (otherwise that day is skipped; GitHub's late schedules still run).
 
 ## Other tools on the Mac mini
 - API Anything (apianything/, local-only, reads only): Goldin lot search learned on GitHub (no TCGplayer: paused Dec 1);
@@ -58,5 +70,6 @@ but must be reported; big changes need his OK.
 - Codex runs the Daybook hunt in Gaz1a/watchworks-dial-archive (its AGENTS.md); not this repo.
 
 ## Changelog
+- 2026-12-13 (Claude Code) Added the Mac mini morning timer (mac/); ran sealed, wants, flash and jumbo green after the eBay key fix.
 - 2026-12-13 Removed API Anything's TCGplayer search (conflicted with the Dec 1 TCGplayer pause). Claude Code found the price feed lands after the Tracker's 8:47am run; timing fix in progress.
 - 2026-12-13 Created (Claude, chat): consolidated rules, tasks, branches and migration plan.
