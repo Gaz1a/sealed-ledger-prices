@@ -60,7 +60,9 @@ but must be reported; big changes need his OK.
 ## Mac mini morning timer (mac/README.md)
 - Starts, in order: prices 6:00am PT, then CardNexus, sealed, wants, jumbo (at least 3 min apart), flash
   7:05am (8:05 in summer). Photo check and Verify listings follow flash on their own.
-- Log: ~/Library/Logs/sealed-ledger-timer.log (no alert on failure; read the log).
+- After each run it pushes timer_status.json (date, each job's start time and result, allOk). An old date
+  means the morning run did not happen or could not publish.
+- Log: ~/Library/Logs/sealed-ledger-timer.log (no alert on failure).
 - **After a restart, log in before 6am**: the Mac does not log in by itself, and the timer only runs while
   Gaz is logged in (otherwise that day is skipped; GitHub's late schedules still run).
 
