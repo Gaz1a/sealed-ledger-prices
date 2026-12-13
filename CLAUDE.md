@@ -1,0 +1,61 @@
+# CLAUDE.md: Gaz's card ledgers (sealed-ledger-prices)
+
+Read this first in every Claude Code session. Gaz is not a developer: explain each step in one
+plain line, ask before anything risky, and keep usage lean (Sonnet by default, Opus only for a
+build that touches live money automation).
+
+## What this repo is
+GitHub Actions (86 workflows) fetch prices, scan eBay/TCGplayer/Goldin/Fanatics, photo-grade
+listings and write JSON feeds. Paid Claude scheduled tasks read those feeds, make the judgment
+calls, write the ledger artifacts' databases and send Gaz his emails. From Dec 13 2026 this repo is
+owned from **Claude Code on Gaz's Mac mini**; the scheduled tasks keep only judgment work.
+
+## Ledgers (claude.ai artifacts; their data stays in the artifact databases)
+- Pokémon TCG Ledger: https://claude.ai/artifact/FVPT6SZibPj2BY8WchoFao
+- Lorcana CWRrRXArmpbpEizqWP97Wb · Football D7zceJDAkVqxXqYKAcHmpd · Wrestling FMvA3FSj9JYMAB7CW97SUe
+
+## Scheduled Claude tasks that read this repo (names as Gaz sees them)
+- Pokémon ledger 1: Tracker (daily 8:47am PT) · 2: Buy hunter + daily email (10:22am PT)
+- Pokémon ledger 3: Rip picks (1st and 15th) · 4: Audit (Mondays, self-improving script)
+- Card ledgers 1+2: Weekly tracker and buys (Lorcana, Football, Wrestling; Sun 5:10pm PT)
+- Card ledgers 4b: Monthly audit (2nd) · Football ledger 3: Kids pack scout (1st)
+Their prompts are the spec for what each feed must contain. Never change a task prompt or a
+workflow schedule without telling Gaz; small tuning (thresholds, weights) may apply automatically
+but must be reported; big changes need his OK.
+
+## Branches
+- main: workflows, scripts, every feed (prices.json, verified.json, ebay_*.json, flash.json, cards/…)
+- photos: photo-check results (checks.json + contact sheets) read by the Buy Hunter
+- checks: Gaz's own listing checks (manual.json) from the ledger's Buy tab
+- cards-ledgers: stale since Oct 1 2026 (its card feeds now live on main under cards/); leave it
+
+## Rules that survive in every chat and task
+- Purchases are logged in the main ledger by whichever chat Gaz reports them in, first thing.
+- Never record card brand/digits or any address (record item price, shipping, tax only).
+- Jumbo and every section are one ledger; features apply uniformly.
+- Every listing a scout or scan recommends is also written to the ledger (auctions or recs),
+  with target price, snipe price (auctions) and a direct TCGplayer link.
+- Raw cards: Near Mint or Mint only, photo-checked; sealed: factory sealed, version/language checked.
+- Scheduled tasks never use WebFetch (Firecrawl only). Functional design gains only (no looks-only).
+- Every eBay listing in the scan outputs carries risk {score, band, flags} (docs/listing_risk.md):
+  never recommend a high-risk one.
+
+## How to change things safely
+- Workflows that push: `git pull --rebase` first, push with `git -c push.negotiate=true push`.
+- Additive and reversible: prove a new Action green and matching before trimming anything from a
+  task prompt; run old and new in parallel one cycle. Never break the daily feed or nightly email.
+- The repo is PUBLIC and tasks read feeds via raw.githubusercontent.com. Do not flip it private
+  until every fetch (all branches, all task prompts) is rewired to authenticated and verified.
+
+## Migration status (keep current)
+- 2026-12-13: the one-off cloud migration build ran 6 minutes and changed nothing. Nothing has
+  moved yet. Next: do the migration from Claude Code (see handoffs/2026-12-13_claude_to_claudecode.md).
+- Repo still public; no feeds rewired.
+
+## Other tools on the Mac mini
+- API Anything (apianything/, local-only, reads only): Goldin + TCGplayer search learned on GitHub;
+  eBay sold, Chrono24, WatchCharts, Fanatics need Gaz's home connection (see apianything/README.md).
+- Codex runs the Daybook hunt in Gaz1a/watchworks-dial-archive (its AGENTS.md); not this repo.
+
+## Changelog
+- 2026-12-13 Created (Claude, chat): consolidated rules, tasks, branches and migration plan.
