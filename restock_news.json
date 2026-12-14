@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "note": "Headlines and links from public RSS feeds. News signal only; verify at the source. No retailer pages are scraped.",
  "feedStatus": {
   "pokebeach": "failed: HTTPError 500",
   "googlenews-reprint": "ok (33 entries, 0 new matches)",
-  "googlenews-retail": "ok (22 entries, 0 new matches)",
+  "googlenews-retail": "ok (22 entries, 2 new matches)",
   "pokemon-com-news": "disabled"
  },
  "items": [
@@ -40,6 +40,22 @@
    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxObUdVOGU1OHVUbkE4XzdlU05IMWNQOEltQ29pZjhSN3BPQWpEY3hBQ3FtZkhBblJCSF9iVEUzUG9aRDFvWUkzcFljQ2RZbEVISWwtS0U1c0tIWjFsWTRzd2JmeXVkQ0twaVdIZ1hycGpOWWJrbmJiVklzMUhvZUhrYjZjRjNET19Yd1c4TlBPNDFhLTVFaUhEUWNWYmJFZWM0VUZiVmd5YkNCSldoa2xOM0FYRG52akZQMEwxcUlfekFQRkNtQXJKRVczR3NrOGRQalM1TkdWeGJlQmJFV2k2MUJNSF9oWVZpaU9GdWxQam5SYlVlVEJjaEJGVkpMRGxPeHNoMUV3?oc=5",
    "published": "2026-12-11",
    "firstSeen": "2026-12-12",
+   "classes": [
+    "preorder"
+   ],
+   "matched": [
+    "preorder",
+    "elite trainer",
+    "flowing fists"
+   ]
+  },
+  {
+   "id": "9a6266591ed6",
+   "feed": "googlenews-retail",
+   "title": "Preorders for Pokémon TCG's Flowing Fists Elite Trainer Boxes are already on sale at Walmart - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbFdPSHFReGRzNXlTNlhFSlQ2NHNSTmN2N3VpM3hvSk9sUUpMTVZ3WU9QcHhzdDlwaGMya0s2NE5VWm5GcjhGcTlhQzFLX1JKVjA3MWk4MnkyVkhaUHJEd19icUczUXJqUEdWUXl5NldTWWhOS1JTcEpzSTBEeUJwYlc2T2EtS2hmU29EcUowT3M?oc=5",
+   "published": "2026-12-11",
+   "firstSeen": "2026-12-14",
    "classes": [
     "preorder"
    ],
@@ -99,6 +115,18 @@
    ],
    "matched": [
     "back in stock",
+    "30th celebration"
+   ]
+  },
+  {
+   "id": "bb3aee67a519",
+   "feed": "googlenews-retail",
+   "title": "The Pokémon TCG 30th Celebration Binder Collection is over $10 off at Amazon: Shop now before it sells out - Mashable",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUm9NU2ZfOG9jZjhyQUVGX2J0RVN3aEstdTFKWjdqeW1ZN0tyWlFQTUh5VlR5OTVyTHhJSXlUWC1xTkcxMWJVZmVrZjZFaFdkLTZiakltRkxvejZFdVpRLXM3TG9iUnNXWGo5R3hDbGY0U2pXZW1jS19kRWNHaWUya1NOMm95dzg?oc=5",
+   "published": "2026-12-10",
+   "firstSeen": "2026-12-14",
+   "classes": [],
+   "matched": [
     "30th celebration"
    ]
   },
