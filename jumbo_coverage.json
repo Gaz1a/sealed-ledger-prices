@@ -1924,13 +1924,13 @@
    "lastCount": 0
   }
  },
- "checkedAt": "2026-12-13",
- "status": "ok",
+ "checkedAt": "2026-12-14",
+ "status": "skipped: eBay allowance too low after the reserve for other scans; entries rotate to the next run",
  "entriesTotal": 407,
  "entriesChecked": 407,
- "entriesCheckedThisRun": 407,
- "entriesWithLiveListing": 243,
- "entriesNoHitIn14Days": 152,
+ "entriesCheckedThisRun": 0,
+ "entriesWithLiveListing": 242,
+ "entriesNoHitIn14Days": 154,
  "neverChecked": 0,
  "noHit14DayIds": [
   "j-1997-corocoro-comic-july-1997-issue-insert-june-15-1997-ja",
@@ -1950,6 +1950,7 @@
   "j-2003-aquapolis-booster-display-en",
   "j-2003-skyridge-booster-display-en",
   "j-2005-summer-2005-pok-mon-scoop-special-edition-insert-ja",
+  "j-2009-regigigas-colossal-box-en",
   "j-2010-clash-of-legends-box-en",
   "j-2011-super-snivy-box-en",
   "j-2011-terrific-tepig-box-en",
@@ -1960,6 +1961,7 @@
   "j-2014-krookodile-ex-box-en",
   "j-2014-xerneas-collection-fr",
   "j-2014-yveltal-collection-fr",
+  "j-2015-gallade-ex-box-en",
   "j-2015-kyogre-box-en",
   "j-2015-latios-box-fr",
   "j-2015-m-mewtwo-ex-special-jumbo-card-pack-blue-shock-rage-of-the-broken-heavens-ver-ja",
@@ -2087,109 +2089,11 @@
   "j-2025-salamence-ex-reshiram-ex-special-collection-en"
  ],
  "markets": "by language: English US/GB/CA/AU; French FR/DE/IT/ES; others all 8",
- "apiCalls": 1924,
+ "apiCalls": 0,
  "errors": {},
- "maxCalls": 2300,
- "perMarket": {
-  "EBAY_US": {
-   "queries": 378,
-   "raw": 8625,
-   "kept": 2920
-  },
-  "EBAY_GB": {
-   "queries": 378,
-   "raw": 6735,
-   "kept": 1689
-  },
-  "EBAY_CA": {
-   "queries": 378,
-   "raw": 8198,
-   "kept": 2712
-  },
-  "EBAY_AU": {
-   "queries": 378,
-   "raw": 9467,
-   "kept": 2937
-  },
-  "EBAY_FR": {
-   "queries": 103,
-   "raw": 929,
-   "kept": 8
-  },
-  "EBAY_DE": {
-   "queries": 103,
-   "raw": 556,
-   "kept": 10
-  },
-  "EBAY_IT": {
-   "queries": 103,
-   "raw": 1885,
-   "kept": 8
-  },
-  "EBAY_ES": {
-   "queries": 103,
-   "raw": 1839,
-   "kept": 4
-  }
- },
- "drops": {
-  "EBAY_US": {
-   "noise": 2302,
-   "irrelevant": 1211,
-   "lang": 313,
-   "floor": 1417,
-   "single": 462
-  },
-  "EBAY_GB": {
-   "noise": 1878,
-   "irrelevant": 840,
-   "lang": 272,
-   "floor": 1445,
-   "single": 611
-  },
-  "EBAY_CA": {
-   "noise": 2059,
-   "irrelevant": 1118,
-   "lang": 312,
-   "floor": 1499,
-   "single": 498
-  },
-  "EBAY_AU": {
-   "noise": 2198,
-   "irrelevant": 1288,
-   "lang": 309,
-   "floor": 1632,
-   "single": 1103
-  },
-  "EBAY_FR": {
-   "noise": 43,
-   "irrelevant": 624,
-   "lang": 10,
-   "floor": 2,
-   "single": 242
-  },
-  "EBAY_DE": {
-   "noise": 31,
-   "irrelevant": 294,
-   "lang": 78,
-   "floor": 3,
-   "single": 140
-  },
-  "EBAY_IT": {
-   "noise": 127,
-   "irrelevant": 859,
-   "lang": 208,
-   "floor": 1,
-   "single": 682
-  },
-  "EBAY_ES": {
-   "noise": 158,
-   "irrelevant": 955,
-   "lang": 166,
-   "floor": 1,
-   "single": 555
-  }
- },
+ "maxCalls": 0,
+ "perMarket": null,
+ "drops": null,
  "noPrice": null,
  "fxSource": "ecb",
  "fxErrors": null,
@@ -2211,11 +2115,11 @@
   "errors": null
  },
  "allowance": {
-  "remaining": 3330,
+  "remaining": 640,
   "limit": 5000,
-  "hoursToReset": 4.8,
-  "reserve": 925,
-  "asked": 2300,
-  "budget": 2300
+  "hoursToReset": 3.7,
+  "reserve": 767,
+  "asked": 3500,
+  "budget": 0
  }
 }
