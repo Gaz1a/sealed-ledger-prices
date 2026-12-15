@@ -1,9 +1,14 @@
 {
  "ok": true,
- "note": "already applied",
- "batch": "20261212-0902",
- "parts": 4,
- "payloadDate": "2026-12-12",
+ "added": [],
+ "removed": [],
+ "changed": 1,
+ "newTracked": [
+  "rp-668541"
+ ],
+ "batch": "20261214-0850",
+ "parts": 1,
+ "payloadDate": "2026-12-14",
  "wants": 361,
- "ran": "2026-12-14T03:48Z"
+ "ran": "2026-12-15T10:06Z"
 }
