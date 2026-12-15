@@ -1,13 +1,117 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "note": "Headlines and links from public RSS feeds. News signal only; verify at the source. No retailer pages are scraped.",
  "feedStatus": {
   "pokebeach": "failed: HTTPError 500",
-  "googlenews-reprint": "ok (33 entries, 0 new matches)",
-  "googlenews-retail": "ok (22 entries, 2 new matches)",
+  "googlenews-reprint": "ok (34 entries, 4 new matches)",
+  "googlenews-retail": "ok (25 entries, 5 new matches)",
   "pokemon-com-news": "disabled"
  },
  "items": [
+  {
+   "id": "c7ab36a40e2d",
+   "feed": "googlenews-retail",
+   "title": "Pokémon Flowing Fists: Release date and what to expect - Radio Times",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeU81OUtUX0hEa1JwQkxFOGRtcXBhRXFQbW9yajlaU0N4eW5ndU94V1FwN2E1c25TNGpKQzBHd3Nua0kzU3hJLW5nMEZNdkJSdGNOeUZZZkxiMDY0U1dCNlVpdzBFZXNCQ3BEMlctMTFpUEpQY05ENHdsYjFrU2JhRUZsZnd3TkU?oc=5",
+   "published": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "classes": [
+    "release"
+   ],
+   "matched": [
+    "release date",
+    "flowing fists"
+   ]
+  },
+  {
+   "id": "63b2a2f7553a",
+   "feed": "googlenews-retail",
+   "title": "Flown Fists Release Date: Pokémon Center opens pre-orders for December 14 - شبكة تواصل الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBERWg4bGM3NDhDMDFGR2RJX3d6cms5SldHQU5xTGU1UXVnN0V2aERUWUhXTDY5eU9mYjZsd1F2dnZ2RVZUcTQtX0xsSS1uMXU3RDRN?oc=5",
+   "published": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "classes": [
+    "preorder",
+    "release"
+   ],
+   "matched": [
+    "pre-order",
+    "release date"
+   ]
+  },
+  {
+   "id": "dcfb55b78201",
+   "feed": "googlenews-reprint",
+   "title": "Is PokeFinder Legit? An Insider Audit of HK's Pokemon TCG Restock Monitors - Buttondown",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX3ZHMFVVb0JDNGFqd0FVMUVnd1hQWnhOYnpuODZkbWlTNUZKSmtKTm1CZHhmcVBRVllXNlhBVnN0Z1Y5Z19lTFFBRVJkZE4xTWNQTmp5dUNtRHc3S0xoblFkXy1yazY0ZWZQNVVEejNmZmlHSUlDMUJyTzRaR3UtcWg4UTRzYkxFbzVaTmVUUEhBalBjd21WN3g1RTJ4WjdBdVdidENuZEdwZ2JRQkdkOGJfV3FReUZTc2lV?oc=5",
+   "published": "2026-12-14",
+   "firstSeen": "2026-12-15",
+   "classes": [
+    "restock"
+   ],
+   "matched": [
+    "restock"
+   ]
+  },
+  {
+   "id": "9407692a0b32",
+   "feed": "googlenews-reprint",
+   "title": "Flowing Fists Preorders Drop on Pokémon Center with 12-Hour Wait - Joseph Writer Anderson",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOEItcVJDS2NIRy12N19OM1BYUHJYRHZkZTVsMTJZYXpDWlRjSXhSdVdHZ2NleFVOUTItVW11U1hQSHdJTzZ1X28yaWlKb2h1TWtHT3dQOGhfbkNQRWFCNkJEWVkwMU9VaGV2VVFoaGd1bVhsM1ZQd0VOUjJOaTdhRjdjSGRsSmU5QXN2VXNKSXVrUQ?oc=5",
+   "published": "2026-12-14",
+   "firstSeen": "2026-12-15",
+   "classes": [
+    "preorder"
+   ],
+   "matched": [
+    "preorder",
+    "flowing fists"
+   ]
+  },
+  {
+   "id": "36940df41865",
+   "feed": "googlenews-retail",
+   "title": "Pokémon Center officially begins pre-orders for hyped 2027 Lucario TCG set - Polygon.com",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNjFxY3VMdE82VTJLNzlPQk5jbXE1VTZqbGNnaXhzeVhzQWZkMmFaalprREducXJ5MUhBeWxvXzc2S0xLVExwN2Vrajc4cG1sRlp3T1N6Q1gyMGNmUEVfOE12MDRmR2JUbE1HS29TV1JtREhXOEFOakZHd3F0YUNaTUw3MmUtazkwMnpacDlkLUpjX1U?oc=5",
+   "published": "2026-12-14",
+   "firstSeen": "2026-12-15",
+   "classes": [
+    "preorder"
+   ],
+   "matched": [
+    "pre-order"
+   ]
+  },
+  {
+   "id": "eccd21bf11b9",
+   "feed": "googlenews-retail",
+   "title": "Flowing Fists Preorders Drop on Pokémon Center with 12-Hour Wait - Joseph Writer Anderson",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOEItcVJDS2NIRy12N19OM1BYUHJYRHZkZTVsMTJZYXpDWlRjSXhSdVdHZ2NleFVOUTItVW11U1hQSHdJTzZ1X28yaWlKb2h1TWtHT3dQOGhfbkNQRWFCNkJEWVkwMU9VaGV2VVFoaGd1bVhsM1ZQd0VOUjJOaTdhRjdjSGRsSmU5QXN2VXNKSXVrUQ?oc=5",
+   "published": "2026-12-14",
+   "firstSeen": "2026-12-15",
+   "classes": [
+    "preorder"
+   ],
+   "matched": [
+    "preorder",
+    "flowing fists"
+   ]
+  },
+  {
+   "id": "a8922ff817af",
+   "feed": "googlenews-retail",
+   "title": "The Pokémon TCG 30th Celebration Ultra-Premium Collection is back in stock at Amazon: Shop for $454.99 - Mashable",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVVkyNnJQVFJWbWVaR1N1RXBMNUlLaHFLc0djOTEyTlFIX2tmQ29mamN1M2tweUtvRzg0U24wekU4ZmdWdnhRYXNqd00wZUpvRXNSVGNBbkJabWFnSVFRRVJmWnYzX2FORDZuX1ljVXRwa3hqd09oR01XRmJmaExZT3VzV2VlSGcwREdQV2xhenQ5ZEpo?oc=5",
+   "published": "2026-12-14",
+   "firstSeen": "2026-12-15",
+   "classes": [
+    "restock"
+   ],
+   "matched": [
+    "back in stock",
+    "30th celebration"
+   ]
+  },
   {
    "id": "0706755027aa",
    "feed": "googlenews-retail",
@@ -246,6 +350,18 @@
    ]
   },
   {
+   "id": "b209e2c8ef5d",
+   "feed": "googlenews-reprint",
+   "title": "Sealed Pokémon 1st Edition Booster Box Record: Goldin Fall TCG Elite Results - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTm5LWUNpYkY4Mm05aE0zRTlDSUpBNkF1dXRtZk5XR0FmV1RhSDJXT2JNZ016b0QxVXNFdlpyeGlvZ3VEaXBVc3NTRTFQN1JsUHd3N0QtVzBPMEZRWUJKUVpXeXE0UlNDR1FnNnRjVnlIR2lNYm9xLVNuNktCUHl1Q2FFbnJUaWJVRDR0Y3owY3puY3VocVhGQXBHakZVWUdGaXJpRE4yNGlFeWVQaGtzYnc3bjR5ZTVuQWhfMXFFVnhOdw?oc=5",
+   "published": "2026-12-08",
+   "firstSeen": "2026-12-15",
+   "classes": [],
+   "matched": [
+    "booster box"
+   ]
+  },
+  {
    "id": "31aa1bc65b83",
    "feed": "googlenews-reprint",
    "title": "Amazon Restocks Pokémon TCG: 30th Celebration Mini Tins, But There's a Catch - IGN",
@@ -386,6 +502,18 @@
    ],
    "matched": [
     "release date"
+   ]
+  },
+  {
+   "id": "185fede5b5df",
+   "feed": "googlenews-reprint",
+   "title": "Where to buy Pokemon TCG Twilight Masquerade Booster Box, Display, and Packs - Dexerto",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSHBIcG1ZZmtxUDF3X3dmQUI0SUhPRUVkSWdvV2JPSlN4bThHYzVGcWg5SGtFRDZGUzBiSFVjUmRMX29uRVpvRTl0OXE5aFRtbXE3MWF3WXRjMzQ4V19aY3FlOXVJTmQ5NmtpemZGZ3dOZTRCaG81ZndHMjhxS3E5RGhvQVRhazlRUFVVVU53SERmcjZhYzlGQnlia0NrbkVES2FjLW14R3JZUGZDa29zZlJicHE?oc=5",
+   "published": "2026-12-03",
+   "firstSeen": "2026-12-15",
+   "classes": [],
+   "matched": [
+    "booster box"
    ]
   },
   {
