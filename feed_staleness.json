@@ -1,20 +1,22 @@
 {
- "checked": "2026-12-14T14:00:56Z",
+ "checked": "2026-12-15T05:15:10Z",
  "feeds": [
   {
    "feed": "untracked_sealed.json",
    "generated": "2026-12-07T22:23:27Z",
-   "ageDays": 6.7,
+   "ageDays": 7.3,
    "maxAgeDays": 7,
-   "status": "ok"
+   "status": "STALE"
   },
   {
    "feed": "drop_scores.json",
    "generated": "2026-12-14T06:33Z",
-   "ageDays": 0.3,
+   "ageDays": 0.9,
    "maxAgeDays": 3,
    "status": "ok"
   }
  ],
- "stale": []
+ "stale": [
+  "untracked_sealed.json"
+ ]
 }
