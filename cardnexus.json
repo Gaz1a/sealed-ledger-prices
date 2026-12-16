@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T14:31:24Z",
+ "generated": "2026-12-16T20:01:48Z",
  "currency": {
   "cm": "USD (converted from Cardmarket EUR)",
   "cnx": "as listed"
@@ -10,14 +10,14 @@
    "cnId": 223587,
    "finish": "Standard",
    "cm": {
-    "marketValue": 75.81,
-    "low": 41.75,
+    "marketValue": 75.6,
+    "low": 41.64,
     "avg7": null,
     "avg30": null,
     "trendEUR": 70.63,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -26,14 +26,14 @@
    "cnId": 251565,
    "finish": "Standard",
    "cm": {
-    "marketValue": 113.03,
-    "low": 77.17,
+    "marketValue": 112.72,
+    "low": 76.96,
     "avg7": null,
     "avg30": null,
     "trendEUR": 105.31,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -53,17 +53,22 @@
    "cnId": 251573,
    "finish": "Standard",
    "cm": {
-    "marketValue": 28.8,
-    "low": 3.21,
+    "marketValue": 28.72,
+    "low": 3.2,
     "avg7": null,
     "avg30": null,
     "trendEUR": 26.83,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
+    "eu": {
+     "low": 41.79,
+     "cur": "EUR",
+     "n": 1
+    },
     "na": {
      "low": 29.39,
      "cur": "USD",
@@ -75,14 +80,14 @@
    "cnId": 223268,
    "finish": "Standard",
    "cm": {
-    "marketValue": 67.42,
-    "low": 47.21,
+    "marketValue": 67.24,
+    "low": 47.09,
     "avg7": null,
     "avg30": null,
     "trendEUR": 62.82,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -97,14 +102,14 @@
    "cnId": 223388,
    "finish": "Standard",
    "cm": {
-    "marketValue": 41.67,
-    "low": 26.73,
+    "marketValue": 41.55,
+    "low": 26.65,
     "avg7": null,
     "avg30": null,
     "trendEUR": 38.82,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -140,7 +145,7 @@
     "trendEUR": 0.4,
     "change7d": 0.1935,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -155,14 +160,14 @@
    "cnId": 22036,
    "finish": "Standard",
    "cm": {
-    "marketValue": 3.12,
+    "marketValue": 3.11,
     "low": 0.21,
     "avg7": 2.83,
     "avg30": 1.94,
     "trendEUR": 2.91,
     "change7d": 0.4586,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -177,14 +182,14 @@
    "cnId": 24664,
    "finish": "Foil",
    "cm": {
-    "marketValue": 47.15,
-    "low": 3.22,
-    "avg7": 54.34,
-    "avg30": 52.16,
+    "marketValue": 47.02,
+    "low": 3.21,
+    "avg7": 54.19,
+    "avg30": 52.02,
     "trendEUR": 43.93,
     "change7d": 0.0418,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -199,14 +204,14 @@
    "cnId": 18724,
    "finish": "Foil",
    "cm": {
-    "marketValue": 38.96,
-    "low": 8.55,
-    "avg7": 36.59,
-    "avg30": 36.13,
+    "marketValue": 38.86,
+    "low": 8.53,
+    "avg7": 36.49,
+    "avg30": 36.03,
     "trendEUR": 36.3,
     "change7d": 0.0128,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -221,14 +226,14 @@
    "cnId": 28761,
    "finish": "Foil",
    "cm": {
-    "marketValue": 5.15,
+    "marketValue": 5.14,
     "low": 0.11,
-    "avg7": 4.8,
-    "avg30": 6.21,
+    "avg7": 4.78,
+    "avg30": 6.2,
     "trendEUR": 4.8,
     "change7d": -0.228,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -243,14 +248,14 @@
    "cnId": 23134,
    "finish": "Foil",
    "cm": {
-    "marketValue": 30.41,
-    "low": 4.24,
-    "avg7": 34.58,
-    "avg30": 35.87,
+    "marketValue": 30.32,
+    "low": 4.23,
+    "avg7": 34.49,
+    "avg30": 35.77,
     "trendEUR": 28.33,
     "change7d": -0.0359,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -259,14 +264,14 @@
    "cnId": 19706,
    "finish": "Foil",
    "cm": {
-    "marketValue": 6.28,
+    "marketValue": 6.26,
     "low": 2.67,
-    "avg7": 6.3,
-    "avg30": 7.46,
+    "avg7": 6.28,
+    "avg30": 7.44,
     "trendEUR": 5.85,
     "change7d": -0.1554,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -286,14 +291,14 @@
    "cnId": 209018,
    "finish": "Foil",
    "cm": {
-    "marketValue": 19.51,
-    "low": 4.28,
-    "avg7": 20.44,
-    "avg30": 21.96,
+    "marketValue": 19.46,
+    "low": 4.27,
+    "avg7": 20.38,
+    "avg30": 21.9,
     "trendEUR": 18.18,
     "change7d": -0.0694,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -308,14 +313,14 @@
    "cnId": 26498,
    "finish": "Foil",
    "cm": {
-    "marketValue": 4.96,
+    "marketValue": 4.95,
     "low": 0.54,
-    "avg7": 8.4,
-    "avg30": 5.38,
+    "avg7": 8.38,
+    "avg30": 5.36,
     "trendEUR": 4.62,
     "change7d": 0.5629,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -330,14 +335,14 @@
    "cnId": 25448,
    "finish": "Standard",
    "cm": {
-    "marketValue": 8.58,
+    "marketValue": 8.55,
     "low": 0.16,
-    "avg7": 6.92,
-    "avg30": 7.03,
+    "avg7": 6.9,
+    "avg30": 7.01,
     "trendEUR": 7.99,
     "change7d": -0.0153,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -352,14 +357,14 @@
    "cnId": 27115,
    "finish": "Foil",
    "cm": {
-    "marketValue": 13.38,
-    "low": 2.02,
-    "avg7": 10.01,
-    "avg30": 13.77,
+    "marketValue": 13.35,
+    "low": 2.01,
+    "avg7": 9.99,
+    "avg30": 13.73,
     "trendEUR": 12.47,
     "change7d": -0.2728,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -374,14 +379,14 @@
    "cnId": 19507,
    "finish": null,
    "cm": {
-    "marketValue": 51.56,
-    "low": 8.58,
-    "avg7": 44.53,
-    "avg30": 102.04,
+    "marketValue": 51.42,
+    "low": 8.55,
+    "avg7": 44.41,
+    "avg30": 101.76,
     "trendEUR": 48.04,
     "change7d": -0.5636,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -390,14 +395,14 @@
    "cnId": 18004,
    "finish": "Standard",
    "cm": {
-    "marketValue": 6.3,
+    "marketValue": 6.28,
     "low": 1.07,
-    "avg7": 7.16,
-    "avg30": 7.78,
+    "avg7": 7.14,
+    "avg30": 7.76,
     "trendEUR": 5.87,
     "change7d": -0.08,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -406,14 +411,14 @@
    "cnId": 17449,
    "finish": "Standard",
    "cm": {
-    "marketValue": 1135.1,
-    "low": 29.71,
-    "avg7": 1221.6,
-    "avg30": 484.41,
+    "marketValue": 1132.03,
+    "low": 29.63,
+    "avg7": 1218.3,
+    "avg30": 483.1,
     "trendEUR": 1057.58,
     "change7d": 1.5218,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -422,14 +427,14 @@
    "cnId": 22040,
    "finish": "Standard",
    "cm": {
-    "marketValue": 1.58,
+    "marketValue": 1.57,
     "low": 0.32,
-    "avg7": 1.74,
-    "avg30": 1.69,
+    "avg7": 1.73,
+    "avg30": 1.68,
     "trendEUR": 1.47,
     "change7d": 0.0318,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -444,14 +449,14 @@
    "cnId": 17198,
    "finish": null,
    "cm": {
-    "marketValue": 134.81,
-    "low": 47.21,
-    "avg7": 100.42,
-    "avg30": 186.9,
+    "marketValue": 134.44,
+    "low": 47.09,
+    "avg7": 100.15,
+    "avg30": 186.4,
     "trendEUR": 125.6,
     "change7d": -0.4627,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -460,14 +465,14 @@
    "cnId": 17306,
    "finish": null,
    "cm": {
-    "marketValue": 342.68,
-    "low": 36.38,
-    "avg7": 135.89,
-    "avg30": 326.63,
+    "marketValue": 341.76,
+    "low": 36.29,
+    "avg7": 135.52,
+    "avg30": 325.74,
     "trendEUR": 319.28,
     "change7d": -0.584,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -476,14 +481,14 @@
    "cnId": 23132,
    "finish": "Foil",
    "cm": {
-    "marketValue": 199.67,
+    "marketValue": 199.13,
     "low": 0.54,
-    "avg7": 162.32,
-    "avg30": 62.38,
+    "avg7": 161.88,
+    "avg30": 62.21,
     "trendEUR": 186.03,
     "change7d": 1.602,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -498,14 +503,14 @@
    "cnId": 18725,
    "finish": "Foil",
    "cm": {
-    "marketValue": 43.01,
-    "low": 3.17,
-    "avg7": 60.07,
-    "avg30": 37.4,
+    "marketValue": 42.89,
+    "low": 3.16,
+    "avg7": 59.91,
+    "avg30": 37.3,
     "trendEUR": 40.07,
     "change7d": 0.606,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -520,14 +525,14 @@
    "cnId": 25350,
    "finish": "Standard",
    "cm": {
-    "marketValue": 2.95,
+    "marketValue": 2.94,
     "low": 1.06,
-    "avg7": 3.23,
+    "avg7": 3.22,
     "avg30": 2.53,
     "trendEUR": 2.75,
     "change7d": 0.2754,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -536,14 +541,14 @@
    "cnId": 20720,
    "finish": "Reverse Holo",
    "cm": {
-    "marketValue": 3.95,
+    "marketValue": 3.94,
     "low": 0.64,
-    "avg7": 4.96,
-    "avg30": 3.45,
+    "avg7": 4.95,
+    "avg30": 3.44,
     "trendEUR": 3.68,
     "change7d": 0.4393,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -552,14 +557,14 @@
    "cnId": 17160,
    "finish": null,
    "cm": {
-    "marketValue": 524.09,
-    "low": 160.98,
-    "avg7": 759.55,
-    "avg30": 921.93,
+    "marketValue": 522.68,
+    "low": 160.55,
+    "avg7": 757.5,
+    "avg30": 919.44,
     "trendEUR": 488.3,
     "change7d": -0.1761,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -575,7 +580,7 @@
     "trendEUR": 0.17,
     "change7d": 0.0625,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -602,7 +607,7 @@
     "trendEUR": 0.32,
     "change7d": -0.2,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -617,14 +622,14 @@
    "cnId": 33776,
    "finish": "Reverse Holo",
    "cm": {
-    "marketValue": 2.17,
+    "marketValue": 2.16,
     "low": 0.75,
-    "avg7": 2.96,
-    "avg30": 2.43,
+    "avg7": 2.95,
+    "avg30": 2.42,
     "trendEUR": 2.02,
     "change7d": 0.2212,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -633,14 +638,14 @@
    "cnId": 18006,
    "finish": "Standard",
    "cm": {
-    "marketValue": 45.37,
-    "low": 29.93,
-    "avg7": 48.3,
-    "avg30": 52.14,
+    "marketValue": 45.25,
+    "low": 29.85,
+    "avg7": 48.17,
+    "avg30": 52.0,
     "trendEUR": 42.27,
     "change7d": -0.0737,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -649,14 +654,14 @@
    "cnId": 18067,
    "finish": null,
    "cm": {
-    "marketValue": 919.7,
-    "low": 236.13,
-    "avg7": 614.31,
-    "avg30": 906.03,
+    "marketValue": 917.22,
+    "low": 235.49,
+    "avg7": 612.65,
+    "avg30": 903.58,
     "trendEUR": 856.89,
     "change7d": -0.322,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -665,14 +670,14 @@
    "cnId": 21462,
    "finish": "Standard",
    "cm": {
-    "marketValue": 4.34,
+    "marketValue": 4.32,
     "low": 0.43,
-    "avg7": 6.29,
-    "avg30": 4.25,
+    "avg7": 6.27,
+    "avg30": 4.24,
     "trendEUR": 4.04,
     "change7d": 0.4798,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -681,14 +686,14 @@
    "cnId": 128559,
    "finish": "Standard",
    "cm": {
-    "marketValue": 16.92,
-    "low": 3.22,
-    "avg7": 19.66,
-    "avg30": 16.35,
+    "marketValue": 16.87,
+    "low": 3.21,
+    "avg7": 19.61,
+    "avg30": 16.3,
     "trendEUR": 15.76,
     "change7d": 0.2029,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -703,14 +708,14 @@
    "cnId": 128547,
    "finish": null,
    "cm": {
-    "marketValue": 97.43,
-    "low": 6.44,
-    "avg7": 82.56,
-    "avg30": 99.55,
+    "marketValue": 97.17,
+    "low": 6.42,
+    "avg7": 82.34,
+    "avg30": 99.28,
     "trendEUR": 90.78,
     "change7d": -0.1707,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -719,14 +724,14 @@
    "cnId": 28787,
    "finish": "Foil",
    "cm": {
-    "marketValue": 9.87,
+    "marketValue": 9.85,
     "low": 0.54,
-    "avg7": 11.29,
-    "avg30": 9.09,
+    "avg7": 11.26,
+    "avg30": 9.07,
     "trendEUR": 9.2,
     "change7d": 0.242,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -741,14 +746,14 @@
    "cnId": 251625,
    "finish": "Standard",
    "cm": {
-    "marketValue": 26.64,
-    "low": 17.17,
+    "marketValue": 26.57,
+    "low": 17.13,
     "avg7": null,
     "avg30": null,
     "trendEUR": 24.82,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -763,14 +768,14 @@
    "cnId": 15959,
    "finish": "Standard",
    "cm": {
-    "marketValue": 5.86,
+    "marketValue": 5.84,
     "low": 0.02,
-    "avg7": 4.95,
-    "avg30": 5.81,
+    "avg7": 4.93,
+    "avg30": 5.79,
     "trendEUR": 5.46,
     "change7d": -0.1479,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -785,14 +790,14 @@
    "cnId": 15938,
    "finish": "Standard",
    "cm": {
-    "marketValue": 3.84,
+    "marketValue": 3.83,
     "low": 0.06,
     "avg7": 3.28,
-    "avg30": 5.76,
+    "avg30": 5.75,
     "trendEUR": 3.58,
     "change7d": -0.4302,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -807,14 +812,14 @@
    "cnId": 16157,
    "finish": "Foil",
    "cm": {
-    "marketValue": 105.17,
-    "low": 21.47,
-    "avg7": 158.72,
-    "avg30": 154.56,
+    "marketValue": 104.89,
+    "low": 21.41,
+    "avg7": 158.29,
+    "avg30": 154.14,
     "trendEUR": 97.99,
     "change7d": 0.0269,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -829,14 +834,14 @@
    "cnId": 15965,
    "finish": "Standard",
    "cm": {
-    "marketValue": 2.91,
+    "marketValue": 2.9,
     "low": 0.02,
-    "avg7": 2.3,
-    "avg30": 3.76,
+    "avg7": 2.29,
+    "avg30": 3.75,
     "trendEUR": 2.71,
     "change7d": -0.3886,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -858,12 +863,12 @@
    "cm": {
     "marketValue": 1.96,
     "low": 0.02,
-    "avg7": 3.19,
-    "avg30": 3.97,
+    "avg7": 3.18,
+    "avg30": 3.96,
     "trendEUR": 1.83,
     "change7d": -0.1973,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -878,14 +883,14 @@
    "cnId": 16010,
    "finish": "Standard",
    "cm": {
-    "marketValue": 6.78,
+    "marketValue": 6.76,
     "low": 0.02,
-    "avg7": 5.42,
-    "avg30": 7.0,
+    "avg7": 5.41,
+    "avg30": 6.98,
     "trendEUR": 6.32,
     "change7d": -0.2255,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -900,14 +905,14 @@
    "cnId": 15956,
    "finish": "Standard",
    "cm": {
-    "marketValue": 4.94,
+    "marketValue": 4.92,
     "low": 0.04,
-    "avg7": 4.9,
-    "avg30": 4.89,
+    "avg7": 4.89,
+    "avg30": 4.88,
     "trendEUR": 4.6,
     "change7d": 0.0022,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -922,14 +927,14 @@
    "cnId": 16145,
    "finish": "Foil",
    "cm": {
-    "marketValue": 221.4,
-    "low": 21.47,
-    "avg7": 212.94,
-    "avg30": 157.84,
+    "marketValue": 220.8,
+    "low": 21.41,
+    "avg7": 212.37,
+    "avg30": 157.41,
     "trendEUR": 206.28,
     "change7d": 0.3491,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -938,14 +943,14 @@
    "cnId": 15962,
    "finish": "Standard",
    "cm": {
-    "marketValue": 1.85,
+    "marketValue": 1.84,
     "low": 0.02,
     "avg7": 1.94,
     "avg30": 1.76,
     "trendEUR": 1.72,
     "change7d": 0.1037,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -960,14 +965,14 @@
    "cnId": 15986,
    "finish": "Standard",
    "cm": {
-    "marketValue": 3.16,
+    "marketValue": 3.15,
     "low": 0.02,
     "avg7": 2.68,
     "avg30": 2.39,
     "trendEUR": 2.94,
     "change7d": 0.1211,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -982,14 +987,14 @@
    "cnId": 17983,
    "finish": "Standard",
    "cm": {
-    "marketValue": 2.47,
+    "marketValue": 2.46,
     "low": 0.05,
-    "avg7": 2.94,
-    "avg30": 3.22,
+    "avg7": 2.93,
+    "avg30": 3.21,
     "trendEUR": 2.3,
     "change7d": -0.0867,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1011,7 +1016,7 @@
     "trendEUR": 1.25,
     "change7d": 0.3908,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1028,12 +1033,12 @@
    "cm": {
     "marketValue": 2.97,
     "low": 0.02,
-    "avg7": 2.95,
-    "avg30": 2.35,
+    "avg7": 2.94,
+    "avg30": 2.34,
     "trendEUR": 2.77,
     "change7d": 0.2557,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1053,14 +1058,14 @@
    "cnId": 16234,
    "finish": "Standard",
    "cm": {
-    "marketValue": 8.81,
+    "marketValue": 8.79,
     "low": 0.11,
-    "avg7": 6.11,
-    "avg30": 5.13,
+    "avg7": 6.09,
+    "avg30": 5.12,
     "trendEUR": 8.21,
     "change7d": 0.1904,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1078,11 +1083,11 @@
     "marketValue": 2.7,
     "low": 0.02,
     "avg7": 2.4,
-    "avg30": 1.88,
+    "avg30": 1.87,
     "trendEUR": 2.52,
     "change7d": 0.28,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1097,14 +1102,14 @@
    "cnId": 16808,
    "finish": "Standard",
    "cm": {
-    "marketValue": 12.47,
+    "marketValue": 12.44,
     "low": 0.54,
-    "avg7": 12.63,
-    "avg30": 12.32,
+    "avg7": 12.6,
+    "avg30": 12.29,
     "trendEUR": 11.62,
     "change7d": 0.0253,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1124,14 +1129,14 @@
    "cnId": 17942,
    "finish": "Foil",
    "cm": {
-    "marketValue": 36.08,
-    "low": 4.29,
-    "avg7": 46.53,
-    "avg30": 31.48,
+    "marketValue": 35.99,
+    "low": 4.28,
+    "avg7": 46.4,
+    "avg30": 31.39,
     "trendEUR": 33.62,
     "change7d": 0.478,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1146,14 +1151,14 @@
    "cnId": 16005,
    "finish": "Standard",
    "cm": {
-    "marketValue": 3.41,
+    "marketValue": 3.4,
     "low": 0.02,
-    "avg7": 3.25,
+    "avg7": 3.24,
     "avg30": 1.8,
     "trendEUR": 3.18,
     "change7d": 0.8036,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1173,14 +1178,14 @@
    "cnId": 15952,
    "finish": "Standard",
    "cm": {
-    "marketValue": 6.01,
+    "marketValue": 5.99,
     "low": 0.05,
-    "avg7": 6.13,
-    "avg30": 5.6,
+    "avg7": 6.11,
+    "avg30": 5.59,
     "trendEUR": 5.6,
     "change7d": 0.0939,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1200,14 +1205,14 @@
    "cnId": 16561,
    "finish": "Standard",
    "cm": {
-    "marketValue": 0.53,
+    "marketValue": 0.52,
     "low": 0.02,
     "avg7": 0.49,
     "avg30": 0.47,
     "trendEUR": 0.49,
     "change7d": 0.0455,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1229,12 +1234,12 @@
    "cm": {
     "marketValue": 1.21,
     "low": 0.02,
-    "avg7": 1.44,
+    "avg7": 1.43,
     "avg30": 1.18,
     "trendEUR": 1.13,
     "change7d": 0.2182,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1256,7 +1261,7 @@
     "trendEUR": 0.55,
     "change7d": 0.0,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1278,12 +1283,12 @@
    "cm": {
     "marketValue": 2.53,
     "low": 0.02,
-    "avg7": 2.45,
-    "avg30": 1.9,
+    "avg7": 2.44,
+    "avg30": 1.89,
     "trendEUR": 2.36,
     "change7d": 0.2881,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1298,14 +1303,14 @@
    "cnId": 15995,
    "finish": "Standard",
    "cm": {
-    "marketValue": 9.43,
+    "marketValue": 9.41,
     "low": 0.11,
-    "avg7": 8.96,
-    "avg30": 8.0,
+    "avg7": 8.94,
+    "avg30": 7.97,
     "trendEUR": 8.79,
     "change7d": 0.1208,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1325,14 +1330,14 @@
    "cnId": 16140,
    "finish": "Foil",
    "cm": {
-    "marketValue": 52.83,
-    "low": 4.29,
-    "avg7": 55.77,
-    "avg30": 53.69,
+    "marketValue": 52.69,
+    "low": 4.28,
+    "avg7": 55.62,
+    "avg30": 53.54,
     "trendEUR": 49.22,
     "change7d": 0.0388,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1347,14 +1352,14 @@
    "cnId": 16009,
    "finish": "Standard",
    "cm": {
-    "marketValue": 0.68,
+    "marketValue": 0.67,
     "low": 0.03,
     "avg7": 0.72,
     "avg30": 0.49,
     "trendEUR": 0.63,
     "change7d": 0.4565,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1374,14 +1379,14 @@
    "cnId": 18151,
    "finish": "Standard",
    "cm": {
-    "marketValue": 1.56,
+    "marketValue": 1.55,
     "low": 0.02,
     "avg7": 1.5,
     "avg30": 1.78,
     "trendEUR": 1.45,
     "change7d": -0.1566,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1396,14 +1401,14 @@
    "cnId": 19367,
    "finish": "Standard",
    "cm": {
-    "marketValue": 2.02,
+    "marketValue": 2.01,
     "low": 0.02,
     "avg7": 2.4,
     "avg30": 1.95,
     "trendEUR": 1.88,
     "change7d": 0.2308,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1426,11 +1431,11 @@
     "marketValue": 0.62,
     "low": 0.02,
     "avg7": 0.74,
-    "avg30": 0.84,
+    "avg30": 0.83,
     "trendEUR": 0.58,
     "change7d": -0.1154,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1450,14 +1455,14 @@
    "cnId": 17893,
    "finish": "Foil",
    "cm": {
-    "marketValue": 29.22,
-    "low": 4.35,
-    "avg7": 30.75,
-    "avg30": 32.32,
+    "marketValue": 29.14,
+    "low": 4.34,
+    "avg7": 30.67,
+    "avg30": 32.23,
     "trendEUR": 27.22,
     "change7d": -0.0485,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -1466,14 +1471,14 @@
    "cnId": 15945,
    "finish": "Standard",
    "cm": {
-    "marketValue": 3.98,
+    "marketValue": 3.97,
     "low": 0.02,
-    "avg7": 3.66,
-    "avg30": 3.16,
+    "avg7": 3.65,
+    "avg30": 3.15,
     "trendEUR": 3.71,
     "change7d": 0.1599,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1493,14 +1498,14 @@
    "cnId": 15948,
    "finish": "Standard",
    "cm": {
-    "marketValue": 6.72,
+    "marketValue": 6.7,
     "low": 0.02,
-    "avg7": 6.34,
-    "avg30": 4.65,
+    "avg7": 6.33,
+    "avg30": 4.63,
     "trendEUR": 6.26,
     "change7d": 0.3649,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1515,14 +1520,14 @@
    "cnId": 16095,
    "finish": "Foil",
    "cm": {
-    "marketValue": 21.12,
-    "low": 4.29,
-    "avg7": 35.42,
-    "avg30": 33.88,
+    "marketValue": 21.07,
+    "low": 4.28,
+    "avg7": 35.32,
+    "avg30": 33.79,
     "trendEUR": 19.68,
     "change7d": 0.0453,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1537,14 +1542,14 @@
    "cnId": 15974,
    "finish": "Foil",
    "cm": {
-    "marketValue": 28.06,
-    "low": 3.22,
-    "avg7": 30.01,
-    "avg30": 30.01,
+    "marketValue": 27.98,
+    "low": 3.21,
+    "avg7": 29.93,
+    "avg30": 29.93,
     "trendEUR": 26.14,
     "change7d": 0.0,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1559,14 +1564,14 @@
    "cnId": 17713,
    "finish": "Foil",
    "cm": {
-    "marketValue": 32.24,
-    "low": 4.24,
-    "avg7": 25.67,
-    "avg30": 26.46,
+    "marketValue": 32.15,
+    "low": 4.23,
+    "avg7": 25.6,
+    "avg30": 26.39,
     "trendEUR": 30.04,
     "change7d": -0.0296,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -1575,14 +1580,14 @@
    "cnId": 16022,
    "finish": "Standard",
    "cm": {
-    "marketValue": 1.57,
+    "marketValue": 1.56,
     "low": 0.02,
-    "avg7": 2.14,
+    "avg7": 2.13,
     "avg30": 1.97,
     "trendEUR": 1.46,
     "change7d": 0.0815,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1602,14 +1607,14 @@
    "cnId": 16100,
    "finish": "Foil",
    "cm": {
-    "marketValue": 27.76,
+    "marketValue": 27.68,
     "low": 1.07,
-    "avg7": 28.3,
-    "avg30": 20.47,
+    "avg7": 28.23,
+    "avg30": 20.41,
     "trendEUR": 25.86,
     "change7d": 0.3828,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1631,7 +1636,7 @@
     "trendEUR": 1.12,
     "change7d": 0.1684,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1646,14 +1651,14 @@
    "cnId": 17706,
    "finish": "Foil",
    "cm": {
-    "marketValue": 41.75,
-    "low": 4.29,
-    "avg7": 31.08,
-    "avg30": 35.11,
+    "marketValue": 41.64,
+    "low": 4.28,
+    "avg7": 31.0,
+    "avg30": 35.01,
     "trendEUR": 38.9,
     "change7d": -0.1146,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1671,11 +1676,11 @@
     "marketValue": 0.69,
     "low": 0.02,
     "avg7": 0.55,
-    "avg30": 0.53,
+    "avg30": 0.52,
     "trendEUR": 0.64,
     "change7d": 0.0408,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1693,11 +1698,11 @@
     "marketValue": 1.31,
     "low": 0.02,
     "avg7": 0.88,
-    "avg30": 1.42,
+    "avg30": 1.41,
     "trendEUR": 1.22,
     "change7d": -0.3788,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1719,7 +1724,7 @@
     "trendEUR": 0.55,
     "change7d": 0.0476,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1742,11 +1747,11 @@
     "marketValue": 1.18,
     "low": 0.02,
     "avg7": 1.15,
-    "avg30": 0.97,
+    "avg30": 0.96,
     "trendEUR": 1.1,
     "change7d": 0.1889,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1761,14 +1766,14 @@
    "cnId": 17476,
    "finish": "Foil",
    "cm": {
-    "marketValue": 15.42,
-    "low": 4.83,
-    "avg7": 22.8,
-    "avg30": 22.78,
+    "marketValue": 15.38,
+    "low": 4.82,
+    "avg7": 22.74,
+    "avg30": 22.71,
     "trendEUR": 14.37,
     "change7d": 0.0009,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1783,14 +1788,14 @@
    "cnId": 16420,
    "finish": "Standard",
    "cm": {
-    "marketValue": 0.82,
+    "marketValue": 0.81,
     "low": 0.02,
-    "avg7": 0.53,
+    "avg7": 0.52,
     "avg30": 0.48,
     "trendEUR": 0.76,
     "change7d": 0.0889,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1807,12 +1812,12 @@
    "cm": {
     "marketValue": 1.02,
     "low": 0.02,
-    "avg7": 1.25,
+    "avg7": 1.24,
     "avg30": 1.03,
     "trendEUR": 0.95,
     "change7d": 0.2083,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1834,7 +1839,7 @@
     "trendEUR": 0.4,
     "change7d": 0.0,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1854,14 +1859,14 @@
    "cnId": 16987,
    "finish": "Foil",
    "cm": {
-    "marketValue": 21.11,
-    "low": 4.29,
-    "avg7": 24.31,
-    "avg30": 20.39,
+    "marketValue": 21.05,
+    "low": 4.28,
+    "avg7": 24.24,
+    "avg30": 20.34,
     "trendEUR": 19.67,
     "change7d": 0.1921,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1883,7 +1888,7 @@
     "trendEUR": 0.6,
     "change7d": 0.2239,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1903,14 +1908,14 @@
    "cnId": 16308,
    "finish": "Standard",
    "cm": {
-    "marketValue": 14.54,
+    "marketValue": 14.5,
     "low": 0.39,
-    "avg7": 14.33,
-    "avg30": 11.1,
+    "avg7": 14.29,
+    "avg30": 11.07,
     "trendEUR": 13.55,
     "change7d": 0.2911,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1932,12 +1937,12 @@
    "cm": {
     "marketValue": 0.7,
     "low": 0.02,
-    "avg7": 0.53,
+    "avg7": 0.52,
     "avg30": 0.63,
     "trendEUR": 0.65,
     "change7d": -0.1695,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1959,7 +1964,7 @@
     "trendEUR": 2.92,
     "change7d": 0.6687,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1974,14 +1979,14 @@
    "cnId": 18414,
    "finish": "Standard",
    "cm": {
-    "marketValue": 2.88,
+    "marketValue": 2.87,
     "low": 0.02,
-    "avg7": 3.06,
-    "avg30": 2.61,
+    "avg7": 3.05,
+    "avg30": 2.6,
     "trendEUR": 2.68,
     "change7d": 0.1728,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -1996,14 +2001,14 @@
    "cnId": 18036,
    "finish": "Standard",
    "cm": {
-    "marketValue": 3.18,
+    "marketValue": 3.17,
     "low": 0.05,
-    "avg7": 2.5,
-    "avg30": 2.59,
+    "avg7": 2.49,
+    "avg30": 2.58,
     "trendEUR": 2.96,
     "change7d": -0.0332,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2025,7 +2030,7 @@
     "trendEUR": 0.58,
     "change7d": 0.2222,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2047,7 +2052,7 @@
     "trendEUR": 1.81,
     "change7d": -0.1523,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2065,11 +2070,11 @@
     "marketValue": 1.93,
     "low": 0.02,
     "avg7": 2.21,
-    "avg30": 1.89,
+    "avg30": 1.88,
     "trendEUR": 1.8,
     "change7d": 0.1705,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2084,14 +2089,14 @@
    "cnId": 17089,
    "finish": "Standard",
    "cm": {
-    "marketValue": 8.25,
+    "marketValue": 8.23,
     "low": 0.05,
-    "avg7": 7.04,
-    "avg30": 5.62,
+    "avg7": 7.02,
+    "avg30": 5.61,
     "trendEUR": 7.69,
     "change7d": 0.2519,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2113,7 +2118,7 @@
     "trendEUR": 0.02,
     "change7d": -0.5071,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2128,14 +2133,14 @@
    "cnId": 15949,
    "finish": "Standard",
    "cm": {
-    "marketValue": 2.9,
+    "marketValue": 2.89,
     "low": 0.02,
     "avg7": 2.67,
-    "avg30": 2.57,
+    "avg30": 2.56,
     "trendEUR": 2.7,
     "change7d": 0.0418,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2150,14 +2155,14 @@
    "cnId": 16134,
    "finish": "Foil",
    "cm": {
-    "marketValue": 25.48,
-    "low": 3.22,
-    "avg7": 31.51,
-    "avg30": 31.87,
+    "marketValue": 25.41,
+    "low": 3.21,
+    "avg7": 31.43,
+    "avg30": 31.78,
     "trendEUR": 23.74,
     "change7d": -0.0111,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2179,12 +2184,12 @@
    "cm": {
     "marketValue": 1.23,
     "low": 0.02,
-    "avg7": 0.99,
+    "avg7": 0.98,
     "avg30": 1.09,
     "trendEUR": 1.15,
     "change7d": -0.098,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2207,11 +2212,11 @@
     "marketValue": 1.38,
     "low": 0.05,
     "avg7": 1.8,
-    "avg30": 3.02,
+    "avg30": 3.01,
     "trendEUR": 1.29,
     "change7d": -0.4021,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2231,14 +2236,14 @@
    "cnId": 15924,
    "finish": "Foil",
    "cm": {
-    "marketValue": 52.82,
-    "low": 10.73,
-    "avg7": 60.0,
-    "avg30": 64.64,
+    "marketValue": 52.67,
+    "low": 10.7,
+    "avg7": 59.84,
+    "avg30": 64.47,
     "trendEUR": 49.21,
     "change7d": -0.0719,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -2250,11 +2255,11 @@
     "marketValue": 0.61,
     "low": 0.02,
     "avg7": 0.76,
-    "avg30": 0.84,
+    "avg30": 0.83,
     "trendEUR": 0.57,
     "change7d": -0.0897,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2276,12 +2281,12 @@
    "cm": {
     "marketValue": 1.04,
     "low": 0.02,
-    "avg7": 1.28,
+    "avg7": 1.27,
     "avg30": 1.04,
     "trendEUR": 0.97,
     "change7d": 0.2268,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2301,14 +2306,14 @@
    "cnId": 209280,
    "finish": "Foil",
    "cm": {
-    "marketValue": 16.35,
+    "marketValue": 16.3,
     "low": 0.54,
-    "avg7": 10.64,
-    "avg30": 10.73,
+    "avg7": 10.61,
+    "avg30": 10.7,
     "trendEUR": 15.23,
     "change7d": -0.009,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2330,7 +2335,7 @@
     "trendEUR": 0.44,
     "change7d": 0.0,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2352,7 +2357,7 @@
     "trendEUR": 0.5,
     "change7d": 0.1212,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2372,14 +2377,14 @@
    "cnId": 17176,
    "finish": "Foil",
    "cm": {
-    "marketValue": 30.96,
-    "low": 6.93,
-    "avg7": 29.67,
-    "avg30": 27.67,
+    "marketValue": 30.88,
+    "low": 6.91,
+    "avg7": 29.59,
+    "avg30": 27.59,
     "trendEUR": 28.85,
     "change7d": 0.0721,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2401,7 +2406,7 @@
     "trendEUR": 0.67,
     "change7d": 0.0833,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2416,14 +2421,14 @@
    "cnId": 18198,
    "finish": "Standard",
    "cm": {
-    "marketValue": 2.16,
+    "marketValue": 2.15,
     "low": 0.02,
     "avg7": 1.92,
     "avg30": 1.92,
     "trendEUR": 2.01,
     "change7d": 0.0,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2440,12 +2445,12 @@
    "cm": {
     "marketValue": 0.76,
     "low": 0.02,
-    "avg7": 0.52,
+    "avg7": 0.51,
     "avg30": 0.5,
     "trendEUR": 0.71,
     "change7d": 0.0213,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2460,14 +2465,14 @@
    "cnId": 18081,
    "finish": "Standard",
    "cm": {
-    "marketValue": 1.11,
+    "marketValue": 1.1,
     "low": 0.02,
-    "avg7": 1.12,
+    "avg7": 1.11,
     "avg30": 1.36,
     "trendEUR": 1.03,
     "change7d": -0.1811,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2482,14 +2487,14 @@
    "cnId": 18076,
    "finish": "Standard",
    "cm": {
-    "marketValue": 2.49,
-    "low": 0.08,
-    "avg7": 2.64,
-    "avg30": 3.22,
+    "marketValue": 2.48,
+    "low": 0.07,
+    "avg7": 2.63,
+    "avg30": 3.21,
     "trendEUR": 2.32,
     "change7d": -0.18,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2511,7 +2516,7 @@
     "trendEUR": 0.97,
     "change7d": -0.3176,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2534,11 +2539,11 @@
     "marketValue": 1.94,
     "low": 0.02,
     "avg7": 2.21,
-    "avg30": 2.01,
+    "avg30": 2.0,
     "trendEUR": 1.81,
     "change7d": 0.1016,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2558,14 +2563,14 @@
    "cnId": 18447,
    "finish": "Standard",
    "cm": {
-    "marketValue": 1.11,
+    "marketValue": 1.1,
     "low": 0.02,
     "avg7": 1.0,
     "avg30": 1.04,
     "trendEUR": 1.03,
     "change7d": -0.0412,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2580,14 +2585,14 @@
    "cnId": 18191,
    "finish": "Standard",
    "cm": {
-    "marketValue": 2.95,
+    "marketValue": 2.94,
     "low": 0.05,
-    "avg7": 2.78,
-    "avg30": 2.9,
+    "avg7": 2.77,
+    "avg30": 2.89,
     "trendEUR": 2.75,
     "change7d": -0.0407,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2604,12 +2609,12 @@
    "cm": {
     "marketValue": 1.93,
     "low": 0.02,
-    "avg7": 2.01,
-    "avg30": 0.99,
+    "avg7": 2.0,
+    "avg30": 0.98,
     "trendEUR": 1.8,
     "change7d": 1.0326,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2629,14 +2634,14 @@
    "cnId": 16068,
    "finish": "Foil",
    "cm": {
-    "marketValue": 27.04,
-    "low": 4.29,
-    "avg7": 30.77,
-    "avg30": 29.89,
+    "marketValue": 26.96,
+    "low": 4.28,
+    "avg7": 30.69,
+    "avg30": 29.81,
     "trendEUR": 25.19,
     "change7d": 0.0294,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2656,14 +2661,14 @@
    "cnId": 15931,
    "finish": "Standard",
    "cm": {
-    "marketValue": 1.56,
+    "marketValue": 1.55,
     "low": 0.02,
-    "avg7": 2.64,
-    "avg30": 1.84,
+    "avg7": 2.63,
+    "avg30": 1.83,
     "trendEUR": 1.45,
     "change7d": 0.4386,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2683,14 +2688,14 @@
    "cnId": 15971,
    "finish": "Standard",
    "cm": {
-    "marketValue": 1.6,
+    "marketValue": 1.59,
     "low": 0.02,
     "avg7": 1.46,
-    "avg30": 1.43,
+    "avg30": 1.42,
     "trendEUR": 1.49,
     "change7d": 0.0226,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2710,14 +2715,14 @@
    "cnId": 18444,
    "finish": "Standard",
    "cm": {
-    "marketValue": 1.29,
+    "marketValue": 1.28,
     "low": 0.02,
     "avg7": 1.5,
     "avg30": 1.45,
     "trendEUR": 1.2,
     "change7d": 0.037,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2732,14 +2737,14 @@
    "cnId": 15953,
    "finish": "Standard",
    "cm": {
-    "marketValue": 2.19,
+    "marketValue": 2.18,
     "low": 0.02,
-    "avg7": 2.61,
-    "avg30": 2.58,
+    "avg7": 2.6,
+    "avg30": 2.57,
     "trendEUR": 2.04,
     "change7d": 0.0125,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2754,14 +2759,14 @@
    "cnId": 17812,
    "finish": "Standard",
    "cm": {
-    "marketValue": 5.08,
+    "marketValue": 5.06,
     "low": 0.11,
-    "avg7": 5.52,
-    "avg30": 6.17,
+    "avg7": 5.5,
+    "avg30": 6.15,
     "trendEUR": 4.73,
     "change7d": -0.1061,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2779,11 +2784,11 @@
     "marketValue": 0.45,
     "low": 0.02,
     "avg7": 0.54,
-    "avg30": 0.53,
+    "avg30": 0.52,
     "trendEUR": 0.42,
     "change7d": 0.0204,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2798,14 +2803,14 @@
    "cnId": 17965,
    "finish": "Foil",
    "cm": {
-    "marketValue": 6.86,
+    "marketValue": 6.84,
     "low": 0.54,
-    "avg7": 10.44,
-    "avg30": 11.22,
+    "avg7": 10.41,
+    "avg30": 11.19,
     "trendEUR": 6.39,
     "change7d": -0.0689,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2827,7 +2832,7 @@
     "trendEUR": 0.69,
     "change7d": 0.0189,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2844,12 +2849,12 @@
    "cm": {
     "marketValue": 1.52,
     "low": 0.02,
-    "avg7": 1.72,
-    "avg30": 2.3,
+    "avg7": 1.71,
+    "avg30": 2.29,
     "trendEUR": 1.42,
     "change7d": -0.2523,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2871,7 +2876,7 @@
     "trendEUR": 1.24,
     "change7d": -0.0234,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2888,12 +2893,12 @@
    "cm": {
     "marketValue": 1.77,
     "low": 0.02,
-    "avg7": 2.35,
-    "avg30": 2.95,
+    "avg7": 2.34,
+    "avg30": 2.94,
     "trendEUR": 1.65,
     "change7d": -0.2036,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2908,14 +2913,14 @@
    "cnId": 17660,
    "finish": "Foil",
    "cm": {
-    "marketValue": 193.72,
-    "low": 31.1,
-    "avg7": 216.63,
-    "avg30": 176.07,
+    "marketValue": 193.2,
+    "low": 31.02,
+    "avg7": 216.05,
+    "avg30": 175.6,
     "trendEUR": 180.49,
     "change7d": 0.2304,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2937,7 +2942,7 @@
     "trendEUR": 1.24,
     "change7d": 0.0088,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2957,14 +2962,14 @@
    "cnId": 15972,
    "finish": "Standard",
    "cm": {
-    "marketValue": 0.67,
+    "marketValue": 0.66,
     "low": 0.02,
-    "avg7": 1.11,
-    "avg30": 1.42,
+    "avg7": 1.1,
+    "avg30": 1.41,
     "trendEUR": 0.62,
     "change7d": -0.2197,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -2984,14 +2989,14 @@
    "cnId": 17758,
    "finish": "Foil",
    "cm": {
-    "marketValue": 73.22,
-    "low": 6.44,
-    "avg7": 66.89,
-    "avg30": 49.31,
+    "marketValue": 73.02,
+    "low": 6.42,
+    "avg7": 66.71,
+    "avg30": 49.17,
     "trendEUR": 68.22,
     "change7d": 0.3566,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3008,12 +3013,12 @@
    "cm": {
     "marketValue": 0.59,
     "low": 0.02,
-    "avg7": 0.53,
+    "avg7": 0.52,
     "avg30": 0.64,
     "trendEUR": 0.55,
     "change7d": -0.1833,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3031,11 +3036,11 @@
     "marketValue": 0.05,
     "low": 0.02,
     "avg7": 0.94,
-    "avg30": 1.59,
+    "avg30": 1.58,
     "trendEUR": 0.05,
     "change7d": -0.4054,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3050,14 +3055,14 @@
    "cnId": 16019,
    "finish": "Standard",
    "cm": {
-    "marketValue": 4.21,
+    "marketValue": 4.2,
     "low": 0.02,
     "avg7": 2.53,
-    "avg30": 4.09,
+    "avg30": 4.08,
     "trendEUR": 3.92,
     "change7d": -0.3806,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3077,14 +3082,14 @@
    "cnId": 16609,
    "finish": "Standard",
    "cm": {
-    "marketValue": 4.85,
+    "marketValue": 4.84,
     "low": 0.43,
-    "avg7": 7.41,
-    "avg30": 8.23,
+    "avg7": 7.39,
+    "avg30": 8.21,
     "trendEUR": 4.52,
     "change7d": -0.1004,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3106,7 +3111,7 @@
     "trendEUR": 0.42,
     "change7d": -0.0667,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3121,14 +3126,14 @@
    "cnId": 18565,
    "finish": "Standard",
    "cm": {
-    "marketValue": 1.69,
+    "marketValue": 1.68,
     "low": 0.02,
-    "avg7": 2.03,
-    "avg30": 1.56,
+    "avg7": 2.02,
+    "avg30": 1.55,
     "trendEUR": 1.57,
     "change7d": 0.3034,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3145,12 +3150,12 @@
    "cm": {
     "marketValue": 1.96,
     "low": 0.02,
-    "avg7": 2.14,
+    "avg7": 2.13,
     "avg30": 1.53,
     "trendEUR": 1.83,
     "change7d": 0.3916,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3165,14 +3170,14 @@
    "cnId": 19367,
    "finish": "Standard",
    "cm": {
-    "marketValue": 2.02,
+    "marketValue": 2.01,
     "low": 0.02,
     "avg7": 2.4,
     "avg30": 1.95,
     "trendEUR": 1.88,
     "change7d": 0.2308,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3192,14 +3197,14 @@
    "cnId": 17741,
    "finish": "Foil",
    "cm": {
-    "marketValue": 48.14,
-    "low": 5.9,
-    "avg7": 46.95,
-    "avg30": 36.55,
+    "marketValue": 48.01,
+    "low": 5.89,
+    "avg7": 46.82,
+    "avg30": 36.45,
     "trendEUR": 44.85,
     "change7d": 0.2846,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3217,11 +3222,11 @@
     "marketValue": 1.64,
     "low": 0.02,
     "avg7": 1.36,
-    "avg30": 1.69,
+    "avg30": 1.68,
     "trendEUR": 1.53,
     "change7d": -0.1911,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3238,12 +3243,12 @@
    "cm": {
     "marketValue": 1.34,
     "low": 0.02,
-    "avg7": 1.71,
+    "avg7": 1.7,
     "avg30": 1.22,
     "trendEUR": 1.25,
     "change7d": 0.3947,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3263,14 +3268,14 @@
    "cnId": 18203,
    "finish": "Standard",
    "cm": {
-    "marketValue": 2.02,
+    "marketValue": 2.01,
     "low": 0.05,
     "avg7": 2.08,
     "avg30": 1.79,
     "trendEUR": 1.88,
     "change7d": 0.1617,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3287,12 +3292,12 @@
    "cm": {
     "marketValue": 0.64,
     "low": 0.02,
-    "avg7": 0.68,
+    "avg7": 0.67,
     "avg30": 0.49,
     "trendEUR": 0.6,
     "change7d": 0.3696,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3312,14 +3317,14 @@
    "cnId": 20233,
    "finish": "Standard",
    "cm": {
-    "marketValue": 1.75,
+    "marketValue": 1.74,
     "low": 0.02,
     "avg7": 1.97,
     "avg30": 1.23,
     "trendEUR": 1.63,
     "change7d": 0.6,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3334,14 +3339,14 @@
    "cnId": 16190,
    "finish": "Foil",
    "cm": {
-    "marketValue": 33.01,
-    "low": 5.03,
-    "avg7": 45.24,
-    "avg30": 36.45,
+    "marketValue": 32.93,
+    "low": 5.02,
+    "avg7": 45.12,
+    "avg30": 36.35,
     "trendEUR": 30.76,
     "change7d": 0.2412,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3361,14 +3366,14 @@
    "cnId": 16018,
    "finish": "Standard",
    "cm": {
-    "marketValue": 1.42,
+    "marketValue": 1.41,
     "low": 0.02,
     "avg7": 1.49,
     "avg30": 1.19,
     "trendEUR": 1.32,
     "change7d": 0.2523,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3383,14 +3388,14 @@
    "cnId": 17807,
    "finish": "Foil",
    "cm": {
-    "marketValue": 10.37,
+    "marketValue": 10.34,
     "low": 0.54,
-    "avg7": 11.43,
-    "avg30": 10.73,
+    "avg7": 11.4,
+    "avg30": 10.7,
     "trendEUR": 9.66,
     "change7d": 0.065,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3407,12 +3412,12 @@
    "cm": {
     "marketValue": 0.59,
     "low": 0.02,
-    "avg7": 0.53,
+    "avg7": 0.52,
     "avg30": 0.55,
     "trendEUR": 0.55,
     "change7d": -0.0392,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3439,7 +3444,7 @@
     "trendEUR": 1.11,
     "change7d": 0.1089,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3461,7 +3466,7 @@
     "trendEUR": 0.46,
     "change7d": 0.0217,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3478,12 +3483,12 @@
    "cm": {
     "marketValue": 1.32,
     "low": 0.02,
-    "avg7": 1.29,
-    "avg30": 1.44,
+    "avg7": 1.28,
+    "avg30": 1.43,
     "trendEUR": 1.23,
     "change7d": -0.1045,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -3499,7 +3504,7 @@
     "trendEUR": 0.95,
     "change7d": 0.1059,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3519,14 +3524,14 @@
    "cnId": 16013,
    "finish": "Standard",
    "cm": {
-    "marketValue": 0.97,
+    "marketValue": 0.96,
     "low": 0.02,
     "avg7": 1.02,
     "avg30": 1.09,
     "trendEUR": 0.9,
     "change7d": -0.0686,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3541,14 +3546,14 @@
    "cnId": 17865,
    "finish": "Foil",
    "cm": {
-    "marketValue": 20.11,
-    "low": 5.37,
-    "avg7": 22.63,
-    "avg30": 23.07,
+    "marketValue": 20.06,
+    "low": 5.35,
+    "avg7": 22.56,
+    "avg30": 23.0,
     "trendEUR": 18.74,
     "change7d": -0.0191,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3563,14 +3568,14 @@
    "cnId": 18314,
    "finish": "Foil",
    "cm": {
-    "marketValue": 63.14,
-    "low": 5.36,
-    "avg7": 61.93,
-    "avg30": 40.6,
+    "marketValue": 62.97,
+    "low": 5.34,
+    "avg7": 61.76,
+    "avg30": 40.49,
     "trendEUR": 58.83,
     "change7d": 0.5252,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3585,14 +3590,14 @@
    "cnId": 15939,
    "finish": "Standard",
    "cm": {
-    "marketValue": 2.0,
+    "marketValue": 1.99,
     "low": 0.02,
-    "avg7": 2.16,
-    "avg30": 1.55,
+    "avg7": 2.15,
+    "avg30": 1.54,
     "trendEUR": 1.86,
     "change7d": 0.3958,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3612,14 +3617,14 @@
    "cnId": 16571,
    "finish": "Standard",
    "cm": {
-    "marketValue": 7.12,
+    "marketValue": 7.1,
     "low": 0.11,
-    "avg7": 8.67,
-    "avg30": 10.7,
+    "avg7": 8.65,
+    "avg30": 10.67,
     "trendEUR": 6.63,
     "change7d": -0.1896,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3634,14 +3639,14 @@
    "cnId": 15946,
    "finish": "Standard",
    "cm": {
-    "marketValue": 4.6,
+    "marketValue": 4.59,
     "low": 0.02,
-    "avg7": 3.27,
-    "avg30": 4.58,
+    "avg7": 3.26,
+    "avg30": 4.57,
     "trendEUR": 4.29,
     "change7d": -0.2857,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3656,14 +3661,14 @@
    "cnId": 18016,
    "finish": "Foil",
    "cm": {
-    "marketValue": 32.27,
-    "low": 4.05,
-    "avg7": 22.51,
-    "avg30": 29.61,
+    "marketValue": 32.19,
+    "low": 4.04,
+    "avg7": 22.45,
+    "avg30": 29.53,
     "trendEUR": 30.07,
     "change7d": -0.2399,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3681,11 +3686,11 @@
     "marketValue": 1.01,
     "low": 0.02,
     "avg7": 1.07,
-    "avg30": 1.25,
+    "avg30": 1.24,
     "trendEUR": 0.94,
     "change7d": -0.1379,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3700,14 +3705,14 @@
    "cnId": 15945,
    "finish": "Standard",
    "cm": {
-    "marketValue": 3.98,
+    "marketValue": 3.97,
     "low": 0.02,
-    "avg7": 3.66,
-    "avg30": 3.16,
+    "avg7": 3.65,
+    "avg30": 3.15,
     "trendEUR": 3.71,
     "change7d": 0.1599,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3727,14 +3732,14 @@
    "cnId": 17825,
    "finish": "Foil",
    "cm": {
-    "marketValue": 11.39,
-    "low": 2.15,
-    "avg7": 15.66,
-    "avg30": 23.68,
+    "marketValue": 11.36,
+    "low": 2.14,
+    "avg7": 15.62,
+    "avg30": 23.61,
     "trendEUR": 10.61,
     "change7d": -0.3386,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3749,14 +3754,14 @@
    "cnId": 17582,
    "finish": "Foil",
    "cm": {
-    "marketValue": 63.69,
-    "low": 8.16,
-    "avg7": 45.84,
-    "avg30": 50.66,
+    "marketValue": 63.52,
+    "low": 8.14,
+    "avg7": 45.72,
+    "avg30": 50.52,
     "trendEUR": 59.34,
     "change7d": -0.0951,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3776,14 +3781,14 @@
    "cnId": 16288,
    "finish": "Standard",
    "cm": {
-    "marketValue": 2.18,
+    "marketValue": 2.17,
     "low": 0.02,
-    "avg7": 2.65,
+    "avg7": 2.64,
     "avg30": 1.94,
     "trendEUR": 2.03,
     "change7d": 0.3646,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3803,14 +3808,14 @@
    "cnId": 16784,
    "finish": "Foil",
    "cm": {
-    "marketValue": 19.43,
+    "marketValue": 19.37,
     "low": 1.07,
-    "avg7": 16.88,
-    "avg30": 26.73,
+    "avg7": 16.84,
+    "avg30": 26.65,
     "trendEUR": 18.1,
     "change7d": -0.3683,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3825,14 +3830,14 @@
    "cnId": 17802,
    "finish": "Foil",
    "cm": {
-    "marketValue": 56.4,
-    "low": 9.66,
-    "avg7": 51.27,
-    "avg30": 55.2,
+    "marketValue": 56.25,
+    "low": 9.63,
+    "avg7": 51.13,
+    "avg30": 55.05,
     "trendEUR": 52.55,
     "change7d": -0.0712,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3847,14 +3852,14 @@
    "cnId": 17775,
    "finish": "Foil",
    "cm": {
-    "marketValue": 57.12,
-    "low": 9.66,
-    "avg7": 51.05,
-    "avg30": 64.22,
+    "marketValue": 56.97,
+    "low": 9.63,
+    "avg7": 50.91,
+    "avg30": 64.04,
     "trendEUR": 53.22,
     "change7d": -0.2051,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3872,11 +3877,11 @@
     "marketValue": 2.69,
     "low": 0.02,
     "avg7": 2.23,
-    "avg30": 3.89,
+    "avg30": 3.87,
     "trendEUR": 2.51,
     "change7d": -0.4254,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3903,7 +3908,7 @@
     "trendEUR": 0.66,
     "change7d": -0.1364,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3918,14 +3923,14 @@
    "cnId": 18148,
    "finish": "Standard",
    "cm": {
-    "marketValue": 2.58,
+    "marketValue": 2.57,
     "low": 0.02,
-    "avg7": 2.18,
+    "avg7": 2.17,
     "avg30": 1.95,
     "trendEUR": 2.4,
     "change7d": 0.1154,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3942,12 +3947,12 @@
    "cm": {
     "marketValue": 0.94,
     "low": 0.02,
-    "avg7": 0.97,
-    "avg30": 1.57,
+    "avg7": 0.96,
+    "avg30": 1.56,
     "trendEUR": 0.88,
     "change7d": -0.3836,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -3962,14 +3967,14 @@
    "cnId": 17808,
    "finish": "Foil",
    "cm": {
-    "marketValue": 5.14,
-    "low": 5.36,
-    "avg7": 32.53,
-    "avg30": 50.42,
+    "marketValue": 5.13,
+    "low": 5.34,
+    "avg7": 32.44,
+    "avg30": 50.29,
     "trendEUR": 4.79,
     "change7d": -0.3548,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -3978,14 +3983,14 @@
    "cnId": 17491,
    "finish": "Foil",
    "cm": {
-    "marketValue": 50.21,
-    "low": 7.41,
-    "avg7": 53.15,
-    "avg30": 43.4,
+    "marketValue": 50.07,
+    "low": 7.39,
+    "avg7": 53.01,
+    "avg30": 43.29,
     "trendEUR": 46.78,
     "change7d": 0.2245,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4000,14 +4005,14 @@
    "cnId": 17499,
    "finish": "Foil",
    "cm": {
-    "marketValue": 53.34,
-    "low": 9.55,
-    "avg7": 62.26,
-    "avg30": 53.75,
+    "marketValue": 53.2,
+    "low": 9.53,
+    "avg7": 62.09,
+    "avg30": 53.61,
     "trendEUR": 49.7,
     "change7d": 0.1583,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4022,14 +4027,14 @@
    "cnId": 16203,
    "finish": "Foil",
    "cm": {
-    "marketValue": 46.77,
-    "low": 4.29,
-    "avg7": 43.93,
-    "avg30": 42.87,
+    "marketValue": 46.65,
+    "low": 4.28,
+    "avg7": 43.81,
+    "avg30": 42.75,
     "trendEUR": 43.58,
     "change7d": 0.0248,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4044,14 +4049,14 @@
    "cnId": 17958,
    "finish": "Foil",
    "cm": {
-    "marketValue": 83.88,
-    "low": 9.66,
-    "avg7": 64.85,
-    "avg30": 63.89,
+    "marketValue": 83.65,
+    "low": 9.63,
+    "avg7": 64.67,
+    "avg30": 63.72,
     "trendEUR": 78.15,
     "change7d": 0.015,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4066,14 +4071,14 @@
    "cnId": 15927,
    "finish": "Standard",
    "cm": {
-    "marketValue": 2.6,
+    "marketValue": 2.59,
     "low": 0.02,
     "avg7": 2.38,
     "avg30": 2.85,
     "trendEUR": 2.42,
     "change7d": -0.1654,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4088,14 +4093,14 @@
    "cnId": 16254,
    "finish": "Standard",
    "cm": {
-    "marketValue": 19.77,
+    "marketValue": 19.72,
     "low": 1.06,
-    "avg7": 18.4,
-    "avg30": 17.08,
+    "avg7": 18.35,
+    "avg30": 17.03,
     "trendEUR": 18.42,
     "change7d": 0.0773,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4110,14 +4115,14 @@
    "cnId": 17655,
    "finish": "Foil",
    "cm": {
-    "marketValue": 59.21,
-    "low": 25.65,
-    "avg7": 72.34,
-    "avg30": 117.63,
+    "marketValue": 59.05,
+    "low": 25.58,
+    "avg7": 72.14,
+    "avg30": 117.32,
     "trendEUR": 55.17,
     "change7d": -0.385,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4132,14 +4137,14 @@
    "cnId": 16089,
    "finish": "Foil",
    "cm": {
-    "marketValue": 44.57,
-    "low": 3.76,
-    "avg7": 50.84,
-    "avg30": 50.47,
+    "marketValue": 44.45,
+    "low": 3.75,
+    "avg7": 50.7,
+    "avg30": 50.33,
     "trendEUR": 41.53,
     "change7d": 0.0074,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4154,14 +4159,14 @@
    "cnId": 165323,
    "finish": "Standard",
    "cm": {
-    "marketValue": 11.3,
-    "low": 1.6,
-    "avg7": 11.1,
-    "avg30": 12.57,
+    "marketValue": 11.27,
+    "low": 1.59,
+    "avg7": 11.07,
+    "avg30": 12.53,
     "trendEUR": 10.53,
     "change7d": -0.117,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4199,11 +4204,11 @@
     "marketValue": 0.1,
     "low": 0.02,
     "avg7": 0.11,
-    "avg30": 0.08,
+    "avg30": 0.07,
     "trendEUR": 0.09,
     "change7d": 0.4286,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4230,7 +4235,7 @@
     "trendEUR": 0.4,
     "change7d": 0.0732,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4242,7 +4247,7 @@
     "na": {
      "low": 0.27,
      "cur": "USD",
-     "n": 11
+     "n": 10
     }
    }
   },
@@ -4250,14 +4255,14 @@
    "cnId": 19120,
    "finish": "Standard",
    "cm": {
-    "marketValue": 1.12,
+    "marketValue": 1.11,
     "low": 0.21,
     "avg7": 1.07,
-    "avg30": 1.56,
+    "avg30": 1.55,
     "trendEUR": 1.04,
     "change7d": -0.3103,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4284,7 +4289,7 @@
     "trendEUR": 0.09,
     "change7d": -0.3125,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4299,14 +4304,14 @@
    "cnId": 23935,
    "finish": "Standard",
    "cm": {
-    "marketValue": 1.59,
+    "marketValue": 1.58,
     "low": 0.02,
     "avg7": 1.96,
     "avg30": 2.26,
     "trendEUR": 1.48,
     "change7d": -0.1327,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4321,14 +4326,14 @@
    "cnId": 27247,
    "finish": "Standard",
    "cm": {
-    "marketValue": 0.38,
+    "marketValue": 0.37,
     "low": 0.02,
     "avg7": 0.3,
     "avg30": 0.29,
     "trendEUR": 0.35,
     "change7d": 0.037,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4350,7 +4355,7 @@
     "trendEUR": 0.05,
     "change7d": 0.0,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4377,7 +4382,7 @@
     "trendEUR": 0.68,
     "change7d": -0.1324,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4404,7 +4409,7 @@
     "trendEUR": 0.56,
     "change7d": 0.2388,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -4415,12 +4420,12 @@
    "cm": {
     "marketValue": 1.53,
     "low": 0.02,
-    "avg7": 1.43,
+    "avg7": 1.42,
     "avg30": 0.85,
     "trendEUR": 1.43,
     "change7d": 0.6835,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4447,7 +4452,7 @@
     "trendEUR": 0.19,
     "change7d": -0.0625,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4467,14 +4472,14 @@
    "cnId": 20137,
    "finish": "Standard",
    "cm": {
-    "marketValue": 2.76,
+    "marketValue": 2.75,
     "low": 0.19,
-    "avg7": 3.48,
+    "avg7": 3.47,
     "avg30": 3.13,
     "trendEUR": 2.57,
     "change7d": 0.1096,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4489,14 +4494,14 @@
    "cnId": 18401,
    "finish": "Standard",
    "cm": {
-    "marketValue": 2.72,
+    "marketValue": 2.71,
     "low": 0.04,
-    "avg7": 2.0,
-    "avg30": 2.14,
+    "avg7": 1.99,
+    "avg30": 2.13,
     "trendEUR": 2.53,
     "change7d": -0.0653,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -4505,14 +4510,14 @@
    "cnId": 17053,
    "finish": "Standard",
    "cm": {
-    "marketValue": 3.81,
+    "marketValue": 3.8,
     "low": 0.05,
     "avg7": 2.69,
-    "avg30": 4.42,
+    "avg30": 4.41,
     "trendEUR": 3.55,
     "change7d": -0.3908,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -4521,14 +4526,14 @@
    "cnId": 20440,
    "finish": "Standard",
    "cm": {
-    "marketValue": 2.03,
+    "marketValue": 2.02,
     "low": 0.09,
-    "avg7": 2.34,
+    "avg7": 2.33,
     "avg30": 2.39,
     "trendEUR": 1.89,
     "change7d": -0.0224,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -4537,14 +4542,14 @@
    "cnId": 18700,
    "finish": "Standard",
    "cm": {
-    "marketValue": 5.98,
+    "marketValue": 5.96,
     "low": 0.59,
-    "avg7": 5.3,
-    "avg30": 4.26,
+    "avg7": 5.29,
+    "avg30": 4.25,
     "trendEUR": 5.57,
     "change7d": 0.2443,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4559,14 +4564,14 @@
    "cnId": 19807,
    "finish": "Standard",
    "cm": {
-    "marketValue": 8.55,
-    "low": 2.15,
-    "avg7": 11.61,
-    "avg30": 15.02,
+    "marketValue": 8.53,
+    "low": 2.14,
+    "avg7": 11.58,
+    "avg30": 14.97,
     "trendEUR": 7.97,
     "change7d": -0.2266,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -4582,7 +4587,7 @@
     "trendEUR": 0.43,
     "change7d": -0.1579,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4597,14 +4602,14 @@
    "cnId": 18171,
    "finish": null,
    "cm": {
-    "marketValue": 3.89,
+    "marketValue": 3.87,
     "low": 0.5,
-    "avg7": 5.95,
-    "avg30": 6.63,
+    "avg7": 5.93,
+    "avg30": 6.62,
     "trendEUR": 3.62,
     "change7d": -0.1036,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -4613,14 +4618,14 @@
    "cnId": 18323,
    "finish": "Standard",
    "cm": {
-    "marketValue": 4.3,
+    "marketValue": 4.29,
     "low": 0.31,
-    "avg7": 2.31,
-    "avg30": 4.69,
+    "avg7": 2.3,
+    "avg30": 4.68,
     "trendEUR": 4.01,
     "change7d": -0.508,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4638,11 +4643,11 @@
     "marketValue": 1.03,
     "low": 0.02,
     "avg7": 1.03,
-    "avg30": 0.99,
+    "avg30": 0.98,
     "trendEUR": 0.96,
     "change7d": 0.0435,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4664,7 +4669,7 @@
     "trendEUR": 0.11,
     "change7d": -0.1538,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4676,7 +4681,7 @@
     "na": {
      "low": 0.25,
      "cur": "USD",
-     "n": 22
+     "n": 21
     }
    }
   },
@@ -4684,14 +4689,14 @@
    "cnId": 19123,
    "finish": "Standard",
    "cm": {
-    "marketValue": 17.12,
+    "marketValue": 17.07,
     "low": 1.06,
-    "avg7": 2.8,
-    "avg30": 12.63,
+    "avg7": 2.79,
+    "avg30": 12.6,
     "trendEUR": 15.95,
     "change7d": -0.7782,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -4700,14 +4705,14 @@
    "cnId": 25334,
    "finish": "Standard",
    "cm": {
-    "marketValue": 4.19,
-    "low": 2.14,
-    "avg7": 5.14,
-    "avg30": 4.72,
+    "marketValue": 4.17,
+    "low": 2.13,
+    "avg7": 5.13,
+    "avg30": 4.71,
     "trendEUR": 3.9,
     "change7d": 0.0886,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -4718,12 +4723,12 @@
    "cm": {
     "marketValue": 1.08,
     "low": 0.04,
-    "avg7": 0.67,
+    "avg7": 0.66,
     "avg30": 1.07,
     "trendEUR": 1.01,
     "change7d": -0.38,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4738,14 +4743,14 @@
    "cnId": 17163,
    "finish": "Foil",
    "cm": {
-    "marketValue": 541.79,
-    "low": 125.57,
-    "avg7": 474.62,
-    "avg30": 476.63,
+    "marketValue": 540.33,
+    "low": 125.23,
+    "avg7": 473.34,
+    "avg30": 475.34,
     "trendEUR": 504.79,
     "change7d": -0.0042,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4760,14 +4765,14 @@
    "cnId": 32845,
    "finish": "Foil",
    "cm": {
-    "marketValue": 592.21,
-    "low": 96.59,
-    "avg7": 974.99,
-    "avg30": 416.17,
+    "marketValue": 590.61,
+    "low": 96.33,
+    "avg7": 972.35,
+    "avg30": 415.05,
     "trendEUR": 551.77,
     "change7d": 1.3427,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4785,11 +4790,11 @@
     "marketValue": 0.06,
     "low": 0.02,
     "avg7": 0.05,
-    "avg30": 0.08,
+    "avg30": 0.07,
     "trendEUR": 0.06,
     "change7d": -0.2857,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4816,7 +4821,7 @@
     "trendEUR": 0.08,
     "change7d": 0.6,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4838,12 +4843,12 @@
    "cm": {
     "marketValue": 2.7,
     "low": 0.02,
-    "avg7": 4.19,
-    "avg30": 2.79,
+    "avg7": 4.17,
+    "avg30": 2.78,
     "trendEUR": 2.52,
     "change7d": 0.5,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4870,7 +4875,7 @@
     "trendEUR": 0.05,
     "change7d": -0.2,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4890,14 +4895,14 @@
    "cnId": 18989,
    "finish": "Standard",
    "cm": {
-    "marketValue": 11.72,
-    "low": 15.46,
-    "avg7": 32.74,
-    "avg30": 39.31,
+    "marketValue": 11.69,
+    "low": 15.41,
+    "avg7": 32.65,
+    "avg30": 39.21,
     "trendEUR": 10.92,
     "change7d": -0.1673,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4912,14 +4917,14 @@
    "cnId": 22088,
    "finish": "Standard",
    "cm": {
-    "marketValue": 0.83,
+    "marketValue": 0.82,
     "low": 0.02,
     "avg7": 1.08,
     "avg30": 1.47,
     "trendEUR": 0.77,
     "change7d": -0.2628,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -4935,7 +4940,7 @@
     "trendEUR": 1.24,
     "change7d": -0.2589,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4950,14 +4955,14 @@
    "cnId": 128373,
    "finish": "Standard",
    "cm": {
-    "marketValue": 3.49,
+    "marketValue": 3.48,
     "low": 0.04,
-    "avg7": 4.23,
-    "avg30": 3.47,
+    "avg7": 4.22,
+    "avg30": 3.46,
     "trendEUR": 3.25,
     "change7d": 0.2198,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -4979,7 +4984,7 @@
     "trendEUR": 0.14,
     "change7d": 0.0556,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5019,14 +5024,14 @@
    "cnId": 223738,
    "finish": "Standard",
    "cm": {
-    "marketValue": 247.56,
-    "low": 128.79,
+    "marketValue": 246.89,
+    "low": 128.44,
     "avg7": null,
     "avg30": null,
     "trendEUR": 230.65,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5036,7 +5041,7 @@
      "n": 1
     },
     "na": {
-     "low": 241.27,
+     "low": 240,
      "cur": "USD",
      "n": 2
     }
@@ -5046,14 +5051,14 @@
    "cnId": 251510,
    "finish": "Foil",
    "cm": {
-    "marketValue": 167.08,
-    "low": 148.12,
-    "avg7": 170.28,
-    "avg30": 166.42,
+    "marketValue": 166.63,
+    "low": 147.72,
+    "avg7": 169.82,
+    "avg30": 165.97,
     "trendEUR": 155.67,
     "change7d": 0.0232,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5065,7 +5070,7 @@
     "na": {
      "low": 119.99,
      "cur": "USD",
-     "n": 5
+     "n": 4
     }
    }
   },
@@ -5073,14 +5078,14 @@
    "cnId": 243955,
    "finish": "Foil",
    "cm": {
-    "marketValue": 167.89,
-    "low": 128.8,
-    "avg7": 167.79,
-    "avg30": 177.64,
+    "marketValue": 167.43,
+    "low": 128.45,
+    "avg7": 167.34,
+    "avg30": 177.16,
     "trendEUR": 156.42,
     "change7d": -0.0555,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5095,14 +5100,14 @@
    "cnId": 165071,
    "finish": "Foil",
    "cm": {
-    "marketValue": 333.38,
-    "low": 116.99,
-    "avg7": 358.63,
-    "avg30": 340.75,
+    "marketValue": 332.48,
+    "low": 116.67,
+    "avg7": 357.66,
+    "avg30": 339.83,
     "trendEUR": 310.61,
     "change7d": 0.0525,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5117,14 +5122,14 @@
    "cnId": 245218,
    "finish": "Foil",
    "cm": {
-    "marketValue": 32.85,
-    "low": 23.61,
-    "avg7": 33.84,
-    "avg30": 33.39,
+    "marketValue": 32.76,
+    "low": 23.55,
+    "avg7": 33.75,
+    "avg30": 33.3,
     "trendEUR": 30.61,
     "change7d": 0.0135,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5136,7 +5141,7 @@
     "na": {
      "low": 28.15,
      "cur": "USD",
-     "n": 8
+     "n": 7
     }
    }
   },
@@ -5144,14 +5149,14 @@
    "cnId": 245219,
    "finish": "Foil",
    "cm": {
-    "marketValue": 28.6,
-    "low": 22.0,
-    "avg7": 29.2,
-    "avg30": 29.52,
+    "marketValue": 28.53,
+    "low": 21.94,
+    "avg7": 29.13,
+    "avg30": 29.44,
     "trendEUR": 26.65,
     "change7d": -0.0105,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5161,9 +5166,9 @@
      "n": 1
     },
     "na": {
-     "low": 22.71,
+     "low": 19.48,
      "cur": "USD",
-     "n": 5
+     "n": 6
     }
    }
   },
@@ -5171,14 +5176,14 @@
    "cnId": 212393,
    "finish": "Foil",
    "cm": {
-    "marketValue": 127.23,
-    "low": 88.55,
-    "avg7": 135.05,
-    "avg30": 130.6,
+    "marketValue": 126.89,
+    "low": 88.31,
+    "avg7": 134.69,
+    "avg30": 130.25,
     "trendEUR": 118.54,
     "change7d": 0.0341,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5193,14 +5198,14 @@
    "cnId": 29674,
    "finish": "Foil",
    "cm": {
-    "marketValue": 546.27,
-    "low": 214.66,
-    "avg7": 573.64,
-    "avg30": 662.85,
+    "marketValue": 544.79,
+    "low": 214.08,
+    "avg7": 572.09,
+    "avg30": 661.06,
     "trendEUR": 508.96,
     "change7d": -0.1346,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5215,14 +5220,14 @@
    "cnId": 223452,
    "finish": "Standard",
    "cm": {
-    "marketValue": 131.37,
-    "low": 96.59,
+    "marketValue": 131.02,
+    "low": 96.33,
     "avg7": null,
     "avg30": null,
     "trendEUR": 122.4,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5237,14 +5242,14 @@
    "cnId": 225120,
    "finish": null,
    "cm": {
-    "marketValue": 231.21,
-    "low": 166.36,
+    "marketValue": 230.59,
+    "low": 165.91,
     "avg7": null,
     "avg30": null,
     "trendEUR": 215.42,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -5253,14 +5258,14 @@
    "cnId": 225171,
    "finish": null,
    "cm": {
-    "marketValue": 98.28,
-    "low": 88.14,
+    "marketValue": 98.02,
+    "low": 87.9,
     "avg7": null,
     "avg30": null,
     "trendEUR": 91.57,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -5269,14 +5274,14 @@
    "cnId": 223011,
    "finish": null,
    "cm": {
-    "marketValue": 290.09,
-    "low": 236.13,
+    "marketValue": 289.31,
+    "low": 235.49,
     "avg7": null,
     "avg30": null,
     "trendEUR": 270.28,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -5298,14 +5303,14 @@
    "cnId": 16028,
    "finish": "Standard",
    "cm": {
-    "marketValue": 8.83,
+    "marketValue": 8.81,
     "low": 1.07,
-    "avg7": 10.53,
-    "avg30": 9.78,
+    "avg7": 10.5,
+    "avg30": 9.75,
     "trendEUR": 8.23,
     "change7d": 0.0768,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5320,14 +5325,14 @@
    "cnId": 16029,
    "finish": "Standard",
    "cm": {
-    "marketValue": 4.4,
+    "marketValue": 4.39,
     "low": 0.11,
-    "avg7": 4.7,
-    "avg30": 4.95,
+    "avg7": 4.69,
+    "avg30": 4.93,
     "trendEUR": 4.1,
     "change7d": -0.0499,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5347,14 +5352,14 @@
    "cnId": 16031,
    "finish": "Standard",
    "cm": {
-    "marketValue": 6.54,
+    "marketValue": 6.52,
     "low": 0.75,
-    "avg7": 10.16,
-    "avg30": 8.23,
+    "avg7": 10.14,
+    "avg30": 8.21,
     "trendEUR": 6.09,
     "change7d": 0.2347,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5374,14 +5379,14 @@
    "cnId": 16034,
    "finish": "Standard",
    "cm": {
-    "marketValue": 14.59,
-    "low": 3.22,
-    "avg7": 14.11,
-    "avg30": 11.48,
+    "marketValue": 14.55,
+    "low": 3.21,
+    "avg7": 14.08,
+    "avg30": 11.45,
     "trendEUR": 13.59,
     "change7d": 0.229,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5401,14 +5406,14 @@
    "cnId": 16036,
    "finish": "Standard",
    "cm": {
-    "marketValue": 7.42,
+    "marketValue": 7.4,
     "low": 0.13,
-    "avg7": 5.35,
-    "avg30": 5.47,
+    "avg7": 5.33,
+    "avg30": 5.46,
     "trendEUR": 6.91,
     "change7d": -0.0235,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5423,14 +5428,14 @@
    "cnId": 16039,
    "finish": "Standard",
    "cm": {
-    "marketValue": 10.8,
-    "low": 2.14,
-    "avg7": 12.51,
-    "avg30": 10.7,
+    "marketValue": 10.77,
+    "low": 2.13,
+    "avg7": 12.48,
+    "avg30": 10.67,
     "trendEUR": 10.06,
     "change7d": 0.1695,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5445,14 +5450,14 @@
    "cnId": 16043,
    "finish": "Standard",
    "cm": {
-    "marketValue": 16.12,
-    "low": 3.76,
-    "avg7": 17.42,
-    "avg30": 13.63,
+    "marketValue": 16.08,
+    "low": 3.75,
+    "avg7": 17.37,
+    "avg30": 13.59,
     "trendEUR": 15.02,
     "change7d": 0.278,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5467,14 +5472,14 @@
    "cnId": 16046,
    "finish": "Standard",
    "cm": {
-    "marketValue": 8.62,
+    "marketValue": 8.6,
     "low": 0.02,
-    "avg7": 6.14,
-    "avg30": 4.79,
+    "avg7": 6.12,
+    "avg30": 4.77,
     "trendEUR": 8.03,
     "change7d": 0.2825,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5489,14 +5494,14 @@
    "cnId": 16042,
    "finish": "Standard",
    "cm": {
-    "marketValue": 11.08,
+    "marketValue": 11.05,
     "low": 1.07,
-    "avg7": 15.32,
-    "avg30": 9.4,
+    "avg7": 15.27,
+    "avg30": 9.38,
     "trendEUR": 10.32,
     "change7d": 0.629,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -5505,14 +5510,14 @@
    "cnId": 16032,
    "finish": "Standard",
    "cm": {
-    "marketValue": 13.04,
+    "marketValue": 13.01,
     "low": 0.54,
-    "avg7": 14.7,
-    "avg30": 11.58,
+    "avg7": 14.66,
+    "avg30": 11.55,
     "trendEUR": 12.15,
     "change7d": 0.2697,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5527,14 +5532,14 @@
    "cnId": 223738,
    "finish": "Standard",
    "cm": {
-    "marketValue": 247.56,
-    "low": 128.79,
+    "marketValue": 246.89,
+    "low": 128.44,
     "avg7": null,
     "avg30": null,
     "trendEUR": 230.65,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5544,7 +5549,7 @@
      "n": 1
     },
     "na": {
-     "low": 241.27,
+     "low": 240,
      "cur": "USD",
      "n": 2
     }
@@ -5554,14 +5559,14 @@
    "cnId": 223272,
    "finish": "Standard",
    "cm": {
-    "marketValue": 176.31,
-    "low": 139.53,
+    "marketValue": 175.83,
+    "low": 139.15,
     "avg7": null,
     "avg30": null,
     "trendEUR": 164.27,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5589,14 +5594,14 @@
    "cnId": 223565,
    "finish": "Standard",
    "cm": {
-    "marketValue": 181.7,
-    "low": 134.16,
+    "marketValue": 181.21,
+    "low": 133.8,
     "avg7": null,
     "avg30": null,
     "trendEUR": 169.29,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5611,14 +5616,14 @@
    "cnId": 223568,
    "finish": "Standard",
    "cm": {
-    "marketValue": 123.65,
-    "low": 75.13,
+    "marketValue": 123.32,
+    "low": 74.93,
     "avg7": null,
     "avg30": null,
     "trendEUR": 115.21,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5633,14 +5638,14 @@
    "cnId": 223392,
    "finish": "Standard",
    "cm": {
-    "marketValue": 25.78,
-    "low": 17.7,
+    "marketValue": 25.71,
+    "low": 17.65,
     "avg7": null,
     "avg30": null,
     "trendEUR": 24.02,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5655,14 +5660,14 @@
    "cnId": 245491,
    "finish": "Standard",
    "cm": {
-    "marketValue": 43.74,
-    "low": 31.01,
+    "marketValue": 43.62,
+    "low": 30.92,
     "avg7": null,
     "avg30": null,
     "trendEUR": 40.75,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5677,14 +5682,14 @@
    "cnId": 225017,
    "finish": null,
    "cm": {
-    "marketValue": 103.0,
-    "low": 101.96,
+    "marketValue": 102.73,
+    "low": 101.69,
     "avg7": null,
     "avg30": null,
     "trendEUR": 95.97,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -5693,14 +5698,14 @@
    "cnId": 29042,
    "finish": "Foil",
    "cm": {
-    "marketValue": 36.43,
-    "low": 15.03,
-    "avg7": 32.05,
-    "avg30": 40.68,
+    "marketValue": 36.33,
+    "low": 14.99,
+    "avg7": 31.96,
+    "avg30": 40.57,
     "trendEUR": 33.94,
     "change7d": -0.2121,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5720,14 +5725,14 @@
    "cnId": 26249,
    "finish": "Foil",
    "cm": {
-    "marketValue": 28.11,
-    "low": 12.88,
-    "avg7": 30.61,
-    "avg30": 28.02,
+    "marketValue": 28.03,
+    "low": 12.84,
+    "avg7": 30.53,
+    "avg30": 27.95,
     "trendEUR": 26.19,
     "change7d": 0.0923,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5782,14 +5787,14 @@
    "cnId": 223602,
    "finish": "Standard",
    "cm": {
-    "marketValue": 42.06,
-    "low": 28.87,
+    "marketValue": 41.95,
+    "low": 28.79,
     "avg7": null,
     "avg30": null,
     "trendEUR": 39.19,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5804,14 +5809,14 @@
    "cnId": 16004,
    "finish": "Foil",
    "cm": {
-    "marketValue": 10.01,
+    "marketValue": 9.99,
     "low": 0.54,
-    "avg7": 11.03,
-    "avg30": 13.03,
+    "avg7": 11.0,
+    "avg30": 12.99,
     "trendEUR": 9.33,
     "change7d": -0.1532,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5831,14 +5836,14 @@
    "cnId": 15997,
    "finish": "Foil",
    "cm": {
-    "marketValue": 19.47,
-    "low": 1.87,
-    "avg7": 22.9,
-    "avg30": 23.9,
+    "marketValue": 19.42,
+    "low": 1.86,
+    "avg7": 22.84,
+    "avg30": 23.84,
     "trendEUR": 18.14,
     "change7d": -0.0418,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5853,14 +5858,14 @@
    "cnId": 223652,
    "finish": "Standard",
    "cm": {
-    "marketValue": 154.12,
-    "low": 93.38,
+    "marketValue": 153.7,
+    "low": 93.12,
     "avg7": null,
     "avg30": null,
     "trendEUR": 143.59,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5883,11 +5888,11 @@
     "marketValue": 1.92,
     "low": 0.05,
     "avg7": 1.93,
-    "avg30": 2.33,
+    "avg30": 2.32,
     "trendEUR": 1.79,
     "change7d": -0.1705,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5902,14 +5907,14 @@
    "cnId": 22036,
    "finish": "Standard",
    "cm": {
-    "marketValue": 5.07,
+    "marketValue": 5.05,
     "low": 1.06,
-    "avg7": 6.04,
-    "avg30": 5.12,
+    "avg7": 6.03,
+    "avg30": 5.11,
     "trendEUR": 4.72,
     "change7d": 0.1803,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5924,14 +5929,14 @@
    "cnId": 24664,
    "finish": "Foil",
    "cm": {
-    "marketValue": 62.48,
-    "low": 5.37,
-    "avg7": 54.12,
-    "avg30": 61.19,
+    "marketValue": 62.31,
+    "low": 5.35,
+    "avg7": 53.97,
+    "avg30": 61.02,
     "trendEUR": 58.21,
     "change7d": -0.1156,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5946,14 +5951,14 @@
    "cnId": 28761,
    "finish": "Foil",
    "cm": {
-    "marketValue": 12.58,
+    "marketValue": 12.55,
     "low": 0.27,
-    "avg7": 8.97,
-    "avg30": 6.57,
+    "avg7": 8.95,
+    "avg30": 6.55,
     "trendEUR": 11.72,
     "change7d": 0.366,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -5968,14 +5973,14 @@
    "cnId": 23134,
    "finish": "Foil",
    "cm": {
-    "marketValue": 53.62,
-    "low": 4.24,
-    "avg7": 45.27,
-    "avg30": 60.1,
+    "marketValue": 53.48,
+    "low": 4.23,
+    "avg7": 45.15,
+    "avg30": 59.94,
     "trendEUR": 49.96,
     "change7d": -0.2468,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -5984,14 +5989,14 @@
    "cnId": 26498,
    "finish": "Foil",
    "cm": {
-    "marketValue": 8.25,
-    "low": 4.73,
-    "avg7": 7.05,
-    "avg30": 6.59,
+    "marketValue": 8.23,
+    "low": 4.72,
+    "avg7": 7.03,
+    "avg30": 6.57,
     "trendEUR": 7.69,
     "change7d": 0.07,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6006,14 +6011,14 @@
    "cnId": 25448,
    "finish": "Standard",
    "cm": {
-    "marketValue": 19.0,
+    "marketValue": 18.95,
     "low": 1.06,
-    "avg7": 19.3,
-    "avg30": 11.39,
+    "avg7": 19.25,
+    "avg30": 11.36,
     "trendEUR": 17.7,
     "change7d": 0.6946,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6028,14 +6033,14 @@
    "cnId": 27115,
    "finish": "Foil",
    "cm": {
-    "marketValue": 15.95,
-    "low": 2.15,
-    "avg7": 12.09,
-    "avg30": 15.76,
+    "marketValue": 15.91,
+    "low": 2.14,
+    "avg7": 12.05,
+    "avg30": 15.71,
     "trendEUR": 14.86,
     "change7d": -0.233,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6050,14 +6055,14 @@
    "cnId": 19507,
    "finish": null,
    "cm": {
-    "marketValue": 228.11,
-    "low": 10.63,
-    "avg7": 148.07,
-    "avg30": 192.91,
+    "marketValue": 227.49,
+    "low": 10.6,
+    "avg7": 147.67,
+    "avg30": 192.39,
     "trendEUR": 212.53,
     "change7d": -0.2324,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -6066,14 +6071,14 @@
    "cnId": 18004,
    "finish": "Standard",
    "cm": {
-    "marketValue": 101.48,
-    "low": 4.29,
-    "avg7": 93.75,
-    "avg30": 60.61,
+    "marketValue": 101.21,
+    "low": 4.28,
+    "avg7": 93.5,
+    "avg30": 60.45,
     "trendEUR": 94.55,
     "change7d": 0.5468,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -6082,14 +6087,14 @@
    "cnId": 22040,
    "finish": "Standard",
    "cm": {
-    "marketValue": 12.16,
+    "marketValue": 12.13,
     "low": 1.61,
-    "avg7": 13.3,
-    "avg30": 8.77,
+    "avg7": 13.26,
+    "avg30": 8.75,
     "trendEUR": 11.33,
     "change7d": 0.5165,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6104,14 +6109,14 @@
    "cnId": 23132,
    "finish": "Foil",
    "cm": {
-    "marketValue": 23.08,
-    "low": 3.22,
-    "avg7": 27.77,
-    "avg30": 19.18,
+    "marketValue": 23.01,
+    "low": 3.21,
+    "avg7": 27.69,
+    "avg30": 19.13,
     "trendEUR": 21.5,
     "change7d": 0.4477,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6126,14 +6131,14 @@
    "cnId": 18725,
    "finish": "Foil",
    "cm": {
-    "marketValue": 911.89,
-    "low": 256.52,
-    "avg7": 478.91,
-    "avg30": 453.33,
+    "marketValue": 909.42,
+    "low": 255.83,
+    "avg7": 477.61,
+    "avg30": 452.1,
     "trendEUR": 849.61,
     "change7d": 0.0564,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6148,14 +6153,14 @@
    "cnId": 25350,
    "finish": "Standard",
    "cm": {
-    "marketValue": 26.01,
-    "low": 5.36,
-    "avg7": 23.27,
-    "avg30": 16.22,
+    "marketValue": 25.94,
+    "low": 5.34,
+    "avg7": 23.21,
+    "avg30": 16.17,
     "trendEUR": 24.23,
     "change7d": 0.4348,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -6164,14 +6169,14 @@
    "cnId": 20720,
    "finish": "Reverse Holo",
    "cm": {
-    "marketValue": 24.25,
-    "low": 2.15,
-    "avg7": 18.32,
-    "avg30": 15.69,
+    "marketValue": 24.18,
+    "low": 2.14,
+    "avg7": 18.27,
+    "avg30": 15.65,
     "trendEUR": 22.59,
     "change7d": 0.1676,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -6187,7 +6192,7 @@
     "trendEUR": 0.41,
     "change7d": 0.2105,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6214,7 +6219,7 @@
     "trendEUR": 0.32,
     "change7d": -0.1731,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6229,14 +6234,14 @@
    "cnId": 33776,
    "finish": "Reverse Holo",
    "cm": {
-    "marketValue": 4.78,
+    "marketValue": 4.76,
     "low": 0.8,
-    "avg7": 5.68,
-    "avg30": 3.63,
+    "avg7": 5.66,
+    "avg30": 3.62,
     "trendEUR": 4.45,
     "change7d": 0.5651,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -6245,14 +6250,14 @@
    "cnId": 21462,
    "finish": "Standard",
    "cm": {
-    "marketValue": 26.98,
+    "marketValue": 26.91,
     "low": 1.06,
-    "avg7": 25.76,
-    "avg30": 11.26,
+    "avg7": 25.69,
+    "avg30": 11.23,
     "trendEUR": 25.14,
     "change7d": 1.2879,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -6261,14 +6266,14 @@
    "cnId": 28787,
    "finish": "Foil",
    "cm": {
-    "marketValue": 12.15,
+    "marketValue": 12.12,
     "low": 2.53,
-    "avg7": 13.3,
-    "avg30": 9.31,
+    "avg7": 13.26,
+    "avg30": 9.28,
     "trendEUR": 11.32,
     "change7d": 0.4291,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6290,7 +6295,7 @@
     "trendEUR": 0.27,
     "change7d": 0.2258,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6310,14 +6315,14 @@
    "cnId": 23004,
    "finish": "Standard",
    "cm": {
-    "marketValue": 7.01,
+    "marketValue": 6.99,
     "low": 0.02,
-    "avg7": 5.12,
-    "avg30": 5.12,
+    "avg7": 5.11,
+    "avg30": 5.11,
     "trendEUR": 6.53,
     "change7d": 0.0,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6329,7 +6334,7 @@
     "na": {
      "low": 0.27,
      "cur": "USD",
-     "n": 11
+     "n": 10
     }
    }
   },
@@ -6344,7 +6349,7 @@
     "trendEUR": 0.81,
     "change7d": -0.0141,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6359,14 +6364,14 @@
    "cnId": 23935,
    "finish": "Standard",
    "cm": {
-    "marketValue": 14.2,
+    "marketValue": 14.16,
     "low": 0.74,
-    "avg7": 13.75,
-    "avg30": 12.9,
+    "avg7": 13.71,
+    "avg30": 12.87,
     "trendEUR": 13.23,
     "change7d": 0.0657,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6381,14 +6386,14 @@
    "cnId": 27247,
    "finish": "Standard",
    "cm": {
-    "marketValue": 1.71,
+    "marketValue": 1.7,
     "low": 0.03,
-    "avg7": 1.86,
+    "avg7": 1.85,
     "avg30": 1.38,
     "trendEUR": 1.59,
     "change7d": 0.3411,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6410,7 +6415,7 @@
     "trendEUR": 0.36,
     "change7d": -0.3404,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6430,14 +6435,14 @@
    "cnId": 26464,
    "finish": "Standard",
    "cm": {
-    "marketValue": 11.77,
+    "marketValue": 11.74,
     "low": 0.75,
-    "avg7": 13.64,
-    "avg30": 5.85,
+    "avg7": 13.6,
+    "avg30": 5.83,
     "trendEUR": 10.97,
     "change7d": 1.3321,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -6446,14 +6451,14 @@
    "cnId": 25447,
    "finish": "Standard",
    "cm": {
-    "marketValue": 11.48,
+    "marketValue": 11.45,
     "low": 0.21,
-    "avg7": 9.76,
-    "avg30": 8.46,
+    "avg7": 9.73,
+    "avg30": 8.43,
     "trendEUR": 10.7,
     "change7d": 0.1536,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6473,14 +6478,14 @@
    "cnId": 27113,
    "finish": "Standard",
    "cm": {
-    "marketValue": 3.8,
+    "marketValue": 3.79,
     "low": 0.1,
-    "avg7": 5.19,
-    "avg30": 3.93,
+    "avg7": 5.18,
+    "avg30": 3.92,
     "trendEUR": 3.54,
     "change7d": 0.3224,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6500,14 +6505,14 @@
    "cnId": 20137,
    "finish": "Standard",
    "cm": {
-    "marketValue": 161.54,
-    "low": 4.29,
-    "avg7": 62.61,
-    "avg30": 130.93,
+    "marketValue": 161.11,
+    "low": 4.28,
+    "avg7": 62.44,
+    "avg30": 130.58,
     "trendEUR": 150.51,
     "change7d": -0.5218,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6522,14 +6527,14 @@
    "cnId": 18401,
    "finish": "Standard",
    "cm": {
-    "marketValue": 38.65,
-    "low": 2.15,
-    "avg7": 11.15,
-    "avg30": 32.84,
+    "marketValue": 38.55,
+    "low": 2.14,
+    "avg7": 11.12,
+    "avg30": 32.75,
     "trendEUR": 36.01,
     "change7d": -0.6605,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -6538,14 +6543,14 @@
    "cnId": 17053,
    "finish": "Standard",
    "cm": {
-    "marketValue": 98.17,
-    "low": 16.09,
-    "avg7": 36.35,
-    "avg30": 70.42,
+    "marketValue": 97.91,
+    "low": 16.05,
+    "avg7": 36.25,
+    "avg30": 70.23,
     "trendEUR": 91.47,
     "change7d": -0.4838,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -6554,14 +6559,14 @@
    "cnId": 20440,
    "finish": "Standard",
    "cm": {
-    "marketValue": 108.88,
-    "low": 13.39,
-    "avg7": 68.23,
-    "avg30": 86.97,
+    "marketValue": 108.58,
+    "low": 13.36,
+    "avg7": 68.05,
+    "avg30": 86.73,
     "trendEUR": 101.44,
     "change7d": -0.2155,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -6570,14 +6575,14 @@
    "cnId": 18700,
    "finish": "Standard",
    "cm": {
-    "marketValue": 176.03,
-    "low": 44.04,
-    "avg7": 114.83,
-    "avg30": 136.43,
+    "marketValue": 175.56,
+    "low": 43.92,
+    "avg7": 114.52,
+    "avg30": 136.06,
     "trendEUR": 164.01,
     "change7d": -0.1583,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6592,14 +6597,14 @@
    "cnId": 19807,
    "finish": "Standard",
    "cm": {
-    "marketValue": 123.35,
-    "low": 21.47,
-    "avg7": 70.24,
-    "avg30": 100.14,
+    "marketValue": 123.02,
+    "low": 21.41,
+    "avg7": 70.05,
+    "avg30": 99.87,
     "trendEUR": 114.93,
     "change7d": -0.2986,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -6608,14 +6613,14 @@
    "cnId": 23005,
    "finish": "Standard",
    "cm": {
-    "marketValue": 7.72,
+    "marketValue": 7.7,
     "low": 1.07,
-    "avg7": 7.45,
-    "avg30": 6.12,
+    "avg7": 7.43,
+    "avg30": 6.1,
     "trendEUR": 7.19,
     "change7d": 0.2175,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6630,14 +6635,14 @@
    "cnId": 23916,
    "finish": "Standard",
    "cm": {
-    "marketValue": 30.22,
+    "marketValue": 30.14,
     "low": 1.06,
-    "avg7": 23.81,
-    "avg30": 14.53,
+    "avg7": 23.74,
+    "avg30": 14.49,
     "trendEUR": 28.16,
     "change7d": 0.6381,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6652,14 +6657,14 @@
    "cnId": 23936,
    "finish": "Standard",
    "cm": {
-    "marketValue": 5.31,
+    "marketValue": 5.3,
     "low": 0.32,
-    "avg7": 7.77,
-    "avg30": 3.48,
+    "avg7": 7.75,
+    "avg30": 3.47,
     "trendEUR": 4.95,
     "change7d": 1.2346,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6671,7 +6676,7 @@
     "na": {
      "low": 0.25,
      "cur": "USD",
-     "n": 22
+     "n": 21
     }
    }
   },
@@ -6679,14 +6684,14 @@
    "cnId": 19123,
    "finish": "Standard",
    "cm": {
-    "marketValue": 591.2,
-    "low": 203.93,
-    "avg7": 435.06,
-    "avg30": 351.75,
+    "marketValue": 589.6,
+    "low": 203.38,
+    "avg7": 433.89,
+    "avg30": 350.8,
     "trendEUR": 550.82,
     "change7d": 0.2368,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -6695,14 +6700,14 @@
    "cnId": 25334,
    "finish": "Standard",
    "cm": {
-    "marketValue": 29.47,
-    "low": 26.78,
-    "avg7": 27.1,
-    "avg30": 17.1,
+    "marketValue": 29.39,
+    "low": 26.71,
+    "avg7": 27.03,
+    "avg30": 17.05,
     "trendEUR": 27.46,
     "change7d": 0.5851,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -6711,14 +6716,14 @@
    "cnId": 20592,
    "finish": "Standard",
    "cm": {
-    "marketValue": 11.12,
+    "marketValue": 11.09,
     "low": 1.61,
-    "avg7": 11.44,
-    "avg30": 9.58,
+    "avg7": 11.41,
+    "avg30": 9.56,
     "trendEUR": 10.36,
     "change7d": 0.1937,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6740,7 +6745,7 @@
     "trendEUR": 0.24,
     "change7d": 0.0526,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6762,12 +6767,12 @@
    "cm": {
     "marketValue": 0.45,
     "low": 0.02,
-    "avg7": 0.84,
+    "avg7": 0.83,
     "avg30": 0.45,
     "trendEUR": 0.42,
     "change7d": 0.8571,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6787,14 +6792,14 @@
    "cnId": 33774,
    "finish": "Standard",
    "cm": {
-    "marketValue": 15.31,
-    "low": 5.37,
-    "avg7": 22.5,
-    "avg30": 29.22,
+    "marketValue": 15.26,
+    "low": 5.35,
+    "avg7": 22.44,
+    "avg30": 29.14,
     "trendEUR": 14.26,
     "change7d": -0.23,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6821,7 +6826,7 @@
     "trendEUR": 0.26,
     "change7d": -0.0435,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6841,14 +6846,14 @@
    "cnId": 22088,
    "finish": "Standard",
    "cm": {
-    "marketValue": 16.52,
-    "low": 3.76,
-    "avg7": 11.7,
-    "avg30": 14.48,
+    "marketValue": 16.47,
+    "low": 3.75,
+    "avg7": 11.67,
+    "avg30": 14.44,
     "trendEUR": 15.39,
     "change7d": -0.192,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -6857,14 +6862,14 @@
    "cnId": 21373,
    "finish": "Standard",
    "cm": {
-    "marketValue": 29.49,
-    "low": 6.44,
-    "avg7": 30.41,
-    "avg30": 18.93,
+    "marketValue": 29.41,
+    "low": 6.42,
+    "avg7": 30.32,
+    "avg30": 18.88,
     "trendEUR": 27.48,
     "change7d": 0.606,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6879,14 +6884,14 @@
    "cnId": 28785,
    "finish": "Standard",
    "cm": {
-    "marketValue": 18.2,
+    "marketValue": 18.15,
     "low": 0.15,
-    "avg7": 17.1,
-    "avg30": 7.45,
+    "avg7": 17.05,
+    "avg30": 7.43,
     "trendEUR": 16.96,
     "change7d": 1.2954,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6906,14 +6911,14 @@
    "cnId": 210527,
    "finish": null,
    "cm": {
-    "marketValue": 622.85,
-    "low": 418.59,
-    "avg7": 568.85,
-    "avg30": 354.32,
+    "marketValue": 621.16,
+    "low": 417.46,
+    "avg7": 567.31,
+    "avg30": 353.36,
     "trendEUR": 580.31,
     "change7d": 0.6055,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -6922,14 +6927,14 @@
    "cnId": 24663,
    "finish": null,
    "cm": {
-    "marketValue": 622.85,
-    "low": 418.59,
-    "avg7": 568.85,
-    "avg30": 354.32,
+    "marketValue": 621.16,
+    "low": 417.46,
+    "avg7": 567.31,
+    "avg30": 353.36,
     "trendEUR": 580.31,
     "change7d": 0.6055,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -6938,14 +6943,14 @@
    "cnId": 159335,
    "finish": "Foil",
    "cm": {
-    "marketValue": 232.11,
-    "low": 37.57,
-    "avg7": 456.68,
-    "avg30": 323.42,
+    "marketValue": 231.48,
+    "low": 37.46,
+    "avg7": 455.44,
+    "avg30": 322.54,
     "trendEUR": 216.26,
     "change7d": 0.412,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -6954,14 +6959,14 @@
    "cnId": 159335,
    "finish": "Foil",
    "cm": {
-    "marketValue": 232.11,
-    "low": 37.57,
-    "avg7": 456.68,
-    "avg30": 323.42,
+    "marketValue": 231.48,
+    "low": 37.46,
+    "avg7": 455.44,
+    "avg30": 322.54,
     "trendEUR": 216.26,
     "change7d": 0.412,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -6970,14 +6975,14 @@
    "cnId": 158951,
    "finish": "Standard",
    "cm": {
-    "marketValue": 54.37,
-    "low": 15.03,
-    "avg7": 42.74,
-    "avg30": 43.88,
+    "marketValue": 54.23,
+    "low": 14.99,
+    "avg7": 42.62,
+    "avg30": 43.76,
     "trendEUR": 50.66,
     "change7d": -0.0259,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -6997,14 +7002,14 @@
    "cnId": 158951,
    "finish": "Standard",
    "cm": {
-    "marketValue": 54.37,
-    "low": 15.03,
-    "avg7": 42.74,
-    "avg30": 43.88,
+    "marketValue": 54.23,
+    "low": 14.99,
+    "avg7": 42.62,
+    "avg30": 43.76,
     "trendEUR": 50.66,
     "change7d": -0.0259,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7024,14 +7029,14 @@
    "cnId": 24203,
    "finish": "Foil",
    "cm": {
-    "marketValue": 19.66,
-    "low": 6.44,
-    "avg7": 17.17,
-    "avg30": 16.63,
+    "marketValue": 19.61,
+    "low": 6.42,
+    "avg7": 17.13,
+    "avg30": 16.58,
     "trendEUR": 18.32,
     "change7d": 0.0329,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7046,14 +7051,14 @@
    "cnId": 24208,
    "finish": "Foil",
    "cm": {
-    "marketValue": 69.11,
-    "low": 16.05,
-    "avg7": 51.51,
-    "avg30": 84.84,
+    "marketValue": 68.92,
+    "low": 16.0,
+    "avg7": 51.37,
+    "avg30": 84.62,
     "trendEUR": 64.39,
     "change7d": -0.3929,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -7062,14 +7067,14 @@
    "cnId": 24209,
    "finish": "Foil",
    "cm": {
-    "marketValue": 160.88,
-    "low": 37.57,
-    "avg7": 161.04,
-    "avg30": 354.85,
+    "marketValue": 160.44,
+    "low": 37.46,
+    "avg7": 160.6,
+    "avg30": 353.9,
     "trendEUR": 149.89,
     "change7d": -0.5462,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7089,14 +7094,14 @@
    "cnId": 24210,
    "finish": "Foil",
    "cm": {
-    "marketValue": 30.77,
-    "low": 10.73,
-    "avg7": 38.77,
-    "avg30": 38.41,
+    "marketValue": 30.69,
+    "low": 10.7,
+    "avg7": 38.66,
+    "avg30": 38.31,
     "trendEUR": 28.67,
     "change7d": 0.0092,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -7105,14 +7110,14 @@
    "cnId": 24211,
    "finish": "Foil",
    "cm": {
-    "marketValue": 268.88,
-    "low": 25.76,
-    "avg7": 82.41,
-    "avg30": 173.14,
+    "marketValue": 268.16,
+    "low": 25.69,
+    "avg7": 82.19,
+    "avg30": 172.68,
     "trendEUR": 250.52,
     "change7d": -0.5241,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7134,12 +7139,12 @@
     "trendEUR": 0.22,
     "change7d": -0.1,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
     "na": {
-     "low": 0.33,
+     "low": 0.31,
      "cur": "USD",
      "n": 8
     }
@@ -7156,12 +7161,12 @@
     "trendEUR": 0.22,
     "change7d": -0.1,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
     "na": {
-     "low": 0.33,
+     "low": 0.31,
      "cur": "USD",
      "n": 8
     }
@@ -7171,14 +7176,14 @@
    "cnId": 23003,
    "finish": "Foil",
    "cm": {
-    "marketValue": 98.92,
-    "low": 33.25,
-    "avg7": 125.86,
-    "avg30": 99.59,
+    "marketValue": 98.65,
+    "low": 33.16,
+    "avg7": 125.52,
+    "avg30": 99.32,
     "trendEUR": 92.16,
     "change7d": 0.2637,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -7194,14 +7199,14 @@
    "cnId": 21910,
    "finish": "Foil",
    "cm": {
-    "marketValue": 22.96,
-    "low": 3.11,
-    "avg7": 24.42,
-    "avg30": 24.19,
+    "marketValue": 22.9,
+    "low": 3.1,
+    "avg7": 24.35,
+    "avg30": 24.13,
     "trendEUR": 21.39,
     "change7d": 0.0093,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7283,14 +7288,14 @@
    "cnId": 155862,
    "finish": null,
    "cm": {
-    "marketValue": 118.69,
-    "low": 85.86,
-    "avg7": 117.49,
-    "avg30": 113.0,
+    "marketValue": 118.36,
+    "low": 85.63,
+    "avg7": 117.18,
+    "avg30": 112.69,
     "trendEUR": 110.58,
     "change7d": 0.0398,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -7299,14 +7304,14 @@
    "cnId": 27255,
    "finish": "Foil",
    "cm": {
-    "marketValue": 14.97,
+    "marketValue": 14.93,
     "low": 1.07,
-    "avg7": 14.11,
-    "avg30": 14.21,
+    "avg7": 14.08,
+    "avg30": 14.17,
     "trendEUR": 13.95,
     "change7d": -0.0068,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7326,14 +7331,14 @@
    "cnId": 27281,
    "finish": "Foil",
    "cm": {
-    "marketValue": 18.14,
-    "low": 4.8,
-    "avg7": 19.64,
-    "avg30": 17.23,
+    "marketValue": 18.09,
+    "low": 4.78,
+    "avg7": 19.59,
+    "avg30": 17.18,
     "trendEUR": 16.9,
     "change7d": 0.1402,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7353,14 +7358,14 @@
    "cnId": 27286,
    "finish": "Foil",
    "cm": {
-    "marketValue": 100.12,
-    "low": 16.1,
-    "avg7": 105.59,
-    "avg30": 70.75,
+    "marketValue": 99.85,
+    "low": 16.06,
+    "avg7": 105.31,
+    "avg30": 70.56,
     "trendEUR": 93.28,
     "change7d": 0.4924,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -7369,14 +7374,14 @@
    "cnId": 22002,
    "finish": "Foil",
    "cm": {
-    "marketValue": 65.56,
-    "low": 10.63,
-    "avg7": 39.3,
-    "avg30": 55.36,
+    "marketValue": 65.38,
+    "low": 10.6,
+    "avg7": 39.2,
+    "avg30": 55.21,
     "trendEUR": 61.08,
     "change7d": -0.29,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7391,14 +7396,14 @@
    "cnId": 224134,
    "finish": null,
    "cm": {
-    "marketValue": 729.69,
+    "marketValue": 727.72,
     "low": null,
     "avg7": null,
     "avg30": null,
     "trendEUR": 679.86,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -7414,14 +7419,14 @@
    "cnId": 27193,
    "finish": "Foil",
    "cm": {
-    "marketValue": 54.55,
-    "low": 5.37,
-    "avg7": 66.47,
-    "avg30": 60.22,
+    "marketValue": 54.4,
+    "low": 5.35,
+    "avg7": 66.29,
+    "avg30": 60.06,
     "trendEUR": 50.82,
     "change7d": 0.1037,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7436,14 +7441,14 @@
    "cnId": 155545,
    "finish": null,
    "cm": {
-    "marketValue": 9.56,
-    "low": 3.39,
-    "avg7": 8.7,
-    "avg30": 7.63,
+    "marketValue": 9.54,
+    "low": 3.38,
+    "avg7": 8.68,
+    "avg30": 7.61,
     "trendEUR": 8.91,
     "change7d": 0.1406,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -7452,14 +7457,14 @@
    "cnId": 26868,
    "finish": "Foil",
    "cm": {
-    "marketValue": 159.51,
-    "low": 16.05,
-    "avg7": 88.16,
-    "avg30": 96.87,
+    "marketValue": 159.08,
+    "low": 16.0,
+    "avg7": 87.92,
+    "avg30": 96.6,
     "trendEUR": 148.62,
     "change7d": -0.0899,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -7468,14 +7473,14 @@
    "cnId": 26885,
    "finish": "Foil",
    "cm": {
-    "marketValue": 716.74,
-    "low": 128.8,
-    "avg7": 767.53,
-    "avg30": 941.14,
+    "marketValue": 714.8,
+    "low": 128.45,
+    "avg7": 765.45,
+    "avg30": 938.6,
     "trendEUR": 667.79,
     "change7d": -0.1845,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7495,14 +7500,14 @@
    "cnId": 26891,
    "finish": "Foil",
    "cm": {
-    "marketValue": 86.13,
-    "low": 16.1,
-    "avg7": 111.19,
-    "avg30": 93.85,
+    "marketValue": 85.9,
+    "low": 16.06,
+    "avg7": 110.89,
+    "avg30": 93.6,
     "trendEUR": 80.25,
     "change7d": 0.1848,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7522,14 +7527,14 @@
    "cnId": 223959,
    "finish": null,
    "cm": {
-    "marketValue": 142.41,
-    "low": 106.26,
+    "marketValue": 142.02,
+    "low": 105.97,
     "avg7": null,
     "avg30": null,
     "trendEUR": 132.68,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -7538,14 +7543,14 @@
    "cnId": 28076,
    "finish": "Foil",
    "cm": {
-    "marketValue": 5.23,
-    "low": 2.15,
-    "avg7": 5.24,
-    "avg30": 4.79,
+    "marketValue": 5.21,
+    "low": 2.14,
+    "avg7": 5.22,
+    "avg30": 4.77,
     "trendEUR": 4.87,
     "change7d": 0.0942,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7560,14 +7565,14 @@
    "cnId": 28075,
    "finish": "Foil",
    "cm": {
-    "marketValue": 2.63,
+    "marketValue": 2.62,
     "low": 0.54,
     "avg7": 2.68,
-    "avg30": 3.66,
+    "avg30": 3.65,
     "trendEUR": 2.45,
     "change7d": -0.2669,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7582,14 +7587,14 @@
    "cnId": 223956,
    "finish": null,
    "cm": {
-    "marketValue": 120.33,
-    "low": 300.52,
+    "marketValue": 120.0,
+    "low": 299.71,
     "avg7": null,
     "avg30": null,
     "trendEUR": 112.11,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -7612,14 +7617,14 @@
    "cnId": 158628,
    "finish": null,
    "cm": {
-    "marketValue": 268.36,
-    "low": 268.31,
-    "avg7": 309.45,
-    "avg30": 309.45,
+    "marketValue": 267.63,
+    "low": 267.59,
+    "avg7": 308.62,
+    "avg30": 308.62,
     "trendEUR": 250.03,
     "change7d": 0.0,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -7628,14 +7633,14 @@
    "cnId": 31309,
    "finish": "Foil",
    "cm": {
-    "marketValue": 6.78,
-    "low": 2.15,
-    "avg7": 6.7,
-    "avg30": 6.56,
+    "marketValue": 6.76,
+    "low": 2.14,
+    "avg7": 6.68,
+    "avg30": 6.54,
     "trendEUR": 6.32,
     "change7d": 0.0213,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7655,14 +7660,14 @@
    "cnId": 128517,
    "finish": "Foil",
    "cm": {
-    "marketValue": 29.89,
-    "low": 6.44,
-    "avg7": 28.0,
-    "avg30": 27.77,
+    "marketValue": 29.81,
+    "low": 6.42,
+    "avg7": 27.93,
+    "avg30": 27.69,
     "trendEUR": 27.85,
     "change7d": 0.0085,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7679,12 +7684,12 @@
    "cm": {
     "marketValue": 2.26,
     "low": 0.54,
-    "avg7": 2.61,
+    "avg7": 2.6,
     "avg30": 2.68,
     "trendEUR": 2.11,
     "change7d": -0.028,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7694,7 +7699,7 @@
      "n": 2
     },
     "na": {
-     "low": 3.01,
+     "low": 3.1,
      "cur": "USD",
      "n": 4
     }
@@ -7704,14 +7709,14 @@
    "cnId": 31291,
    "finish": "Foil",
    "cm": {
-    "marketValue": 14.65,
-    "low": 7.5,
-    "avg7": 15.34,
-    "avg30": 20.79,
+    "marketValue": 14.61,
+    "low": 7.48,
+    "avg7": 15.3,
+    "avg30": 20.73,
     "trendEUR": 13.65,
     "change7d": -0.2623,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7726,14 +7731,14 @@
    "cnId": 158080,
    "finish": "Foil",
    "cm": {
-    "marketValue": 49.83,
-    "low": 21.47,
-    "avg7": 47.16,
-    "avg30": 49.58,
+    "marketValue": 49.7,
+    "low": 21.41,
+    "avg7": 47.03,
+    "avg30": 49.44,
     "trendEUR": 46.43,
     "change7d": -0.0487,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7768,14 +7773,14 @@
    "cnId": 221899,
    "finish": null,
    "cm": {
-    "marketValue": 23.09,
-    "low": 21.46,
+    "marketValue": 23.02,
+    "low": 21.4,
     "avg7": null,
     "avg30": null,
     "trendEUR": 21.51,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -7784,14 +7789,14 @@
    "cnId": 158517,
    "finish": "Foil",
    "cm": {
-    "marketValue": 6.09,
+    "marketValue": 6.07,
     "low": 0.21,
-    "avg7": 5.36,
-    "avg30": 13.22,
+    "avg7": 5.34,
+    "avg30": 13.19,
     "trendEUR": 5.67,
     "change7d": -0.595,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -7800,14 +7805,14 @@
    "cnId": 159385,
    "finish": null,
    "cm": {
-    "marketValue": 39.86,
-    "low": 26.83,
-    "avg7": 34.52,
-    "avg30": 34.52,
+    "marketValue": 39.75,
+    "low": 26.76,
+    "avg7": 34.42,
+    "avg30": 34.42,
     "trendEUR": 37.14,
     "change7d": 0.0,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -7816,14 +7821,14 @@
    "cnId": 159465,
    "finish": null,
    "cm": {
-    "marketValue": 52.59,
-    "low": 37.57,
-    "avg7": 51.36,
-    "avg30": 50.08,
+    "marketValue": 52.45,
+    "low": 37.46,
+    "avg7": 51.22,
+    "avg30": 49.94,
     "trendEUR": 49,
     "change7d": 0.0255,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -7832,14 +7837,14 @@
    "cnId": 32066,
    "finish": "Foil",
    "cm": {
-    "marketValue": 2.01,
+    "marketValue": 2.0,
     "low": 0.27,
     "avg7": 2.09,
-    "avg30": 1.59,
+    "avg30": 1.58,
     "trendEUR": 1.87,
     "change7d": 0.3176,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7859,14 +7864,14 @@
    "cnId": 32067,
    "finish": "Foil",
    "cm": {
-    "marketValue": 7.59,
+    "marketValue": 7.57,
     "low": 2.68,
-    "avg7": 7.87,
-    "avg30": 7.43,
+    "avg7": 7.85,
+    "avg30": 7.41,
     "trendEUR": 7.07,
     "change7d": 0.0592,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7886,14 +7891,14 @@
    "cnId": 223035,
    "finish": null,
    "cm": {
-    "marketValue": 237.22,
-    "low": 1287.96,
+    "marketValue": 236.58,
+    "low": 1284.48,
     "avg7": null,
     "avg30": null,
     "trendEUR": 221.02,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -7902,14 +7907,14 @@
    "cnId": 156206,
    "finish": "Foil",
    "cm": {
-    "marketValue": 7.63,
-    "low": 6.98,
-    "avg7": 7.52,
-    "avg30": 7.59,
+    "marketValue": 7.61,
+    "low": 6.96,
+    "avg7": 7.5,
+    "avg30": 7.57,
     "trendEUR": 7.11,
     "change7d": -0.0085,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7929,14 +7934,14 @@
    "cnId": 156226,
    "finish": "Foil",
    "cm": {
-    "marketValue": 11.21,
-    "low": 8.91,
-    "avg7": 10.97,
-    "avg30": 12.11,
+    "marketValue": 11.17,
+    "low": 8.88,
+    "avg7": 10.94,
+    "avg30": 12.07,
     "trendEUR": 10.44,
     "change7d": -0.094,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -7956,14 +7961,14 @@
    "cnId": 157019,
    "finish": null,
    "cm": {
-    "marketValue": 25.88,
-    "low": 18.25,
-    "avg7": 20.17,
-    "avg30": 19.61,
+    "marketValue": 25.81,
+    "low": 18.2,
+    "avg7": 20.11,
+    "avg30": 19.56,
     "trendEUR": 24.11,
     "change7d": 0.0285,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -7979,7 +7984,7 @@
     "trendEUR": 0.02,
     "change7d": 0.0909,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -7995,7 +8000,7 @@
     "trendEUR": 0.14,
     "change7d": -0.4815,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8011,7 +8016,7 @@
     "trendEUR": 0.29,
     "change7d": 0.0,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8020,14 +8025,14 @@
    "cnId": 181895,
    "finish": "Foil",
    "cm": {
-    "marketValue": 1.6,
+    "marketValue": 1.59,
     "low": 0.42,
-    "avg7": 1.6,
-    "avg30": 1.6,
+    "avg7": 1.59,
+    "avg30": 1.59,
     "trendEUR": 1.49,
     "change7d": 0.0,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8057,7 +8062,7 @@
     "trendEUR": 0.08,
     "change7d": 1.0833,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8073,7 +8078,7 @@
     "trendEUR": 0.79,
     "change7d": 0.0,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8082,14 +8087,14 @@
    "cnId": 191589,
    "finish": "Foil",
    "cm": {
-    "marketValue": 15.43,
-    "low": 4.4,
-    "avg7": 16.57,
-    "avg30": 11.0,
+    "marketValue": 15.39,
+    "low": 4.39,
+    "avg7": 16.53,
+    "avg30": 10.97,
     "trendEUR": 14.38,
     "change7d": 0.5063,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8105,7 +8110,7 @@
     "trendEUR": 0.05,
     "change7d": -0.1667,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8121,7 +8126,7 @@
     "trendEUR": 0.94,
     "change7d": -0.5806,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8130,14 +8135,14 @@
    "cnId": 186851,
    "finish": "Foil",
    "cm": {
-    "marketValue": 111.39,
-    "low": 45.08,
-    "avg7": 112.48,
-    "avg30": 111.11,
+    "marketValue": 111.09,
+    "low": 44.96,
+    "avg7": 112.18,
+    "avg30": 110.81,
     "trendEUR": 103.78,
     "change7d": 0.0124,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8149,11 +8154,11 @@
     "marketValue": 0.88,
     "low": 0.16,
     "avg7": 0.71,
-    "avg30": 0.67,
+    "avg30": 0.66,
     "trendEUR": 0.82,
     "change7d": 0.0645,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8165,11 +8170,11 @@
     "marketValue": 1.17,
     "low": 0.32,
     "avg7": 1.33,
-    "avg30": 3.8,
+    "avg30": 3.79,
     "trendEUR": 1.09,
     "change7d": -0.6497,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8178,14 +8183,14 @@
    "cnId": 202828,
    "finish": null,
    "cm": {
-    "marketValue": 6.38,
-    "low": 3.76,
-    "avg7": 6.31,
-    "avg30": 8.14,
+    "marketValue": 6.36,
+    "low": 3.75,
+    "avg7": 6.29,
+    "avg30": 8.11,
     "trendEUR": 5.94,
     "change7d": -0.2243,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8194,14 +8199,14 @@
    "cnId": 202865,
    "finish": null,
    "cm": {
-    "marketValue": 22.03,
-    "low": 10.73,
-    "avg7": 20.97,
-    "avg30": 18.16,
+    "marketValue": 21.98,
+    "low": 10.7,
+    "avg7": 20.92,
+    "avg30": 18.11,
     "trendEUR": 20.53,
     "change7d": 0.1548,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8210,14 +8215,14 @@
    "cnId": 199060,
    "finish": null,
    "cm": {
-    "marketValue": 12.55,
-    "low": 5.37,
-    "avg7": 8.1,
-    "avg30": 10.51,
+    "marketValue": 12.51,
+    "low": 5.35,
+    "avg7": 8.08,
+    "avg30": 10.48,
     "trendEUR": 11.69,
     "change7d": -0.2288,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8226,14 +8231,14 @@
    "cnId": 199055,
    "finish": null,
    "cm": {
-    "marketValue": 2.77,
+    "marketValue": 2.76,
     "low": 1.61,
     "avg7": 2.67,
     "avg30": 2.25,
     "trendEUR": 2.58,
     "change7d": 0.1857,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8242,14 +8247,14 @@
    "cnId": 208659,
    "finish": null,
    "cm": {
-    "marketValue": 2.03,
+    "marketValue": 2.02,
     "low": 1.93,
-    "avg7": 2.03,
+    "avg7": 2.02,
     "avg30": 2.08,
     "trendEUR": 1.89,
     "change7d": -0.0258,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8258,14 +8263,14 @@
    "cnId": 208646,
    "finish": null,
    "cm": {
-    "marketValue": 12.35,
-    "low": 4.24,
-    "avg7": 10.74,
-    "avg30": 10.43,
+    "marketValue": 12.32,
+    "low": 4.23,
+    "avg7": 10.71,
+    "avg30": 10.4,
     "trendEUR": 11.51,
     "change7d": 0.0298,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8274,14 +8279,14 @@
    "cnId": 195637,
    "finish": null,
    "cm": {
-    "marketValue": 41.91,
-    "low": 13.94,
-    "avg7": 35.35,
-    "avg30": 38.39,
+    "marketValue": 41.8,
+    "low": 13.9,
+    "avg7": 35.26,
+    "avg30": 38.29,
     "trendEUR": 39.05,
     "change7d": -0.0791,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8297,7 +8302,7 @@
     "trendEUR": 0.14,
     "change7d": -0.2222,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8307,13 +8312,13 @@
    "finish": null,
    "cm": {
     "marketValue": 2.1,
-    "low": 0.97,
+    "low": 0.96,
     "avg7": 2.53,
     "avg30": 1.64,
     "trendEUR": 1.96,
     "change7d": 0.5425,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8322,14 +8327,14 @@
    "cnId": 195638,
    "finish": null,
    "cm": {
-    "marketValue": 69.5,
-    "low": 30.04,
-    "avg7": 60.21,
-    "avg30": 58.26,
+    "marketValue": 69.31,
+    "low": 29.96,
+    "avg7": 60.05,
+    "avg30": 58.1,
     "trendEUR": 64.75,
     "change7d": 0.0335,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8338,14 +8343,14 @@
    "cnId": 195640,
    "finish": null,
    "cm": {
-    "marketValue": 80.49,
-    "low": 53.66,
-    "avg7": 78.79,
-    "avg30": 49.65,
+    "marketValue": 80.27,
+    "low": 53.52,
+    "avg7": 78.58,
+    "avg30": 49.52,
     "trendEUR": 74.99,
     "change7d": 0.5869,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8356,12 +8361,12 @@
    "cm": {
     "marketValue": 1.38,
     "low": 0.54,
-    "avg7": 1.74,
+    "avg7": 1.73,
     "avg30": 1.23,
     "trendEUR": 1.29,
     "change7d": 0.4087,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8370,14 +8375,14 @@
    "cnId": 203543,
    "finish": "Foil",
    "cm": {
-    "marketValue": 4.13,
-    "low": 2.15,
-    "avg7": 3.81,
-    "avg30": 4.1,
+    "marketValue": 4.12,
+    "low": 2.14,
+    "avg7": 3.8,
+    "avg30": 4.09,
     "trendEUR": 3.85,
     "change7d": -0.0707,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8393,7 +8398,7 @@
     "trendEUR": 0.24,
     "change7d": -0.2258,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8402,14 +8407,14 @@
    "cnId": 203619,
    "finish": null,
    "cm": {
-    "marketValue": 1.88,
+    "marketValue": 1.87,
     "low": 0.7,
-    "avg7": 2.6,
+    "avg7": 2.59,
     "avg30": 2.09,
     "trendEUR": 1.75,
     "change7d": 0.241,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8418,14 +8423,14 @@
    "cnId": 188119,
    "finish": null,
    "cm": {
-    "marketValue": 8.66,
+    "marketValue": 8.64,
     "low": 0.21,
-    "avg7": 9.2,
-    "avg30": 7.41,
+    "avg7": 9.17,
+    "avg30": 7.39,
     "trendEUR": 8.07,
     "change7d": 0.242,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8434,14 +8439,14 @@
    "cnId": 188114,
    "finish": null,
    "cm": {
-    "marketValue": 86.38,
-    "low": 39.71,
-    "avg7": 84.4,
-    "avg30": 98.13,
+    "marketValue": 86.15,
+    "low": 39.6,
+    "avg7": 84.18,
+    "avg30": 97.87,
     "trendEUR": 80.48,
     "change7d": -0.1399,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8450,14 +8455,14 @@
    "cnId": 192996,
    "finish": "Foil",
    "cm": {
-    "marketValue": 90.89,
-    "low": 9.65,
-    "avg7": 76.81,
-    "avg30": 59.77,
+    "marketValue": 90.64,
+    "low": 9.62,
+    "avg7": 76.6,
+    "avg30": 59.61,
     "trendEUR": 84.68,
     "change7d": 0.285,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8466,14 +8471,14 @@
    "cnId": 193011,
    "finish": "Standard",
    "cm": {
-    "marketValue": 8.12,
+    "marketValue": 8.1,
     "low": 1.61,
-    "avg7": 9.5,
-    "avg30": 6.51,
+    "avg7": 9.47,
+    "avg30": 6.5,
     "trendEUR": 7.57,
     "change7d": 0.458,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8482,14 +8487,14 @@
    "cnId": 189828,
    "finish": "Standard",
    "cm": {
-    "marketValue": 3.71,
-    "low": 0.53,
-    "avg7": 4.06,
-    "avg30": 4.45,
+    "marketValue": 3.7,
+    "low": 0.52,
+    "avg7": 4.05,
+    "avg30": 4.44,
     "trendEUR": 3.46,
     "change7d": -0.0892,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8498,14 +8503,14 @@
    "cnId": 189844,
    "finish": null,
    "cm": {
-    "marketValue": 41.38,
-    "low": 10.2,
-    "avg7": 33.93,
-    "avg30": 29.39,
+    "marketValue": 41.26,
+    "low": 10.17,
+    "avg7": 33.84,
+    "avg30": 29.31,
     "trendEUR": 38.55,
     "change7d": 0.1545,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8514,14 +8519,14 @@
    "cnId": 208538,
    "finish": "Standard",
    "cm": {
-    "marketValue": 82.21,
-    "low": 21.47,
-    "avg7": 67.08,
-    "avg30": 36.81,
+    "marketValue": 81.99,
+    "low": 21.41,
+    "avg7": 66.9,
+    "avg30": 36.71,
     "trendEUR": 76.6,
     "change7d": 0.8222,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8537,7 +8542,7 @@
     "trendEUR": 0.36,
     "change7d": 0.08,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8548,12 +8553,12 @@
    "cm": {
     "marketValue": 0.06,
     "low": 0.02,
-    "avg7": 0.08,
+    "avg7": 0.07,
     "avg30": 0.06,
     "trendEUR": 0.06,
     "change7d": 0.1667,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8562,14 +8567,14 @@
    "cnId": 189047,
    "finish": null,
    "cm": {
-    "marketValue": 110.22,
-    "low": 26.78,
-    "avg7": 107.33,
-    "avg30": 74.62,
+    "marketValue": 109.92,
+    "low": 26.71,
+    "avg7": 107.04,
+    "avg30": 74.41,
     "trendEUR": 102.69,
     "change7d": 0.4384,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8578,14 +8583,14 @@
    "cnId": 189050,
    "finish": "Standard",
    "cm": {
-    "marketValue": 4.51,
+    "marketValue": 4.5,
     "low": 1.61,
-    "avg7": 5.11,
-    "avg30": 4.41,
+    "avg7": 5.1,
+    "avg30": 4.4,
     "trendEUR": 4.2,
     "change7d": 0.1582,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8608,14 +8613,14 @@
    "cnId": 206737,
    "finish": null,
    "cm": {
-    "marketValue": 33.33,
-    "low": 15.02,
-    "avg7": 31.2,
-    "avg30": 41.16,
+    "marketValue": 33.24,
+    "low": 14.97,
+    "avg7": 31.12,
+    "avg30": 41.05,
     "trendEUR": 31.05,
     "change7d": -0.242,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8624,14 +8629,14 @@
    "cnId": 206751,
    "finish": "Foil",
    "cm": {
-    "marketValue": 91.69,
-    "low": 32.2,
-    "avg7": 99.15,
-    "avg30": 102.34,
+    "marketValue": 91.44,
+    "low": 32.11,
+    "avg7": 98.88,
+    "avg30": 102.06,
     "trendEUR": 85.43,
     "change7d": -0.0311,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8647,7 +8652,7 @@
     "trendEUR": 0.71,
     "change7d": 0.1525,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8656,14 +8661,14 @@
    "cnId": 191201,
    "finish": null,
    "cm": {
-    "marketValue": 12.54,
-    "low": 4.83,
-    "avg7": 11.03,
-    "avg30": 6.13,
+    "marketValue": 12.5,
+    "low": 4.82,
+    "avg7": 11.0,
+    "avg30": 6.11,
     "trendEUR": 11.68,
     "change7d": 0.8004,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8672,14 +8677,14 @@
    "cnId": 191209,
    "finish": null,
    "cm": {
-    "marketValue": 9.92,
-    "low": 3.22,
-    "avg7": 11.54,
-    "avg30": 6.51,
+    "marketValue": 9.89,
+    "low": 3.21,
+    "avg7": 11.51,
+    "avg30": 6.5,
     "trendEUR": 9.24,
     "change7d": 0.771,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8688,14 +8693,14 @@
    "cnId": 195937,
    "finish": null,
    "cm": {
-    "marketValue": 4.55,
+    "marketValue": 4.54,
     "low": null,
     "avg7": 2.83,
     "avg30": 2.83,
     "trendEUR": 4.24,
     "change7d": 0.0,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8704,14 +8709,14 @@
    "cnId": 195932,
    "finish": null,
    "cm": {
-    "marketValue": 5.23,
+    "marketValue": 5.21,
     "low": null,
-    "avg7": 5.71,
-    "avg30": 5.71,
+    "avg7": 5.69,
+    "avg30": 5.69,
     "trendEUR": 4.87,
     "change7d": 0.0,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8720,14 +8725,14 @@
    "cnId": 208284,
    "finish": null,
    "cm": {
-    "marketValue": 2.17,
-    "low": 0.53,
-    "avg7": 2.14,
+    "marketValue": 2.16,
+    "low": 0.52,
+    "avg7": 2.13,
     "avg30": 1.91,
     "trendEUR": 2.02,
     "change7d": 0.118,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8736,14 +8741,14 @@
    "cnId": 208284,
    "finish": null,
    "cm": {
-    "marketValue": 2.17,
-    "low": 0.53,
-    "avg7": 2.14,
+    "marketValue": 2.16,
+    "low": 0.52,
+    "avg7": 2.13,
     "avg30": 1.91,
     "trendEUR": 2.02,
     "change7d": 0.118,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8752,14 +8757,14 @@
    "cnId": 208285,
    "finish": null,
    "cm": {
-    "marketValue": 108.06,
-    "low": 37.57,
-    "avg7": 114.05,
-    "avg30": 147.45,
+    "marketValue": 107.77,
+    "low": 37.46,
+    "avg7": 113.74,
+    "avg30": 147.05,
     "trendEUR": 100.68,
     "change7d": -0.2265,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8775,7 +8780,7 @@
     "trendEUR": 1.8,
     "change7d": 0.2419,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8784,14 +8789,14 @@
    "cnId": 205295,
    "finish": null,
    "cm": {
-    "marketValue": 63.6,
-    "low": 26.78,
-    "avg7": 51.24,
-    "avg30": 54.85,
+    "marketValue": 63.43,
+    "low": 26.71,
+    "avg7": 51.1,
+    "avg30": 54.7,
     "trendEUR": 59.26,
     "change7d": -0.0658,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8800,14 +8805,14 @@
    "cnId": 205279,
    "finish": "Foil",
    "cm": {
-    "marketValue": 41.63,
-    "low": 8.34,
-    "avg7": 37.71,
-    "avg30": 21.41,
+    "marketValue": 41.52,
+    "low": 8.32,
+    "avg7": 37.6,
+    "avg30": 21.35,
     "trendEUR": 38.79,
     "change7d": 0.7609,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8816,14 +8821,14 @@
    "cnId": 193282,
    "finish": null,
    "cm": {
-    "marketValue": 4.31,
-    "low": 4.24,
-    "avg7": 5.28,
-    "avg30": 3.49,
+    "marketValue": 4.3,
+    "low": 4.23,
+    "avg7": 5.27,
+    "avg30": 3.48,
     "trendEUR": 4.02,
     "change7d": 0.5138,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8832,14 +8837,14 @@
    "cnId": 193281,
    "finish": null,
    "cm": {
-    "marketValue": 17.52,
-    "low": 6.43,
-    "avg7": 16.41,
-    "avg30": 11.54,
+    "marketValue": 17.47,
+    "low": 6.41,
+    "avg7": 16.37,
+    "avg30": 11.51,
     "trendEUR": 16.32,
     "change7d": 0.4223,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8851,11 +8856,11 @@
     "marketValue": 2.68,
     "low": 0.32,
     "avg7": 1.96,
-    "avg30": 3.16,
+    "avg30": 3.15,
     "trendEUR": 2.5,
     "change7d": -0.3776,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8867,11 +8872,11 @@
     "marketValue": 2.68,
     "low": 0.32,
     "avg7": 1.96,
-    "avg30": 3.16,
+    "avg30": 3.15,
     "trendEUR": 2.5,
     "change7d": -0.3776,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8880,14 +8885,14 @@
    "cnId": 197594,
    "finish": null,
    "cm": {
-    "marketValue": 47.31,
-    "low": 5.37,
-    "avg7": 42.41,
-    "avg30": 29.74,
+    "marketValue": 47.18,
+    "low": 5.35,
+    "avg7": 42.29,
+    "avg30": 29.66,
     "trendEUR": 44.08,
     "change7d": 0.4258,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8896,14 +8901,14 @@
    "cnId": 197612,
    "finish": "Standard",
    "cm": {
-    "marketValue": 2.16,
+    "marketValue": 2.15,
     "low": 0.16,
     "avg7": 2.54,
     "avg30": 0.88,
     "trendEUR": 2.01,
     "change7d": 1.8902,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8919,14 +8924,14 @@
    "cnId": 188858,
    "finish": null,
    "cm": {
-    "marketValue": 11.38,
+    "marketValue": 11.35,
     "low": 2.09,
-    "avg7": 8.5,
-    "avg30": 7.84,
+    "avg7": 8.48,
+    "avg30": 7.81,
     "trendEUR": 10.6,
     "change7d": 0.0849,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8935,14 +8940,14 @@
    "cnId": 188858,
    "finish": null,
    "cm": {
-    "marketValue": 11.38,
+    "marketValue": 11.35,
     "low": 2.09,
-    "avg7": 8.5,
-    "avg30": 7.84,
+    "avg7": 8.48,
+    "avg30": 7.81,
     "trendEUR": 10.6,
     "change7d": 0.0849,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8951,14 +8956,14 @@
    "cnId": 188876,
    "finish": null,
    "cm": {
-    "marketValue": 17.96,
-    "low": 5.31,
-    "avg7": 18.22,
-    "avg30": 14.39,
+    "marketValue": 17.91,
+    "low": 5.3,
+    "avg7": 18.18,
+    "avg30": 14.35,
     "trendEUR": 16.73,
     "change7d": 0.2662,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8967,14 +8972,14 @@
    "cnId": 188876,
    "finish": null,
    "cm": {
-    "marketValue": 17.96,
-    "low": 5.31,
-    "avg7": 18.22,
-    "avg30": 14.39,
+    "marketValue": 17.91,
+    "low": 5.3,
+    "avg7": 18.18,
+    "avg30": 14.35,
     "trendEUR": 16.73,
     "change7d": 0.2662,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8983,14 +8988,14 @@
    "cnId": 183207,
    "finish": null,
    "cm": {
-    "marketValue": 5.16,
+    "marketValue": 5.15,
     "low": 1.02,
-    "avg7": 4.66,
-    "avg30": 3.05,
+    "avg7": 4.65,
+    "avg30": 3.04,
     "trendEUR": 4.81,
     "change7d": 0.5282,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -8999,14 +9004,14 @@
    "cnId": 183192,
    "finish": null,
    "cm": {
-    "marketValue": 59.7,
-    "low": 12.34,
-    "avg7": 62.85,
-    "avg30": 57.5,
+    "marketValue": 59.54,
+    "low": 12.31,
+    "avg7": 62.68,
+    "avg30": 57.34,
     "trendEUR": 55.62,
     "change7d": 0.0931,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9015,14 +9020,14 @@
    "cnId": 188427,
    "finish": null,
    "cm": {
-    "marketValue": 16.89,
-    "low": 10.72,
-    "avg7": 17.61,
-    "avg30": 10.59,
+    "marketValue": 16.85,
+    "low": 10.69,
+    "avg7": 17.57,
+    "avg30": 10.56,
     "trendEUR": 15.74,
     "change7d": 0.6626,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9031,14 +9036,14 @@
    "cnId": 188769,
    "finish": null,
    "cm": {
-    "marketValue": 7.53,
-    "low": 5.88,
-    "avg7": 14.36,
-    "avg30": 16.1,
+    "marketValue": 7.51,
+    "low": 5.87,
+    "avg7": 14.32,
+    "avg30": 16.06,
     "trendEUR": 7.02,
     "change7d": -0.108,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9047,14 +9052,14 @@
    "cnId": 190443,
    "finish": null,
    "cm": {
-    "marketValue": 16.68,
-    "low": 4.29,
-    "avg7": 16.26,
-    "avg30": 10.6,
+    "marketValue": 16.63,
+    "low": 4.28,
+    "avg7": 16.22,
+    "avg30": 10.58,
     "trendEUR": 15.54,
     "change7d": 0.5334,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9063,14 +9068,14 @@
    "cnId": 190438,
    "finish": "Standard",
    "cm": {
-    "marketValue": 23.46,
-    "low": 9.66,
-    "avg7": 20.61,
-    "avg30": 29.6,
+    "marketValue": 23.4,
+    "low": 9.63,
+    "avg7": 20.55,
+    "avg30": 29.52,
     "trendEUR": 21.86,
     "change7d": -0.3038,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9079,14 +9084,14 @@
    "cnId": 188359,
    "finish": null,
    "cm": {
-    "marketValue": 6.84,
+    "marketValue": 6.82,
     "low": 1.07,
-    "avg7": 6.82,
-    "avg30": 4.81,
+    "avg7": 6.8,
+    "avg30": 4.8,
     "trendEUR": 6.37,
     "change7d": 0.4174,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9095,14 +9100,14 @@
    "cnId": 188359,
    "finish": null,
    "cm": {
-    "marketValue": 6.84,
+    "marketValue": 6.82,
     "low": 1.07,
-    "avg7": 6.82,
-    "avg30": 4.81,
+    "avg7": 6.8,
+    "avg30": 4.8,
     "trendEUR": 6.37,
     "change7d": 0.4174,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9111,14 +9116,14 @@
    "cnId": 193207,
    "finish": null,
    "cm": {
-    "marketValue": 5.4,
+    "marketValue": 5.38,
     "low": 0.8,
-    "avg7": 6.18,
-    "avg30": 3.48,
+    "avg7": 6.17,
+    "avg30": 3.47,
     "trendEUR": 5.03,
     "change7d": 0.7778,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9127,14 +9132,14 @@
    "cnId": 198621,
    "finish": null,
    "cm": {
-    "marketValue": 2.34,
+    "marketValue": 2.33,
     "low": 0.43,
     "avg7": 2.85,
-    "avg30": 2.47,
+    "avg30": 2.46,
     "trendEUR": 2.18,
     "change7d": 0.1565,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9143,14 +9148,14 @@
    "cnId": 198621,
    "finish": null,
    "cm": {
-    "marketValue": 2.34,
+    "marketValue": 2.33,
     "low": 0.43,
     "avg7": 2.85,
-    "avg30": 2.47,
+    "avg30": 2.46,
     "trendEUR": 2.18,
     "change7d": 0.1565,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9166,7 +9171,7 @@
     "trendEUR": 0.04,
     "change7d": 0.3333,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9182,7 +9187,7 @@
     "trendEUR": 0.29,
     "change7d": 0.1875,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9198,7 +9203,7 @@
     "trendEUR": 0.14,
     "change7d": -0.0588,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9225,7 +9230,7 @@
     "trendEUR": 0.14,
     "change7d": -0.0588,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9245,14 +9250,14 @@
    "cnId": 184588,
    "finish": null,
    "cm": {
-    "marketValue": 340.56,
-    "low": 182.46,
-    "avg7": 360.93,
-    "avg30": 332.32,
+    "marketValue": 339.64,
+    "low": 181.97,
+    "avg7": 359.95,
+    "avg30": 331.42,
     "trendEUR": 317.3,
     "change7d": 0.0861,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9281,14 +9286,14 @@
    "cnId": 179390,
    "finish": null,
    "cm": {
-    "marketValue": 9.65,
-    "low": 7.51,
-    "avg7": 4.36,
-    "avg30": 4.36,
+    "marketValue": 9.62,
+    "low": 7.49,
+    "avg7": 4.35,
+    "avg30": 4.35,
     "trendEUR": 8.99,
     "change7d": 0.0,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9297,14 +9302,14 @@
    "cnId": 255612,
    "finish": "Foil",
    "cm": {
-    "marketValue": 82.53,
-    "low": 62.99,
-    "avg7": 81.37,
-    "avg30": 78.99,
+    "marketValue": 82.3,
+    "low": 62.82,
+    "avg7": 81.15,
+    "avg30": 78.78,
     "trendEUR": 76.89,
     "change7d": 0.03,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9319,14 +9324,14 @@
    "cnId": 259873,
    "finish": "Foil",
    "cm": {
-    "marketValue": 44.61,
-    "low": 39.71,
-    "avg7": 45.15,
-    "avg30": 47.05,
+    "marketValue": 44.49,
+    "low": 39.6,
+    "avg7": 45.03,
+    "avg30": 46.93,
     "trendEUR": 41.56,
     "change7d": -0.0404,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9335,14 +9340,14 @@
    "cnId": 18123,
    "finish": "Standard",
    "cm": {
-    "marketValue": 97.2,
-    "low": 4.83,
-    "avg7": 144.17,
-    "avg30": 42.06,
+    "marketValue": 96.94,
+    "low": 4.82,
+    "avg7": 143.78,
+    "avg30": 41.95,
     "trendEUR": 90.56,
     "change7d": 2.4274,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9357,14 +9362,14 @@
    "cnId": 18123,
    "finish": "Standard",
    "cm": {
-    "marketValue": 97.2,
-    "low": 4.83,
-    "avg7": 144.17,
-    "avg30": 42.06,
+    "marketValue": 96.94,
+    "low": 4.82,
+    "avg7": 143.78,
+    "avg30": 41.95,
     "trendEUR": 90.56,
     "change7d": 2.4274,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9379,14 +9384,14 @@
    "cnId": 154725,
    "finish": "Standard",
    "cm": {
-    "marketValue": 1.41,
+    "marketValue": 1.4,
     "low": 0.02,
     "avg7": 1.37,
     "avg30": 1.02,
     "trendEUR": 1.31,
     "change7d": 0.3474,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9401,14 +9406,14 @@
    "cnId": 24392,
    "finish": "Reverse Holo",
    "cm": {
-    "marketValue": 61.61,
-    "low": 18.78,
-    "avg7": 48.67,
-    "avg30": 91.12,
+    "marketValue": 61.44,
+    "low": 18.73,
+    "avg7": 48.54,
+    "avg30": 90.88,
     "trendEUR": 57.4,
     "change7d": -0.4658,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9417,14 +9422,14 @@
    "cnId": 24392,
    "finish": "Reverse Holo",
    "cm": {
-    "marketValue": 61.61,
-    "low": 18.78,
-    "avg7": 48.67,
-    "avg30": 91.12,
+    "marketValue": 61.44,
+    "low": 18.73,
+    "avg7": 48.54,
+    "avg30": 90.88,
     "trendEUR": 57.4,
     "change7d": -0.4658,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9433,14 +9438,14 @@
    "cnId": 22925,
    "finish": null,
    "cm": {
-    "marketValue": 303.69,
-    "low": 80.5,
-    "avg7": 181.38,
-    "avg30": 222.6,
+    "marketValue": 302.87,
+    "low": 80.28,
+    "avg7": 180.89,
+    "avg30": 222.0,
     "trendEUR": 282.95,
     "change7d": -0.1852,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9449,14 +9454,14 @@
    "cnId": 24684,
    "finish": "Standard",
    "cm": {
-    "marketValue": 13.23,
+    "marketValue": 13.2,
     "low": 0.14,
-    "avg7": 9.55,
-    "avg30": 8.4,
+    "avg7": 9.53,
+    "avg30": 8.38,
     "trendEUR": 12.33,
     "change7d": 0.1367,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9465,14 +9470,14 @@
    "cnId": 155532,
    "finish": "Foil",
    "cm": {
-    "marketValue": 18.75,
+    "marketValue": 18.7,
     "low": 0.21,
-    "avg7": 16.27,
-    "avg30": 14.07,
+    "avg7": 16.23,
+    "avg30": 14.03,
     "trendEUR": 17.47,
     "change7d": 0.1564,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9481,14 +9486,14 @@
    "cnId": 157273,
    "finish": "Foil",
    "cm": {
-    "marketValue": 101.09,
-    "low": 16.09,
-    "avg7": 78.1,
-    "avg30": 108.9,
+    "marketValue": 100.82,
+    "low": 16.05,
+    "avg7": 77.89,
+    "avg30": 108.6,
     "trendEUR": 94.19,
     "change7d": -0.2828,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9503,14 +9508,14 @@
    "cnId": 157273,
    "finish": "Foil",
    "cm": {
-    "marketValue": 101.09,
-    "low": 16.09,
-    "avg7": 78.1,
-    "avg30": 108.9,
+    "marketValue": 100.82,
+    "low": 16.05,
+    "avg7": 77.89,
+    "avg30": 108.6,
     "trendEUR": 94.19,
     "change7d": -0.2828,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9525,14 +9530,14 @@
    "cnId": 157291,
    "finish": null,
    "cm": {
-    "marketValue": 2009.48,
-    "low": 955.24,
-    "avg7": 2763.62,
-    "avg30": 2005.58,
+    "marketValue": 2004.05,
+    "low": 952.66,
+    "avg7": 2756.15,
+    "avg30": 2000.16,
     "trendEUR": 1872.24,
     "change7d": 0.378,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9541,14 +9546,14 @@
    "cnId": 22804,
    "finish": "Standard",
    "cm": {
-    "marketValue": 12.86,
+    "marketValue": 12.82,
     "low": 0.21,
-    "avg7": 16.29,
-    "avg30": 7.38,
+    "avg7": 16.25,
+    "avg30": 7.36,
     "trendEUR": 11.98,
     "change7d": 1.2064,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9557,14 +9562,14 @@
    "cnId": 22804,
    "finish": "Standard",
    "cm": {
-    "marketValue": 12.86,
+    "marketValue": 12.82,
     "low": 0.21,
-    "avg7": 16.29,
-    "avg30": 7.38,
+    "avg7": 16.25,
+    "avg30": 7.36,
     "trendEUR": 11.98,
     "change7d": 1.2064,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9575,12 +9580,12 @@
    "cm": {
     "marketValue": 1.96,
     "low": 0.11,
-    "avg7": 2.64,
+    "avg7": 2.63,
     "avg30": 2.22,
     "trendEUR": 1.83,
     "change7d": 0.1884,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9589,14 +9594,14 @@
    "cnId": 156224,
    "finish": null,
    "cm": {
-    "marketValue": 4.83,
+    "marketValue": 4.82,
     "low": 0.48,
-    "avg7": 2.51,
-    "avg30": 3.27,
+    "avg7": 2.5,
+    "avg30": 3.26,
     "trendEUR": 4.5,
     "change7d": -0.2328,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -9608,11 +9613,11 @@
     "marketValue": 0.77,
     "low": 0.05,
     "avg7": 1.01,
-    "avg30": 0.52,
+    "avg30": 0.51,
     "trendEUR": 0.72,
     "change7d": 0.9583,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9627,14 +9632,14 @@
    "cnId": 155806,
    "finish": "Standard",
    "cm": {
-    "marketValue": 1.73,
+    "marketValue": 1.72,
     "low": 0.02,
-    "avg7": 1.7,
+    "avg7": 1.69,
     "avg30": 1.04,
     "trendEUR": 1.61,
     "change7d": 0.6289,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9651,12 +9656,12 @@
    "cm": {
     "marketValue": 1.92,
     "low": 0.7,
-    "avg7": 1.89,
+    "avg7": 1.88,
     "avg30": 1.91,
     "trendEUR": 1.79,
     "change7d": -0.0112,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9668,7 +9673,7 @@
     "na": {
      "low": 1.13,
      "cur": "USD",
-     "n": 28
+     "n": 27
     }
    }
   },
@@ -9678,12 +9683,12 @@
    "cm": {
     "marketValue": 2.22,
     "low": 1.06,
-    "avg7": 2.34,
-    "avg30": 2.36,
+    "avg7": 2.33,
+    "avg30": 2.35,
     "trendEUR": 2.07,
     "change7d": -0.0091,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9695,7 +9700,7 @@
     "na": {
      "low": 2.25,
      "cur": "USD",
-     "n": 14
+     "n": 13
     }
    }
   },
@@ -9710,7 +9715,7 @@
     "trendEUR": 0.51,
     "change7d": -0.12,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9737,7 +9742,7 @@
     "trendEUR": 0.05,
     "change7d": 0.0,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9757,14 +9762,14 @@
    "cnId": 212346,
    "finish": "Foil",
    "cm": {
-    "marketValue": 0.08,
+    "marketValue": 0.07,
     "low": 0.02,
     "avg7": 0.05,
     "avg30": 0.06,
     "trendEUR": 0.07,
     "change7d": -0.1667,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9791,7 +9796,7 @@
     "trendEUR": 0.11,
     "change7d": 0.0,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9818,7 +9823,7 @@
     "trendEUR": 0.09,
     "change7d": 0.25,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9840,12 +9845,12 @@
    "cm": {
     "marketValue": 2.55,
     "low": 0.74,
-    "avg7": 2.62,
-    "avg30": 2.57,
+    "avg7": 2.61,
+    "avg30": 2.56,
     "trendEUR": 2.38,
     "change7d": 0.0209,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9855,7 +9860,7 @@
      "n": 1
     },
     "na": {
-     "low": 1.22,
+     "low": 1.12,
      "cur": "USD",
      "n": 16
     }
@@ -9865,14 +9870,14 @@
    "cnId": 212365,
    "finish": "Foil",
    "cm": {
-    "marketValue": 5.08,
-    "low": 3.21,
-    "avg7": 5.14,
-    "avg30": 5.18,
+    "marketValue": 5.06,
+    "low": 3.2,
+    "avg7": 5.13,
+    "avg30": 5.17,
     "trendEUR": 4.73,
     "change7d": -0.0083,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9887,14 +9892,14 @@
    "cnId": 212322,
    "finish": "Foil",
    "cm": {
-    "marketValue": 4.68,
-    "low": 2.13,
-    "avg7": 4.81,
-    "avg30": 4.94,
+    "marketValue": 4.67,
+    "low": 2.12,
+    "avg7": 4.8,
+    "avg30": 4.92,
     "trendEUR": 4.36,
     "change7d": -0.0261,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9914,14 +9919,14 @@
    "cnId": 212347,
    "finish": "Foil",
    "cm": {
-    "marketValue": 2.34,
+    "marketValue": 2.33,
     "low": 1.07,
-    "avg7": 2.35,
+    "avg7": 2.34,
     "avg30": 2.53,
     "trendEUR": 2.18,
     "change7d": -0.072,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9931,7 +9936,7 @@
      "n": 1
     },
     "na": {
-     "low": 1.19,
+     "low": 1.22,
      "cur": "USD",
      "n": 23
     }
@@ -9948,7 +9953,7 @@
     "trendEUR": 1.41,
     "change7d": -0.0145,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -9958,7 +9963,7 @@
      "n": 3
     },
     "na": {
-     "low": 1,
+     "low": 1.03,
      "cur": "USD",
      "n": 22
     }
@@ -9968,19 +9973,19 @@
    "cnId": 212385,
    "finish": "Foil",
    "cm": {
-    "marketValue": 3.01,
+    "marketValue": 3.0,
     "low": 1.49,
-    "avg7": 2.88,
-    "avg30": 2.9,
+    "avg7": 2.87,
+    "avg30": 2.89,
     "trendEUR": 2.8,
     "change7d": -0.0074,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
     "na": {
-     "low": 2.03,
+     "low": 2.05,
      "cur": "USD",
      "n": 11
     }
@@ -9990,14 +9995,14 @@
    "cnId": 212340,
    "finish": "Foil",
    "cm": {
-    "marketValue": 3.17,
+    "marketValue": 3.16,
     "low": 1.07,
     "avg7": 3.14,
-    "avg30": 3.06,
+    "avg30": 3.05,
     "trendEUR": 2.95,
     "change7d": 0.0281,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -10019,7 +10024,7 @@
     "trendEUR": 1.93,
     "change7d": 0.0,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -10029,7 +10034,7 @@
      "n": 3
     },
     "na": {
-     "low": 1.24,
+     "low": 1.27,
      "cur": "USD",
      "n": 10
     }
@@ -10039,14 +10044,14 @@
    "cnId": 225207,
    "finish": null,
    "cm": {
-    "marketValue": 95.82,
-    "low": 65.46,
+    "marketValue": 95.57,
+    "low": 65.28,
     "avg7": null,
     "avg30": null,
     "trendEUR": 89.28,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -10055,14 +10060,14 @@
    "cnId": 224999,
    "finish": null,
    "cm": {
-    "marketValue": 111.95,
-    "low": 69.76,
+    "marketValue": 111.64,
+    "low": 69.58,
     "avg7": null,
     "avg30": null,
     "trendEUR": 104.3,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -10071,14 +10076,14 @@
    "cnId": 225125,
    "finish": null,
    "cm": {
-    "marketValue": 73.76,
-    "low": 53.66,
+    "marketValue": 73.56,
+    "low": 53.52,
     "avg7": null,
     "avg30": null,
     "trendEUR": 68.72,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -10087,14 +10092,14 @@
    "cnId": 225174,
    "finish": null,
    "cm": {
-    "marketValue": 92.05,
-    "low": 67.61,
+    "marketValue": 91.8,
+    "low": 67.42,
     "avg7": null,
     "avg30": null,
     "trendEUR": 85.76,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -10103,14 +10108,14 @@
    "cnId": 223353,
    "finish": null,
    "cm": {
-    "marketValue": 509.15,
-    "low": 394.97,
+    "marketValue": 507.78,
+    "low": 393.91,
     "avg7": null,
     "avg30": null,
     "trendEUR": 474.38,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -10119,14 +10124,14 @@
    "cnId": 225177,
    "finish": null,
    "cm": {
-    "marketValue": 67.52,
-    "low": 52.06,
+    "marketValue": 67.34,
+    "low": 51.91,
     "avg7": null,
     "avg30": null,
     "trendEUR": 62.91,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -10135,14 +10140,14 @@
    "cnId": 225006,
    "finish": null,
    "cm": {
-    "marketValue": 112.99,
-    "low": 64.39,
+    "marketValue": 112.68,
+    "low": 64.21,
     "avg7": null,
     "avg30": null,
     "trendEUR": 105.27,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -10151,14 +10156,14 @@
    "cnId": 225148,
    "finish": "Standard",
    "cm": {
-    "marketValue": 76.61,
-    "low": 53.66,
+    "marketValue": 76.41,
+    "low": 53.52,
     "avg7": null,
     "avg30": null,
     "trendEUR": 71.38,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -10174,7 +10179,7 @@
     "trendEUR": 0.72,
     "change7d": 0.1061,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -10194,14 +10199,14 @@
    "cnId": 251566,
    "finish": "Standard",
    "cm": {
-    "marketValue": 197.46,
-    "low": 158.84,
+    "marketValue": 196.92,
+    "low": 158.41,
     "avg7": null,
     "avg30": null,
     "trendEUR": 183.97,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -10216,21 +10221,21 @@
    "cnId": 255535,
    "finish": "Foil",
    "cm": {
-    "marketValue": 29.31,
-    "low": 19.32,
-    "avg7": 30.28,
-    "avg30": 29.46,
+    "marketValue": 29.23,
+    "low": 19.27,
+    "avg7": 30.2,
+    "avg30": 29.38,
     "trendEUR": 27.31,
     "change7d": 0.0277,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
     "na": {
      "low": 24.68,
      "cur": "USD",
-     "n": 10
+     "n": 11
     }
    }
   },
@@ -10238,21 +10243,21 @@
    "cnId": 255497,
    "finish": "Foil",
    "cm": {
-    "marketValue": 32.95,
-    "low": 17.17,
-    "avg7": 32.57,
-    "avg30": 30.84,
+    "marketValue": 32.86,
+    "low": 17.13,
+    "avg7": 32.49,
+    "avg30": 30.75,
     "trendEUR": 30.7,
     "change7d": 0.0564,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
     "na": {
      "low": 28.66,
      "cur": "USD",
-     "n": 7
+     "n": 8
     }
    }
   },
@@ -10260,14 +10265,14 @@
    "cnId": 251592,
    "finish": "Standard",
    "cm": {
-    "marketValue": 327.62,
-    "low": 289.79,
+    "marketValue": 326.74,
+    "low": 289.01,
     "avg7": null,
     "avg30": null,
     "trendEUR": 305.25,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -10282,14 +10287,14 @@
    "cnId": 251593,
    "finish": "Standard",
    "cm": {
-    "marketValue": 347.28,
-    "low": 41.86,
+    "marketValue": 346.34,
+    "low": 41.75,
     "avg7": null,
     "avg30": null,
     "trendEUR": 323.56,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -10331,14 +10336,14 @@
    "cnId": 26207,
    "finish": "Foil",
    "cm": {
-    "marketValue": 17.24,
-    "low": 8.54,
-    "avg7": 16.05,
-    "avg30": 15.34,
+    "marketValue": 17.19,
+    "low": 8.52,
+    "avg7": 16.0,
+    "avg30": 15.3,
     "trendEUR": 16.06,
     "change7d": 0.0462,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -10358,14 +10363,14 @@
    "cnId": 224144,
    "finish": "Standard",
    "cm": {
-    "marketValue": 192.93,
-    "low": 143.82,
+    "marketValue": 192.4,
+    "low": 143.43,
     "avg7": null,
     "avg30": null,
     "trendEUR": 179.75,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -10385,21 +10390,21 @@
    "cnId": 255535,
    "finish": "Foil",
    "cm": {
-    "marketValue": 29.31,
-    "low": 19.32,
-    "avg7": 30.28,
-    "avg30": 29.46,
+    "marketValue": 29.23,
+    "low": 19.27,
+    "avg7": 30.2,
+    "avg30": 29.38,
     "trendEUR": 27.31,
     "change7d": 0.0277,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
     "na": {
      "low": 24.68,
      "cur": "USD",
-     "n": 10
+     "n": 11
     }
    }
   },
@@ -10407,21 +10412,21 @@
    "cnId": 255497,
    "finish": "Foil",
    "cm": {
-    "marketValue": 32.95,
-    "low": 17.17,
-    "avg7": 32.57,
-    "avg30": 30.84,
+    "marketValue": 32.86,
+    "low": 17.13,
+    "avg7": 32.49,
+    "avg30": 30.75,
     "trendEUR": 30.7,
     "change7d": 0.0564,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
     "na": {
      "low": 28.66,
      "cur": "USD",
-     "n": 7
+     "n": 8
     }
    }
   },
@@ -10429,14 +10434,14 @@
    "cnId": 223011,
    "finish": null,
    "cm": {
-    "marketValue": 290.09,
-    "low": 236.13,
+    "marketValue": 289.31,
+    "low": 235.49,
     "avg7": null,
     "avg30": null,
     "trendEUR": 270.28,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -10445,14 +10450,14 @@
    "cnId": 362501,
    "finish": "Standard",
    "cm": {
-    "marketValue": 35.86,
-    "low": 30.05,
+    "marketValue": 35.76,
+    "low": 29.97,
     "avg7": null,
     "avg30": null,
     "trendEUR": 33.41,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -10479,14 +10484,14 @@
    "cnId": 223149,
    "finish": null,
    "cm": {
-    "marketValue": 263.37,
-    "low": 343.46,
+    "marketValue": 262.65,
+    "low": 342.53,
     "avg7": null,
     "avg30": null,
     "trendEUR": 245.38,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
@@ -10495,14 +10500,14 @@
    "cnId": 251590,
    "finish": "Standard",
    "cm": {
-    "marketValue": 29.64,
-    "low": 23.61,
+    "marketValue": 29.56,
+    "low": 23.55,
     "avg7": null,
     "avg30": null,
     "trendEUR": 27.62,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
@@ -10517,19 +10522,19 @@
    "cnId": 251572,
    "finish": "Standard",
    "cm": {
-    "marketValue": 20.64,
-    "low": 21.47,
+    "marketValue": 20.58,
+    "low": 21.41,
     "avg7": null,
     "avg30": null,
     "trendEUR": 19.23,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {
     "na": {
-     "low": 20.64,
+     "low": 22.96,
      "cur": "USD",
      "n": 6
     }
@@ -10539,14 +10544,14 @@
    "cnId": 224967,
    "finish": "Standard",
    "cm": {
-    "marketValue": 61.96,
-    "low": 43.25,
+    "marketValue": 61.79,
+    "low": 43.14,
     "avg7": null,
     "avg30": null,
     "trendEUR": 57.73,
     "change7d": null,
     "src": "Cardmarket price guide",
-    "fx": 1.0733
+    "fx": 1.0704
    },
    "tcg": {},
    "cnx": {}
