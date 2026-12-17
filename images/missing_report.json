@@ -1,4 +1,9 @@
 {
- "idsChecked": 966,
- "missing": []
+ "idsChecked": 967,
+ "missing": [
+  {
+   "id": "rp-702507",
+   "reason": "no source configured in ledger_image_map.json"
+  }
+ ]
 }
