@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T22:45Z",
- "date": "2026-12-17",
+ "generated": "2026-12-17T19:56Z",
+ "date": "2026-12-18",
  "source": "tcgcsv.com (TCGplayer market prices); MSRPs from data/msrp_kinds.json; headlines from restock_news.json",
  "method": "Worth at MSRP = the lower of the presale price and what the same product from earlier sets of the same type sells for now. LINE UP = 1.5x MSRP or more and $15+ a unit. ONLY IF EASY = 1.2x. English sets only.",
  "msrpChecked": "2026-12-03",
@@ -18,7 +18,7 @@
    "groupId": 24955,
    "type": "main",
    "date": "2027-02-06",
-   "daysOut": 51,
+   "daysOut": 50,
    "reprintNews": null,
    "products": [
     {
@@ -41,7 +41,7 @@
      "gainAtMsrp": 52.79,
      "verdict": "LINE UP",
      "date": "2027-02-06",
-     "daysOut": 51,
+     "daysOut": 50,
      "presalePeak": 395.0,
      "sincePeak": -0.162,
      "url": "https://www.tcgplayer.com/product/735049"
@@ -66,7 +66,7 @@
      "gainAtMsrp": 23.0,
      "verdict": "ONLY IF EASY",
      "date": "2027-02-06",
-     "daysOut": 51,
+     "daysOut": 50,
      "presalePeak": 163.42,
      "sincePeak": -0.515,
      "url": "https://www.tcgplayer.com/product/735050"
@@ -91,7 +91,7 @@
      "gainAtMsrp": 11.87,
      "verdict": "ONLY IF EASY",
      "date": "2027-02-06",
-     "daysOut": 51,
+     "daysOut": 50,
      "presalePeak": 58.68,
      "sincePeak": -0.016,
      "url": "https://www.tcgplayer.com/product/735069"
@@ -116,7 +116,7 @@
      "gainAtMsrp": 8.89,
      "verdict": "ONLY IF EASY",
      "date": "2027-02-06",
-     "daysOut": 51,
+     "daysOut": 50,
      "presalePeak": 69.38,
      "sincePeak": -0.484,
      "url": "https://www.tcgplayer.com/product/735066"
@@ -141,7 +141,7 @@
      "gainAtMsrp": 6.47,
      "verdict": "SKIP",
      "date": "2027-02-06",
-     "daysOut": 51,
+     "daysOut": 50,
      "presalePeak": 254.85,
      "sincePeak": -0.338,
      "url": "https://www.tcgplayer.com/product/735045"
@@ -166,7 +166,7 @@
      "gainAtMsrp": 5.6,
      "verdict": "ONLY IF EASY",
      "date": "2027-02-06",
-     "daysOut": 51,
+     "daysOut": 50,
      "presalePeak": 35.92,
      "sincePeak": -0.078,
      "url": "https://www.tcgplayer.com/product/735058"
@@ -181,7 +181,7 @@
    "groupId": 24831,
    "type": "main",
    "date": "2026-11-06",
-   "daysOut": -41,
+   "daysOut": -42,
    "reprintNews": null,
    "products": [
     {
@@ -342,7 +342,7 @@
    "groupId": 24722,
    "type": "special",
    "date": "2026-11-06",
-   "daysOut": -41,
+   "daysOut": -42,
    "reprintNews": null,
    "products": [
     {
