@@ -189,16 +189,21 @@
    "t": "2026-12-18T05:03Z",
    "remaining": 250,
    "label": "hourly"
+  },
+  {
+   "t": "2026-12-18T11:10Z",
+   "remaining": 4900,
+   "label": "hourly"
   }
  ],
- "generated": "2026-12-18T05:03Z",
+ "generated": "2026-12-18T11:10Z",
  "resources": [
   {
    "api": "Browse",
    "resource": "buy.browse",
    "limit": 5000,
-   "remaining": 250,
-   "reset": "2026-12-18T08:00:00.000Z",
+   "remaining": 4900,
+   "reset": "2026-12-19T08:00:00.000Z",
    "window": 86400
   },
   {
@@ -206,7 +211,7 @@
    "resource": "buy.browse.item.bulk",
    "limit": 5000,
    "remaining": 5000,
-   "reset": "2026-12-18T08:00:00.000Z",
+   "reset": "2026-12-19T08:00:00.000Z",
    "window": 86400
   },
   {
@@ -214,7 +219,7 @@
    "resource": "buy.feed.v1",
    "limit": 75000,
    "remaining": 75000,
-   "reset": "2026-12-18T08:00:00.000Z",
+   "reset": "2026-12-19T08:00:00.000Z",
    "window": 86400
   },
   {
@@ -222,7 +227,7 @@
    "resource": "buy.feed.snapshot",
    "limit": 75000,
    "remaining": 75000,
-   "reset": "2026-12-18T08:00:00.000Z",
+   "reset": "2026-12-19T08:00:00.000Z",
    "window": 86400
   },
   {
@@ -230,7 +235,7 @@
    "resource": "buy.marketing.similar_items",
    "limit": 5000,
    "remaining": 5000,
-   "reset": "2026-12-18T08:00:00.000Z",
+   "reset": "2026-12-19T08:00:00.000Z",
    "window": 86400
   },
   {
@@ -238,7 +243,7 @@
    "resource": "buy.marketing.most_watched_items",
    "limit": 5000,
    "remaining": 5000,
-   "reset": "2026-12-18T08:00:00.000Z",
+   "reset": "2026-12-19T08:00:00.000Z",
    "window": 86400
   },
   {
@@ -246,7 +251,7 @@
    "resource": "buy.order",
    "limit": 5000,
    "remaining": 5000,
-   "reset": "2026-12-18T08:00:00.000Z",
+   "reset": "2026-12-19T08:00:00.000Z",
    "window": 86400
   },
   {
@@ -254,7 +259,7 @@
    "resource": "buy.marketplaceinsight",
    "limit": 5000,
    "remaining": 5000,
-   "reset": "2026-12-18T08:00:00.000Z",
+   "reset": "2026-12-19T08:00:00.000Z",
    "window": 86400
   },
   {
@@ -262,15 +267,15 @@
    "resource": "buy.offer.bidding",
    "limit": 5000,
    "remaining": 5000,
-   "reset": "2026-12-18T08:00:00.000Z",
+   "reset": "2026-12-19T08:00:00.000Z",
    "window": 86400
   },
   {
    "api": "Analytics",
    "resource": "developer.analytics.app_rate_limit",
    "limit": 5000,
-   "remaining": 4980,
-   "reset": "2026-12-18T08:00:00.000Z",
+   "remaining": 4999,
+   "reset": "2026-12-19T08:00:00.000Z",
    "window": 86400
   },
   {
@@ -278,7 +283,7 @@
    "resource": "developer.registration.v1",
    "limit": 3000,
    "remaining": 3000,
-   "reset": "2026-12-18T08:00:00.000Z",
+   "reset": "2026-12-19T08:00:00.000Z",
    "window": 86400
   }
  ],
@@ -286,8 +291,8 @@
   "api": "Browse",
   "resource": "buy.browse",
   "limit": 5000,
-  "remaining": 250,
-  "reset": "2026-12-18T08:00:00.000Z",
+  "remaining": 4900,
+  "reset": "2026-12-19T08:00:00.000Z",
   "window": 86400
  }
 }
