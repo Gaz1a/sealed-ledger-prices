@@ -209,15 +209,20 @@
    "t": "2026-12-19T01:10Z",
    "remaining": 270,
    "label": "hourly"
+  },
+  {
+   "t": "2026-12-19T07:45Z",
+   "remaining": 160,
+   "label": "hourly"
   }
  ],
- "generated": "2026-12-19T01:10Z",
+ "generated": "2026-12-19T07:45Z",
  "resources": [
   {
    "api": "Browse",
    "resource": "buy.browse",
    "limit": 5000,
-   "remaining": 270,
+   "remaining": 160,
    "reset": "2026-12-19T08:00:00.000Z",
    "window": 86400
   },
@@ -306,7 +311,7 @@
   "api": "Browse",
   "resource": "buy.browse",
   "limit": 5000,
-  "remaining": 270,
+  "remaining": 160,
   "reset": "2026-12-19T08:00:00.000Z",
   "window": 86400
  }
