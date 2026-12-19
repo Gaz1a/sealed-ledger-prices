@@ -1924,7 +1924,7 @@
    "lastCount": 0
   }
  },
- "checkedAt": "2026-12-18",
+ "checkedAt": "2026-12-19",
  "status": "skipped: eBay allowance too low after the reserve for other scans; entries rotate to the next run",
  "entriesTotal": 407,
  "entriesChecked": 407,
@@ -2116,10 +2116,10 @@
   "errors": null
  },
  "allowance": {
-  "remaining": 1910,
+  "remaining": 1870,
   "limit": 5000,
-  "hoursToReset": 15.1,
-  "reserve": 2389,
+  "hoursToReset": 16.0,
+  "reserve": 2515,
   "asked": 2300,
   "budget": 0
  }
