@@ -1,4 +1,4 @@
-# Drop scores 2026-12-19
+# Drop scores 2026-12-20
 
 Worth at MSRP = the lower of the presale price and what the same product from earlier sets of the same type sells for now. LINE UP = 1.5x MSRP or more and $15+ a unit. ONLY IF EASY = 1.2x. English sets only.
 
