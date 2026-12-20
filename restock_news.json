@@ -1,13 +1,87 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-20",
  "note": "Headlines and links from public RSS feeds. News signal only; verify at the source. No retailer pages are scraped.",
  "feedStatus": {
   "pokebeach": "failed: HTTPError 500",
-  "googlenews-reprint": "ok (30 entries, 0 new matches)",
-  "googlenews-retail": "ok (21 entries, 1 new matches)",
+  "googlenews-reprint": "ok (36 entries, 2 new matches)",
+  "googlenews-retail": "ok (18 entries, 4 new matches)",
   "pokemon-com-news": "disabled"
  },
  "items": [
+  {
+   "id": "d64b2ffac02f",
+   "feed": "googlenews-reprint",
+   "title": "Underrated “Journey Together” Pokémon TCG Booster Box Available Below Market Price on Amazon - Joseph Writer Anderson",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVDZuQmhKdmRSSXBCVFlwMVlJbHpIaWtPWFpPU3RDYVNCc2RrNGxoR0FDSFM0RkxUQ2YwbnZRLW85MTVpY2Jldi1yOWRuOUNCajFoTU5HMDZXNmtjMzhlSWl1ZzR3MkFvODdzVXlsM2VxREFRUzA2WnVhdFdaMkFGRmtrSFpydVEzSHhuYjMwdlpBMGxOQTVEVmdBUG51bjk0clhDa1g0LVl5aTJzc3loTERYZklwUQ?oc=5",
+   "published": "2026-12-20",
+   "firstSeen": "2026-12-20",
+   "classes": [],
+   "matched": [
+    "booster box"
+   ]
+  },
+  {
+   "id": "6fe9429591a9",
+   "feed": "googlenews-reprint",
+   "title": "The 11 Most Expensive Delta Reign Pokémon Cards - Joseph Writer Anderson",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWVpGS1JxdVZXb1hRQ1MwNlVab1FnNmVweWhIY2l5ZnhacEJNS2R3cVlobURneGMzMldIa3ZpT25lNjI0Ukl5YnZHRzRJeXV1TEZsbkw3Szgzd3Ffbm02NVV6TlJzS2szY2JKWTdHaFFtYnc3b1I0TU1sZFlWaHN2QUt6WW9Ea0hNbmxKY21yOFZVUQ?oc=5",
+   "published": "2026-12-20",
+   "firstSeen": "2026-12-20",
+   "classes": [],
+   "matched": [
+    "delta reign"
+   ]
+  },
+  {
+   "id": "1c74914eb534",
+   "feed": "googlenews-retail",
+   "title": "Pokémon Center Officially Begins Pre-Orders for 2027 Lucario Tcg Set - IMDb",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9scmx2MnE1WkZQN25rcS14UEFOOUpyakt2WUNJNlkydUNfS2t5c3k3M1FCQm5waTEtRlQydHN2ME9TSGU4cTZxRmVXTE56YnRZY0lnQ3dQYWFTSU02T3hwY2l3?oc=5",
+   "published": "2026-12-19",
+   "firstSeen": "2026-12-20",
+   "classes": [
+    "preorder"
+   ],
+   "matched": [
+    "pre-order"
+   ]
+  },
+  {
+   "id": "ad7a960f1a2e",
+   "feed": "googlenews-retail",
+   "title": "Best Pokémon TCG deal: 30th Celebration Booster Bundle is now under $65 at Walmart - Mashable",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdndSNk1Ma0hkYXdweW9Ob1pfXzFLUEUtSUc5aEhtNUdEMzJERXpPZnNTMnQ2dU5OamVreUlJd3paX3oxX0ZNdlBSd0xjMVpNWG9Tb2IybVZrbFdzV1k0LUtHV3ZnZFR5N3B4cUJnMnE4RzNHWEk0M0luRnRjVUZJZFhVcE5ZZ1pq?oc=5",
+   "published": "2026-12-18",
+   "firstSeen": "2026-12-20",
+   "classes": [],
+   "matched": [
+    "30th celebration"
+   ]
+  },
+  {
+   "id": "743fec7bcaa3",
+   "feed": "googlenews-retail",
+   "title": "The Pokémon TCG 30th Celebration Booster Bundle is close to market price with a record-low Walmart deal - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY2NyU3htdlVKb253ZzBVYkpCX2JHczB3T3RzdF92WFl0cHZhamc3Sk96QzM3ZTh3NTBOcFJoQXFZLWdndFBrQUxYa2hyYkxSVDJCOXNWLXZ3UEJnNDRvY1JoSU05Y1c3M2VxeENkSW93SE9Gb1NuczMyc2IzeFVfQk5zRVNuSVdLR0V3RFp3?oc=5",
+   "published": "2026-12-18",
+   "firstSeen": "2026-12-20",
+   "classes": [],
+   "matched": [
+    "30th celebration"
+   ]
+  },
+  {
+   "id": "f0deece650c1",
+   "feed": "googlenews-retail",
+   "title": "Best Pokémon TCG deal: 30th Celebration ETB is almost $60 off at Walmart - Mashable",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ091WEtnSkFoS1RJdlhydmZMbFlxMGRuTVVtUVhXdE9VLXFSSXltOXdQUVQwMVZJdWlyVVdHNDBWc0lUUjhwaWluUHoxWWY0YkloZ2VraTdQRG5sWWZqR05ETm80RGpXeURFdkNNek4wQkxSVHh3bTJYUjlxUEJIa0g1cmd1WWdfVHNETA?oc=5",
+   "published": "2026-12-18",
+   "firstSeen": "2026-12-20",
+   "classes": [],
+   "matched": [
+    "30th celebration"
+   ]
+  },
   {
    "id": "592e5319ab1d",
    "feed": "googlenews-retail",
