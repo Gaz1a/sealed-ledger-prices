@@ -1,13 +1,27 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "note": "Headlines and links from public RSS feeds. News signal only; verify at the source. No retailer pages are scraped.",
  "feedStatus": {
   "pokebeach": "failed: HTTPError 500",
-  "googlenews-reprint": "ok (36 entries, 2 new matches)",
-  "googlenews-retail": "ok (18 entries, 4 new matches)",
+  "googlenews-reprint": "ok (40 entries, 1 new matches)",
+  "googlenews-retail": "ok (15 entries, 1 new matches)",
   "pokemon-com-news": "disabled"
  },
  "items": [
+  {
+   "id": "b558f170baba",
+   "feed": "googlenews-retail",
+   "title": "Pokémon First Partner Series 3: Release Date & Checklist - Cardlines",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hdEplZzMxQS1tNGxFN1lFeWVwUDFsR1lxNEVVTVdpYlp2cVhQZEVfX0FHYVJmNGtya3p1WTBoNHRIQ21mcWVCcGVQTnBDUTIwSzRWWlp6OFA1cG1VOFdFOXFzQW9LYUMzb1VHQk40ZUszN3V3WUxPNFJYNFZFNGM?oc=5",
+   "published": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "classes": [
+    "release"
+   ],
+   "matched": [
+    "release date"
+   ]
+  },
   {
    "id": "d64b2ffac02f",
    "feed": "googlenews-reprint",
@@ -178,6 +192,18 @@
    "matched": [
     "sold out",
     "flowing fists"
+   ]
+  },
+  {
+   "id": "893c75d2e737",
+   "feed": "googlenews-reprint",
+   "title": "Pokémon 30th Celebration Mewtwo Figure Collection Hits Amazon Before Christmas - Joseph Writer Anderson",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOHN5RkVTQ1ZLV2oyd09TQWJaa3hPLVZtUXB3SXU0eE5NRXdhV182MFNtQ3NVeVFHMjl2X19PaEVGMWlERUUyRkFIS3NIems0aFV3OGdIeEJsXzRMeklONHFZaUxhWU1zSk9nTnNrTkJ4b1BRUWNMU3FZb0t3RG5iOWpRQVg2M0ZjbEt0bEdvNnpGUk43NFE1bkZ1RmJqN09DTkU2LUlib0tkQjRWZXM2YnZIZUx3Tlk?oc=5",
+   "published": "2026-12-15",
+   "firstSeen": "2026-12-21",
+   "classes": [],
+   "matched": [
+    "30th celebration"
    ]
   },
   {
