@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T11:26:25+00:00",
+ "generated": "2026-12-21T22:04:29+00:00",
  "note": "Upcoming and recent (last 30 days) Pokemon TCG releases. confirmed = official or TCGplayer catalog; news items are reported dates, verify.",
  "sources": {
   "tcgplayer-en": "ok (1 in window)",
@@ -7,7 +7,7 @@
   "serebii-en": "ok (1 in window)",
   "serebii-jp": "ok (1 in window)",
   "pokemon-news": "ok (0 dated)",
-  "googlenews-release": "ok (2 dated)",
+  "googlenews-release": "ok (0 dated)",
   "googlenews-preorder": "ok (0 dated)",
   "googlenews-jp": "ok (0 dated)",
   "pokemon-card-jp": "ok (0 dated)"
@@ -32,7 +32,7 @@
    "confirmed": false
   },
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "name": "Limited Collection Master Battle Set",
    "lang": "JP",
    "kind": "set",
@@ -56,15 +56,6 @@
    "kind": "set",
    "source": "Serebii",
    "url": "https://www.serebii.net/card/english.shtml",
-   "confirmed": false
-  },
-  {
-   "date": "2027-02-06",
-   "name": "The Pokémon TCG: Mega Evolution—Flowing Fists Expansion Arrives February 6, 2027 - Pokemon.com",
-   "lang": "EN",
-   "kind": "news",
-   "source": "news (Pokemon.com)",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbzhrSHZCelR1MUN6RkxoRHMyNXZsWXh4c2pyVHdxVjQwR2VFUmxqejJYNFZYS3NScmtmcmg3djFTN2YyZ0RRSzlNRmZfVjdBbzlhMVc3Z3RrWGZHZm1UMWY5N1FBTVlra1BXLTIzdGZTMHJJdldmOUp6VmlRMkR6M1N0dWdrdnJ5eG9HSzBlMmdBR2h6eng1MWd2STdpXzVEM01JSHNEdFZOQWFVdENj?oc=5",
    "confirmed": false
   }
  ]
