@@ -1924,13 +1924,13 @@
    "lastCount": 0
   }
  },
- "checkedAt": "2026-12-22",
+ "checkedAt": "2026-12-23",
  "status": "skipped: eBay allowance too low after the reserve for other scans; entries rotate to the next run",
  "entriesTotal": 407,
  "entriesChecked": 407,
  "entriesCheckedThisRun": 0,
  "entriesWithLiveListing": 242,
- "entriesNoHitIn14Days": 155,
+ "entriesNoHitIn14Days": 156,
  "neverChecked": 0,
  "noHit14DayIds": [
   "j-1997-corocoro-comic-july-1997-issue-insert-june-15-1997-ja",
@@ -1962,6 +1962,7 @@
   "j-2014-xerneas-collection-fr",
   "j-2014-yveltal-collection-fr",
   "j-2015-gallade-ex-box-en",
+  "j-2015-groudon-box-en",
   "j-2015-kyogre-box-en",
   "j-2015-latios-box-fr",
   "j-2015-m-mewtwo-ex-special-jumbo-card-pack-blue-shock-rage-of-the-broken-heavens-ver-ja",
@@ -2099,15 +2100,15 @@
  "fxSource": "ecb",
  "fxErrors": null,
  "fx": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "ecb",
   "rates": {
    "USD": 1.0,
-   "EUR": 1.069,
-   "GBP": 1.27857,
-   "CAD": 0.696644,
-   "AUD": 0.649532,
-   "JPY": 0.006185,
+   "EUR": 1.0678,
+   "GBP": 1.276204,
+   "CAD": 0.695363,
+   "AUD": 0.649632,
+   "JPY": 0.006182,
    "KRW": 0.000747
   },
   "estimated": false,
@@ -2116,10 +2117,10 @@
   "errors": null
  },
  "allowance": {
-  "remaining": 1880,
+  "remaining": 1890,
   "limit": 5000,
   "hoursToReset": 13.8,
-  "reserve": 2202,
+  "reserve": 2210,
   "asked": 2300,
   "budget": 0
  }
