@@ -72,7 +72,7 @@ but must be reported; big changes need his OK.
 - Codex runs the Daybook hunt in Gaz1a/watchworks-dial-archive (its AGENTS.md); not this repo.
 
 ## Changelog
-- 2026-12-23 (Claude, chat) Added 27 ledger rows that had a TCGplayer id but were missing from tracked.json (Base Set trainers/energy, dr-box, dragonite-v-box and others): the daily sync only adds ids starting w- or rp-, so rows with other prefixes must be added by hand.
+- 2026-12-23 (Claude, chat) Added 26 ledger rows that had a TCGplayer id but were missing from tracked.json (Base Set trainers/energy, dr-box, dragonite-v-box and others): the daily sync only adds ids starting w- or rp-, so rows with other prefixes must be added by hand. Also locked s-rayq-sir to 728061 (138/103 SIR).
 - 2026-12-23 (Claude, chat) Task prompts changed with Gaz's OK: weekly card task must pass a count check; Buy Hunter no longer reads email (Deliveries task does).
 - 2026-12-13 (Claude Code) Added the Mac mini morning timer (mac/); ran sealed, wants, flash and jumbo green after the eBay key fix.
 - 2026-12-13 Removed API Anything's TCGplayer search (conflicted with the Dec 1 TCGplayer pause). Claude Code found the price feed lands after the Tracker's 8:47am run; timing fix in progress.
