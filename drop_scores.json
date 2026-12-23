@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T21:35Z",
- "date": "2026-12-23",
+ "generated": "2026-12-23T20:53Z",
+ "date": "2026-12-24",
  "source": "tcgcsv.com (TCGplayer market prices); MSRPs from data/msrp_kinds.json; headlines from restock_news.json",
  "method": "Worth at MSRP = the lower of the presale price and what the same product from earlier sets of the same type sells for now. LINE UP = 1.5x MSRP or more and $15+ a unit. ONLY IF EASY = 1.2x. English sets only.",
  "msrpChecked": "2026-12-03",
@@ -18,7 +18,7 @@
    "groupId": 24955,
    "type": "main",
    "date": "2027-02-06",
-   "daysOut": 45,
+   "daysOut": 44,
    "reprintNews": null,
    "products": [
     {
@@ -28,22 +28,22 @@
      "kind": "pc_etb",
      "label": "Pokemon Center ETB",
      "msrp": 59.99,
-     "price": 265.75,
+     "price": 256.26,
      "priceBasis": "market",
-     "priceX": 4.43,
-     "trackX": 1.86,
+     "priceX": 4.27,
+     "trackX": 1.85,
      "trackSets": 4,
-     "trackHow": "the last 4 main sets sell at 1.86x MSRP now",
-     "rawX": 1.86,
-     "expectedX": 1.86,
+     "trackHow": "the last 4 main sets sell at 1.85x MSRP now",
+     "rawX": 1.85,
+     "expectedX": 1.85,
      "expectedHow": "lower of presale and track record",
-     "worth": 111.58,
-     "gainAtMsrp": 51.59,
+     "worth": 110.98,
+     "gainAtMsrp": 50.99,
      "verdict": "LINE UP",
      "date": "2027-02-06",
-     "daysOut": 45,
+     "daysOut": 44,
      "presalePeak": 395.0,
-     "sincePeak": -0.327,
+     "sincePeak": -0.351,
      "url": "https://www.tcgplayer.com/product/735049"
     },
     {
@@ -53,22 +53,22 @@
      "kind": "etb",
      "label": "Elite Trainer Box",
      "msrp": 49.99,
-     "price": 74.13,
+     "price": 73.21,
      "priceBasis": "market",
-     "priceX": 1.48,
-     "trackX": 1.41,
+     "priceX": 1.46,
+     "trackX": 1.4,
      "trackSets": 4,
-     "trackHow": "the last 4 main sets sell at 1.41x MSRP now",
-     "rawX": 1.41,
-     "expectedX": 1.41,
+     "trackHow": "the last 4 main sets sell at 1.4x MSRP now",
+     "rawX": 1.4,
+     "expectedX": 1.4,
      "expectedHow": "lower of presale and track record",
-     "worth": 70.49,
-     "gainAtMsrp": 20.5,
+     "worth": 69.99,
+     "gainAtMsrp": 20.0,
      "verdict": "ONLY IF EASY",
      "date": "2027-02-06",
-     "daysOut": 45,
+     "daysOut": 44,
      "presalePeak": 163.42,
-     "sincePeak": -0.546,
+     "sincePeak": -0.552,
      "url": "https://www.tcgplayer.com/product/735050"
     },
     {
@@ -81,17 +81,17 @@
      "price": 57.24,
      "priceBasis": "market",
      "priceX": 2.6,
-     "trackX": 1.53,
+     "trackX": 1.54,
      "trackSets": 4,
-     "trackHow": "the last 4 main sets sell at 1.53x MSRP now",
-     "rawX": 1.53,
-     "expectedX": 1.53,
+     "trackHow": "the last 4 main sets sell at 1.54x MSRP now",
+     "rawX": 1.54,
+     "expectedX": 1.54,
      "expectedHow": "lower of presale and track record",
-     "worth": 33.64,
-     "gainAtMsrp": 11.65,
+     "worth": 33.86,
+     "gainAtMsrp": 11.87,
      "verdict": "ONLY IF EASY",
      "date": "2027-02-06",
-     "daysOut": 45,
+     "daysOut": 44,
      "presalePeak": 58.68,
      "sincePeak": -0.025,
      "url": "https://www.tcgplayer.com/product/735069"
@@ -103,22 +103,22 @@
      "kind": "bundle",
      "label": "Booster Bundle",
      "msrp": 26.94,
-     "price": 37.4,
+     "price": 37.04,
      "priceBasis": "market",
-     "priceX": 1.39,
-     "trackX": 1.44,
+     "priceX": 1.37,
+     "trackX": 1.46,
      "trackSets": 4,
-     "trackHow": "the last 4 main sets sell at 1.44x MSRP now",
-     "rawX": 1.39,
-     "expectedX": 1.39,
+     "trackHow": "the last 4 main sets sell at 1.46x MSRP now",
+     "rawX": 1.37,
+     "expectedX": 1.37,
      "expectedHow": "lower of presale and track record",
-     "worth": 37.45,
-     "gainAtMsrp": 10.51,
+     "worth": 36.91,
+     "gainAtMsrp": 9.97,
      "verdict": "ONLY IF EASY",
      "date": "2027-02-06",
-     "daysOut": 45,
+     "daysOut": 44,
      "presalePeak": 69.38,
-     "sincePeak": -0.461,
+     "sincePeak": -0.466,
      "url": "https://www.tcgplayer.com/product/735066"
     },
     {
@@ -128,9 +128,9 @@
      "kind": "blister3",
      "label": "3-pack blister",
      "msrp": 13.99,
-     "price": 32.73,
+     "price": 32.65,
      "priceBasis": "market",
-     "priceX": 2.34,
+     "priceX": 2.33,
      "trackX": 1.39,
      "trackSets": 4,
      "trackHow": "the last 4 main sets sell at 1.39x MSRP now",
@@ -141,9 +141,9 @@
      "gainAtMsrp": 5.46,
      "verdict": "ONLY IF EASY",
      "date": "2027-02-06",
-     "daysOut": 45,
+     "daysOut": 44,
      "presalePeak": 35.92,
-     "sincePeak": -0.089,
+     "sincePeak": -0.091,
      "url": "https://www.tcgplayer.com/product/735058"
     },
     {
@@ -153,22 +153,22 @@
      "kind": "box",
      "label": "Booster Box",
      "msrp": 161.64,
-     "price": 165.82,
+     "price": 165.43,
      "priceBasis": "market",
-     "priceX": 1.03,
-     "trackX": 1.07,
+     "priceX": 1.02,
+     "trackX": 1.08,
      "trackSets": 4,
-     "trackHow": "the last 4 main sets sell at 1.07x MSRP now",
-     "rawX": 1.03,
-     "expectedX": 1.03,
+     "trackHow": "the last 4 main sets sell at 1.08x MSRP now",
+     "rawX": 1.02,
+     "expectedX": 1.02,
      "expectedHow": "lower of presale and track record",
-     "worth": 166.49,
-     "gainAtMsrp": 4.85,
+     "worth": 164.87,
+     "gainAtMsrp": 3.23,
      "verdict": "SKIP",
      "date": "2027-02-06",
-     "daysOut": 45,
+     "daysOut": 44,
      "presalePeak": 254.85,
-     "sincePeak": -0.349,
+     "sincePeak": -0.351,
      "url": "https://www.tcgplayer.com/product/735045"
     }
    ]
@@ -181,7 +181,7 @@
    "groupId": 24831,
    "type": "main",
    "date": "2026-11-06",
-   "daysOut": -47,
+   "daysOut": -48,
    "reprintNews": null,
    "products": [
     {
@@ -191,22 +191,22 @@
      "kind": "pc_etb",
      "label": "Pokemon Center ETB",
      "msrp": 59.99,
-     "price": 145.1,
+     "price": 147.78,
      "priceBasis": "market",
-     "priceX": 2.42,
-     "trackX": 1.86,
+     "priceX": 2.46,
+     "trackX": 1.85,
      "trackSets": 4,
-     "trackHow": "the last 4 main sets sell at 1.86x MSRP now",
-     "rawX": 1.86,
-     "expectedX": 1.86,
+     "trackHow": "the last 4 main sets sell at 1.85x MSRP now",
+     "rawX": 1.85,
+     "expectedX": 1.85,
      "expectedHow": "lower of today's price and track record",
-     "worth": 111.58,
-     "gainAtMsrp": 51.59,
+     "worth": 110.98,
+     "gainAtMsrp": 50.99,
      "verdict": "LINE UP",
      "date": "2026-11-06",
      "daysOut": null,
      "presalePeak": 599.92,
-     "sincePeak": -0.758,
+     "sincePeak": -0.754,
      "url": "https://www.tcgplayer.com/product/712104"
     },
     {
@@ -216,22 +216,22 @@
      "kind": "etb",
      "label": "Elite Trainer Box",
      "msrp": 49.99,
-     "price": 72.4,
+     "price": 63.04,
      "priceBasis": "market",
-     "priceX": 1.45,
-     "trackX": 1.41,
+     "priceX": 1.26,
+     "trackX": 1.4,
      "trackSets": 4,
-     "trackHow": "the last 4 main sets sell at 1.41x MSRP now",
-     "rawX": 1.41,
-     "expectedX": 1.41,
+     "trackHow": "the last 4 main sets sell at 1.4x MSRP now",
+     "rawX": 1.26,
+     "expectedX": 1.26,
      "expectedHow": "lower of today's price and track record",
-     "worth": 70.49,
-     "gainAtMsrp": 20.5,
+     "worth": 62.99,
+     "gainAtMsrp": 13.0,
      "verdict": "ONLY IF EASY",
      "date": "2026-11-06",
      "daysOut": null,
      "presalePeak": 135.8,
-     "sincePeak": -0.467,
+     "sincePeak": -0.536,
      "url": "https://www.tcgplayer.com/product/712102"
     },
     {
@@ -241,22 +241,22 @@
      "kind": "bundle",
      "label": "Booster Bundle",
      "msrp": 26.94,
-     "price": 37.41,
+     "price": 37.13,
      "priceBasis": "market",
-     "priceX": 1.39,
-     "trackX": 1.44,
+     "priceX": 1.38,
+     "trackX": 1.46,
      "trackSets": 4,
-     "trackHow": "the last 4 main sets sell at 1.44x MSRP now",
-     "rawX": 1.39,
-     "expectedX": 1.39,
+     "trackHow": "the last 4 main sets sell at 1.46x MSRP now",
+     "rawX": 1.38,
+     "expectedX": 1.38,
      "expectedHow": "lower of today's price and track record",
-     "worth": 37.45,
-     "gainAtMsrp": 10.51,
+     "worth": 37.18,
+     "gainAtMsrp": 10.24,
      "verdict": "ONLY IF EASY",
      "date": "2026-11-06",
      "daysOut": null,
      "presalePeak": 80.73,
-     "sincePeak": -0.537,
+     "sincePeak": -0.54,
      "url": "https://www.tcgplayer.com/product/712097"
     },
     {
@@ -266,22 +266,22 @@
      "kind": "box",
      "label": "Booster Box",
      "msrp": 161.64,
-     "price": 172.02,
+     "price": 169.87,
      "priceBasis": "market",
-     "priceX": 1.06,
-     "trackX": 1.07,
+     "priceX": 1.05,
+     "trackX": 1.08,
      "trackSets": 4,
-     "trackHow": "the last 4 main sets sell at 1.07x MSRP now",
-     "rawX": 1.06,
-     "expectedX": 1.06,
+     "trackHow": "the last 4 main sets sell at 1.08x MSRP now",
+     "rawX": 1.05,
+     "expectedX": 1.05,
      "expectedHow": "lower of today's price and track record",
-     "worth": 171.34,
-     "gainAtMsrp": 9.7,
+     "worth": 169.72,
+     "gainAtMsrp": 8.08,
      "verdict": "SKIP",
      "date": "2026-11-06",
      "daysOut": null,
      "presalePeak": 262.92,
-     "sincePeak": -0.346,
+     "sincePeak": -0.354,
      "url": "https://www.tcgplayer.com/product/712094"
     },
     {
@@ -291,22 +291,22 @@
      "kind": "bnb",
      "label": "Build & Battle Box",
      "msrp": 21.99,
-     "price": 29.51,
+     "price": 28.09,
      "priceBasis": "market",
-     "priceX": 1.34,
-     "trackX": 1.53,
+     "priceX": 1.28,
+     "trackX": 1.54,
      "trackSets": 4,
-     "trackHow": "the last 4 main sets sell at 1.53x MSRP now",
-     "rawX": 1.34,
-     "expectedX": 1.34,
+     "trackHow": "the last 4 main sets sell at 1.54x MSRP now",
+     "rawX": 1.28,
+     "expectedX": 1.28,
      "expectedHow": "lower of today's price and track record",
-     "worth": 29.47,
-     "gainAtMsrp": 7.48,
+     "worth": 28.15,
+     "gainAtMsrp": 6.16,
      "verdict": "ONLY IF EASY",
      "date": "2026-11-20",
      "daysOut": null,
      "presalePeak": 75.26,
-     "sincePeak": -0.608,
+     "sincePeak": -0.627,
      "url": "https://www.tcgplayer.com/product/712101"
     },
     {
@@ -316,22 +316,22 @@
      "kind": "blister3",
      "label": "3-pack blister",
      "msrp": 13.99,
-     "price": 18.78,
+     "price": 18.62,
      "priceBasis": "market",
-     "priceX": 1.34,
+     "priceX": 1.33,
      "trackX": 1.39,
      "trackSets": 4,
      "trackHow": "the last 4 main sets sell at 1.39x MSRP now",
-     "rawX": 1.34,
-     "expectedX": 1.34,
+     "rawX": 1.33,
+     "expectedX": 1.33,
      "expectedHow": "lower of today's price and track record",
-     "worth": 18.75,
-     "gainAtMsrp": 4.76,
+     "worth": 18.61,
+     "gainAtMsrp": 4.62,
      "verdict": "ONLY IF EASY",
      "date": "2026-11-06",
      "daysOut": null,
      "presalePeak": 48.68,
-     "sincePeak": -0.614,
+     "sincePeak": -0.618,
      "url": "https://www.tcgplayer.com/product/712093"
     }
    ]
@@ -342,7 +342,7 @@
    "groupId": 24722,
    "type": "special",
    "date": "2026-11-06",
-   "daysOut": -47,
+   "daysOut": -48,
    "reprintNews": null,
    "products": [
     {
@@ -352,7 +352,7 @@
      "kind": "x:30th celebration ultra premium collection",
      "label": "Ultra-Premium Collection",
      "msrp": 179.99,
-     "price": 322.18,
+     "price": 321.55,
      "priceBasis": "market",
      "priceX": 1.79,
      "trackX": null,
@@ -367,7 +367,7 @@
      "date": "2026-11-06",
      "daysOut": null,
      "presalePeak": 566.32,
-     "sincePeak": -0.431,
+     "sincePeak": -0.432,
      "url": "https://www.tcgplayer.com/product/704190"
     },
     {
@@ -377,22 +377,22 @@
      "kind": "x:30th celebration ditto premium collection",
      "label": "Ditto Premium Collection",
      "msrp": 40.0,
-     "price": 75.15,
+     "price": 72.75,
      "priceBasis": "market",
-     "priceX": 1.88,
+     "priceX": 1.82,
      "trackX": null,
      "trackSets": 0,
      "trackHow": "no track record yet",
-     "rawX": 1.88,
-     "expectedX": 1.88,
+     "rawX": 1.82,
+     "expectedX": 1.82,
      "expectedHow": "today's price",
-     "worth": 75.2,
-     "gainAtMsrp": 35.2,
+     "worth": 72.8,
+     "gainAtMsrp": 32.8,
      "verdict": "LINE UP",
      "date": "2026-11-06",
      "daysOut": null,
      "presalePeak": 193.98,
-     "sincePeak": -0.613,
+     "sincePeak": -0.625,
      "url": "https://www.tcgplayer.com/product/704189"
     },
     {
@@ -402,22 +402,22 @@
      "kind": "x:30th celebration figure collection",
      "label": "Figure Collection",
      "msrp": 30.0,
-     "price": 48.71,
+     "price": 47.01,
      "priceBasis": "market",
-     "priceX": 1.62,
+     "priceX": 1.57,
      "trackX": null,
      "trackSets": 0,
      "trackHow": "no track record yet",
-     "rawX": 1.62,
-     "expectedX": 1.62,
+     "rawX": 1.57,
+     "expectedX": 1.57,
      "expectedHow": "today's price",
-     "worth": 48.6,
-     "gainAtMsrp": 18.6,
+     "worth": 47.1,
+     "gainAtMsrp": 17.1,
      "verdict": "LINE UP",
      "date": "2026-11-06",
      "daysOut": null,
      "presalePeak": 163.02,
-     "sincePeak": -0.701,
+     "sincePeak": -0.712,
      "url": "https://www.tcgplayer.com/product/704194"
     },
     {
@@ -427,22 +427,22 @@
      "kind": "x:30th celebration binder collection",
      "label": "Binder Collection",
      "msrp": 31.99,
-     "price": 46.11,
+     "price": 46.3,
      "priceBasis": "market",
-     "priceX": 1.44,
+     "priceX": 1.45,
      "trackX": null,
      "trackSets": 0,
      "trackHow": "no track record yet",
-     "rawX": 1.44,
-     "expectedX": 1.44,
+     "rawX": 1.45,
+     "expectedX": 1.45,
      "expectedHow": "today's price",
-     "worth": 46.07,
-     "gainAtMsrp": 14.08,
+     "worth": 46.39,
+     "gainAtMsrp": 14.4,
      "verdict": "LINE UP",
      "date": "2026-12-04",
      "daysOut": null,
      "presalePeak": 109.68,
-     "sincePeak": -0.58,
+     "sincePeak": -0.578,
      "url": "https://www.tcgplayer.com/product/704169"
     },
     {
@@ -452,22 +452,22 @@
      "kind": "x:30th celebration ex tin",
      "label": "ex Tin",
      "msrp": 22.0,
-     "price": 34.37,
+     "price": 33.79,
      "priceBasis": "market",
-     "priceX": 1.56,
+     "priceX": 1.54,
      "trackX": null,
      "trackSets": 0,
      "trackHow": "no track record yet",
-     "rawX": 1.56,
-     "expectedX": 1.56,
+     "rawX": 1.54,
+     "expectedX": 1.54,
      "expectedHow": "today's price",
-     "worth": 34.32,
-     "gainAtMsrp": 12.32,
-     "verdict": "LINE UP",
+     "worth": 33.88,
+     "gainAtMsrp": 11.88,
+     "verdict": "ONLY IF EASY",
      "date": "2026-12-04",
      "daysOut": null,
      "presalePeak": 58.55,
-     "sincePeak": -0.413,
+     "sincePeak": -0.423,
      "url": "https://www.tcgplayer.com/product/704150"
     }
    ]
@@ -480,101 +480,101 @@
    "msrp": 49.99,
    "special": {
     "sets": 2,
-    "medianX": 2.6,
-    "lowX": 2.43,
-    "highX": 2.77,
+    "medianX": 2.55,
+    "lowX": 2.41,
+    "highX": 2.69,
     "detail": [
      {
       "set": "30th Celebration",
       "weeksOut": 14,
-      "now": 121.51,
-      "x": 2.43
+      "now": 120.67,
+      "x": 2.41
      },
      {
       "set": "Ascended Heroes",
       "weeksOut": 47,
-      "now": 138.25,
-      "x": 2.77
+      "now": 134.66,
+      "x": 2.69
      }
     ]
    },
    "all": {
     "sets": 6,
-    "medianX": 1.94,
-    "lowX": 1.22,
-    "highX": 3.26,
+    "medianX": 1.93,
+    "lowX": 1.2,
+    "highX": 3.22,
     "detail": [
      {
       "set": "30th Celebration",
       "weeksOut": 14,
-      "now": 121.51,
-      "x": 2.43
+      "now": 120.67,
+      "x": 2.41
      },
      {
       "set": "Pitch Black",
       "weeksOut": 23,
-      "now": 71.96,
-      "x": 1.44
+      "now": 72.28,
+      "x": 1.45
      },
      {
       "set": "Chaos Rising",
       "weeksOut": 31,
-      "now": 68.9,
-      "x": 1.38
+      "now": 66.88,
+      "x": 1.34
      },
      {
       "set": "Perfect Order",
       "weeksOut": 39,
-      "now": 60.8,
-      "x": 1.22
+      "now": 59.9,
+      "x": 1.2
      },
      {
       "set": "Ascended Heroes",
       "weeksOut": 47,
-      "now": 138.25,
-      "x": 2.77
+      "now": 134.66,
+      "x": 2.69
      },
      {
       "set": "Phantasmal Flames",
       "weeksOut": 58,
-      "now": 163.01,
-      "x": 3.26
+      "now": 161.1,
+      "x": 3.22
      }
     ]
    },
    "main": {
     "sets": 4,
-    "medianX": 1.41,
-    "lowX": 1.22,
-    "highX": 3.26,
+    "medianX": 1.4,
+    "lowX": 1.2,
+    "highX": 3.22,
     "detail": [
      {
       "set": "Pitch Black",
       "weeksOut": 23,
-      "now": 71.96,
-      "x": 1.44
+      "now": 72.28,
+      "x": 1.45
      },
      {
       "set": "Chaos Rising",
       "weeksOut": 31,
-      "now": 68.9,
-      "x": 1.38
+      "now": 66.88,
+      "x": 1.34
      },
      {
       "set": "Perfect Order",
       "weeksOut": 39,
-      "now": 60.8,
-      "x": 1.22
+      "now": 59.9,
+      "x": 1.2
      },
      {
       "set": "Phantasmal Flames",
       "weeksOut": 58,
-      "now": 163.01,
-      "x": 3.26
+      "now": 161.1,
+      "x": 3.22
      }
     ]
    },
-   "presaleFall": -0.467,
+   "presaleFall": -0.536,
    "presaleFallSets": 1
   },
   "pc_etb": {
@@ -582,101 +582,101 @@
    "msrp": 59.99,
    "special": {
     "sets": 2,
-    "medianX": 5.26,
-    "lowX": 5.1,
-    "highX": 5.43,
+    "medianX": 5.21,
+    "lowX": 4.95,
+    "highX": 5.47,
     "detail": [
      {
       "set": "30th Celebration",
       "weeksOut": 14,
-      "now": 305.88,
-      "x": 5.1
+      "now": 296.99,
+      "x": 4.95
      },
      {
       "set": "Ascended Heroes",
       "weeksOut": 47,
-      "now": 325.96,
-      "x": 5.43
+      "now": 327.88,
+      "x": 5.47
      }
     ]
    },
    "all": {
     "sets": 6,
-    "medianX": 2.84,
+    "medianX": 2.79,
     "lowX": 1.82,
-    "highX": 5.43,
+    "highX": 5.47,
     "detail": [
      {
       "set": "30th Celebration",
       "weeksOut": 14,
-      "now": 305.88,
-      "x": 5.1
+      "now": 296.99,
+      "x": 4.95
      },
      {
       "set": "Pitch Black",
       "weeksOut": 23,
-      "now": 109.63,
-      "x": 1.83
+      "now": 109.21,
+      "x": 1.82
      },
      {
       "set": "Chaos Rising",
       "weeksOut": 31,
-      "now": 113.09,
+      "now": 113.13,
       "x": 1.89
      },
      {
       "set": "Perfect Order",
       "weeksOut": 39,
-      "now": 109.33,
+      "now": 109.05,
       "x": 1.82
      },
      {
       "set": "Ascended Heroes",
       "weeksOut": 47,
-      "now": 325.96,
-      "x": 5.43
+      "now": 327.88,
+      "x": 5.47
      },
      {
       "set": "Phantasmal Flames",
       "weeksOut": 58,
-      "now": 228.07,
-      "x": 3.8
+      "now": 221.16,
+      "x": 3.69
      }
     ]
    },
    "main": {
     "sets": 4,
-    "medianX": 1.86,
+    "medianX": 1.85,
     "lowX": 1.82,
-    "highX": 3.8,
+    "highX": 3.69,
     "detail": [
      {
       "set": "Pitch Black",
       "weeksOut": 23,
-      "now": 109.63,
-      "x": 1.83
+      "now": 109.21,
+      "x": 1.82
      },
      {
       "set": "Chaos Rising",
       "weeksOut": 31,
-      "now": 113.09,
+      "now": 113.13,
       "x": 1.89
      },
      {
       "set": "Perfect Order",
       "weeksOut": 39,
-      "now": 109.33,
+      "now": 109.05,
       "x": 1.82
      },
      {
       "set": "Phantasmal Flames",
       "weeksOut": 58,
-      "now": 228.07,
-      "x": 3.8
+      "now": 221.16,
+      "x": 3.69
      }
     ]
    },
-   "presaleFall": -0.758,
+   "presaleFall": -0.754,
    "presaleFallSets": 1
   },
   "bundle": {
@@ -684,101 +684,101 @@
    "msrp": 26.94,
    "special": {
     "sets": 2,
-    "medianX": 2.6,
-    "lowX": 2.26,
-    "highX": 2.95,
+    "medianX": 2.58,
+    "lowX": 2.22,
+    "highX": 2.93,
     "detail": [
      {
       "set": "30th Celebration",
       "weeksOut": 12,
-      "now": 60.95,
-      "x": 2.26
+      "now": 59.69,
+      "x": 2.22
      },
      {
       "set": "Ascended Heroes",
       "weeksOut": 35,
-      "now": 79.43,
-      "x": 2.95
+      "now": 78.9,
+      "x": 2.93
      }
     ]
    },
    "all": {
     "sets": 6,
-    "medianX": 1.86,
+    "medianX": 1.85,
     "lowX": 1.26,
-    "highX": 3.34,
+    "highX": 3.4,
     "detail": [
      {
       "set": "30th Celebration",
       "weeksOut": 12,
-      "now": 60.95,
-      "x": 2.26
+      "now": 59.69,
+      "x": 2.22
      },
      {
       "set": "Pitch Black",
       "weeksOut": 23,
-      "now": 39.38,
-      "x": 1.46
+      "now": 38.86,
+      "x": 1.44
      },
      {
       "set": "Chaos Rising",
       "weeksOut": 31,
-      "now": 38.63,
-      "x": 1.43
+      "now": 39.68,
+      "x": 1.47
      },
      {
       "set": "Ascended Heroes",
       "weeksOut": 35,
-      "now": 79.43,
-      "x": 2.95
+      "now": 78.9,
+      "x": 2.93
      },
      {
       "set": "Perfect Order",
       "weeksOut": 39,
-      "now": 34.05,
+      "now": 33.97,
       "x": 1.26
      },
      {
       "set": "Phantasmal Flames",
       "weeksOut": 58,
-      "now": 89.98,
-      "x": 3.34
+      "now": 91.65,
+      "x": 3.4
      }
     ]
    },
    "main": {
     "sets": 4,
-    "medianX": 1.44,
+    "medianX": 1.46,
     "lowX": 1.26,
-    "highX": 3.34,
+    "highX": 3.4,
     "detail": [
      {
       "set": "Pitch Black",
       "weeksOut": 23,
-      "now": 39.38,
-      "x": 1.46
+      "now": 38.86,
+      "x": 1.44
      },
      {
       "set": "Chaos Rising",
       "weeksOut": 31,
-      "now": 38.63,
-      "x": 1.43
+      "now": 39.68,
+      "x": 1.47
      },
      {
       "set": "Perfect Order",
       "weeksOut": 39,
-      "now": 34.05,
+      "now": 33.97,
       "x": 1.26
      },
      {
       "set": "Phantasmal Flames",
       "weeksOut": 58,
-      "now": 89.98,
-      "x": 3.34
+      "now": 91.65,
+      "x": 3.4
      }
     ]
    },
-   "presaleFall": -0.521,
+   "presaleFall": -0.528,
    "presaleFallSets": 2
   },
   "blister3": {
@@ -788,18 +788,18 @@
     "sets": 4,
     "medianX": 1.39,
     "lowX": 1.34,
-    "highX": 2.79,
+    "highX": 2.8,
     "detail": [
      {
       "set": "Pitch Black",
       "weeksOut": 23,
-      "now": 18.68,
+      "now": 18.69,
       "x": 1.34
      },
      {
       "set": "Chaos Rising",
       "weeksOut": 31,
-      "now": 19.75,
+      "now": 19.78,
       "x": 1.41
      },
      {
@@ -811,8 +811,8 @@
      {
       "set": "Phantasmal Flames",
       "weeksOut": 58,
-      "now": 39.08,
-      "x": 2.79
+      "now": 39.23,
+      "x": 2.8
      }
     ]
    },
@@ -820,18 +820,18 @@
     "sets": 4,
     "medianX": 1.39,
     "lowX": 1.34,
-    "highX": 2.79,
+    "highX": 2.8,
     "detail": [
      {
       "set": "Pitch Black",
       "weeksOut": 23,
-      "now": 18.68,
+      "now": 18.69,
       "x": 1.34
      },
      {
       "set": "Chaos Rising",
       "weeksOut": 31,
-      "now": 19.75,
+      "now": 19.78,
       "x": 1.41
      },
      {
@@ -843,12 +843,12 @@
      {
       "set": "Phantasmal Flames",
       "weeksOut": 58,
-      "now": 39.08,
-      "x": 2.79
+      "now": 39.23,
+      "x": 2.8
      }
     ]
    },
-   "presaleFall": -0.614,
+   "presaleFall": -0.618,
    "presaleFallSets": 1
   },
   "box": {
@@ -856,69 +856,69 @@
    "msrp": 161.64,
    "main": {
     "sets": 4,
-    "medianX": 1.07,
-    "lowX": 1.03,
-    "highX": 2.12,
+    "medianX": 1.08,
+    "lowX": 1.02,
+    "highX": 2.13,
     "detail": [
      {
       "set": "Pitch Black",
       "weeksOut": 23,
-      "now": 176.06,
-      "x": 1.09
+      "now": 178.22,
+      "x": 1.1
      },
      {
       "set": "Chaos Rising",
       "weeksOut": 31,
-      "now": 167.13,
-      "x": 1.03
+      "now": 165.16,
+      "x": 1.02
      },
      {
       "set": "Perfect Order",
       "weeksOut": 39,
-      "now": 169.46,
+      "now": 169.18,
       "x": 1.05
      },
      {
       "set": "Phantasmal Flames",
       "weeksOut": 58,
-      "now": 342.66,
-      "x": 2.12
+      "now": 343.72,
+      "x": 2.13
      }
     ]
    },
    "all": {
     "sets": 4,
-    "medianX": 1.07,
-    "lowX": 1.03,
-    "highX": 2.12,
+    "medianX": 1.08,
+    "lowX": 1.02,
+    "highX": 2.13,
     "detail": [
      {
       "set": "Pitch Black",
       "weeksOut": 23,
-      "now": 176.06,
-      "x": 1.09
+      "now": 178.22,
+      "x": 1.1
      },
      {
       "set": "Chaos Rising",
       "weeksOut": 31,
-      "now": 167.13,
-      "x": 1.03
+      "now": 165.16,
+      "x": 1.02
      },
      {
       "set": "Perfect Order",
       "weeksOut": 39,
-      "now": 169.46,
+      "now": 169.18,
       "x": 1.05
      },
      {
       "set": "Phantasmal Flames",
       "weeksOut": 58,
-      "now": 342.66,
-      "x": 2.12
+      "now": 343.72,
+      "x": 2.13
      }
     ]
    },
-   "presaleFall": -0.346,
+   "presaleFall": -0.354,
    "presaleFallSets": 1
   },
   "bnb": {
@@ -926,21 +926,21 @@
    "msrp": 21.99,
    "main": {
     "sets": 4,
-    "medianX": 1.53,
-    "lowX": 1.35,
+    "medianX": 1.54,
+    "lowX": 1.36,
     "highX": 2.99,
     "detail": [
      {
       "set": "Pitch Black",
       "weeksOut": 21,
-      "now": 34.76,
-      "x": 1.58
+      "now": 34.97,
+      "x": 1.59
      },
      {
       "set": "Chaos Rising",
       "weeksOut": 29,
-      "now": 29.76,
-      "x": 1.35
+      "now": 29.8,
+      "x": 1.36
      },
      {
       "set": "Perfect Order",
@@ -951,28 +951,28 @@
      {
       "set": "Phantasmal Flames",
       "weeksOut": 58,
-      "now": 65.69,
+      "now": 65.77,
       "x": 2.99
      }
     ]
    },
    "all": {
     "sets": 4,
-    "medianX": 1.53,
-    "lowX": 1.35,
+    "medianX": 1.54,
+    "lowX": 1.36,
     "highX": 2.99,
     "detail": [
      {
       "set": "Pitch Black",
       "weeksOut": 21,
-      "now": 34.76,
-      "x": 1.58
+      "now": 34.97,
+      "x": 1.59
      },
      {
       "set": "Chaos Rising",
       "weeksOut": 29,
-      "now": 29.76,
-      "x": 1.35
+      "now": 29.8,
+      "x": 1.36
      },
      {
       "set": "Perfect Order",
@@ -983,12 +983,12 @@
      {
       "set": "Phantasmal Flames",
       "weeksOut": 58,
-      "now": 65.69,
+      "now": 65.77,
       "x": 2.99
      }
     ]
    },
-   "presaleFall": -0.608,
+   "presaleFall": -0.627,
    "presaleFallSets": 1
   }
  },
