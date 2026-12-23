@@ -1,12 +1,23 @@
 {
- "generated": "2026-12-22T20:09:01Z",
+ "generated": "2026-12-23T19:45:55Z",
  "shop": "https://burbankcards.com",
- "sealedCatalogSize": 308,
+ "sealedCatalogSize": 317,
  "checked": 54,
- "matched": 7,
- "unmatched": 47,
+ "matched": 8,
+ "unmatched": 46,
  "deals": [],
  "checkedNoDeal": [
+  {
+   "id": "c30-etb",
+   "set": "30th Celebration",
+   "title": "Elite Trainer Box",
+   "ceiling": 50,
+   "shopPrice": 289.99,
+   "shopTitle": "Pokemon: 30th Celebration Pokemon Center Elite Trainer Box",
+   "url": "https://burbankcards.com/products/pokemon-30th-celebration-pokemon-center-elite-trainer-box",
+   "deal": false,
+   "overCeilingBy": 239.99
+  },
   {
    "id": "k-003",
    "kind": "kanto-151",
@@ -15,7 +26,7 @@
    "ceiling": 69.72,
    "shopPrice": 490.0,
    "shopTitle": "1999 Pokemon Unlimited Set #15/102 Venusaur Rare Holo",
-   "url": "https://burbankcards.com/products/handle320439?_pos=1&_psq=Venusaur+15%2F102+Base+Set&_psid=44bcc6ee4&_ss=e",
+   "url": "https://burbankcards.com/products/handle320439?_pos=1&_psq=Venusaur+15%2F102+Base+Set&_psid=e60980d51&_ss=e",
    "deal": false,
    "overCeilingBy": 420.28
   },
@@ -27,7 +38,7 @@
    "ceiling": 321.02,
    "shopPrice": 370.0,
    "shopTitle": "1999 Pokemon Unlimited Set #4/102 Charizard Rare Holo",
-   "url": "https://burbankcards.com/products/handle334721?_pos=1&_psq=Charizard+4%2F102+Base+Set&_psid=a932ac924&_ss=e",
+   "url": "https://burbankcards.com/products/handle334721?_pos=1&_psq=Charizard+4%2F102+Base+Set&_psid=917e126d7&_ss=e",
    "deal": false,
    "overCeilingBy": 48.98
   },
@@ -39,7 +50,7 @@
    "ceiling": 92.34,
    "shopPrice": 140.0,
    "shopTitle": "1999 Pokemon Unlimited Set #2/102 Blastoise Rare Holo",
-   "url": "https://burbankcards.com/products/handle334041?_pos=1&_psq=Blastoise+2%2F102+Base+Set&_psid=7be6c8a9e&_ss=e",
+   "url": "https://burbankcards.com/products/handle334041?_pos=1&_psq=Blastoise+2%2F102+Base+Set&_psid=a2d9f2dfa&_ss=e",
    "deal": false,
    "overCeilingBy": 47.66
   },
@@ -51,7 +62,7 @@
    "ceiling": 24.84,
    "shopPrice": 100.0,
    "shopTitle": "1999 Pokemon Unlimited Set #5/102 Clefairy Rare Holo",
-   "url": "https://burbankcards.com/products/handle338650?_pos=1&_psq=Clefairy+5%2F102+Base+Set&_psid=1a84853df&_ss=e",
+   "url": "https://burbankcards.com/products/handle338650?_pos=1&_psq=Clefairy+5%2F102+Base+Set&_psid=e6ec64fe6&_ss=e",
    "deal": false,
    "overCeilingBy": 75.16
   },
@@ -63,7 +74,7 @@
    "ceiling": 33.31,
    "shopPrice": 190.0,
    "shopTitle": "1999 Pokemon Shadowless Set #1/102 Alakazam Holo",
-   "url": "https://burbankcards.com/products/handle337887?_pos=1&_psq=Alakazam+1%2F102+Base+Set&_psid=a324577f6&_ss=e",
+   "url": "https://burbankcards.com/products/handle337887?_pos=1&_psq=Alakazam+1%2F102+Base+Set&_psid=d81a4592b&_ss=e",
    "deal": false,
    "overCeilingBy": 156.69
   },
@@ -75,7 +86,7 @@
    "ceiling": 56.47,
    "shopPrice": 400.0,
    "shopTitle": "1999 Pokemon Jungle #11/64 Snorlax Holo",
-   "url": "https://burbankcards.com/products/handle318332?_pos=1&_psq=Snorlax+11%2F64+Jungle&_psid=069e06343&_ss=e",
+   "url": "https://burbankcards.com/products/handle318332?_pos=1&_psq=Snorlax+11%2F64+Jungle&_psid=3a0afb78f&_ss=e",
    "deal": false,
    "overCeilingBy": 343.53
   },
@@ -87,7 +98,7 @@
    "ceiling": 22.5,
    "shopPrice": 155.0,
    "shopTitle": "1999 Pokemon Shadowless Set #16/102 Zapdos Holo",
-   "url": "https://burbankcards.com/products/handle334043?_pos=1&_psq=Zapdos+16%2F102+Base+Set&_psid=711963a5d&_ss=e",
+   "url": "https://burbankcards.com/products/handle334043?_pos=1&_psq=Zapdos+16%2F102+Base+Set&_psid=aa4c3c371&_ss=e",
    "deal": false,
    "overCeilingBy": 132.5
   }
@@ -98,12 +109,6 @@
    "set": "Ascended Heroes",
    "title": "Booster Bundle (6 packs)",
    "ceiling": 70
-  },
-  {
-   "id": "c30-etb",
-   "set": "30th Celebration",
-   "title": "Elite Trainer Box",
-   "ceiling": 50
   },
   {
    "id": "c30-pcetb",
@@ -419,9 +424,9 @@
    "name": "Jirachi ex SIR",
    "set": "30th Celebration",
    "ceiling": 40,
-   "shopPrice": 24.19,
+   "shopPrice": 23.23,
    "shopTitle": "Jirachi ex (155/128) [ME 30th Celebration] Holofoil - Special Illustration Rare",
-   "url": "https://burbankcards.com/products/jirachi-ex-155-128-me-30th-celebration-holofoil-special-illustration-rare?_pos=1&_psq=Jirachi+ex+SIR+155%2F128+30th+Celebration&_psid=a8d69ee74&_ss=e",
+   "url": "https://burbankcards.com/products/jirachi-ex-155-128-me-30th-celebration-holofoil-special-illustration-rare?_pos=1&_psq=Jirachi+ex+SIR+155%2F128+30th+Celebration&_psid=1d257efb9&_ss=e",
    "wouldBeDeal": true
   },
   {
@@ -430,21 +435,10 @@
    "name": "Sylveon ex SIR",
    "set": "30th Celebration",
    "ceiling": 40,
-   "shopPrice": 28.99,
+   "shopPrice": 27.49,
    "shopTitle": "Sylveon ex (153/128) [ME 30th Celebration] Holofoil - Special Illustration Rare",
-   "url": "https://burbankcards.com/products/sylveon-ex-153-128-me-30th-celebration-holofoil-special-illustration-rare?_pos=1&_psq=Sylveon+ex+SIR+153%2F128+30th+Celebration&_psid=106616546&_ss=e",
+   "url": "https://burbankcards.com/products/sylveon-ex-153-128-me-30th-celebration-holofoil-special-illustration-rare?_pos=1&_psq=Sylveon+ex+SIR+153%2F128+30th+Celebration&_psid=ebda7f719&_ss=e",
    "wouldBeDeal": true
-  },
-  {
-   "id": "s-cc-zard",
-   "kind": "chase-single",
-   "name": "Charizard Classic Collection",
-   "set": "30th Celebration",
-   "ceiling": 45,
-   "shopPrice": 105.49,
-   "shopTitle": "Charizard (004/102) [Celebrations Classic Collection] Holofoil - Classic Collection",
-   "url": "https://burbankcards.com/products/charizard-004-102-celebrations-classic-collection-holofoil-classic-collection?_pos=9&_psq=Charizard+Classic+Collection+30th+Celebration&_psid=045dc7bc3&_ss=e",
-   "wouldBeDeal": false
   },
   {
    "id": "s-darkrai-sir",
@@ -452,9 +446,9 @@
    "name": "Mega Darkrai ex SIR",
    "set": "Pitch Black",
    "ceiling": 150,
-   "shopPrice": 143.04,
+   "shopPrice": 134.99,
    "shopTitle": "Mega Darkrai ex (116/084) [ME05 Pitch Black] Holofoil - Special Illustration Rare",
-   "url": "https://burbankcards.com/products/mega-darkrai-ex-116-084-me05-pitch-black-holofoil-special-illustration-rare?_pos=1&_psq=Mega+Darkrai+ex+SIR+116%2F084+Pitch+Black&_psid=16f70d49a&_ss=e",
+   "url": "https://burbankcards.com/products/mega-darkrai-ex-116-084-me05-pitch-black-holofoil-special-illustration-rare?_pos=1&_psq=Mega+Darkrai+ex+SIR+116%2F084+Pitch+Black&_psid=6ccba8015&_ss=e",
    "wouldBeDeal": true
   },
   {
@@ -465,7 +459,7 @@
    "ceiling": 400,
    "shopPrice": 377.99,
    "shopTitle": "Mega Dragonite ex (290/217) [ME Ascended Heroes] Holofoil - Special Illustration Rare",
-   "url": "https://burbankcards.com/products/mega-dragonite-ex-290-217-me-ascended-heroes-holofoil-special-illustration-rare?_pos=1&_psq=Mega+Dragonite+ex+SIR+290%2F217+Ascended+Heroes&_psid=f8ce62bb6&_ss=e",
+   "url": "https://burbankcards.com/products/mega-dragonite-ex-290-217-me-ascended-heroes-holofoil-special-illustration-rare?_pos=1&_psq=Mega+Dragonite+ex+SIR+290%2F217+Ascended+Heroes&_psid=c9603d0fe&_ss=e",
    "wouldBeDeal": true
   },
   {
@@ -476,7 +470,7 @@
    "ceiling": 700,
    "shopPrice": 740.09,
    "shopTitle": "Mew ex (232/091) [SV Paldean Fates] Holofoil - Special Illustration Rare",
-   "url": "https://burbankcards.com/products/mew-ex-232-091-sv-paldean-fates-holofoil-special-illustration-rare?_pos=1&_psq=Mew+ex+SIR+232%2F091+Paldean+Fates&_psid=333044ae0&_ss=e",
+   "url": "https://burbankcards.com/products/mew-ex-232-091-sv-paldean-fates-holofoil-special-illustration-rare?_pos=1&_psq=Mew+ex+SIR+232%2F091+Paldean+Fates&_psid=105beac38&_ss=e",
    "wouldBeDeal": false
   },
   {
@@ -485,9 +479,9 @@
    "name": "Charizard",
    "set": "Base Set",
    "ceiling": 321.02,
-   "shopPrice": 105.49,
+   "shopPrice": 110.59,
    "shopTitle": "Charizard (004/102) [Celebrations Classic Collection] Holofoil - Classic Collection",
-   "url": "https://burbankcards.com/products/charizard-004-102-celebrations-classic-collection-holofoil-classic-collection?_pos=8&_psq=Charizard+4%2F102+Base+Set&_psid=a932ac924&_ss=e",
+   "url": "https://burbankcards.com/products/charizard-004-102-celebrations-classic-collection-holofoil-classic-collection?_pos=8&_psq=Charizard+4%2F102+Base+Set&_psid=917e126d7&_ss=e",
    "wouldBeDeal": true
   }
  ]
