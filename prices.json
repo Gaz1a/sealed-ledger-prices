@@ -1,16 +1,11 @@
 {
  "count": 541,
- "generated": "2026-12-23T22:24:26Z",
+ "generated": "2026-12-23T22:26:01Z",
  "pinMismatch": [
   {
    "got": "1st Edition",
    "id": "kg-603931-unlimited",
    "pin": "Unlimited"
-  },
-  {
-   "got": "Holofoil",
-   "id": "s-asc-togekiss-082",
-   "pin": "Reverse Holofoil"
   }
  ],
  "prices": {
@@ -3514,13 +3509,6 @@
    "productId": 716231,
    "subType": "Holofoil"
   },
-  "s-asc-togekiss-082": {
-   "low": 0.01,
-   "market": 0.15,
-   "mid": 0.2,
-   "productId": 675894,
-   "subType": "Holofoil"
-  },
   "s-cc-zard": {
    "low": 112.0,
    "market": 115.42,
@@ -3710,6 +3698,13 @@
    "productId": 684383,
    "subType": "Holofoil"
   },
+  "s-rayq-sir": {
+   "low": 230.0,
+   "market": 243.99,
+   "mid": 267.0,
+   "productId": 728061,
+   "subType": "Holofoil"
+  },
   "s12-box": {
    "low": 175.8,
    "market": 178.16,
@@ -3811,7 +3806,7 @@
   "kg-608258"
  ],
  "feedStaleness": {
-  "checked": "2026-12-23T22:24:26Z",
+  "checked": "2026-12-23T22:26:01Z",
   "feeds": [
    {
     "feed": "untracked_sealed.json",
