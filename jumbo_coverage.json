@@ -1924,7 +1924,7 @@
    "lastCount": 0
   }
  },
- "checkedAt": "2026-12-23",
+ "checkedAt": "2026-12-24",
  "status": "skipped: eBay allowance too low after the reserve for other scans; entries rotate to the next run",
  "entriesTotal": 407,
  "entriesChecked": 407,
@@ -2100,16 +2100,16 @@
  "fxSource": "ecb",
  "fxErrors": null,
  "fx": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "ecb",
   "rates": {
    "USD": 1.0,
-   "EUR": 1.0678,
-   "GBP": 1.276204,
-   "CAD": 0.695363,
-   "AUD": 0.649632,
-   "JPY": 0.006182,
-   "KRW": 0.000747
+   "EUR": 1.0695,
+   "GBP": 1.277503,
+   "CAD": 0.696198,
+   "AUD": 0.651657,
+   "JPY": 0.006175,
+   "KRW": 0.000749
   },
   "estimated": false,
   "fallbackStreakDays": 0,
@@ -2117,10 +2117,10 @@
   "errors": null
  },
  "allowance": {
-  "remaining": 1890,
+  "remaining": 1900,
   "limit": 5000,
-  "hoursToReset": 13.8,
-  "reserve": 2210,
+  "hoursToReset": 14.1,
+  "reserve": 2246,
   "asked": 2300,
   "budget": 0
  }
