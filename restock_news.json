@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "note": "Headlines and links from public RSS feeds. News signal only; verify at the source. No retailer pages are scraped.",
  "feedStatus": {
   "pokebeach": "failed: HTTPError 500",
-  "googlenews-reprint": "ok (35 entries, 2 new matches)",
-  "googlenews-retail": "ok (10 entries, 0 new matches)",
+  "googlenews-reprint": "ok (41 entries, 1 new matches)",
+  "googlenews-retail": "ok (7 entries, 0 new matches)",
   "pokemon-com-news": "disabled"
  },
  "items": [
@@ -123,6 +123,18 @@
    "matched": [
     "delay",
     "delayed"
+   ]
+  },
+  {
+   "id": "28dc09a9c533",
+   "feed": "googlenews-reprint",
+   "title": "Pokémon Scarlet & Violet Booster Box Way Under Market on Amazon - Joseph Writer Anderson",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeGl4ZHNGLTFzc3JsVU9xNGhrZTBnVEstRWFRRUo0bW1Ibm1Xcjc3MVpFZVNpMS1HcjdtdFhFLU1RYzk5Vld4OTRTQVRlbGpJTldJTnlNZFdtWHhQUUdVN0FFVG1qdnViMmw4MTNWYTZrZjdDSy1KNjZYSTlQTFRGRkNmWmRFMTEtNjlRb21CV3MzVGxCVFZrUnlyaWxCZmkwbjFQV1JVby1sUQ?oc=5",
+   "published": "2026-12-17",
+   "firstSeen": "2026-12-24",
+   "classes": [],
+   "matched": [
+    "booster box"
    ]
   },
   {
@@ -2344,45 +2356,6 @@
    "classes": [
     "restock"
    ],
-   "matched": [
-    "30th celebration"
-   ]
-  },
-  {
-   "id": "a31eb0a7171a",
-   "feed": "googlenews-reprint",
-   "title": "Vintage Pokemon Cards Receive Fresh Reprint With 30th Celebration Classic Collection - Sports Illustrated",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdERUOXZYRkEzU0QxQkZLMHFDYWVDalQwS0thRUtiaHItTGpZY0tnV1hWdHRqelM4RnVFbWFzbkpCNGQ4YmtTTVhwN3pQWWctMmxYWGJROFZGS1hBUTNfNDBCVGtWT2R3SmVpbDk0eGNKU24xamRSeHZsMldJQW1DVVl6TjZtZVFUT3JzRm5KUWEwQTRJYldiRnVfTTJjdw?oc=5",
-   "published": "2026-09-24",
-   "firstSeen": "2026-10-07",
-   "classes": [
-    "reprint"
-   ],
-   "matched": [
-    "reprint",
-    "30th celebration"
-   ]
-  },
-  {
-   "id": "10197b739cfd",
-   "feed": "googlenews-reprint",
-   "title": "Pokémon TCG 30th Celebration Set — All 30 Pikachu Cards Ranked - IGN",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORURYc0Ywbzh4eDFuRzFDdDhJTlJOVlkwR0t3RGp1R0VtdWdHa1ltR05tMGhTemVJSjlrQWJVUWRaaG4waWNZMElTcTlYZUwxRkEzamtORC1DUC14VElSSXFIaFd5QzJnZFVsemJXM1JtRzhrdDMyVnFhU0tpTVNIM3lUd0I?oc=5",
-   "published": "2026-09-24",
-   "firstSeen": "2026-10-07",
-   "classes": [],
-   "matched": [
-    "30th celebration"
-   ]
-  },
-  {
-   "id": "a56d3c4395d5",
-   "feed": "googlenews-reprint",
-   "title": "Pokémon TCG: 30th Celebration Booster Bundles Are Available at Amazon — Under Market Price vs. TCGplayer - IGN",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcTNUTlJsSmhYMjZHOTdLZ2tHTVJ0MFVwUzRsaGRtcF85YzVQc2JBNFliYnZFWE44WE03WkU1NFNjNEF2QWI2MFgtN3dPSXY2em1GYUZGT291TWFEc1RiZ0VFMFNOX3BGVnhGX0p1bkZaUnFzSlp6engxX3RncjExWnlPNC12OG15c1UyQmpCV2M3V21xRVc3aDMwUXA4anc?oc=5",
-   "published": "2026-09-24",
-   "firstSeen": "2026-10-07",
-   "classes": [],
    "matched": [
     "30th celebration"
    ]
