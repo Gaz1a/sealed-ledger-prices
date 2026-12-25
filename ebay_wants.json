@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "wantsSource": "wants_auto.json",
  "wants": 286,
- "queries": 220,
+ "queries": 221,
  "singles": [
   {
    "wantId": "kg-86005-normal",
@@ -63,7 +63,7 @@
    "itemLocation": "US",
    "seller": "kedun-673",
    "feedbackPct": "100.0",
-   "feedbackScore": 159,
+   "feedbackScore": 160,
    "image": "https://i.ebayimg.com/images/g/lN8AAeSwuvprHB9M/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/lN8AAeSwuvprHB9M/s-l225.jpg",
@@ -82,8 +82,8 @@
   {
    "wantId": "kg-197660",
    "want": "Gyarados GX 16/68 (Hidden Fates) \u00b7 Holofoil",
-   "market": 8.29,
-   "target": 8.29,
+   "market": 8.57,
+   "target": 8.57,
    "title": "Pokemon TCG Gyarados GX 16/68 Hidden Fates Near Mint",
    "url": "https://www.ebay.com/itm/167126010325?_skw=Gyarados+GX+16%2F68&hash=item26e97c89d5:g:BdcAAOSwMwRjNiNi",
    "price": 4.68,
@@ -116,8 +116,8 @@
   {
    "wantId": "kg-197660",
    "want": "Gyarados GX 16/68 (Hidden Fates) \u00b7 Holofoil",
-   "market": 8.29,
-   "target": 8.29,
+   "market": 8.57,
+   "target": 8.57,
    "title": "Gyarados GX 16/68 Hidden Fates Holo",
    "url": "https://www.ebay.com/itm/116999692958?_skw=Gyarados+GX+16%2F68&hash=item1b3db9a29e:g:11wAAeSwq~ppdWjT",
    "price": 5.0,
@@ -156,8 +156,8 @@
   {
    "wantId": "gy-ancient-origins-21-98",
    "want": "Gyarados 21/98 (Holo Rare)",
-   "market": 65.14,
-   "target": 58.63,
+   "market": 63.83,
+   "target": 57.45,
    "title": "Gyarados 21/98 21/098 Non Holo Rare Deck Exclusives Pokemon Near Mint",
    "url": "https://www.ebay.com/itm/960193217174?_skw=Gyarados+21%2F98&hash=itemdf8ff9c296:g:zewAAeSw5mRq95lT",
    "price": 47.99,
@@ -175,7 +175,7 @@
    "itemLocation": "US",
    "seller": "mistere-tcg",
    "feedbackPct": "100.0",
-   "feedbackScore": 290,
+   "feedbackScore": 292,
    "image": "https://i.ebayimg.com/images/g/zewAAeSw5mRq95lT/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/zewAAeSw5mRq95lT/s-l225.jpg",
@@ -190,8 +190,8 @@
   {
    "wantId": "kg-118775",
    "want": "Dark Gyarados (Prerelease) 08/82 (WoTC Promo) \u00b7 Holofoil",
-   "market": 40.75,
-   "target": 36.68,
+   "market": 40.8,
+   "target": 36.72,
    "title": "Dark Gyarados (Prerelease) 08/82 Wotc Promo Holo",
    "url": "https://www.ebay.com/itm/206658194574?_skw=Dark+Gyarados+08%2F82&hash=item301dc9cc8e:g:TNQAAeSwA2Zq4QS4",
    "price": 35.0,
@@ -225,16 +225,51 @@
    }
   },
   {
+   "wantId": "kg-118775",
+   "want": "Dark Gyarados (Prerelease) 08/82 (WoTC Promo) \u00b7 Holofoil",
+   "market": 40.8,
+   "target": 36.72,
+   "title": "Dark Gyarados 08/82 Pokemon Team Rocket Prerelease Promo Holo Rare Original",
+   "url": "https://www.ebay.com/itm/801075014451?_skw=Dark+Gyarados+08%2F82&hash=itemba83caab33:g:hY0AAeSwa8RrK6v2",
+   "price": 39.99,
+   "shipping": 0.0,
+   "shipUnknown": false,
+   "allIn": 39.99,
+   "underTarget": false,
+   "buyingOptions": [
+    "FIXED_PRICE",
+    "BEST_OFFER"
+   ],
+   "bids": null,
+   "itemEndDate": null,
+   "condition": "Ungraded",
+   "nmVerified": true,
+   "itemLocation": "US",
+   "seller": "drakosmack11",
+   "feedbackPct": "98.6",
+   "feedbackScore": 1135,
+   "image": "https://i.ebayimg.com/images/g/hY0AAeSwa8RrK6v2/s-l225.jpg",
+   "photos": [
+    "https://i.ebayimg.com/images/g/hY0AAeSwa8RrK6v2/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/MrIAAeSwthlrK6v2/s-l225.jpg"
+   ],
+   "risk": {
+    "score": 0,
+    "band": "low",
+    "flags": []
+   }
+  },
+  {
    "wantId": "kg-226912",
    "want": "Gyarados - 4/123 (Cracked Ice Holo) 004/123 (Miscellaneous Cards & Products) \u00b7 Holofoil",
    "market": 103.25,
    "target": 87.76,
    "title": "Gyarados - 4/123 - Pokemon HeartGold SoulSilver Holo Card! NM",
    "url": "https://www.ebay.com/itm/198858593296?_skw=Gyarados+4%2F123&hash=item2e4ce55410:g:JPgAAeSwZ8BrGlLE",
-   "price": 79.68,
-   "shipping": 6.95,
+   "price": 79.78,
+   "shipping": 6.96,
    "shipUnknown": false,
-   "allIn": 86.63,
+   "allIn": 86.74,
    "underTarget": true,
    "buyingOptions": [
     "FIXED_PRICE"
@@ -297,6 +332,43 @@
    "want": "Gyarados EX (Full Art) 114/122 (XY - BREAKpoint) \u00b7 Holofoil",
    "market": 83.21,
    "target": 74.89,
+   "title": "2016 Pokemon Gyarados EX 114/122 XY BREAKpoint Full Art Holo Ultra Rare NM",
+   "url": "https://www.ebay.com/itm/307351766772?_skw=Gyarados+EX+114%2F122&hash=item478f97c6f4:g:nUoAAeSw1PprLZTk",
+   "price": 69.99,
+   "shipping": 5.77,
+   "shipUnknown": false,
+   "allIn": 75.76,
+   "underTarget": false,
+   "buyingOptions": [
+    "FIXED_PRICE",
+    "BEST_OFFER"
+   ],
+   "bids": null,
+   "itemEndDate": null,
+   "condition": "Ungraded",
+   "nmVerified": true,
+   "itemLocation": "US",
+   "seller": "steakbutter",
+   "feedbackPct": "97.7",
+   "feedbackScore": 105,
+   "image": "https://i.ebayimg.com/images/g/nUoAAeSw1PprLZTk/s-l225.jpg",
+   "photos": [
+    "https://i.ebayimg.com/images/g/nUoAAeSw1PprLZTk/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/qDYAAeSw4oJrLZUB/s-l225.jpg"
+   ],
+   "risk": {
+    "score": 8,
+    "band": "low",
+    "flags": [
+     "feedback +8: 97.7% positive feedback"
+    ]
+   }
+  },
+  {
+   "wantId": "kg-111530",
+   "want": "Gyarados EX (Full Art) 114/122 (XY - BREAKpoint) \u00b7 Holofoil",
+   "market": 83.21,
+   "target": 74.89,
    "title": "Gyarados EX 114/122 Ultra Rare BREAKpoint Pokemon Near Mint NM Pokemon Card",
    "url": "https://www.ebay.com/itm/377479799451?_skw=Gyarados+EX+114%2F122&hash=item57e38ca29b:g:5vUAAeSwJK9ql2RX",
    "price": 75.15,
@@ -314,7 +386,7 @@
    "itemLocation": "US",
    "seller": "undercovercomicbooks",
    "feedbackPct": "100.0",
-   "feedbackScore": 11323,
+   "feedbackScore": 11328,
    "image": "https://i.ebayimg.com/images/g/5vUAAeSwJK9ql2RX/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/5vUAAeSwJK9ql2RX/s-l225.jpg",
@@ -351,7 +423,7 @@
    "itemLocation": "US",
    "seller": "biolsi7",
    "feedbackPct": "99.5",
-   "feedbackScore": 17129,
+   "feedbackScore": 17134,
    "image": "https://i.ebayimg.com/images/g/1dIAAeSwe-9rCEkd/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/1dIAAeSwe-9rCEkd/s-l225.jpg",
@@ -385,7 +457,7 @@
    "itemLocation": "US",
    "seller": "deal-things",
    "feedbackPct": "98.8",
-   "feedbackScore": 2519,
+   "feedbackScore": 2520,
    "image": "https://i.ebayimg.com/images/g/0JAAAeSwSApqZ8v-/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/0JAAAeSwSApqZ8v-/s-l225.jpg",
@@ -447,26 +519,26 @@
   {
    "wantId": "s-rayq-sir",
    "want": "Mega Rayquaza ex \u2014 Special Illustration Rare",
-   "market": 243.99,
-   "target": 207.39,
+   "market": 238.84,
+   "target": 203.01,
    "title": "Pok\u00e9mon Mega Rayquaza ex 138/103 Delta Reign SIR Special Illustration Rare NM ",
    "url": "https://www.ebay.com/itm/147740290953?_skw=Mega+Rayquaza+ex+%E2%80%94+Special+Illustration+Rare&hash=item226601ef89:g:gMkAAeSwk3trKs-R",
-   "price": 142.5,
+   "price": 232.5,
    "shipping": 0.0,
    "shipUnknown": false,
-   "allIn": 142.5,
-   "underTarget": true,
+   "allIn": 232.5,
+   "underTarget": false,
    "buyingOptions": [
     "AUCTION"
    ],
-   "bids": 23,
+   "bids": 35,
    "itemEndDate": "2026-12-30T01:55:01.000Z",
    "condition": "Ungraded",
    "nmVerified": true,
    "itemLocation": "US",
    "seller": "evcards",
    "feedbackPct": "99.9",
-   "feedbackScore": 27690,
+   "feedbackScore": 27710,
    "image": "https://i.ebayimg.com/images/g/gMkAAeSwk3trKs-R/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/gMkAAeSwk3trKs-R/s-l225.jpg",
@@ -560,8 +632,8 @@
   {
    "wantId": "mk-expedition-base-set-118-165",
    "want": "Magikarp 118/165 (Common)",
-   "market": 43.85,
-   "target": 39.47,
+   "market": 43.94,
+   "target": 39.55,
    "title": "Magikarp 118/165 Common Expedition Base Set Pokemon Near Mint",
    "url": "https://www.ebay.com/itm/137809804151?_skw=Magikarp+118%2F165&hash=item20161abb77:g:JuEAAeSwEK9qwZA6",
    "price": 35.95,
@@ -579,7 +651,7 @@
    "itemLocation": "US",
    "seller": "anthonyw829",
    "feedbackPct": "100.0",
-   "feedbackScore": 3231,
+   "feedbackScore": 3237,
    "image": "https://i.ebayimg.com/images/g/JuEAAeSwEK9qwZA6/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/JuEAAeSwEK9qwZA6/s-l225.jpg",
@@ -670,10 +742,10 @@
    "target": 183.9,
    "title": "Magikarp - 69/110 - EX Holon Phantoms Reverse Holo - NM/vLP",
    "url": "https://www.ebay.com/itm/407352894295?_skw=Magikarp+69%2F110&hash=item5ed81fe357:g:emAAAeSweBFq8wRg",
-   "price": 167.03,
+   "price": 167.25,
    "shipping": null,
    "shipUnknown": true,
-   "allIn": 167.03,
+   "allIn": 167.25,
    "underTarget": true,
    "buyingOptions": [
     "FIXED_PRICE",
@@ -686,7 +758,7 @@
    "itemLocation": "CA",
    "seller": "sunnybaycards",
    "feedbackPct": "100.0",
-   "feedbackScore": 386,
+   "feedbackScore": 394,
    "image": "https://i.ebayimg.com/images/g/emAAAeSweBFq8wRg/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/emAAAeSweBFq8wRg/s-l225.jpg",
@@ -705,11 +777,11 @@
    "target": 14.32,
    "title": "Magikarp 23/124 Common Dragons Exalted Pokemon Reverse Holo Near Mint",
    "url": "https://www.ebay.com/itm/287459552440?_skw=Magikarp+23%2F124&hash=item42edecacb8:g:VHUAAeSw9h1qVXgj",
-   "price": 13.96,
+   "price": 13.98,
    "shipping": 0.35,
    "shipUnknown": false,
-   "allIn": 14.31,
-   "underTarget": true,
+   "allIn": 14.33,
+   "underTarget": false,
    "buyingOptions": [
     "FIXED_PRICE"
    ],
@@ -720,7 +792,7 @@
    "itemLocation": "CA",
    "seller": "hobbyistpro",
    "feedbackPct": "99.3",
-   "feedbackScore": 674,
+   "feedbackScore": 678,
    "image": "https://i.ebayimg.com/images/g/VHUAAeSw9h1qVXgj/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/VHUAAeSw9h1qVXgj/s-l225.jpg",
@@ -735,8 +807,8 @@
   {
    "wantId": "kg-107032-unlimited",
    "want": "Magikarp 035/102 (Base Set (Shadowless)) \u00b7 Unlimited",
-   "market": 28.05,
-   "target": 25.25,
+   "market": 27.72,
+   "target": 24.95,
    "title": "Base Set (Shadowless) #035/102 Magikarp",
    "url": "https://www.ebay.com/itm/237200158911?_skw=Magikarp+035%2F102&hash=item373a3b30bf:g:-QkAAeSwyzhrA4q0",
    "price": 14.99,
@@ -755,7 +827,7 @@
    "itemLocation": "US",
    "seller": "prestigecomicsandcards",
    "feedbackPct": "100.0",
-   "feedbackScore": 1666,
+   "feedbackScore": 1668,
    "image": "https://i.ebayimg.com/images/g/-QkAAeSwyzhrA4q0/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/-QkAAeSwyzhrA4q0/s-l225.jpg",
@@ -770,8 +842,8 @@
   {
    "wantId": "kg-107032-unlimited",
    "want": "Magikarp 035/102 (Base Set (Shadowless)) \u00b7 Unlimited",
-   "market": 28.05,
-   "target": 25.25,
+   "market": 27.72,
+   "target": 24.95,
    "title": "NM Magikarp 035/102 Uncommon 1999 Pokemon Base Set (Shadowless) WOTC English ",
    "url": "https://www.ebay.com/itm/801067424982?_skw=Magikarp+035%2F102&hash=itemba8356dcd6:g:8yMAAeSw5cFrKO0B",
    "price": 27.99,
@@ -790,7 +862,7 @@
    "itemLocation": "US",
    "seller": "holorelicstrading",
    "feedbackPct": "98.7",
-   "feedbackScore": 75,
+   "feedbackScore": 76,
    "image": "https://i.ebayimg.com/images/g/8yMAAeSw5cFrKO0B/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/8yMAAeSw5cFrKO0B/s-l225.jpg",
@@ -831,7 +903,7 @@
    "itemLocation": "US",
    "seller": "llbigjtcg",
    "feedbackPct": "99.5",
-   "feedbackScore": 420,
+   "feedbackScore": 418,
    "image": "https://i.ebayimg.com/images/g/jGUAAeSwWg9qkVZl/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/jGUAAeSwWg9qkVZl/s-l225.jpg",
@@ -865,7 +937,7 @@
    "itemLocation": "US",
    "seller": "jam3850",
    "feedbackPct": "99.9",
-   "feedbackScore": 26706,
+   "feedbackScore": 26712,
    "image": "https://i.ebayimg.com/images/g/dakAAeSweElpvivR/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/dakAAeSweElpvivR/s-l225.jpg",
@@ -880,8 +952,43 @@
   {
    "wantId": "kg-111529",
    "want": "Gyarados EX 26/122 (XY - BREAKpoint) \u00b7 Holofoil",
-   "market": 26.73,
-   "target": 24.06,
+   "market": 26.64,
+   "target": 23.98,
+   "title": "Pokemon TCG Gyarados EX 26/122 Holo Ultra Rare XY BREAKpoint",
+   "url": "https://www.ebay.com/itm/257916186398?_skw=Gyarados+EX+26%2F122&hash=item3c0d00af1e:g:CsYAAeSwZjlrLm~c",
+   "price": 14.99,
+   "shipping": 0.0,
+   "shipUnknown": false,
+   "allIn": 14.99,
+   "underTarget": true,
+   "buyingOptions": [
+    "FIXED_PRICE",
+    "BEST_OFFER"
+   ],
+   "bids": null,
+   "itemEndDate": null,
+   "condition": "Ungraded",
+   "nmVerified": true,
+   "itemLocation": "US",
+   "seller": "brm_collectibles",
+   "feedbackPct": "100.0",
+   "feedbackScore": 7727,
+   "image": "https://i.ebayimg.com/images/g/CsYAAeSwZjlrLm~c/s-l225.jpg",
+   "photos": [
+    "https://i.ebayimg.com/images/g/CsYAAeSwZjlrLm~c/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/jucAAeSwo~9rLm~j/s-l225.jpg"
+   ],
+   "risk": {
+    "score": 0,
+    "band": "low",
+    "flags": []
+   }
+  },
+  {
+   "wantId": "kg-111529",
+   "want": "Gyarados EX 26/122 (XY - BREAKpoint) \u00b7 Holofoil",
+   "market": 26.64,
+   "target": 23.98,
    "title": "Gyarados EX 26/122 Breakpoint Holo - NM",
    "url": "https://www.ebay.com/itm/257765705479?_skw=Gyarados+EX+26%2F122&hash=item3c04088707:g:TZQAAeSwpAVqtuHh",
    "price": 15.99,
@@ -905,45 +1012,6 @@
    "photos": [
     "https://i.ebayimg.com/images/g/TZQAAeSwpAVqtuHh/s-l225.jpg",
     "https://i.ebayimg.com/images/g/oOkAAeSwkVVqtuHt/s-l225.jpg"
-   ],
-   "risk": {
-    "score": 0,
-    "band": "low",
-    "flags": []
-   }
-  },
-  {
-   "wantId": "kg-111529",
-   "want": "Gyarados EX 26/122 (XY - BREAKpoint) \u00b7 Holofoil",
-   "market": 26.73,
-   "target": 24.06,
-   "title": "Gyarados EX 26/122 Breakpoint Holo",
-   "url": "https://www.ebay.com/itm/800718878661?_skw=Gyarados+EX+26%2F122&hash=itemba6e9077c5:g:33oAAeSwbz9qy5TH",
-   "price": 17.0,
-   "shipping": null,
-   "shipUnknown": true,
-   "allIn": 17.0,
-   "underTarget": true,
-   "buyingOptions": [
-    "FIXED_PRICE",
-    "BEST_OFFER"
-   ],
-   "bids": null,
-   "itemEndDate": null,
-   "condition": "Ungraded",
-   "nmVerified": true,
-   "itemLocation": "US",
-   "seller": "ajr-sells",
-   "feedbackPct": "100.0",
-   "feedbackScore": 56,
-   "image": "https://i.ebayimg.com/images/g/33oAAeSwbz9qy5TH/s-l225.jpg",
-   "photos": [
-    "https://i.ebayimg.com/images/g/33oAAeSwbz9qy5TH/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/JQQAAeSw~dRqy5TS/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/6HAAAeSwHkZqy5TU/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/vzYAAeSwnMhqy5TV/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/yAsAAeSwxr9qy5TW/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/rNYAAeSw-Tdqy5TY/s-l225.jpg"
    ],
    "risk": {
     "score": 0,
@@ -1044,7 +1112,7 @@
    "itemLocation": "US",
    "seller": "watchman7119",
    "feedbackPct": "99.6",
-   "feedbackScore": 10481,
+   "feedbackScore": 10495,
    "image": "https://i.ebayimg.com/images/g/~70AAeSwgNJpXj8y/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/~70AAeSwgNJpXj8y/s-l225.jpg",
@@ -1064,10 +1132,10 @@
    "target": 26.68,
    "title": "Gyarados GX (Full Art) 101/111 SM - Crimson Invasion - Sun & Moon",
    "url": "https://www.ebay.com/itm/287451743545?_skw=Gyarados+GX+101%2F111&hash=item42ed758539:g:dzYAAeSwWEBqUH5R",
-   "price": 24.35,
-   "shipping": 5.22,
+   "price": 24.38,
+   "shipping": 5.23,
    "shipUnknown": false,
-   "allIn": 29.57,
+   "allIn": 29.61,
    "underTarget": false,
    "buyingOptions": [
     "FIXED_PRICE"
@@ -1094,8 +1162,8 @@
   {
    "wantId": "kg-527992",
    "want": "Gyarados 007/034 (Trading Card Game Classic) \u00b7 Holofoil",
-   "market": 16.62,
-   "target": 14.96,
+   "market": 16.54,
+   "target": 14.89,
    "title": "The Pok\u00e9mon Company Gyarados 007/034 CLB Holo 130HP English 2023 Stage 1",
    "url": "https://www.ebay.com/itm/960282260284?_skw=Gyarados+007%2F034&hash=itemdf9548733c:g:PTEAAeSwKZJrFiFI",
    "price": 14.5,
@@ -1114,7 +1182,7 @@
    "itemLocation": "US",
    "seller": "ramses-cards",
    "feedbackPct": "100.0",
-   "feedbackScore": 438,
+   "feedbackScore": 439,
    "image": "https://i.ebayimg.com/images/g/PTEAAeSwKZJrFiFI/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/PTEAAeSwKZJrFiFI/s-l225.jpg",
@@ -1129,8 +1197,8 @@
   {
    "wantId": "kg-527992",
    "want": "Gyarados 007/034 (Trading Card Game Classic) \u00b7 Holofoil",
-   "market": 16.62,
-   "target": 14.96,
+   "market": 16.54,
+   "target": 14.89,
    "title": "The Pok\u00e9mon Company Gyarados 007/034 Trading Card Game Classic Holo ENG HP130",
    "url": "https://www.ebay.com/itm/800697566899?_skw=Gyarados+007%2F034&hash=itemba6d4b46b3:g:JSoAAeSwShxqseix",
    "price": 15.17,
@@ -1318,10 +1386,10 @@
    "target": 9.97,
    "title": "Pokemon TCG Classic \"Magikarp\" CLB 006/034 / Holo Rare / Near Mint",
    "url": "https://www.ebay.com/itm/800566421055?_skw=Magikarp+006%2F034&hash=itemba657a263f:g:8mIAAeSwSytqja36",
-   "price": 10.44,
+   "price": 10.45,
    "shipping": 0.0,
    "shipUnknown": false,
-   "allIn": 10.44,
+   "allIn": 10.45,
    "underTarget": false,
    "buyingOptions": [
     "FIXED_PRICE"
@@ -1333,7 +1401,7 @@
    "itemLocation": "CA",
    "seller": "matthe-75",
    "feedbackPct": "100.0",
-   "feedbackScore": 1618,
+   "feedbackScore": 1620,
    "image": "https://i.ebayimg.com/images/g/8mIAAeSwSytqja36/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/8mIAAeSwSytqja36/s-l225.jpg",
@@ -1404,7 +1472,7 @@
    "itemLocation": "US",
    "seller": "ethann32",
    "feedbackPct": "100.0",
-   "feedbackScore": 1117,
+   "feedbackScore": 1118,
    "image": "https://i.ebayimg.com/images/g/goQAAeSwVmJrD5XP/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/goQAAeSwVmJrD5XP/s-l225.jpg",
@@ -1423,10 +1491,10 @@
    "target": 50.87,
    "title": "Dark Gyarados 36/109 No grade",
    "url": "https://www.ebay.com/itm/354051477738?_skw=Dark+Gyarados+36%2F109&hash=item526f1cd0ea:g:xFIAAOSwnLlieV7B",
-   "price": 55.68,
+   "price": 55.75,
    "shipping": null,
    "shipUnknown": true,
-   "allIn": 55.68,
+   "allIn": 55.75,
    "underTarget": false,
    "buyingOptions": [
     "FIXED_PRICE",
@@ -1439,7 +1507,7 @@
    "itemLocation": "CA",
    "seller": "mrwallstsilver",
    "feedbackPct": "99.6",
-   "feedbackScore": 2528,
+   "feedbackScore": 2529,
    "image": "https://i.ebayimg.com/images/g/xFIAAOSwnLlieV7B/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/xFIAAOSwnLlieV7B/s-l225.jpg",
@@ -1461,53 +1529,16 @@
    }
   },
   {
-   "wantId": "k-122",
-   "want": "Mr. Mime 6/64 (holo)",
-   "market": 40.77,
-   "target": 36.69,
-   "title": "Pokemon Card Mr. Mime 6/64 Holo Rare Jungle 1999 Unlimited Vintage WOTC",
-   "url": "https://www.ebay.com/itm/198715435444?_skw=Mr.+Mime+6%2F64&hash=item2e445ce9b4:g:6uEAAeSwfPFqz7Py",
-   "price": 20.0,
-   "shipping": null,
-   "shipUnknown": true,
-   "allIn": 20.0,
-   "underTarget": true,
-   "buyingOptions": [
-    "FIXED_PRICE",
-    "BEST_OFFER"
-   ],
-   "bids": null,
-   "itemEndDate": null,
-   "condition": "Ungraded",
-   "nmVerified": true,
-   "itemLocation": "US",
-   "seller": "sainztcg",
-   "feedbackPct": "99.0",
-   "feedbackScore": 99,
-   "image": "https://i.ebayimg.com/images/g/6uEAAeSwfPFqz7Py/s-l225.jpg",
-   "photos": [
-    "https://i.ebayimg.com/images/g/6uEAAeSwfPFqz7Py/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/qZUAAeSwI9pqz7Px/s-l225.jpg"
-   ],
-   "risk": {
-    "score": 35,
-    "band": "medium",
-    "flags": [
-     "price +35: $20 is 49% of the $40.77 market. Half price or less is a strong fake or scam sign."
-    ]
-   }
-  },
-  {
    "wantId": "mk-skyridge-75-144",
    "want": "Magikarp 75/144 (Common)",
-   "market": 114.45,
-   "target": 97.28,
+   "market": 114.49,
+   "target": 97.32,
    "title": "Magikarp - 75/144 - Pokemon Skyridge Non-Holo Card! NM",
    "url": "https://www.ebay.com/itm/198858584536?_skw=Magikarp+75%2F144&hash=item2e4ce531d8:g:IAwAAeSweSFrGlIa",
-   "price": 83.34,
-   "shipping": 6.95,
+   "price": 83.46,
+   "shipping": 6.96,
    "shipUnknown": false,
-   "allIn": 90.29,
+   "allIn": 90.42,
    "underTarget": true,
    "buyingOptions": [
     "FIXED_PRICE"
@@ -1519,7 +1550,7 @@
    "itemLocation": "CA",
    "seller": "poke_canada",
    "feedbackPct": "99.4",
-   "feedbackScore": 48550,
+   "feedbackScore": 48453,
    "image": "https://i.ebayimg.com/images/g/IAwAAeSweSFrGlIa/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/IAwAAeSweSFrGlIa/s-l225.jpg"
@@ -1533,14 +1564,14 @@
   {
    "wantId": "mk-skyridge-75-144",
    "want": "Magikarp 75/144 (Common)",
-   "market": 114.45,
-   "target": 97.28,
+   "market": 114.49,
+   "target": 97.32,
    "title": "Pokemon Magikarp 75/144 Skyridge - Rare ITA NM- Near Mint- 2003 Old Iconica",
    "url": "https://www.ebay.com/itm/406293245127?_skw=Magikarp+75%2F144&hash=item5e98f6ecc7:g:tXgAAeSwkZ1o7~c9",
-   "price": 64.06,
-   "shipping": 41.64,
+   "price": 64.22,
+   "shipping": 41.74,
    "shipUnknown": false,
-   "allIn": 105.7,
+   "allIn": 105.96,
    "underTarget": false,
    "buyingOptions": [
     "FIXED_PRICE",
@@ -1553,7 +1584,7 @@
    "itemLocation": "IT",
    "seller": "andarepercredere",
    "feedbackPct": "100.0",
-   "feedbackScore": 183,
+   "feedbackScore": 184,
    "image": "https://i.ebayimg.com/images/g/tXgAAeSwkZ1o7~c9/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/tXgAAeSwkZ1o7~c9/s-l225.jpg",
@@ -1573,8 +1604,8 @@
   {
    "wantId": "kg-111532",
    "want": "M Gyarados EX 27/122 (XY - BREAKpoint) \u00b7 Holofoil",
-   "market": 51.33,
-   "target": 46.2,
+   "market": 51.32,
+   "target": 46.19,
    "title": "M Gyarados EX Ultra Rare 27/122 EXC",
    "url": "https://www.ebay.com/itm/336367021594?_skw=M+Gyarados+EX+27%2F122&hash=item4e51096e1a:g:5r8AAeSwm9NpU2W9",
    "price": 40.0,
@@ -1592,7 +1623,7 @@
    "itemLocation": "US",
    "seller": "hamrnchsl07",
    "feedbackPct": "100.0",
-   "feedbackScore": 350,
+   "feedbackScore": 351,
    "image": "https://i.ebayimg.com/images/g/5r8AAeSwm9NpU2W9/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/5r8AAeSwm9NpU2W9/s-l225.jpg",
@@ -1607,43 +1638,8 @@
   {
    "wantId": "kg-246726",
    "want": "Gyarados VMAX (Secret) 207/203 (SWSH07: Evolving Skies) \u00b7 Holofoil",
-   "market": 43.96,
-   "target": 39.56,
-   "title": "Gyarados VMAX (Secret) 207/203 SWSH07: Evolving Skies Holo",
-   "url": "https://www.ebay.com/itm/407334243984?_skw=Gyarados+VMAX+207%2F203&hash=item5ed7034e90:g:DiMAAeSwskhq6OEB",
-   "price": 45.0,
-   "shipping": 0.0,
-   "shipUnknown": false,
-   "allIn": 45.0,
-   "underTarget": false,
-   "buyingOptions": [
-    "FIXED_PRICE",
-    "BEST_OFFER"
-   ],
-   "bids": null,
-   "itemEndDate": null,
-   "condition": "Ungraded",
-   "nmVerified": true,
-   "itemLocation": "US",
-   "seller": "stark_cards",
-   "feedbackPct": "100.0",
-   "feedbackScore": 297,
-   "image": "https://i.ebayimg.com/images/g/DiMAAeSwskhq6OEB/s-l225.jpg",
-   "photos": [
-    "https://i.ebayimg.com/images/g/DiMAAeSwskhq6OEB/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/YfMAAeSw5QNq6OEB/s-l225.jpg"
-   ],
-   "risk": {
-    "score": 0,
-    "band": "low",
-    "flags": []
-   }
-  },
-  {
-   "wantId": "kg-246726",
-   "want": "Gyarados VMAX (Secret) 207/203 (SWSH07: Evolving Skies) \u00b7 Holofoil",
-   "market": 43.96,
-   "target": 39.56,
+   "market": 43.86,
+   "target": 39.47,
    "title": "Gyarados VMAX (Secret) 207/203 SWSH07: Evolving Skies Holo - NM/M",
    "url": "https://www.ebay.com/itm/147716441392?_skw=Gyarados+VMAX+207%2F203&hash=item2264960530:g:BtYAAeSwDAFrFST3",
    "price": 43.0,
@@ -1662,7 +1658,7 @@
    "itemLocation": "US",
    "seller": "dratiniii",
    "feedbackPct": "99.8",
-   "feedbackScore": 538,
+   "feedbackScore": 541,
    "image": "https://i.ebayimg.com/images/g/BtYAAeSwDAFrFST3/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/BtYAAeSwDAFrFST3/s-l225.jpg",
@@ -1683,44 +1679,10 @@
    }
   },
   {
-   "wantId": "kg-111533",
-   "want": "M Gyarados EX (Full Art) 115/122 (XY - BREAKpoint) \u00b7 Holofoil",
-   "market": 129.55,
-   "target": 110.12,
-   "title": "2016 M Gyarados EX \u2b50\ufe0f 115/122 Holo Ultra Rare BREAKpoint Pokemon NM",
-   "url": "https://www.ebay.com/itm/227637871497?_skw=M+Gyarados+EX+115%2F122&hash=item3500464389:g:EjAAAeSwDyNrC~Wc",
-   "price": 92.79,
-   "shipping": 6.95,
-   "shipUnknown": false,
-   "allIn": 99.74,
-   "underTarget": true,
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "bids": null,
-   "itemEndDate": null,
-   "condition": "Ungraded",
-   "nmVerified": true,
-   "itemLocation": "US",
-   "seller": "loyalty4life",
-   "feedbackPct": "100.0",
-   "feedbackScore": 7074,
-   "image": "https://i.ebayimg.com/images/g/EjAAAeSwDyNrC~Wc/s-l225.jpg",
-   "photos": [
-    "https://i.ebayimg.com/images/g/EjAAAeSwDyNrC~Wc/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/Iz0AAeSwS6FrC~Wc/s-l225.jpg"
-   ],
-   "risk": {
-    "score": 0,
-    "band": "low",
-    "flags": []
-   }
-  },
-  {
    "wantId": "k-142",
    "want": "Aerodactyl 1/62 (holo)",
-   "market": 36.62,
-   "target": 32.96,
+   "market": 35.82,
+   "target": 32.24,
    "title": "1999 Fossil Aerodactyl Holo Rare #1/62",
    "url": "https://www.ebay.com/itm/920225547490?_skw=Aerodactyl+1%2F62&hash=itemd641b784e2:g:BqoAAeSw7ntrFcK4",
    "price": 18.0,
@@ -1739,18 +1701,16 @@
    "itemLocation": "US",
    "seller": "nestalgiallc",
    "feedbackPct": "100.0",
-   "feedbackScore": 976,
+   "feedbackScore": 988,
    "image": "https://i.ebayimg.com/images/g/BqoAAeSw7ntrFcK4/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/BqoAAeSw7ntrFcK4/s-l225.jpg",
     "https://i.ebayimg.com/images/g/K~YAAeSwdHFrFcK4/s-l225.jpg"
    ],
    "risk": {
-    "score": 35,
-    "band": "medium",
-    "flags": [
-     "price +35: $18 is 49% of the $36.62 market. Half price or less is a strong fake or scam sign."
-    ]
+    "score": 0,
+    "band": "low",
+    "flags": []
    }
   },
   {
@@ -1760,10 +1720,10 @@
    "target": 247.1,
    "title": "Gyarados 8/107 EX Deoxys Holo NM",
    "url": "https://www.ebay.com/itm/377721722285?_skw=Gyarados+8%2F107&hash=item57f1f815ad:g:OfAAAeSwlptrGvGl",
-   "price": 220.0,
+   "price": 200.0,
    "shipping": 4.78,
    "shipUnknown": false,
-   "allIn": 224.78,
+   "allIn": 204.78,
    "underTarget": true,
    "buyingOptions": [
     "FIXED_PRICE"
@@ -1775,7 +1735,7 @@
    "itemLocation": "US",
    "seller": "quickship-18",
    "feedbackPct": "99.0",
-   "feedbackScore": 116,
+   "feedbackScore": 117,
    "image": "https://i.ebayimg.com/images/g/OfAAAeSwlptrGvGl/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/OfAAAeSwlptrGvGl/s-l225.jpg",
@@ -1795,8 +1755,8 @@
   {
    "wantId": "s-mew-paf",
    "want": "Mew ex \u2014 SIR 232/091 (USGMEN)",
-   "market": 742.64,
-   "target": 594.11,
+   "market": 740.26,
+   "target": 592.21,
    "title": "Mew ex 232/091 SV: Paldean Fates Holo",
    "url": "https://www.ebay.com/itm/168943170364?_skw=Mew+ex+232%2F091&hash=item2755cc333c:g:krMAAeSweilrKtYG",
    "price": 399.52,
@@ -1828,14 +1788,14 @@
   {
    "wantId": "s-mew-paf",
    "want": "Mew ex \u2014 SIR 232/091 (USGMEN)",
-   "market": 742.64,
-   "target": 594.11,
+   "market": 740.26,
+   "target": 592.21,
    "title": "Mew EX 232/091 Paldean Fates PAF NM Pokemon card ita *BO0",
    "url": "https://www.ebay.com/itm/801060284062?_skw=Mew+ex+232%2F091&hash=itemba82e9e69e:g:VEYAAeSwMBFrHBai",
-   "price": 405.68,
-   "shipping": 44.84,
+   "price": 406.7,
+   "shipping": 44.95,
    "shipUnknown": false,
-   "allIn": 450.52,
+   "allIn": 451.65,
    "underTarget": true,
    "buyingOptions": [
     "FIXED_PRICE",
@@ -1883,7 +1843,7 @@
    "itemLocation": "US",
    "seller": "ripstars_tc",
    "feedbackPct": "100.0",
-   "feedbackScore": 100,
+   "feedbackScore": 102,
    "image": "https://i.ebayimg.com/images/g/xwAAAeSwa2lrBkJJ/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/xwAAAeSwa2lrBkJJ/s-l225.jpg",
@@ -1951,7 +1911,7 @@
    "itemLocation": "US",
    "seller": "collectalldayus2",
    "feedbackPct": "99.3",
-   "feedbackScore": 378,
+   "feedbackScore": 380,
    "image": "https://i.ebayimg.com/images/g/dQkAAeSwWWtq425v/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/dQkAAeSwWWtq425v/s-l225.jpg",
@@ -1994,7 +1954,7 @@
    "itemLocation": "US",
    "seller": "car-3495",
    "feedbackPct": "99.6",
-   "feedbackScore": 1314,
+   "feedbackScore": 1316,
    "image": "https://i.ebayimg.com/images/g/qkIAAeSwCw5rHfk7/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/qkIAAeSwCw5rHfk7/s-l225.jpg",
@@ -2018,8 +1978,8 @@
   {
    "wantId": "kg-246732",
    "want": "Gyarados V (Full Art) 171/203 (SWSH07: Evolving Skies) \u00b7 Holofoil",
-   "market": 21.27,
-   "target": 19.14,
+   "market": 21.07,
+   "target": 18.96,
    "title": "Gyarados V (Full Art) 171/203 SWSH07: Evolving Skies Holo",
    "url": "https://www.ebay.com/itm/267876004442?_skw=Gyarados+V+171%2F203&hash=item3e5ea7725a:g:mWUAAeSw2q5rJV7R",
    "price": 18.0,
@@ -2051,8 +2011,8 @@
   {
    "wantId": "kg-246732",
    "want": "Gyarados V (Full Art) 171/203 (SWSH07: Evolving Skies) \u00b7 Holofoil",
-   "market": 21.27,
-   "target": 19.14,
+   "market": 21.07,
+   "target": 18.96,
    "title": "Pok\u00e9mon Gyarados V (Full Art) 171/203 SWSH07: Evolving Skies Holo NM",
    "url": "https://www.ebay.com/itm/267718059383?_skw=Gyarados+V+171%2F203&hash=item3e553d6577:g:jOsAAeSwKjRqShWH",
    "price": 17.99,
@@ -2070,7 +2030,7 @@
    "itemLocation": "US",
    "seller": "jax_n_you_cards",
    "feedbackPct": "100.0",
-   "feedbackScore": 391,
+   "feedbackScore": 392,
    "image": "https://i.ebayimg.com/images/g/jOsAAeSwKjRqShWH/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/jOsAAeSwKjRqShWH/s-l225.jpg",
@@ -2094,8 +2054,8 @@
   {
    "wantId": "kg-490083",
    "want": "Gyarados ex 225/198 (SV01: Scarlet & Violet Base Set) \u00b7 Holofoil",
-   "market": 9.29,
-   "target": 9.29,
+   "market": 9.46,
+   "target": 9.46,
    "title": "2023 Pok\u00e9mon SCARLET&VIOLET GYARADOS EX FULL ART ULTRA RARE HOLO 225/198\ud83d\udd25\ud83d\udd25\ud83d\udd25",
    "url": "https://www.ebay.com/itm/267879772687?_skw=Gyarados+ex+225%2F198&hash=item3e5ee0f20f:g:Ot0AAeSwlqprKvbi",
    "price": 7.99,
@@ -2129,8 +2089,8 @@
   {
    "wantId": "kg-490083",
    "want": "Gyarados ex 225/198 (SV01: Scarlet & Violet Base Set) \u00b7 Holofoil",
-   "market": 9.29,
-   "target": 9.29,
+   "market": 9.46,
+   "target": 9.46,
    "title": "Gyarados ex 225/198 SV01: Scarlet & Violet Base Set Holo",
    "url": "https://www.ebay.com/itm/147626441135?_skw=Gyarados+ex+225%2F198&hash=item225f38b9af:g:QesAAeSwYn9qx~os",
    "price": 10.0,
@@ -2149,7 +2109,7 @@
    "itemLocation": "US",
    "seller": "pwoprotego",
    "feedbackPct": "100.0",
-   "feedbackScore": 86,
+   "feedbackScore": 87,
    "image": "https://i.ebayimg.com/images/g/QesAAeSwYn9qx~os/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/QesAAeSwYn9qx~os/s-l225.jpg",
@@ -2164,8 +2124,8 @@
   {
    "wantId": "gy-destined-rivals-misty-s-49-182",
    "want": "Gyarados 49/182 (Rare)",
-   "market": 14.82,
-   "target": 13.34,
+   "market": 14.75,
+   "target": 13.28,
    "title": "Misty's Gyarados 49/182 Destined Rivals Holo Rare",
    "url": "https://www.ebay.com/itm/277153680898?_skw=Gyarados+49%2F182&hash=item4087a58e02:g:F1AAAeSwTPdoOUW9",
    "price": 8.99,
@@ -2198,14 +2158,14 @@
   {
    "wantId": "gy-destined-rivals-misty-s-49-182",
    "want": "Gyarados 49/182 (Rare)",
-   "market": 14.82,
-   "target": 13.34,
+   "market": 14.75,
+   "target": 13.28,
    "title": "Misty's Gyarados  49/182 Deck Exclusives  REV HOLO NM",
    "url": "https://www.ebay.com/itm/800665735654?_skw=Gyarados+49%2F182&hash=itemba6b6591e6:g:0j4AAeSwxfNqqUVY",
-   "price": 9.57,
+   "price": 9.59,
    "shipping": null,
    "shipUnknown": true,
-   "allIn": 9.57,
+   "allIn": 9.59,
    "underTarget": true,
    "buyingOptions": [
     "FIXED_PRICE",
@@ -2234,8 +2194,8 @@
   {
    "wantId": "mk-dragon-majesty-19-70-rev",
    "want": "Magikarp 19/70 Reverse Holo (Common)",
-   "market": 12.64,
-   "target": 11.38,
+   "market": 12.75,
+   "target": 11.47,
    "title": "Pok\u00e9mon TCG Magikarp Reverse Holo 19/70 Dragon Majesty Near Mint",
    "url": "https://www.ebay.com/itm/237262463946?_skw=Magikarp+19%2F70&hash=item373df1e3ca:g:0jYAAeSwbpJrKAx~",
    "price": 11.99,
@@ -2269,14 +2229,14 @@
   {
    "wantId": "mk-dragon-majesty-19-70-rev",
    "want": "Magikarp 19/70 Reverse Holo (Common)",
-   "market": 12.64,
-   "target": 11.38,
+   "market": 12.75,
+   "target": 11.47,
    "title": "Magikarp Common Reverse Holo Dragon Majesty 19/70 NM",
    "url": "https://www.ebay.com/itm/307168120498?_skw=Magikarp+19%2F70&hash=item4784a58eb2:g:5ZUAAeSwBsNqn2Pq",
-   "price": 10.43,
+   "price": 10.45,
    "shipping": null,
    "shipUnknown": true,
-   "allIn": 10.43,
+   "allIn": 10.45,
    "underTarget": true,
    "buyingOptions": [
     "FIXED_PRICE"
@@ -2307,10 +2267,10 @@
    "target": 63.05,
    "title": "Gyarados | HG & SS [4/123] | Rare Reverse Holo | EN | Pokemon TCG",
    "url": "https://www.ebay.com/itm/940183148549?_skw=Gyarados+4%2F123&hash=itemdae7485805:g:cWIAAeSwqUFovD46",
-   "price": 49.88,
-   "shipping": 1.33,
+   "price": 50.0,
+   "shipping": 1.34,
    "shipUnknown": false,
-   "allIn": 51.21,
+   "allIn": 51.34,
    "underTarget": true,
    "buyingOptions": [
     "AUCTION",
@@ -2352,10 +2312,10 @@
    "target": 55.27,
    "title": "2008 Gyarados 19/100 Stormfront Regular Rare NM+ Pokemon",
    "url": "https://www.ebay.com/itm/880056506764?_skw=Gyarados+19%2F100&hash=itemcce774998c:g:v6YAAeSw~9lrEAvk",
-   "price": 32.5,
+   "price": 32.57,
    "shipping": null,
    "shipUnknown": true,
-   "allIn": 32.5,
+   "allIn": 32.57,
    "underTarget": true,
    "buyingOptions": [
     "FIXED_PRICE",
@@ -2368,7 +2328,7 @@
    "itemLocation": "AU",
    "seller": "2026bankstarman",
    "feedbackPct": "100.0",
-   "feedbackScore": 599,
+   "feedbackScore": 603,
    "image": "https://i.ebayimg.com/images/g/v6YAAeSw~9lrEAvk/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/v6YAAeSw~9lrEAvk/s-l225.jpg",
@@ -2390,10 +2350,10 @@
    "target": 55.27,
    "title": "Gyarados - 19/100 - Pokemon Stormfront Non-Holo Card! NM",
    "url": "https://www.ebay.com/itm/198858594096?_skw=Gyarados+19%2F100&hash=item2e4ce55730:g:JKIAAeSwRMJrGlLQ",
-   "price": 39.85,
-   "shipping": 6.95,
+   "price": 39.9,
+   "shipping": 6.96,
    "shipUnknown": false,
-   "allIn": 46.8,
+   "allIn": 46.86,
    "underTarget": true,
    "buyingOptions": [
     "FIXED_PRICE"
@@ -2405,7 +2365,7 @@
    "itemLocation": "CA",
    "seller": "poke_canada",
    "feedbackPct": "99.4",
-   "feedbackScore": 48551,
+   "feedbackScore": 48589,
    "image": "https://i.ebayimg.com/images/g/JKIAAeSwRMJrGlLQ/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/JKIAAeSwRMJrGlLQ/s-l225.jpg"
@@ -2423,10 +2383,10 @@
    "target": 116.53,
    "title": "Magikarp & Wailord GX (160/181) - ENG",
    "url": "https://www.ebay.com/itm/117117986655?_skw=Magikarp+%26+Wailord+GX+160%2F181&hash=item1b44c6a75f:g:gkIAAeSw0ZJpy632",
-   "price": 85.41,
+   "price": 85.62,
    "shipping": null,
    "shipUnknown": true,
-   "allIn": 85.41,
+   "allIn": 85.62,
    "underTarget": true,
    "buyingOptions": [
     "FIXED_PRICE",
@@ -2454,8 +2414,8 @@
   {
    "wantId": "k-136",
    "want": "Flareon 3/64 (holo)",
-   "market": 102.85,
-   "target": 87.42,
+   "market": 105.51,
+   "target": 89.68,
    "title": "Pok\u00e9mon TCG - Flareon - 3/64 - Holo Unlimited - Jungle Unlimited [Moderate Play]",
    "url": "https://www.ebay.com/itm/307233014214?_skw=Flareon+3%2F64&hash=item478883c1c6:g:b3sAAeSwY5FqPD9T",
    "price": 54.99,
@@ -2473,7 +2433,7 @@
    "itemLocation": "US",
    "seller": "martcobraatx",
    "feedbackPct": "99.6",
-   "feedbackScore": 17975,
+   "feedbackScore": 17983,
    "image": "https://i.ebayimg.com/images/g/b3sAAeSwY5FqPD9T/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/b3sAAeSwY5FqPD9T/s-l225.jpg",
@@ -2538,10 +2498,10 @@
    "target": 28.07,
    "title": "Magikarp Reverse Holo #30/113 Legendary Treasures 2013 Near Mint",
    "url": "https://www.ebay.com/itm/920227350457?_skw=Magikarp+30%2F113&hash=itemd641d307b9:g:5XYAAeSwDFNrFm3N",
-   "price": 29.32,
+   "price": 29.4,
    "shipping": null,
    "shipUnknown": true,
-   "allIn": 29.32,
+   "allIn": 29.4,
    "underTarget": false,
    "buyingOptions": [
     "FIXED_PRICE"
@@ -2588,11 +2548,48 @@
    "nmVerified": true,
    "itemLocation": "US",
    "seller": "tcgtradersinc",
-   "feedbackPct": "99.8",
-   "feedbackScore": 1261,
+   "feedbackPct": "99.7",
+   "feedbackScore": 1267,
    "image": "https://i.ebayimg.com/images/g/a6sAAeSwUfNrKscO/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/a6sAAeSwUfNrKscO/s-l225.jpg"
+   ],
+   "risk": {
+    "score": 0,
+    "band": "low",
+    "flags": []
+   }
+  },
+  {
+   "wantId": "kg-149039",
+   "want": "Gyarados GX 18/111 (SM - Crimson Invasion) \u00b7 Holofoil",
+   "market": 17.49,
+   "target": 15.74,
+   "title": "Pok\u00e9mon Gyarados GX 18/111 Ultra Rare Holo SM Crimson Invasion",
+   "url": "https://www.ebay.com/itm/880234653434?_skw=Gyarados+GX+18%2F111&hash=itemccf212e6fa:g:vyoAAeSwZAJrLgtG",
+   "price": 17.98,
+   "shipping": null,
+   "shipUnknown": true,
+   "allIn": 17.98,
+   "underTarget": false,
+   "buyingOptions": [
+    "FIXED_PRICE",
+    "BEST_OFFER"
+   ],
+   "bids": null,
+   "itemEndDate": null,
+   "condition": "Ungraded",
+   "nmVerified": true,
+   "itemLocation": "US",
+   "seller": "kb.cardz",
+   "feedbackPct": "100.0",
+   "feedbackScore": 386,
+   "image": "https://i.ebayimg.com/images/g/vyoAAeSwZAJrLgtG/s-l225.jpg",
+   "photos": [
+    "https://i.ebayimg.com/images/g/vyoAAeSwZAJrLgtG/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/vaIAAeSwv4hrLgpW/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/fqMAAeSw6HFrLgph/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/wkYAAeSwkJFrLgp9/s-l225.jpg"
    ],
    "risk": {
     "score": 0,
@@ -2642,10 +2639,10 @@
    "target": 328.98,
    "title": "Pok\u00e9mon TCG Gyarados 8/110 EX Holon Phantoms Delta Species Rare EN 2006",
    "url": "https://www.ebay.com/itm/960165976496?_skw=Gyarados+8%2F110&hash=itemdf8e5a19b0:g:JMwAAeSwqd1q7vb8",
-   "price": 242.45,
-   "shipping": 25.51,
+   "price": 243.12,
+   "shipping": 25.58,
    "shipUnknown": false,
-   "allIn": 267.96,
+   "allIn": 268.7,
    "underTarget": true,
    "buyingOptions": [
     "FIXED_PRICE",
@@ -2677,10 +2674,10 @@
    "target": 328.98,
    "title": "Gyarados - 8/110 - Pokemon Holon Phantoms Holo Card! NM",
    "url": "https://www.ebay.com/itm/198776634002?_skw=Gyarados+8%2F110&hash=item2e4802ba92:g:oQsAAeSwcPtq7X5q",
-   "price": 362.09,
-   "shipping": 6.95,
+   "price": 362.57,
+   "shipping": 6.96,
    "shipUnknown": false,
-   "allIn": 369.04,
+   "allIn": 369.53,
    "underTarget": false,
    "buyingOptions": [
     "FIXED_PRICE"
@@ -2692,46 +2689,11 @@
    "itemLocation": "CA",
    "seller": "poke_canada",
    "feedbackPct": "99.4",
-   "feedbackScore": 48551,
+   "feedbackScore": 48590,
    "image": "https://i.ebayimg.com/images/g/oQsAAeSwcPtq7X5q/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/oQsAAeSwcPtq7X5q/s-l225.jpg",
     "https://i.ebayimg.com/images/g/qIEAAeSwk-Jq7X5q/s-l225.jpg"
-   ],
-   "risk": {
-    "score": 0,
-    "band": "low",
-    "flags": []
-   }
-  },
-  {
-   "wantId": "kg-87034",
-   "want": "Magikarp (#19) 19/30 (HGSS Trainer Kit: Gyarados & Raichu) \u00b7 Normal",
-   "market": 10.46,
-   "target": 9.41,
-   "title": "Magikarp 19/30 HGSS Trainer Kit |Nom Holo Regular Pokemon Card",
-   "url": "https://www.ebay.com/itm/227412194019?_skw=Magikarp+19%2F30&hash=item34f2d2b2e3:g:yw4AAeSwpNxqRW4Q",
-   "price": 6.99,
-   "shipping": 0.75,
-   "shipUnknown": false,
-   "allIn": 7.74,
-   "underTarget": true,
-   "buyingOptions": [
-    "FIXED_PRICE",
-    "BEST_OFFER"
-   ],
-   "bids": null,
-   "itemEndDate": null,
-   "condition": "Ungraded",
-   "nmVerified": true,
-   "itemLocation": "US",
-   "seller": "hansens_hobbies",
-   "feedbackPct": "99.1",
-   "feedbackScore": 112,
-   "image": "https://i.ebayimg.com/images/g/yw4AAeSwpNxqRW4Q/s-l225.jpg",
-   "photos": [
-    "https://i.ebayimg.com/images/g/yw4AAeSwpNxqRW4Q/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/zEsAAeSwknpqRW4R/s-l225.jpg"
    ],
    "risk": {
     "score": 0,
@@ -2746,10 +2708,10 @@
    "target": 136.03,
    "title": "Magikarp & Wailord GX 183/181 Team Up Secret Rare Holo Full Art TAG TEAM",
    "url": "https://www.ebay.com/itm/138005094895?_skw=Magikarp+%26+Wailord+GX+183%2F181&hash=item2021bea1ef:g:taQAAeSwJQ9rHpLL",
-   "price": 108.41,
+   "price": 108.71,
    "shipping": null,
    "shipUnknown": true,
-   "allIn": 108.41,
+   "allIn": 108.71,
    "underTarget": true,
    "buyingOptions": [
     "FIXED_PRICE"
@@ -2873,7 +2835,7 @@
    "itemLocation": "US",
    "seller": "southst9",
    "feedbackPct": "100.0",
-   "feedbackScore": 78242,
+   "feedbackScore": 78254,
    "image": "https://i.ebayimg.com/images/g/Zm4AAeSwFK5pn4Rs/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/Zm4AAeSwFK5pn4Rs/s-l225.jpg",
@@ -2897,8 +2859,8 @@
   {
    "wantId": "mk-ex-team-rocket-returns-65-109",
    "want": "Magikarp 65/109 (Common)",
-   "market": 8.87,
-   "target": 8.87,
+   "market": 8.84,
+   "target": 8.84,
    "title": "Magikarp Normal [RR - 65/109]",
    "url": "https://www.ebay.com/itm/227663463297?_skw=Magikarp+65%2F109&hash=item3501ccc381:g:YJMAAeSwOvZrKYXg",
    "price": 4.99,
@@ -2931,8 +2893,8 @@
   {
    "wantId": "mk-ex-team-rocket-returns-65-109",
    "want": "Magikarp 65/109 (Common)",
-   "market": 8.87,
-   "target": 8.87,
+   "market": 8.84,
+   "target": 8.84,
    "title": "Magikarp Normal [RR - 65/109]",
    "url": "https://www.ebay.com/itm/227672181997?_skw=Magikarp+65%2F109&hash=item350251cced:g:fKUAAeSwbgRrKYYG",
    "price": 4.99,
@@ -2969,10 +2931,10 @@
    "target": 399.99,
    "title": "Gyarados - 123/123 - Pokemon HeartGold SoulSilver Reverse Holo Card! NM",
    "url": "https://www.ebay.com/itm/198766351713?_skw=Gyarados+123%2F123&hash=item2e4765d561:g:nFcAAeSwdCNq6Px5",
-   "price": 434.47,
-   "shipping": 6.95,
+   "price": 435.05,
+   "shipping": 6.96,
    "shipUnknown": false,
-   "allIn": 441.42,
+   "allIn": 442.01,
    "underTarget": false,
    "buyingOptions": [
     "FIXED_PRICE"
@@ -2984,7 +2946,7 @@
    "itemLocation": "CA",
    "seller": "poke_canada",
    "feedbackPct": "99.4",
-   "feedbackScore": 48551,
+   "feedbackScore": 48590,
    "image": "https://i.ebayimg.com/images/g/nFcAAeSwdCNq6Px5/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/nFcAAeSwdCNq6Px5/s-l225.jpg",
@@ -2999,8 +2961,8 @@
   {
    "wantId": "kg-246724",
    "want": "Gyarados VMAX 029/203 (SWSH07: Evolving Skies) \u00b7 Holofoil",
-   "market": 8.71,
-   "target": 8.71,
+   "market": 8.92,
+   "target": 8.92,
    "title": "Pokemon Sword & Shield Evolving Skies 029/203 Gyarados VMAX Ultra Rare NEW!",
    "url": "https://www.ebay.com/itm/397557080444?_skw=Gyarados+VMAX+029%2F203&hash=item5c903fa17c:g:PbMAAOSw4Cdlc8SE",
    "price": 8.99,
@@ -3034,8 +2996,8 @@
   {
    "wantId": "kg-246724",
    "want": "Gyarados VMAX 029/203 (SWSH07: Evolving Skies) \u00b7 Holofoil",
-   "market": 8.71,
-   "target": 8.71,
+   "market": 8.92,
+   "target": 8.92,
    "title": "Pokemon Sword & Shield Evolving Skies 029/203 Gyarados VMAX Ultra Rare NEW!",
    "url": "https://www.ebay.com/itm/397557080553?_skw=Gyarados+VMAX+029%2F203&hash=item5c903fa1e9:g:Cz0AAOSwtZhlc8Qh",
    "price": 8.99,
@@ -3089,7 +3051,7 @@
    "itemLocation": "US",
    "seller": "jimsonestop",
    "feedbackPct": "99.0",
-   "feedbackScore": 11142,
+   "feedbackScore": 11172,
    "image": "https://i.ebayimg.com/images/g/iAkAAeSwGLRq74AY/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/iAkAAeSwGLRq74AY/s-l225.jpg",
@@ -3124,7 +3086,7 @@
    "itemLocation": "US",
    "seller": "ezvj0dv",
    "feedbackPct": "99.9",
-   "feedbackScore": 15308,
+   "feedbackScore": 15337,
    "image": "https://i.ebayimg.com/images/g/O20AAeSwD-lqUWJR/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/O20AAeSwD-lqUWJR/s-l225.jpg",
@@ -3143,10 +3105,10 @@
    "target": 62.99,
    "title": "Gyarados G - 30/127 - Pokemon Platinum Reverse Holo Card! NM",
    "url": "https://www.ebay.com/itm/198858593189?_skw=Gyarados+G+30%2F127&hash=item2e4ce553a5:g:N8gAAeSwt4NrGlLC",
-   "price": 65.25,
-   "shipping": 6.95,
+   "price": 65.34,
+   "shipping": 6.96,
    "shipUnknown": false,
-   "allIn": 72.2,
+   "allIn": 72.3,
    "underTarget": false,
    "buyingOptions": [
     "FIXED_PRICE"
@@ -3158,7 +3120,7 @@
    "itemLocation": "CA",
    "seller": "poke_canada",
    "feedbackPct": "99.4",
-   "feedbackScore": 48551,
+   "feedbackScore": 48590,
    "image": "https://i.ebayimg.com/images/g/N8gAAeSwt4NrGlLC/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/N8gAAeSwt4NrGlLC/s-l225.jpg"
@@ -3194,7 +3156,7 @@
    "itemLocation": "US",
    "seller": "lemoiselle",
    "feedbackPct": "100.0",
-   "feedbackScore": 1027,
+   "feedbackScore": 1029,
    "image": "https://i.ebayimg.com/images/g/H-sAAeSwy59q91ck/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/H-sAAeSwy59q91ck/s-l225.jpg",
@@ -3216,8 +3178,8 @@
   {
    "wantId": "kg-111531",
    "want": "Gyarados EX (Secret) 123/122 (XY - BREAKpoint) \u00b7 Holofoil",
-   "market": 215.45,
-   "target": 183.13,
+   "market": 216.08,
+   "target": 183.67,
    "title": "Gyarados EX (Secret) 123/122 Breakpoint Holo",
    "url": "https://www.ebay.com/itm/298524091049?_skw=Gyarados+EX+123%2F122&hash=item45816c22a9:g:op0AAeSw8fBqYDuP",
    "price": 139.99,
@@ -3251,14 +3213,14 @@
   {
    "wantId": "kg-111531",
    "want": "Gyarados EX (Secret) 123/122 (XY - BREAKpoint) \u00b7 Holofoil",
-   "market": 215.45,
-   "target": 183.13,
+   "market": 216.08,
+   "target": 183.67,
    "title": "Gyarados Ex Pokemon BreakPoint Secret Gold Rare 123/122 (A)",
    "url": "https://www.ebay.com/itm/136833714827?_skw=Gyarados+EX+123%2F122&hash=item1fdbecca8b:g:qJkAAeSwJ1lpOHrq",
-   "price": 142.68,
-   "shipping": 13.19,
+   "price": 142.87,
+   "shipping": 13.21,
    "shipUnknown": false,
-   "allIn": 155.87,
+   "allIn": 156.08,
    "underTarget": true,
    "buyingOptions": [
     "FIXED_PRICE",
@@ -3271,7 +3233,7 @@
    "itemLocation": "CA",
    "seller": "outpostcards",
    "feedbackPct": "99.8",
-   "feedbackScore": 9804,
+   "feedbackScore": 9814,
    "image": "https://i.ebayimg.com/images/g/qJkAAeSwJ1lpOHrq/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/qJkAAeSwJ1lpOHrq/s-l225.jpg",
@@ -3290,10 +3252,10 @@
    "target": 815.74,
    "title": "Pokemon TCG 63 Card Hit Lot. Charizard 4/102, Magikarp 203/193, Psyduck 226/217",
    "url": "https://www.ebay.com/itm/287659169686?_skw=Charizard+4%2F102&hash=item42f9d29796:g:jikAAeSwZV5q1nN9",
-   "price": 554.3,
+   "price": 555.82,
    "shipping": 0.0,
    "shipUnknown": false,
-   "allIn": 554.3,
+   "allIn": 555.82,
    "underTarget": true,
    "buyingOptions": [
     "FIXED_PRICE",
@@ -3349,7 +3311,7 @@
    "itemLocation": "US",
    "seller": "wangit_tcg",
    "feedbackPct": "99.8",
-   "feedbackScore": 931,
+   "feedbackScore": 933,
    "image": "https://i.ebayimg.com/images/g/oYQAAeSwsJJq7ejY/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/oYQAAeSwsJJq7ejY/s-l225.jpg",
@@ -3489,10 +3451,10 @@
    "target": 46.11,
    "title": "Pok\u00e9mon TCG Magikarp 22/83 Generations Regular Common 2016 30HP Basic",
    "url": "https://www.ebay.com/itm/237192236756?_skw=Magikarp+22%2F83&hash=item3739c24ed4:g:ZisAAeSwHl5q~tup",
-   "price": 31.89,
+   "price": 31.97,
    "shipping": null,
    "shipUnknown": true,
-   "allIn": 31.89,
+   "allIn": 31.97,
    "underTarget": true,
    "buyingOptions": [
     "FIXED_PRICE"
@@ -3504,48 +3466,11 @@
    "itemLocation": "GB",
    "seller": "sara6972",
    "feedbackPct": "100.0",
-   "feedbackScore": 790,
+   "feedbackScore": 791,
    "image": "https://i.ebayimg.com/images/g/ZisAAeSwHl5q~tup/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/ZisAAeSwHl5q~tup/s-l225.jpg",
     "https://i.ebayimg.com/images/g/UWAAAeSwBehq~tuZ/s-l225.jpg"
-   ],
-   "risk": {
-    "score": 0,
-    "band": "low",
-    "flags": []
-   }
-  },
-  {
-   "wantId": "mk-call-of-legends-61-95-rev",
-   "want": "Magikarp 61/95 Reverse Holo (Common)",
-   "market": 38.41,
-   "target": 34.57,
-   "title": "Magikarp 61/95 Call of Legends Reverse Holo Nm",
-   "url": "https://www.ebay.com/itm/227432565260?_skw=Magikarp+61%2F95&hash=item34f4098a0c:g:EiQAAeSw0ZZqV6Hz",
-   "price": 38.0,
-   "shipping": null,
-   "shipUnknown": true,
-   "allIn": 38.0,
-   "underTarget": false,
-   "buyingOptions": [
-    "FIXED_PRICE",
-    "BEST_OFFER"
-   ],
-   "bids": null,
-   "itemEndDate": null,
-   "condition": "Ungraded",
-   "nmVerified": true,
-   "itemLocation": "US",
-   "seller": "hansens_hobbies",
-   "feedbackPct": "99.1",
-   "feedbackScore": 112,
-   "image": "https://i.ebayimg.com/images/g/EiQAAeSw0ZZqV6Hz/s-l225.jpg",
-   "photos": [
-    "https://i.ebayimg.com/images/g/EiQAAeSw0ZZqV6Hz/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/DvsAAeSwMndqV6Hz/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/CvYAAeSwjYdqV6Hz/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/JYIAAeSwQ7dqV6Hz/s-l225.jpg"
    ],
    "risk": {
     "score": 0,
@@ -3590,39 +3515,32 @@
   {
    "wantId": "kg-716210",
    "want": "Magikarp 203/193 (ME: 30th Celebration Classic Collection) \u00b7 Holofoil",
-   "market": 55.92,
-   "target": 50.33,
-   "title": "Pokemon 2026 30th Celebration Magikarp 203/193 Classic Collection Gold Holo",
-   "url": "https://www.ebay.com/itm/860249856046?_skw=Magikarp+203%2F193&hash=itemc84ae3182e:g:jqgAAeSwLkprJ-Iq",
-   "price": 36.0,
-   "shipping": 5.99,
+   "market": 55.38,
+   "target": 49.84,
+   "title": "2026 Pok\u00e9mon Magikarp 203/193 30th Celebration Classic Collection",
+   "url": "https://www.ebay.com/itm/307348539604?_skw=Magikarp+203%2F193&hash=item478f6688d4:g:8HQAAeSwz19rKuh9",
+   "price": 31.0,
+   "shipping": 8.5,
    "shipUnknown": false,
-   "allIn": 41.99,
+   "allIn": 39.5,
    "underTarget": true,
    "buyingOptions": [
     "AUCTION"
    ],
    "bids": 3,
-   "itemEndDate": "2026-12-30T14:23:24.000Z",
+   "itemEndDate": "2026-12-28T04:00:01.000Z",
    "condition": "Ungraded",
    "nmVerified": true,
    "itemLocation": "US",
-   "seller": "blkops-1",
-   "feedbackPct": "100.0",
-   "feedbackScore": 60,
-   "image": "https://i.ebayimg.com/images/g/jqgAAeSwLkprJ-Iq/s-l225.jpg",
+   "seller": "s.c.u.",
+   "feedbackPct": "99.6",
+   "feedbackScore": 1561,
+   "image": "https://i.ebayimg.com/images/g/8HQAAeSwz19rKuh9/s-l225.jpg",
    "photos": [
-    "https://i.ebayimg.com/images/g/jqgAAeSwLkprJ-Iq/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/khgAAeSw2q5rJ-If/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/kSkAAeSwDrprJ-If/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/A8QAAeSwLiNrJ-If/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/kAQAAeSwRIFrJ-If/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/kd0AAeSw5ahrJ-If/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/vEYAAeSw2FBrJ-If/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/iRgAAeSwQntrJ-If/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/f2AAAeSwIVxrJ-Ig/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/j40AAeSwwzxrJ-Ig/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/9ZEAAeSwKdprJ-Ig/s-l225.jpg"
+    "https://i.ebayimg.com/images/g/8HQAAeSwz19rKuh9/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/Av8AAeSwFzdrKuj7/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/3VgAAeSwxV1rKufz/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/5fwAAeSw8i9rKuiH/s-l225.jpg"
    ],
    "risk": {
     "score": 0,
@@ -3633,8 +3551,8 @@
   {
    "wantId": "kg-716210",
    "want": "Magikarp 203/193 (ME: 30th Celebration Classic Collection) \u00b7 Holofoil",
-   "market": 55.92,
-   "target": 50.33,
+   "market": 55.38,
+   "target": 49.84,
    "title": "2026 Pokemon 30th Celebration Magikarp Classic Collection #203/193",
    "url": "https://www.ebay.com/itm/900192813992?_skw=Magikarp+203%2F193&hash=itemd197ac43a8:g:2wMAAeSwt2RrLDKp",
    "price": 41.0,
@@ -3652,7 +3570,7 @@
    "itemLocation": "US",
    "seller": "bestcardbreaks",
    "feedbackPct": "100.0",
-   "feedbackScore": 19015,
+   "feedbackScore": 19043,
    "image": "https://i.ebayimg.com/images/g/2wMAAeSwt2RrLDKp/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/2wMAAeSwt2RrLDKp/s-l225.jpg",
@@ -3687,7 +3605,7 @@
    "itemLocation": "US",
    "seller": "afsnyc",
    "feedbackPct": "100.0",
-   "feedbackScore": 101,
+   "feedbackScore": 102,
    "image": "https://i.ebayimg.com/images/g/gboAAeSwTR1n~sF8/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/gboAAeSwTR1n~sF8/s-l225.jpg",
@@ -3702,8 +3620,8 @@
   {
    "wantId": "mk-paldea-evolved-203-193",
    "want": "Magikarp 203/193 (Illustration Rare)",
-   "market": 296.76,
-   "target": 252.25,
+   "market": 294.91,
+   "target": 250.67,
    "title": "Pok\u00e9mon TCG Magikarp 203/193 Paldea Evolved Illustration Rare Holo Full Art",
    "url": "https://www.ebay.com/itm/800904980176?_skw=Magikarp+203%2F193&hash=itemba79a826d0:g:oRMAAeSwDHxq9NLP",
    "price": 184.99,
@@ -3722,7 +3640,7 @@
    "itemLocation": "US",
    "seller": "pacificflipz",
    "feedbackPct": "99.2",
-   "feedbackScore": 256,
+   "feedbackScore": 257,
    "image": "https://i.ebayimg.com/images/g/oRMAAeSwDHxq9NLP/s-l225.jpg",
    "photos": [
     "https://i.ebayimg.com/images/g/oRMAAeSwDHxq9NLP/s-l225.jpg",
@@ -3741,8 +3659,8 @@
   {
    "wantId": "mk-paldea-evolved-203-193",
    "want": "Magikarp 203/193 (Illustration Rare)",
-   "market": 296.76,
-   "target": 252.25,
+   "market": 294.91,
+   "target": 250.67,
    "title": "SV02: Paldea Evolved #203/193 Magikarp",
    "url": "https://www.ebay.com/itm/860150791274?_skw=Magikarp+203%2F193&hash=itemc844fb7c6a:g:VpcAAeSwDtRq-8b7",
    "price": 200.0,
@@ -3794,7 +3712,7 @@
    ],
    "itemEndDate": null,
    "seller": "beautyinterrupted",
-   "feedbackScore": 6088,
+   "feedbackScore": 6091,
    "feedbackPct": "100.0",
    "returnsAccepted": false,
    "condition": "Used",
@@ -3829,7 +3747,7 @@
    ],
    "itemEndDate": null,
    "seller": "carddistricttcg2013",
-   "feedbackScore": 224,
+   "feedbackScore": 229,
    "feedbackPct": "99.2",
    "returnsAccepted": false,
    "condition": "Used",
@@ -3896,7 +3814,7 @@
    ],
    "itemEndDate": null,
    "seller": "screwfootbenny",
-   "feedbackScore": 60,
+   "feedbackScore": 74,
    "feedbackPct": "100.0",
    "returnsAccepted": false,
    "condition": "Used",
@@ -4020,7 +3938,7 @@
    ],
    "itemEndDate": null,
    "seller": "ellies_things",
-   "feedbackScore": 1037,
+   "feedbackScore": 1039,
    "feedbackPct": "100.0",
    "returnsAccepted": false,
    "condition": "Used",
@@ -4054,7 +3972,7 @@
    ],
    "itemEndDate": null,
    "seller": "cardboardkaiju",
-   "feedbackScore": 1126,
+   "feedbackScore": 1143,
    "feedbackPct": "100.0",
    "returnsAccepted": true,
    "condition": "Used",
@@ -4099,7 +4017,7 @@
    ],
    "itemEndDate": "2026-12-29T01:58:57.000Z",
    "seller": "edward2803",
-   "feedbackScore": 86,
+   "feedbackScore": 95,
    "feedbackPct": "100.0",
    "returnsAccepted": false,
    "condition": "Used",
@@ -4109,45 +4027,6 @@
     "https://i.ebayimg.com/images/g/TvcAAeSwq-lrIJ68/s-l1600.jpg"
    ],
    "desc": "Pokemon TCG Magikarp Lot of 3 English Regular Standard Size Card Stock Cards",
-   "risk": {
-    "score": 0,
-    "band": "low",
-    "flags": []
-   }
-  },
-  {
-   "itemId": "v1|138018093088|0",
-   "title": "Pokemon TCG 15-Card Holo Lot - Zacian, Gyarados EX, Lycanroc VMAX, Serperior EX",
-   "url": "https://www.ebay.com/itm/138018093088?_skw=gyarados+lot+pokemon+cards&hash=item202284f820:g:4aoAAeSwytVrJo5N",
-   "price": 6.8,
-   "shipping": null,
-   "shipUnknown": true,
-   "buyingOptions": [
-    "AUCTION",
-    "BEST_OFFER"
-   ],
-   "itemEndDate": "2026-12-26T14:02:08.000Z",
-   "seller": "danmeaney63",
-   "feedbackScore": 396,
-   "feedbackPct": "100.0",
-   "returnsAccepted": false,
-   "condition": "Used",
-   "matchedIds": [],
-   "photos": [
-    "https://i.ebayimg.com/images/g/4aoAAeSwytVrJo5N/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/DCIAAeSw7SFrJo4V/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/zz8AAeSweyprJo4c/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/z10AAeSweyprJo4f/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/zb8AAeSwCDhrJo4h/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/axUAAeSwckprJo4j/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/zCMAAeSwX-JrJo4m/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/Y88AAeSwRD9rJo4o/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/05sAAeSwLJ1rJo4q/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/0NYAAeSwgdprJo4s/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/D6AAAeSwPx1rJo4u/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/DuwAAeSwdCdrJo4w/s-l1600.jpg"
-   ],
-   "desc": "Pokemon TCG 15-Card Holo Lot - Zacian, Gyarados EX, Lycanroc VMAX, Serperior EX",
    "risk": {
     "score": 0,
     "band": "low",
@@ -4167,7 +4046,7 @@
    ],
    "itemEndDate": null,
    "seller": "m0towncollectibles",
-   "feedbackScore": 81,
+   "feedbackScore": 84,
    "feedbackPct": "100.0",
    "returnsAccepted": false,
    "condition": "Used",
@@ -4202,7 +4081,7 @@
    ],
    "itemEndDate": null,
    "seller": "cardcachemn",
-   "feedbackScore": 26066,
+   "feedbackScore": 26082,
    "feedbackPct": "100.0",
    "returnsAccepted": true,
    "condition": "Used",
@@ -4238,8 +4117,8 @@
    "itemId": "v1|377578212060|0",
    "title": "Magikarp 30/113 & Gyarados 31/113 Pok\u00e9mon Legendary Treasures card Lot x2",
    "url": "https://www.ebay.com/itm/377578212060?_skw=gyarados+magikarp+lot&hash=item57e96a4adc:g:mjUAAeSwRUxq0-Hk",
-   "price": 6.95,
-   "shipping": 15.66,
+   "price": 6.96,
+   "shipping": 15.68,
    "shipUnknown": false,
    "buyingOptions": [
     "FIXED_PRICE",
@@ -4247,7 +4126,7 @@
    ],
    "itemEndDate": null,
    "seller": "s12cards",
-   "feedbackScore": 257,
+   "feedbackScore": 267,
    "feedbackPct": "100.0",
    "returnsAccepted": false,
    "condition": "Used",
@@ -4309,7 +4188,7 @@
    ],
    "itemEndDate": null,
    "seller": "shipcycle",
-   "feedbackScore": 95845,
+   "feedbackScore": 95966,
    "feedbackPct": "98.1",
    "returnsAccepted": false,
    "condition": "Used",
@@ -4399,7 +4278,7 @@
    ],
    "itemEndDate": null,
    "seller": "notho_1916",
-   "feedbackScore": 3155,
+   "feedbackScore": 3163,
    "feedbackPct": "99.9",
    "returnsAccepted": false,
    "condition": "New",
@@ -4428,7 +4307,7 @@
    ],
    "itemEndDate": null,
    "seller": "top_tier_pulls",
-   "feedbackScore": 608,
+   "feedbackScore": 609,
    "feedbackPct": "100.0",
    "returnsAccepted": true,
    "condition": "Used",
@@ -4468,7 +4347,7 @@
    ],
    "itemEndDate": null,
    "seller": "holo-harbor",
-   "feedbackScore": 338,
+   "feedbackScore": 340,
    "feedbackPct": "99.5",
    "returnsAccepted": false,
    "condition": "Ungraded",
@@ -4480,6 +4359,43 @@
     "https://i.ebayimg.com/images/g/qUkAAeSw~-9rJdYj/s-l1600.jpg"
    ],
    "desc": "Magikarp 47/82 Team Rocket RegularPrinting: This is the English 1st Edition non-holo copy shown in the photos.Condition note: Long diagonal crease visible on both sides and creasing near the upper-left front corner. Please review both photos.",
+   "risk": {
+    "score": 0,
+    "band": "low",
+    "flags": []
+   }
+  },
+  {
+   "itemId": "v1|900195481093|0",
+   "title": "Pokemon TCG Gym Challenge Gyarados Magikarp Staryu Psyduck Misty 5-Card Lot",
+   "url": "https://www.ebay.com/itm/900195481093?_skw=gyarados+lot+pokemon+cards&hash=itemd197d4f605:g:oJ4AAeSwoMRrLa92",
+   "price": 8.27,
+   "shipping": null,
+   "shipUnknown": true,
+   "buyingOptions": [
+    "AUCTION"
+   ],
+   "itemEndDate": "2026-12-31T23:55:07.000Z",
+   "seller": "chiefgamingllc",
+   "feedbackScore": 3502,
+   "feedbackPct": "100.0",
+   "returnsAccepted": true,
+   "condition": "Used",
+   "matchedIds": [],
+   "photos": [
+    "https://i.ebayimg.com/images/g/oJ4AAeSwoMRrLa92/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/FgcAAeSwardrLbEq/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/FOYAAeSw57BrLbEz/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/CycAAeSwliVrLbE5/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/DiMAAeSwPKxrLbE9/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/FW4AAeSw6rhrLbFI/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/ETMAAeSw0nBrLbFM/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/GMQAAeSw8XtrLbFR/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/K7oAAeSw1PxrLbFV/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/GxUAAeSwjwZrLbFZ/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/DfYAAeSw4SVrLbFd/s-l1600.jpg"
+   ],
+   "desc": "Auction is for the following 5 cards. Misty\u2018s Magikarp HP 30 Misty\u2019s Gyarados HP180 Misty\u2019s Staryu HP70\ufffc\ufffc Misty\u2019s Psyduck HP70 TRAINER CARD Misty",
    "risk": {
     "score": 0,
     "band": "low",
@@ -4499,7 +4415,7 @@
    ],
    "itemEndDate": null,
    "seller": "joeguttz",
-   "feedbackScore": 1150,
+   "feedbackScore": 1152,
    "feedbackPct": "100.0",
    "returnsAccepted": false,
    "condition": "Used",
@@ -4536,7 +4452,7 @@
    ],
    "itemEndDate": null,
    "seller": "gettysburgcardco",
-   "feedbackScore": 759,
+   "feedbackScore": 766,
    "feedbackPct": "100.0",
    "returnsAccepted": false,
    "condition": "Used",
@@ -4715,7 +4631,7 @@
    ],
    "itemEndDate": null,
    "seller": "notho_1916",
-   "feedbackScore": 3155,
+   "feedbackScore": 3163,
    "feedbackPct": "99.9",
    "returnsAccepted": false,
    "condition": "New",
@@ -4743,7 +4659,7 @@
    ],
    "itemEndDate": null,
    "seller": "shipcycle",
-   "feedbackScore": 95845,
+   "feedbackScore": 95966,
    "feedbackPct": "98.1",
    "returnsAccepted": false,
    "condition": "Used",
@@ -4772,7 +4688,7 @@
    ],
    "itemEndDate": null,
    "seller": "notho_1916",
-   "feedbackScore": 3155,
+   "feedbackScore": 3163,
    "feedbackPct": "99.9",
    "returnsAccepted": false,
    "condition": "New",
@@ -4801,7 +4717,7 @@
    ],
    "itemEndDate": null,
    "seller": "notho_1916",
-   "feedbackScore": 3155,
+   "feedbackScore": 3163,
    "feedbackPct": "99.9",
    "returnsAccepted": false,
    "condition": "New",
@@ -4898,7 +4814,7 @@
    ],
    "itemEndDate": null,
    "seller": "thomadunca71",
-   "feedbackScore": 3706,
+   "feedbackScore": 3707,
    "feedbackPct": "100.0",
    "returnsAccepted": false,
    "condition": "Used",
@@ -4929,7 +4845,7 @@
    ],
    "itemEndDate": null,
    "seller": "bulbasale",
-   "feedbackScore": 618,
+   "feedbackScore": 621,
    "feedbackPct": "100.0",
    "returnsAccepted": true,
    "condition": "Ungraded",
@@ -5023,7 +4939,7 @@
    ],
    "itemEndDate": null,
    "seller": "victoryroadvaulttcg",
-   "feedbackScore": 566,
+   "feedbackScore": 573,
    "feedbackPct": "100.0",
    "returnsAccepted": true,
    "condition": "Used",
@@ -5053,7 +4969,7 @@
    ],
    "itemEndDate": "2027-01-02T00:53:00.000Z",
    "seller": "solpop_llc",
-   "feedbackScore": 2115,
+   "feedbackScore": 2124,
    "feedbackPct": "100.0",
    "returnsAccepted": false,
    "condition": "New",
@@ -5112,7 +5028,7 @@
    ],
    "itemEndDate": null,
    "seller": "chrnunn0",
-   "feedbackScore": 397,
+   "feedbackScore": 398,
    "feedbackPct": "100.0",
    "returnsAccepted": false,
    "condition": "New",
@@ -5147,7 +5063,7 @@
    ],
    "itemEndDate": null,
    "seller": "chraphis",
-   "feedbackScore": 401,
+   "feedbackScore": 402,
    "feedbackPct": "100.0",
    "returnsAccepted": false,
    "condition": "Used",
@@ -5204,7 +5120,7 @@
    ],
    "itemEndDate": null,
    "seller": "dahoff04",
-   "feedbackScore": 1220,
+   "feedbackScore": 1229,
    "feedbackPct": "100.0",
    "returnsAccepted": false,
    "condition": "Used",
@@ -5254,44 +5170,6 @@
    }
   },
   {
-   "itemId": "v1|327509939525|0",
-   "title": "POKEMON TEAM ROCKET 1st EDITION CARD LOT 19 CARDS DARK GYARADOS HOLO & MORE ...",
-   "url": "https://www.ebay.com/itm/327509939525?_skw=gyarados+lot+pokemon+cards&hash=item4c411d1545:g:kdsAAeSwg2xrIYdm",
-   "price": 10.5,
-   "shipping": null,
-   "shipUnknown": true,
-   "buyingOptions": [
-    "AUCTION"
-   ],
-   "itemEndDate": "2026-12-25T18:36:27.000Z",
-   "seller": "flofantasticfindsusa",
-   "feedbackScore": 10097,
-   "feedbackPct": "99.7",
-   "returnsAccepted": false,
-   "condition": "Used",
-   "matchedIds": [
-    "gy-team-rocket-dark-gyarados-8-82",
-    "gy-celebrations-dark-gyarados-reprint-8-82"
-   ],
-   "photos": [
-    "https://i.ebayimg.com/images/g/kdsAAeSwg2xrIYdm/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/IEgAAeSwBq9rIYc9/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/lvsAAeSw0j9rIYdF/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/ibYAAeSwbRdrIYeC/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/gl0AAeSwk0ZrIYeU/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/azkAAeSwVAJrIYel/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/MFMAAeSwfFBrIYe0/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/ek0AAeSwyQZrIYfB/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/WnUAAeSwiLprIYdS/s-l1600.jpg"
-   ],
-   "desc": "This vintage Pokemon Team Rocket 1st EDITION card lot includes 19 cards featuring characters like Dragonite, Gyarados, and Dark Gloom. Manufactured in 2000 by Wizards of the Coast and Nintendo, these standard-sized cards are made of card stock and are in English. The set is from the Pok\u00e9mon Trading Card Game, with a regular finish and a vintage feel, perfect for collectors and fans of the Pok\u00e9mon TCG. This lot is a nostalgic piece of nostalgia for those who appreciate retro collectibles. VINTAGE POKEMON TEAM ROCKET 1st EDITION CARD LOT 19 CARDS DARK GYARADOS HOLO CARD #8/82 DARK GYARADOS HOLO / 22 / 36 / 42 / 44 / 46 / 49 / 52 / 53 / 54 / 55 / 56 / 57 / 59 / 62 / 63 / 70 / 74 / 81 LP / MP MA",
-   "risk": {
-    "score": 0,
-    "band": "low",
-    "flags": []
-   }
-  },
-  {
    "itemId": "v1|801027871531|0",
    "title": "Pokemon TCG 24 Card Lot English Mew Poliwag Poliwrath Staryu Gyarados",
    "url": "https://www.ebay.com/itm/801027871531?_skw=gyarados+lot+pokemon+cards&hash=itemba80fb532b:g:0j8AAeSwPqFrGuJV",
@@ -5304,7 +5182,7 @@
    ],
    "itemEndDate": null,
    "seller": "harveymarketco",
-   "feedbackScore": 65,
+   "feedbackScore": 66,
    "feedbackPct": "97.1",
    "returnsAccepted": false,
    "condition": "New",
@@ -5333,7 +5211,7 @@
    ],
    "itemEndDate": "2026-12-26T03:09:56.000Z",
    "seller": "perkperk87",
-   "feedbackScore": 111,
+   "feedbackScore": 115,
    "feedbackPct": "100.0",
    "returnsAccepted": false,
    "condition": "Used",
@@ -5410,7 +5288,7 @@
    ],
    "itemEndDate": null,
    "seller": "geekys",
-   "feedbackScore": 8304,
+   "feedbackScore": 8327,
    "feedbackPct": "99.7",
    "returnsAccepted": true,
    "condition": "Ungraded",
@@ -5548,6 +5426,145 @@
     "https://i.ebayimg.com/images/g/AnkAAeSwKjdrKyC0/s-l225.jpg"
    ],
    "desc": " Magikarp Pokemon Card Lot Lot of 5 Magikarp Pokemon cards as shown. # Card Number Set 1 Magikarp 15/68 Hidden Fates 2 Magikarp 129/165 Scarlet Violet 151 3 Magikarp 042/193 Paldea Evolved 4 Magikarp 044/198 Scarlet Violet Base Set 5 Magikarp 021/078 GO Condition: Cards appear Near Mint (NM) to me. Language: English Cards in lot: 5, all different Genuine Pokemon TCG cards. Ships in protective packaging. Ref: ch0-S129 ",
+   "risk": {
+    "score": 0,
+    "band": "low",
+    "flags": []
+   }
+  },
+  {
+   "itemId": "v1|197921625113|0",
+   "title": "Pokemon TCG English Card Jungle Set WOTC Kangaskhan 5/64 Holo Rare",
+   "url": "https://www.ebay.com/itm/197921625113?_skw=wotc+holo+rare+lot+pokemon&hash=item2e150c5419:g:rgYAAeSwsftpLO-E",
+   "price": 10.99,
+   "shipping": null,
+   "shipUnknown": true,
+   "buyingOptions": [
+    "FIXED_PRICE",
+    "BEST_OFFER"
+   ],
+   "itemEndDate": null,
+   "seller": "corgicardz",
+   "feedbackScore": 1571,
+   "feedbackPct": "99.8",
+   "returnsAccepted": true,
+   "condition": "Ungraded",
+   "matchedIds": [
+    "k-115"
+   ],
+   "photos": [
+    "https://i.ebayimg.com/images/g/rgYAAeSwsftpLO-E/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/sBgAAeSwPfVpLO-E/s-l1600.jpg"
+   ],
+   "desc": "Pok\u00e9mon TCG Pok\u00e9mon Kangaskhan Kangaskhan Holo Rare Holo",
+   "risk": {
+    "score": 0,
+    "band": "low",
+    "flags": []
+   }
+  },
+  {
+   "itemId": "v1|840179360180|0",
+   "title": "Pokemon TCG 8-Card Lot Kyogre Gyarados ex Venusaur ex Eevee Radiant Tera",
+   "url": "https://www.ebay.com/itm/840179360180?_skw=gyarados+lot+pokemon+cards&hash=itemc39e97a1b4:g:LSQAAeSwGRlrDaTz",
+   "price": 11.5,
+   "shipping": null,
+   "shipUnknown": true,
+   "buyingOptions": [
+    "FIXED_PRICE",
+    "BEST_OFFER"
+   ],
+   "itemEndDate": null,
+   "seller": "toyboxmisfits",
+   "feedbackScore": 320,
+   "feedbackPct": "100.0",
+   "returnsAccepted": false,
+   "condition": "Used",
+   "matchedIds": [],
+   "photos": [
+    "https://i.ebayimg.com/images/g/LSQAAeSwGRlrDaTz/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/XGsAAeSwUatrDaPa/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/zAYAAeSwiJRrDaPg/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/lZ4AAeSwxPdrDaPn/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/kn8AAeSwv8NrDaP0/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/npkAAeSwWP5rDaP4/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/Y1QAAeSw995rDaQO/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/63QAAeSwQ81rDaQX/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/8OwAAeSwHC1rDaQd/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/7gAAAeSwEmprDaQx/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/3uAAAeSwnbBrDaQ-/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/hjIAAeSwXuJrDaRC/s-l1600.jpg"
+   ],
+   "desc": "A mixture of 8 cards. Very little wear on some cards. See pictures Cards in good condition Still used",
+   "risk": {
+    "score": 0,
+    "band": "low",
+    "flags": []
+   }
+  },
+  {
+   "itemId": "v1|178557683844|0",
+   "title": "Pokemon TCG Dragon Vault Magikarp/Gyarados 2-Card Lot 22/20 23/20 2012 NM",
+   "url": "https://www.ebay.com/itm/178557683844?_skw=gyarados+magikarp+lot&hash=item2992de0884:g:JbcAAeSwButqw8jb",
+   "price": 11.5,
+   "shipping": null,
+   "shipUnknown": true,
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "itemEndDate": null,
+   "seller": "jamesdrainey",
+   "feedbackScore": 263,
+   "feedbackPct": "100.0",
+   "returnsAccepted": false,
+   "condition": "Used",
+   "matchedIds": [],
+   "photos": [
+    "https://i.ebayimg.com/images/g/JbcAAeSwButqw8jb/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/Z7gAAeSwu1Jqw8jH/s-l1600.jpg"
+   ],
+   "desc": "Pokemon TCG Dragon Vault Magikarp/Gyarados 2-Card Lot 22/20 23/20 2012 NM",
+   "risk": {
+    "score": 0,
+    "band": "low",
+    "flags": []
+   }
+  },
+  {
+   "itemId": "v1|307167757935|0",
+   "title": "Magikarp 89/123 & Gyarados 26/123 VLP/NM Lot Mysterious Treasures",
+   "url": "https://www.ebay.com/itm/307167757935?_skw=gyarados+magikarp+lot&hash=item4784a0066f:g:DZIAAeSwdINqnwWV",
+   "price": 11.5,
+   "shipping": null,
+   "shipUnknown": true,
+   "buyingOptions": [
+    "FIXED_PRICE",
+    "BEST_OFFER"
+   ],
+   "itemEndDate": null,
+   "seller": "yuykoko.1csw4u5u",
+   "feedbackScore": 4599,
+   "feedbackPct": "99.7",
+   "returnsAccepted": false,
+   "condition": "Ungraded",
+   "matchedIds": [
+    "gy-mysterious-treasures-26-123-rev",
+    "gy-mysterious-treasures-26-123",
+    "mk-mysterious-treasures-89-123",
+    "mk-mysterious-treasures-89-123-rev"
+   ],
+   "photos": [
+    "https://i.ebayimg.com/images/g/DZIAAeSwdINqnwWV/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/DbAAAeSwdINqnwWZ/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/EbAAAeSw4T1qnwVy/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/FEcAAeSw9LdqnwVy/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/ptIAAeSwE79qnwVz/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/~AAAAeSwpZdqnwVz/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/-a0AAeSwuTZqnwVz/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/9qkAAeSwt0xqnwVz/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/k7wAAeSwN-9qnwVz/s-l1600.jpg"
+   ],
+   "desc": " Magikarp 89/123 & Gyarados 26/123 VLP/NM Lot Mysterious Treasures. See photos, gyarados has a pin prick dent. ",
    "risk": {
     "score": 0,
     "band": "low",
