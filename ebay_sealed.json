@@ -6046,7 +6046,7 @@
   }
  ],
  "jumbo": {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "source": "ebay_jumbo.json",
   "items": [
    {
@@ -6074,15 +6074,27 @@
     "itemEndDate": "2026-12-29T02:31:02.000Z"
    },
    {
+    "jumboId": "j-2015-rayquaza-ex-box-en",
+    "kind": "card",
+    "title": "2014 XY Rayquaza EX (Jumbo Card) Black Star Promo #XY66",
+    "url": "https://www.ebay.com/itm/880228605500?_skw=Rayquaza+EX+jumbo+XY66&hash=itemccf1b69e3c:g:bzsAAeSw7D9rKsyT",
+    "allIn": 4.8,
+    "target": 20.93,
+    "underTarget": true,
+    "auction": true,
+    "bids": 3,
+    "itemEndDate": "2027-01-05T01:05:00.000Z"
+   },
+   {
     "jumboId": "j-2016-ash-greninja-ex-box-en",
     "kind": "card",
     "title": "The Pok\u00e9mon Company Ash-Greninja EX XY133 Promo JUMBO Holo 170 HP English 2016",
     "url": "https://www.ebay.com/itm/267880069928?_skw=Ash-Greninja+EX+jumbo+XY133&hash=item3e5ee57b28:g:PNsAAeSw4fVrK1Aa",
-    "allIn": 3.15,
+    "allIn": 4.25,
     "target": 11.05,
     "underTarget": true,
     "auction": true,
-    "bids": 1,
+    "bids": 2,
     "itemEndDate": "2026-12-30T04:38:51.000Z"
    },
    {
@@ -6090,12 +6102,24 @@
     "kind": "card",
     "title": "Pokemon Ho-Oh BREAK XY154 Jumbo Oversized Black Star Promo NM - FREE SHIPPING !!",
     "url": "https://www.ebay.com/itm/168941002035?_skw=Ho-Oh+BREAK+jumbo+XY154&hash=item2755ab1d33:g:B8sAAeSwznlq~nMO",
-    "allIn": 13.91,
+    "allIn": 13.92,
     "target": 16.44,
     "underTarget": true,
     "auction": true,
     "bids": 0,
     "itemEndDate": "2026-12-28T14:43:51.000Z"
+   },
+   {
+    "jumboId": "j-2016-evolutions-kanto-power-collection-en",
+    "kind": "card",
+    "title": "DRAGONITE EX 2016 POKEMON XY EVOLUTIONS 72/108 RARE HOLO EX JUMBO  Q7217-2",
+    "url": "https://www.ebay.com/itm/940190139067?_skw=Dragonite+EX+jumbo+72%2F108&hash=itemdae7b302bb:g:ILcAAeSwZgdrLCcz",
+    "allIn": 7.0,
+    "target": 10.02,
+    "underTarget": true,
+    "auction": true,
+    "bids": 0,
+    "itemEndDate": "2026-12-30T01:03:00.000Z"
    },
    {
     "jumboId": "j-2017-alolan-raichu-box-en",
@@ -6126,8 +6150,8 @@
     "kind": "card",
     "title": "Pokemon scizor ex 76/122 xy breakpoint 2016 jumbo oversized holo card",
     "url": "https://www.ebay.com/itm/336953469819?_skw=Scizor+EX+jumbo+76%2F122&hash=item4e73fdeb7b:g:GuQAAeSwHl1rDWax",
-    "allIn": 2.55,
-    "target": 7.96,
+    "allIn": 2.56,
+    "target": 8.05,
     "underTarget": true,
     "auction": true,
     "bids": 0,
@@ -6178,20 +6202,8 @@
     "target": 243.1,
     "underTarget": true,
     "auction": true,
-    "bids": 0,
+    "bids": 1,
     "itemEndDate": "2027-01-01T02:02:48.000Z"
-   },
-   {
-    "jumboId": "j-2019-hidden-fates-collection-charizard-gx-en",
-    "kind": "sealed",
-    "title": "Pokemon TCG Hidden Fates Charizard-GX Collection Box Factory Sealed BS30",
-    "url": "https://www.ebay.com/itm/960341257334?_skw=Hidden+Fates+Collection+%5BCharizard+GX%5D&hash=itemdf98ccac76:g:JIYAAeSwBzFrHF64",
-    "allIn": 138.5,
-    "target": 204.0,
-    "underTarget": true,
-    "auction": true,
-    "bids": 5,
-    "itemEndDate": "2026-12-30T01:55:00.000Z"
    },
    {
     "jumboId": "j-2019-hidden-fates-collection-charizard-gx-en",
@@ -6398,18 +6410,6 @@
     "itemEndDate": "2026-12-27T13:31:38.000Z"
    },
    {
-    "jumboId": "j-2024-crown-zenith-premium-collection-sea-sky-en",
-    "kind": "sealed",
-    "title": "Pokemon 2024 Rayquaza SWSH029 Holo Black Star Sea Sky Premium (Collection) TAG 9",
-    "url": "https://www.ebay.com/itm/407434048880?_skw=Sea+%26+Sky+Premium+Collection&hash=item5edcf63570:g:JrQAAeSwYrdrIJNv",
-    "allIn": 42.99,
-    "target": 317.42,
-    "underTarget": true,
-    "auction": true,
-    "bids": 16,
-    "itemEndDate": "2026-12-25T01:10:04.000Z"
-   },
-   {
     "jumboId": "j-2024-legendary-warriors-premium-collection-en",
     "kind": "sealed",
     "title": "Pokemon TCG Sword & Shield Legendary Warriors Premium Collection Factory Sealed",
@@ -6528,6 +6528,18 @@
     "auction": true,
     "bids": 4,
     "itemEndDate": "2026-12-28T08:11:08.000Z"
+   },
+   {
+    "jumboId": "j-2015-mega-mewtwo-box-en",
+    "kind": "card_211503",
+    "title": "Pok\u00e9mon TCG M Mewtwo EX 64/162 Breakthrough Full Art Holo Ultra Rare Jumbo card",
+    "url": "https://www.ebay.com/itm/407457754671?_skw=M+Mewtwo+EX+jumbo+64%2F162&hash=item5ede5fee2f:g:2DEAAeSwnIJq2Rn2",
+    "allIn": 172.48,
+    "target": 169.99,
+    "underTarget": false,
+    "auction": true,
+    "bids": 0,
+    "itemEndDate": "2027-01-05T10:57:59.000Z"
    },
    {
     "jumboId": "j-2021-single-strike-urshifu-vmax-premium-collection-en",
