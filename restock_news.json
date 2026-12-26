@@ -1,13 +1,39 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "note": "Headlines and links from public RSS feeds. News signal only; verify at the source. No retailer pages are scraped.",
  "feedStatus": {
   "pokebeach": "failed: HTTPError 500",
-  "googlenews-reprint": "ok (35 entries, 0 new matches)",
-  "googlenews-retail": "ok (6 entries, 0 new matches)",
+  "googlenews-reprint": "ok (40 entries, 1 new matches)",
+  "googlenews-retail": "ok (12 entries, 1 new matches)",
   "pokemon-com-news": "disabled"
  },
  "items": [
+  {
+   "id": "352813393c67",
+   "feed": "googlenews-reprint",
+   "title": "Pokémon TCG Flowing Fists Elite Trainer Box Opens Prerelease Season in January - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZUhDWlE1TGFFbE41bXRWbGsxSDJ0ZkpOcmRVUXlXYjRDMHYtTDhRS3I4S0RXSDRGeWNLajJfUnQ0TVRGY2x5NmhGLWtjc1JPS210eUtlZFlvUkhQaVJFWDZueDQxcTRKR3ZtWGhhSF9uZUZadmFRUi01bVRVRmdfSA?oc=5",
+   "published": "2026-12-26",
+   "firstSeen": "2026-12-26",
+   "classes": [],
+   "matched": [
+    "elite trainer",
+    "flowing fists"
+   ]
+  },
+  {
+   "id": "81b2cba17c5a",
+   "feed": "googlenews-retail",
+   "title": "Pokémon TCG Flowing Fists Elite Trainer Box Opens Prerelease Season in January - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZUhDWlE1TGFFbE41bXRWbGsxSDJ0ZkpOcmRVUXlXYjRDMHYtTDhRS3I4S0RXSDRGeWNLajJfUnQ0TVRGY2x5NmhGLWtjc1JPS210eUtlZFlvUkhQaVJFWDZueDQxcTRKR3ZtWGhhSF9uZUZadmFRUi01bVRVRmdfSA?oc=5",
+   "published": "2026-12-26",
+   "firstSeen": "2026-12-26",
+   "classes": [],
+   "matched": [
+    "elite trainer",
+    "flowing fists"
+   ]
+  },
   {
    "id": "b52b983627e8",
    "feed": "googlenews-reprint",
