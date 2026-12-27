@@ -1924,11 +1924,11 @@
    "lastCount": 0
   }
  },
- "checkedAt": "2026-12-26",
- "status": "ok",
+ "checkedAt": "2026-12-27",
+ "status": "skipped: eBay allowance too low after the reserve for other scans; entries rotate to the next run",
  "entriesTotal": 407,
  "entriesChecked": 407,
- "entriesCheckedThisRun": 66,
+ "entriesCheckedThisRun": 0,
  "entriesWithLiveListing": 240,
  "entriesNoHitIn14Days": 157,
  "neverChecked": 0,
@@ -2092,109 +2092,11 @@
   "j-2025-salamence-ex-reshiram-ex-special-collection-en"
  ],
  "markets": "by language: English US/GB/CA/AU; French FR/DE/IT/ES; others all 8",
- "apiCalls": 332,
+ "apiCalls": 0,
  "errors": {},
- "maxCalls": 329,
- "perMarket": {
-  "EBAY_US": {
-   "queries": 66,
-   "raw": 2127,
-   "kept": 876
-  },
-  "EBAY_GB": {
-   "queries": 66,
-   "raw": 1722,
-   "kept": 554
-  },
-  "EBAY_CA": {
-   "queries": 66,
-   "raw": 2084,
-   "kept": 869
-  },
-  "EBAY_AU": {
-   "queries": 66,
-   "raw": 2391,
-   "kept": 908
-  },
-  "EBAY_DE": {
-   "queries": 17,
-   "raw": 107,
-   "kept": 7
-  },
-  "EBAY_ES": {
-   "queries": 17,
-   "raw": 400,
-   "kept": 10
-  },
-  "EBAY_IT": {
-   "queries": 17,
-   "raw": 500,
-   "kept": 12
-  },
-  "EBAY_FR": {
-   "queries": 17,
-   "raw": 60,
-   "kept": 1
-  }
- },
- "drops": {
-  "EBAY_US": {
-   "noise": 382,
-   "irrelevant": 283,
-   "lang": 90,
-   "floor": 358,
-   "single": 138
-  },
-  "EBAY_GB": {
-   "noise": 320,
-   "irrelevant": 178,
-   "lang": 63,
-   "floor": 435,
-   "single": 172
-  },
-  "EBAY_CA": {
-   "noise": 368,
-   "irrelevant": 270,
-   "lang": 96,
-   "floor": 346,
-   "single": 135
-  },
-  "EBAY_AU": {
-   "noise": 346,
-   "irrelevant": 364,
-   "lang": 78,
-   "floor": 343,
-   "single": 352
-  },
-  "EBAY_DE": {
-   "noise": 9,
-   "irrelevant": 21,
-   "lang": 33,
-   "floor": 0,
-   "single": 37
-  },
-  "EBAY_ES": {
-   "noise": 61,
-   "irrelevant": 129,
-   "lang": 85,
-   "floor": 0,
-   "single": 115
-  },
-  "EBAY_IT": {
-   "noise": 57,
-   "irrelevant": 233,
-   "lang": 92,
-   "floor": 0,
-   "single": 106
-  },
-  "EBAY_FR": {
-   "noise": 4,
-   "irrelevant": 50,
-   "lang": 3,
-   "floor": 0,
-   "single": 2
-  }
- },
+ "maxCalls": 0,
+ "perMarket": null,
+ "drops": null,
  "noPrice": null,
  "fxSource": "ecb",
  "fxErrors": null,
@@ -2216,11 +2118,11 @@
   "errors": null
  },
  "allowance": {
-  "remaining": 2710,
+  "remaining": 650,
   "limit": 5000,
-  "hoursToReset": 15.0,
-  "reserve": 2381,
-  "asked": 2300,
-  "budget": 329
+  "hoursToReset": 13.6,
+  "reserve": 2170,
+  "asked": 3500,
+  "budget": 0
  }
 }
