@@ -51,6 +51,11 @@ but must be reported; big changes need his OK.
 - 2026-12-13: the one-off cloud migration build ran 6 minutes and changed nothing. Nothing has
   moved yet. Next: do the migration from Claude Code (see handoffs/2026-12-13_claude_to_claudecode.md).
 - Repo still public; no feeds rewired.
+- 2026-12-26: Gaz approved moving the Tracker's mechanical work into scripts/tracker_core.py, with a one-week
+  side-by-side test (Dec 27 to Jan 2). It reads a private export and writes proposed changes to a local file; nothing
+  runs it for real yet and the Tracker task is unchanged. scripts/tracker_shadow.py replays past days from git and
+  compares. Dec 20-26 replay: 3,755 ledger prices the same, 8 different (booklets). Switching over needs Gaz's OK.
+  Never commit an export, writes.json or review.json (they hold what Gaz paid; this repo is public).
 - 2026-12-13: Mac mini morning timer on (see below). First full run Dec 14. GitHub's own schedules left as
   they are for a week. **Dec 20: compare** the two (on-time runs, failures, eBay searches used by the
   double runs), then decide with Gaz whether to remove the GitHub schedules.
@@ -72,6 +77,7 @@ but must be reported; big changes need his OK.
 - Codex runs the Daybook hunt in Gaz1a/watchworks-dial-archive (its AGENTS.md); not this repo.
 
 ## Changelog
+- 2026-12-26 (Claude, chat) Added scripts/tracker_core.py, tracker_shadow.py, test_tracker_core.py (in the Tests workflow).
 - 2026-12-23 (Claude, chat) Added 26 ledger rows that had a TCGplayer id but were missing from tracked.json (Base Set trainers/energy, dr-box, dragonite-v-box and others): the daily sync only adds ids starting w- or rp-, so rows with other prefixes must be added by hand. Also locked s-rayq-sir to 728061 (138/103 SIR).
 - 2026-12-23 (Claude, chat) Task prompts changed with Gaz's OK: weekly card task must pass a count check; Buy Hunter no longer reads email (Deliveries task does).
 - 2026-12-13 (Claude Code) Added the Mac mini morning timer (mac/); ran sealed, wants, flash and jumbo green after the eBay key fix.

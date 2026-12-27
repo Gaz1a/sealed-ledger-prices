@@ -18,6 +18,8 @@ jobs:
         run: python scripts/test_lang_check.py
       - name: Drop score
         run: python scripts/test_drop_score.py
+      - name: Tracker script
+        run: python scripts/test_tracker_core.py
       - name: Card grader measurements
         run: |
           pip install --quiet opencv-python-headless numpy
