@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "note": "Headlines and links from public RSS feeds. News signal only; verify at the source. No retailer pages are scraped.",
  "feedStatus": {
   "pokebeach": "failed: HTTPError 500",
-  "googlenews-reprint": "ok (40 entries, 1 new matches)",
-  "googlenews-retail": "ok (12 entries, 1 new matches)",
+  "googlenews-reprint": "ok (39 entries, 0 new matches)",
+  "googlenews-retail": "ok (14 entries, 1 new matches)",
   "pokemon-com-news": "disabled"
  },
  "items": [
@@ -32,6 +32,20 @@
    "matched": [
     "elite trainer",
     "flowing fists"
+   ]
+  },
+  {
+   "id": "d6ae84882885",
+   "feed": "googlenews-retail",
+   "title": "Pokémon 30th Ultra-Premium Collection: 30 Packs, MSRP & Contents - Cardlines",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rN0N4TGxQN1pGZ2dBOEt4MUQtendzdTMzWFJZaUl1aDI1T2xZQ2s5U25XUDJhejI1UHZHeGtuUFZJN2FablBfVzgydEVzX2VCOTZ6X3lJa3RhMmlSZmhYMmN2WS1NQ2lCazNrZTFSd2dHTVV1d2dZaDMxTy1xdw?oc=5",
+   "published": "2026-12-24",
+   "firstSeen": "2026-12-27",
+   "classes": [
+    "price"
+   ],
+   "matched": [
+    "msrp"
    ]
   },
   {
