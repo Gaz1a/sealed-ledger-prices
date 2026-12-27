@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T20:12Z",
- "date": "2026-12-27",
+ "generated": "2026-12-27T19:58Z",
+ "date": "2026-12-28",
  "source": "tcgcsv.com (TCGplayer market prices); MSRPs from data/msrp_kinds.json; headlines from restock_news.json",
  "method": "Worth at MSRP = the lower of the presale price and what the same product from earlier sets of the same type sells for now. LINE UP = 1.5x MSRP or more and $15+ a unit. ONLY IF EASY = 1.2x. English sets only.",
  "msrpChecked": "2026-12-03",
@@ -18,7 +18,7 @@
    "groupId": 24955,
    "type": "main",
    "date": "2027-02-06",
-   "daysOut": 41,
+   "daysOut": 40,
    "reprintNews": null,
    "products": [
     {
@@ -41,7 +41,7 @@
      "gainAtMsrp": 51.59,
      "verdict": "LINE UP",
      "date": "2027-02-06",
-     "daysOut": 41,
+     "daysOut": 40,
      "presalePeak": 395.0,
      "sincePeak": -0.481,
      "url": "https://www.tcgplayer.com/product/735049"
@@ -66,7 +66,7 @@
      "gainAtMsrp": 20.5,
      "verdict": "ONLY IF EASY",
      "date": "2027-02-06",
-     "daysOut": 41,
+     "daysOut": 40,
      "presalePeak": 163.42,
      "sincePeak": -0.57,
      "url": "https://www.tcgplayer.com/product/735050"
@@ -91,7 +91,7 @@
      "gainAtMsrp": 11.21,
      "verdict": "ONLY IF EASY",
      "date": "2027-02-06",
-     "daysOut": 41,
+     "daysOut": 40,
      "presalePeak": 58.68,
      "sincePeak": -0.032,
      "url": "https://www.tcgplayer.com/product/735069"
@@ -116,7 +116,7 @@
      "gainAtMsrp": 9.16,
      "verdict": "ONLY IF EASY",
      "date": "2027-02-06",
-     "daysOut": 41,
+     "daysOut": 40,
      "presalePeak": 69.38,
      "sincePeak": -0.48,
      "url": "https://www.tcgplayer.com/product/735066"
@@ -141,7 +141,7 @@
      "gainAtMsrp": 5.46,
      "verdict": "ONLY IF EASY",
      "date": "2027-02-06",
-     "daysOut": 41,
+     "daysOut": 40,
      "presalePeak": 35.92,
      "sincePeak": -0.096,
      "url": "https://www.tcgplayer.com/product/735058"
@@ -166,7 +166,7 @@
      "gainAtMsrp": 1.62,
      "verdict": "SKIP",
      "date": "2027-02-06",
-     "daysOut": 41,
+     "daysOut": 40,
      "presalePeak": 254.85,
      "sincePeak": -0.356,
      "url": "https://www.tcgplayer.com/product/735045"
@@ -181,7 +181,7 @@
    "groupId": 24831,
    "type": "main",
    "date": "2026-11-06",
-   "daysOut": -51,
+   "daysOut": -52,
    "reprintNews": null,
    "products": [
     {
@@ -342,7 +342,7 @@
    "groupId": 24722,
    "type": "special",
    "date": "2026-11-06",
-   "daysOut": -51,
+   "daysOut": -52,
    "reprintNews": null,
    "products": [
     {
@@ -993,5 +993,17 @@
   }
  },
  "presaleNoMsrp": [],
- "email": []
+ "email": [
+  {
+   "line": "Flowing Fists, out Sat Feb 6 (40 days). Line up at MSRP: Pokemon Center ETB $59.99 (should settle near $112, +$52 each). Only if easy: Elite Trainer Box, Build & Battle Box, Booster Bundle, 3-pack blister. No edge at MSRP: Booster Box. Do not pay presale prices: the Pokemon Center ETB is $205 now; the last 4 main sets sell at 1.86x MSRP now (about $112).",
+   "label": "TCGplayer (today's price, not where to buy):",
+   "url": "https://www.tcgplayer.com/product/735049"
+  },
+  {
+   "line": "Delta Reign (out Fri Nov 6): still worth MSRP on a restock: Pokemon Center ETB $59.99 (sells at $151). Never pay the secondary price in the first 6 weeks."
+  },
+  {
+   "line": "30th Celebration (out Fri Nov 6): still worth MSRP on a restock: Ultra-Premium Collection $179.99 (sells at $325); Ditto Premium Collection $40.00 (sells at $80); Binder Collection $31.99 (sells at $53); Figure Collection $30.00 (sells at $48); ex Tin $22.00 (sells at $34). Never pay the secondary price in the first 6 weeks."
+  }
+ ]
 }
