@@ -6025,21 +6025,9 @@
   }
  ],
  "jumbo": {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "source": "ebay_jumbo.json",
   "items": [
-   {
-    "jumboId": "j-2008-darkrai-premium-box-en",
-    "kind": "card",
-    "title": "Darkrai DP24 Diamond Pearl Black Star Promo Jumbo Holo English 2008 Pokemon Card",
-    "url": "https://www.ebay.com/itm/198870624706?_skw=Darkrai+jumbo+DP24&hash=item2e4d9ce9c2:g:jrAAAeSw-H5rIOMJ",
-    "allIn": 9.24,
-    "target": 40.5,
-    "underTarget": true,
-    "auction": true,
-    "bids": 2,
-    "itemEndDate": "2026-12-27T04:59:01.000Z"
-   },
    {
     "jumboId": "j-2014-garchomp-ex-box-en",
     "kind": "card",
@@ -6058,7 +6046,7 @@
     "title": "2014 XY Rayquaza EX (Jumbo Card) Black Star Promo #XY66",
     "url": "https://www.ebay.com/itm/880228605500?_skw=Rayquaza+EX+jumbo+XY66&hash=itemccf1b69e3c:g:bzsAAeSw7D9rKsyT",
     "allIn": 4.8,
-    "target": 20.93,
+    "target": 22.39,
     "underTarget": true,
     "auction": true,
     "bids": 3,
@@ -6097,7 +6085,7 @@
     "target": 10.02,
     "underTarget": true,
     "auction": true,
-    "bids": 0,
+    "bids": 1,
     "itemEndDate": "2026-12-30T01:03:00.000Z"
    },
    {
@@ -6207,6 +6195,18 @@
     "auction": true,
     "bids": 0,
     "itemEndDate": "2026-12-27T20:48:43.000Z"
+   },
+   {
+    "jumboId": "j-2019-pikachu-gx-eevee-gx-special-collection-en",
+    "kind": "sealed",
+    "title": "2019 Pokemon BSP Pikachu & Eevee Special Collection #SM233 Eevee GX ",
+    "url": "https://www.ebay.com/itm/377756223004?_skw=Pikachu+GX+%26+Eevee+GX+Special+Collection&hash=item57f406861c:g:QIUAAeSw0n5rKpxi",
+    "allIn": 26.49,
+    "target": 439.99,
+    "underTarget": true,
+    "auction": true,
+    "bids": 8,
+    "itemEndDate": "2026-12-31T03:32:00.000Z"
    },
    {
     "jumboId": "j-2020-galarian-sirfetch-d-v-box-en",
@@ -6389,18 +6389,6 @@
     "itemEndDate": "2026-12-29T03:00:00.000Z"
    },
    {
-    "jumboId": "j-2023-lucario-vstar-special-collection-en",
-    "kind": "sealed",
-    "title": "Pokemon TCG Lucario VSTAR Special Collection Box English Promo Oversize 2022",
-    "url": "https://www.ebay.com/itm/257910638064?_skw=Lucario+VSTAR+Special+Collection&hash=item3c0cac05f0:g:qkcAAeSwlQ5rGrqp",
-    "allIn": 33.48,
-    "target": 80.89,
-    "underTarget": true,
-    "auction": true,
-    "bids": 1,
-    "itemEndDate": "2026-12-27T13:31:38.000Z"
-   },
-   {
     "jumboId": "j-2024-legendary-warriors-premium-collection-en",
     "kind": "sealed",
     "title": "Pokemon TCG Sword & Shield Legendary Warriors Premium Collection Factory Sealed",
@@ -6425,16 +6413,40 @@
     "itemEndDate": "2026-12-28T16:18:02.000Z"
    },
    {
+    "jumboId": "j-2024-paldean-fates-premium-collections-en",
+    "kind": "sealed_528080",
+    "title": "Pokemon Scarlet & Violet Paldean Fates Skeledirge EX Premium Collection - Sealed",
+    "url": "https://www.ebay.com/itm/206791462152?_skw=Paldean+Fates+Premium+Collection+%5BSkeledirge+ex%5D&hash=item3025bb4d08:g:YJ8AAeSwsxhrLyPh",
+    "allIn": 175.0,
+    "target": 212.65,
+    "underTarget": true,
+    "auction": true,
+    "bids": 1,
+    "itemEndDate": "2027-01-02T02:18:55.000Z"
+   },
+   {
     "jumboId": "j-2024-paradox-wisdom-premium-collection-en",
     "kind": "sealed",
     "title": "Pok\u00e9mon TCG Paradox Wisdom Premium Collection Kit w/ Promo & Booster (2024)",
     "url": "https://www.ebay.com/itm/366897453395?_skw=Paradox+Wisdom+Premium+Collection&hash=item556ccad953:g:t2MAAeSwv-xq-37P",
-    "allIn": 72.9,
-    "target": 64.85,
+    "allIn": 72.82,
+    "target": 65.0,
     "underTarget": false,
     "auction": true,
     "bids": 0,
     "itemEndDate": "2026-12-28T22:09:30.000Z"
+   },
+   {
+    "jumboId": "j-2025-charizard-ex-special-collection-en",
+    "kind": "sealed",
+    "title": "Pokemon Charizard ex Special Collection 6 Box Case Brand New Factory Sealed",
+    "url": "https://www.ebay.com/itm/257918873954?_skw=Charizard+ex+Special+Collection&hash=item3c0d29b162:g:n4AAAeSwYldrMBW1",
+    "allIn": 2.25,
+    "target": 36.09,
+    "underTarget": true,
+    "auction": true,
+    "bids": 2,
+    "itemEndDate": "2027-01-03T02:03:09.000Z"
    },
    {
     "jumboId": "j-2025-hydreigon-ex-dragapult-ex-premium-collection-en",
@@ -6449,76 +6461,52 @@
     "itemEndDate": "2026-12-28T02:00:00.000Z"
    },
    {
-    "jumboId": "j-2025-hydreigon-ex-dragapult-ex-premium-collection-en",
+    "jumboId": "j-2025-unova-heavy-hitters-premium-collection-en",
     "kind": "sealed",
-    "title": "Pok\u00e9mon TCG Hydreigon EX & Dragapult EX Premium Collection Box",
-    "url": "https://www.ebay.com/itm/366894948292?_skw=Hydreigon+ex+%26+Dragapult+ex+Premium+Collection&hash=item556ca49fc4:g:ZIsAAeSwJlNrHrUi",
-    "allIn": 83.0,
-    "target": 87.53,
+    "title": "Pokemon Unova Heavy Hitters Premium Collection Box #XEB",
+    "url": "https://www.ebay.com/itm/198869244048?_skw=Unova+Heavy+Hitters+Premium+Collection&hash=item2e4d87d890:g:CUoAAeSwBzFrIKOu",
+    "allIn": 6.24,
+    "target": 93.22,
     "underTarget": true,
     "auction": true,
     "bids": 3,
-    "itemEndDate": "2026-12-27T15:11:17.000Z"
-   },
-   {
-    "jumboId": "j-2025-mega-lucario-ex-premium-figure-collection-en",
-    "kind": "sealed",
-    "title": "Pok\u00e9mon TCG Mega Lucario ex Premium Figure Collection Sealed",
-    "url": "https://www.ebay.com/itm/267878382545?_skw=Mega+Lucario+ex+Premium+Figure+Collection&hash=item3e5ecbbbd1:g:jPgAAeSwlDdrKP7I",
-    "allIn": 42.99,
-    "target": 54.61,
-    "underTarget": true,
-    "auction": true,
-    "bids": 0,
-    "itemEndDate": "2026-12-27T00:48:01.000Z"
+    "itemEndDate": "2026-12-29T03:08:00.000Z"
    },
    {
     "jumboId": "j-2025-unova-heavy-hitters-premium-collection-en",
     "kind": "sealed",
-    "title": "Pokemon Unova Heavy Hitters Premium Collection Box #AMI",
-    "url": "https://www.ebay.com/itm/198869244036?_skw=Unova+Heavy+Hitters+Premium+Collection&hash=item2e4d87d884:g:I~UAAeSwsk5rIKOv",
-    "allIn": 5.99,
-    "target": 88.47,
-    "underTarget": true,
-    "auction": true,
-    "bids": 2,
-    "itemEndDate": "2026-12-28T02:30:00.000Z"
-   },
-   {
-    "jumboId": "j-2025-unova-heavy-hitters-premium-collection-en",
-    "kind": "sealed",
-    "title": "Pokemon Unova Heavy Hitters Premium Collection Box #LVA",
-    "url": "https://www.ebay.com/itm/198869244009?_skw=Unova+Heavy+Hitters+Premium+Collection&hash=item2e4d87d869:g:yQkAAeSwI2FrIKOt",
+    "title": "Pokemon Unova Heavy Hitters Premium Collection Box #DVH",
+    "url": "https://www.ebay.com/itm/198869244028?_skw=Unova+Heavy+Hitters+Premium+Collection&hash=item2e4d87d87c:g:MikAAeSw1AxrIKOu",
     "allIn": 6.24,
-    "target": 88.47,
+    "target": 93.22,
     "underTarget": true,
     "auction": true,
     "bids": 2,
-    "itemEndDate": "2026-12-28T01:50:00.000Z"
+    "itemEndDate": "2026-12-30T03:27:00.000Z"
    },
    {
     "jumboId": "j-2025-unova-heavy-hitters-premium-collection-en",
     "kind": "sealed",
-    "title": "Pokemon Unova Heavy Hitters Premium Collection Box #MTD",
-    "url": "https://www.ebay.com/itm/198869243966?_skw=Unova+Heavy+Hitters+Premium+Collection&hash=item2e4d87d83e:g:aXkAAeSwBLFrIKOt",
+    "title": "Pokemon Unova Heavy Hitters Premium Collection Box #BTI",
+    "url": "https://www.ebay.com/itm/198869243958?_skw=Unova+Heavy+Hitters+Premium+Collection&hash=item2e4d87d836:g:Kt4AAeSwxl9rIKOu",
     "allIn": 6.24,
-    "target": 88.47,
+    "target": 93.22,
     "underTarget": true,
     "auction": true,
-    "bids": 2,
-    "itemEndDate": "2026-12-28T02:09:00.000Z"
+    "bids": 3,
+    "itemEndDate": "2026-12-30T03:42:00.000Z"
    },
    {
     "jumboId": "j-2026-30th-celebration-sylveon-ex-box-en",
     "kind": "sealed",
-    "title": "Pok\u00e9mon TCG 30th Celebration Tin Sylveon ex Sealed Box English 1 Box\ud83d\udd25",
-    "url": "https://www.ebay.com/itm/168940510099?_skw=30th+Celebration+Sylveon+ex+Box&hash=item2755a39b93:g:7pMAAeSwaD9rKN3J",
-    "allIn": 18.49,
-    "target": 42.07,
+    "title": "Pok\u00e9mon TCG 30th Celebration Sylveon EX Tin Box Promo Booster English Sealed",
+    "url": "https://www.ebay.com/itm/128268500492?_skw=30th+Celebration+Sylveon+ex+Box&hash=item1ddd65fe0c:g:Yw0AAeSwhmBrLYe7",
+    "allIn": 23.49,
+    "target": 41.63,
     "underTarget": true,
     "auction": true,
-    "bids": 4,
-    "itemEndDate": "2026-12-28T08:11:08.000Z"
+    "bids": 8,
+    "itemEndDate": "2026-12-31T21:01:53.000Z"
    },
    {
     "jumboId": "j-2015-mega-mewtwo-box-en",
