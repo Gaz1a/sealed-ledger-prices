@@ -1,7 +1,24 @@
 {
- "generated": "2026-12-26T17:55:46+00:00",
+ "generated": "2026-12-27T18:22:08+00:00",
  "rule": "Series 2 at $300 all-in or less (Gaz, Nov 16); unpeeled only",
- "deals": [],
+ "deals": [
+  {
+   "sheet": "vs2-13",
+   "title": "Pok\u00e9mon Japanese Vending Series 2 Red Sheet Unpeeled #13 Ultra Rare HTF",
+   "url": "https://www.ebay.com/itm/227672534936",
+   "auction": true,
+   "price": 157.5,
+   "shipping": 0.0,
+   "landed": 157.5,
+   "bids": 6,
+   "ends": "2026-12-29T03:13:53.000Z",
+   "seller": "capricapitalgoods",
+   "target": 300,
+   "snipe": 300.0,
+   "hoursLeft": 32.9,
+   "why": "Auction under target, ends within 48 h"
+  }
+ ],
  "bySheet": {
   "vs-00": {
    "n": 6,
@@ -13,6 +30,10 @@
     "bids": null,
     "ends": null
    }
+  },
+  "vs1-01": {
+   "n": 1,
+   "cheapest": null
   },
   "vs1-03": {
    "n": 1,
@@ -74,9 +95,9 @@
    "cheapest": {
     "title": "Pokemon Japanese Vending Series 1 Mewtwo Parasect Dodrio Unpeeled Sheet #15",
     "url": "https://www.ebay.com/itm/920284019012",
-    "landed": 305.0,
+    "landed": 575.0,
     "auction": true,
-    "bids": 9,
+    "bids": 18,
     "ends": "2026-12-28T00:10:55.000Z"
    }
   },
@@ -137,9 +158,9 @@
    "cheapest": {
     "title": "Pok\u00e9mon Japanese Vending Series 2 Red Sheet Unpeeled #13 Ultra Rare HTF",
     "url": "https://www.ebay.com/itm/227672534936",
-    "landed": 152.5,
+    "landed": 157.5,
     "auction": true,
-    "bids": 5,
+    "bids": 6,
     "ends": "2026-12-29T03:13:53.000Z"
    }
   },
@@ -181,7 +202,7 @@
    "cheapest": {
     "title": "Pokemon Card Japanese Vending Series 3 Safari Zone #2 Unpeeled Sheet 1999",
     "url": "https://www.ebay.com/itm/801081077908",
-    "landed": 1040.0,
+    "landed": 990.0,
     "auction": false,
     "bids": null,
     "ends": null
@@ -263,14 +284,14 @@
    "cheapest": {
     "title": "Pokemon Card 1999 Vending Series 3 Green Sheet #16 Bills House Unpeeled JP",
     "url": "https://www.ebay.com/itm/801067665499",
-    "landed": 1090.0,
+    "landed": 1020.0,
     "auction": false,
     "bids": null,
     "ends": null
    }
   }
  },
- "listings": 77,
+ "listings": 73,
  "lots": [
   {
    "sheet": "lot",
@@ -331,18 +352,6 @@
    "bids": null,
    "ends": null,
    "seller": "rudley-trading-cards"
-  },
-  {
-   "sheet": "lot",
-   "title": "Unpeeled Pokemon Vending Machine Card Series 1  Lot of 6 Sheet 1998 Japanese",
-   "url": "https://www.ebay.com/itm/375137119368",
-   "auction": false,
-   "price": 9800.0,
-   "shipping": 0.0,
-   "landed": 9800.0,
-   "bids": null,
-   "ends": null,
-   "seller": "ecofeels"
   }
  ]
 }
