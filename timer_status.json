@@ -1,38 +1,38 @@
 {
- "date": "2026-12-26",
- "started": "2026-12-26T06:00:04-08:00",
- "finished": "2026-12-26T07:25:50-08:00",
+ "date": "2026-12-27",
+ "started": "2026-12-27T06:00:03-08:00",
+ "finished": "2026-12-27T07:06:58-08:00",
  "jobs": [
   {
    "job": "prices",
-   "started": "2026-12-26T06:00:04-08:00",
+   "started": "2026-12-27T06:00:03-08:00",
    "result": "success"
   },
   {
    "job": "cardnexus_prices",
-   "started": "2026-12-26T06:04:14-08:00",
+   "started": "2026-12-27T06:04:14-08:00",
    "result": "success"
   },
   {
    "job": "ebay.sealed",
-   "started": "2026-12-26T06:07:23-08:00",
+   "started": "2026-12-27T06:07:22-08:00",
    "result": "success"
   },
   {
    "job": "gyarados_lots",
-   "started": "2026-12-26T06:13:36-08:00",
+   "started": "2026-12-27T06:13:36-08:00",
    "result": "success"
   },
   {
    "job": "ebay_jumbo",
-   "started": "2026-12-26T06:23:26-08:00",
+   "started": "2026-12-27T06:23:55-08:00",
    "result": "success"
   },
   {
    "job": "flash",
-   "started": "2026-12-26T07:05:17-08:00",
-   "result": "could_not_start"
+   "started": "2026-12-27T07:05:17-08:00",
+   "result": "success"
   }
  ],
- "allOk": false
+ "allOk": true
 }
