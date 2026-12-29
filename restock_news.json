@@ -3,8 +3,8 @@
  "note": "Headlines and links from public RSS feeds. News signal only; verify at the source. No retailer pages are scraped.",
  "feedStatus": {
   "pokebeach": "failed: HTTPError 500",
-  "googlenews-reprint": "ok (40 entries, 0 new matches)",
-  "googlenews-retail": "ok (19 entries, 3 new matches)",
+  "googlenews-reprint": "ok (41 entries, 0 new matches)",
+  "googlenews-retail": "ok (18 entries, 2 new matches)",
   "pokemon-com-news": "disabled"
  },
  "items": [
@@ -38,6 +38,18 @@
    ],
    "matched": [
     "preorder"
+   ]
+  },
+  {
+   "id": "2f5548dff042",
+   "feed": "googlenews-retail",
+   "title": "Complete Pokémon Flowing Fists Set List Revealed - Joseph Writer Anderson",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUy1EX0xaZ3R0Y1ZMQm9Uc2x3X3lmUVlZRjlyUjlZbTA1U0E0VnJhdlVRelNxUm9yOGFSRlQ5YjVvRHo4YkQwSXU0aTVqT2s4SjZzSWVXZjhMT0gxTFpOWElmaHBmRGxOWVRTVDFLQ3BTS01GMFYwdV96MlljWUNlQUdKTEJneUJpeFBXQlNfSWJxcjd1TDZHNDhKUlZKalZPWTZWRlVsUHU?oc=5",
+   "published": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "classes": [],
+   "matched": [
+    "flowing fists"
    ]
   },
   {
@@ -78,6 +90,18 @@
    ],
    "matched": [
     "msrp"
+   ]
+  },
+  {
+   "id": "3d4bc8643f97",
+   "feed": "googlenews-retail",
+   "title": "Pokémon Delta Reign Build & Battle Box: Promos & Contents - Cardlines",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GY2w5YWJRU19oVmFQVHJTbkNmZG5yeW9Uc0lYUlJkaEJqdl9TbHVlMWVPRjAzeEtqTk1FZ3ZXalNhTEQxT3ZxalRIMlQzVlozZkNCYWxfd0R0b3FySmU0VkIwZGNzMnJWWFNn?oc=5",
+   "published": "2026-12-24",
+   "firstSeen": "2026-12-29",
+   "classes": [],
+   "matched": [
+    "delta reign"
    ]
   },
   {
