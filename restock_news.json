@@ -1,13 +1,45 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-29",
  "note": "Headlines and links from public RSS feeds. News signal only; verify at the source. No retailer pages are scraped.",
  "feedStatus": {
   "pokebeach": "failed: HTTPError 500",
-  "googlenews-reprint": "ok (39 entries, 0 new matches)",
-  "googlenews-retail": "ok (14 entries, 1 new matches)",
+  "googlenews-reprint": "ok (40 entries, 0 new matches)",
+  "googlenews-retail": "ok (19 entries, 3 new matches)",
   "pokemon-com-news": "disabled"
  },
  "items": [
+  {
+   "id": "243dd47f0cea",
+   "feed": "googlenews-retail",
+   "title": "Pokémon Flowing Fists Booster Box Preorders Drop Near MSRP on TCGplayer - Joseph Writer Anderson",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUnR3MUtaWER2emFLeThqRlR3bEpRREhKUEtWQkZRT1pRSXR4ZXRjajZFUXVGVjQxTEhYR1ctcXlRX3pjYUJXUWxOOEs1R0g1b0ZES21WNUVSY2hPUVl1a2VaOXI1d3IyQU1BdkpZQ3ZwZHRLUVllYWVNSTJiblJsTGRfclctbHZxUFVaS1AzLW5yT2M4WWtnNDhhVjVyc0lYYThOY042OHowcVRSTG9XMFpCVQ?oc=5",
+   "published": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "classes": [
+    "preorder",
+    "price"
+   ],
+   "matched": [
+    "preorder",
+    "booster box",
+    "msrp",
+    "flowing fists"
+   ]
+  },
+  {
+   "id": "fedd86c55690",
+   "feed": "googlenews-retail",
+   "title": "Pokémon Day 2027 Collection Preorders Drop Under $30 on TCGplayer - Joseph Writer Anderson",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVUY2bk1zb3V2bGZpQVI5U2YyRFZEelNzRXR2R09RMzNTb29aTkFILVRxSmhESmNsYUZZc05ubV94cG5VLXJUV3FEMHlxUnBpTEh3emxwTmhDMHIzU2JKdUtXdXd0ZE1faDNDSTRod1pFWGdPTEJDLXNXakx0cUkzc19kR19mZ0x0MGF4UHU5OHZnTnJXNDFCTElJVGU4UWFHcEc1RFFYVEM0akdQeFE?oc=5",
+   "published": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "classes": [
+    "preorder"
+   ],
+   "matched": [
+    "preorder"
+   ]
+  },
   {
    "id": "352813393c67",
    "feed": "googlenews-reprint",
@@ -60,6 +92,18 @@
    ],
    "matched": [
     "restock"
+   ]
+  },
+  {
+   "id": "1a2b2adc750c",
+   "feed": "googlenews-retail",
+   "title": "Best Pokemon cards packs to buy (2026) from Scarlet & Violet to Mega Evolution - Dexerto",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FdmJUTTNBZVdfSHlKMjh0YWlWa2lHVlFKQ21wQURIZXp0dkVlYUVTeEtEelYzNDUxS3R1M3F3eUlDVnloZmpSRXMyX0ZVQ3RUR1FRLUlMYXlpSWpXWG9icF9NNGhZb2UzcUx6dW9uRnZ3YWNjM0d1NldhNkY?oc=5",
+   "published": "2026-12-22",
+   "firstSeen": "2026-12-29",
+   "classes": [],
+   "matched": [
+    "mega evolution"
    ]
   },
   {
@@ -2331,43 +2375,6 @@
    "classes": [],
    "matched": [
     "30th celebration"
-   ]
-  },
-  {
-   "id": "acde5beccc7b",
-   "feed": "googlenews-reprint",
-   "title": "Latest Pokemon TCG drop dates for 30th Celebration, Delta Reign, Japanese cards - Reno Gazette Journal",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdlc4UWowWThCVmZ3aGs4MVlNOU14cjQyQWR5UGcycGJoMW1uZkFlMTRsellwaXIxX2lFa1NpT3BmR3E0cFlsbGY1MVRlc1pqajc0b3RNV2JnTmtrWENBeExVU1dlenczM2lzaF9uNXc1SHJvSXMtTllFM2FBMmRzSmtIMkkyT29kQzd6TVRyV3ZLaGpiRjhOclZZb1R1ZnYyY2VsbDREWUF1bUVwQlo4MW9hTXJvMTZKSGV4LXB6aTJvRVJkdGI3MXNmcTB4QXZrQWxfY1dZbUo2ZlhtNzJB?oc=5",
-   "published": "2026-09-29",
-   "firstSeen": "2026-10-07",
-   "classes": [],
-   "matched": [
-    "delta reign",
-    "30th celebration"
-   ]
-  },
-  {
-   "id": "e02b0c95b8b0",
-   "feed": "googlenews-reprint",
-   "title": "Best early October Prime Day Pokémon deals 2026: Perfect Order Bundle, Nintendo Switch, Lego - Mashable",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54UzNRMWd6RWdjYmk5WWlEelp4WnBiR05CTnRzVGt1b25HRUk0SkE1TUV1bDRTTUNKU3Y5MFBFcjhlZmIzVWJmQzl5cUZ0cDVkTFRkUW10RWtXa2FPZHRocUZSOUxRTU5MaHYxWm1OMjFIY1VuWU1RTW5ET0d0Zw?oc=5",
-   "published": "2026-09-29",
-   "firstSeen": "2026-10-09",
-   "classes": [],
-   "matched": [
-    "perfect order"
-   ]
-  },
-  {
-   "id": "b540439f6273",
-   "feed": "googlenews-reprint",
-   "title": "Pokémon Pitch Black chase cards: the 10 most valuable pulls - www.wargamer.com",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JQTk4TjRPQ0Y4V0YzbEplVXdkbDVKQTlrWHJ3eGdjZDZvQWRZRF9rdmhMVWs4dE53dF91RGJQVTgwYUptQktleTMwaW82SFNHSkU5TUN6dWpXMjRKdmxRRElZYjBfTjVZZDRVakUwVnBwOFNNZUN2WWZkeU1GZU0?oc=5",
-   "published": "2026-09-28",
-   "firstSeen": "2026-10-07",
-   "classes": [],
-   "matched": [
-    "pitch black"
    ]
   }
  ]
