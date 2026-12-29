@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T22:37:46Z",
+ "generated": "2026-12-29T00:13:28Z",
  "wantList": {
   "source": "tracked.json k-* minus owned in owned_rows.csv",
   "ledgerRows": 184,
@@ -46,8 +46,7 @@
  "filtered": {
   "pickOne": 0,
   "variations": 0,
-  "badWords": 0,
-  "condition": 19
+  "badWords": 0
  },
  "queries": [
   "pokemon base set holo lot",
@@ -87,86 +86,5 @@
   "pokemon Dragonite Fossil 4/62 holo",
   "pokemon Mew black star promo 8 wotc holo"
  ],
- "candidates": [
-  {
-   "itemId": "v1|286729178947|0",
-   "title": "Pok\u00e9mon TCG Wigglytuff 16/64 Holo Unlimited Rare Card Jungle Base Set 1999",
-   "price": 18.0,
-   "shipping": 0.0,
-   "total": 18.0,
-   "condition": "Ungraded",
-   "seller": "stellarsellersaz",
-   "feedbackScore": 9895,
-   "feedbackPct": 97.8,
-   "url": "https://www.ebay.com/itm/286729178947?_skw=pokemon+Wigglytuff+Jungle+16%2F64+holo&hash=item42c2640f43:g:6qgAAeSwzC5ogvjE",
-   "image": "https://i.ebayimg.com/images/g/6qgAAeSwzC5ogvjE/s-l225.jpg",
-   "query": "pokemon Wigglytuff Jungle 16/64 holo",
-   "kind": "single",
-   "wantId": "k-040",
-   "images": [
-    "https://i.ebayimg.com/images/g/6qgAAeSwzC5ogvjE/s-l225.jpg"
-   ],
-   "returnsAccepted": null,
-   "description": "",
-   "risk": {
-    "score": 8,
-    "band": "low",
-    "flags": [
-     "feedback +8: 97.8% positive feedback"
-    ]
-   }
-  },
-  {
-   "itemId": "v1|800430089162|0",
-   "title": "Pok\u00e9mon TCG Wigglytuff Holo Rare Card Jungle Series 16/64",
-   "price": 18.0,
-   "shipping": 0.0,
-   "total": 18.0,
-   "condition": "Ungraded",
-   "seller": "chri276444",
-   "feedbackScore": 56,
-   "feedbackPct": 98.2,
-   "url": "https://www.ebay.com/itm/800430089162?_skw=pokemon+Wigglytuff+Jungle+16%2F64+holo&hash=itemba5d59e3ca:g:aqAAAeSwl85qaq5T",
-   "image": "https://i.ebayimg.com/images/g/aqAAAeSwl85qaq5T/s-l225.jpg",
-   "query": "pokemon Wigglytuff Jungle 16/64 holo",
-   "kind": "single",
-   "wantId": "k-040",
-   "images": [
-    "https://i.ebayimg.com/images/g/aqAAAeSwl85qaq5T/s-l225.jpg"
-   ],
-   "returnsAccepted": null,
-   "description": "",
-   "risk": {
-    "score": 0,
-    "band": "low",
-    "flags": []
-   }
-  },
-  {
-   "itemId": "v1|336693418992|0",
-   "title": "Pok\u00e9mon TCG Wigglytuff Holo Unlimited Rare Card 16/64 Jungle Base Set",
-   "price": 18.49,
-   "shipping": 0.0,
-   "total": 18.49,
-   "condition": "Ungraded",
-   "seller": "kelliwni",
-   "feedbackScore": 2750,
-   "feedbackPct": 100.0,
-   "url": "https://www.ebay.com/itm/336693418992?_skw=pokemon+Wigglytuff+Jungle+16%2F64+holo&hash=item4e647ddbf0:g:UKEAAeSwPGtqWlpM",
-   "image": "https://i.ebayimg.com/images/g/UKEAAeSwPGtqWlpM/s-l225.jpg",
-   "query": "pokemon Wigglytuff Jungle 16/64 holo",
-   "kind": "single",
-   "wantId": "k-040",
-   "images": [
-    "https://i.ebayimg.com/images/g/UKEAAeSwPGtqWlpM/s-l225.jpg"
-   ],
-   "returnsAccepted": null,
-   "description": "",
-   "risk": {
-    "score": 0,
-    "band": "low",
-    "flags": []
-   }
-  }
- ]
+ "candidates": []
 }
