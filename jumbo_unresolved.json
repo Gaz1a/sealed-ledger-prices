@@ -10,7 +10,7 @@
    "productId": 181693,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -345,7 +345,7 @@
    "productId": null,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "candidates": [
@@ -441,7 +441,7 @@
    "productId": 181708,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -679,7 +679,7 @@
    "productId": 183564,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 25.12,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -1681,6 +1681,10 @@
     [
      "2026-12-29",
      25.12
+    ],
+    [
+     "2026-12-30",
+     25.12
     ]
    ],
    "problem": null
@@ -1704,7 +1708,7 @@
    "productId": 181709,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -1786,7 +1790,7 @@
    "productId": 183565,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 16.99,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -2788,6 +2792,1593 @@
     [
      "2026-12-29",
      16.99
+    ],
+    [
+     "2026-12-30",
+     16.99
+    ]
+   ],
+   "problem": null
+  },
+  "refs": null,
+  "cardmarketIds": null,
+  "priceBasisLabels": {
+   "tcgplayer": "TCGplayer market, dated snapshot = historical (not sold-verified)",
+   "pricecharting": "estimate",
+   "cardmarket": "asking price (EUR converted to USD at the feed rate, rate stated)"
+  }
+ },
+ {
+  "id": "j-2019-vaporeon-gx-special-collection-en",
+  "title": "Vaporeon-GX Special Collection",
+  "lang": "English",
+  "year": 2019,
+  "sheetCards": "Vaporeon-GX",
+  "sheetCheck": null,
+  "sealed": {
+   "productId": 181710,
+   "basis": "exact-name",
+   "market": null,
+   "date": "2026-12-30",
+   "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
+   "history": [
+    [
+     "2026-04-21",
+     286.67
+    ],
+    [
+     "2026-04-23",
+     330
+    ],
+    [
+     "2026-04-24",
+     286.67
+    ],
+    [
+     "2026-04-26",
+     330
+    ],
+    [
+     "2026-04-27",
+     286.67
+    ],
+    [
+     "2026-04-29",
+     330
+    ],
+    [
+     "2026-04-30",
+     286.67
+    ],
+    [
+     "2026-05-01",
+     330
+    ],
+    [
+     "2026-05-02",
+     330
+    ],
+    [
+     "2026-05-03",
+     286.67
+    ],
+    [
+     "2026-05-04",
+     330
+    ],
+    [
+     "2026-05-05",
+     330
+    ],
+    [
+     "2026-05-06",
+     286.67
+    ],
+    [
+     "2026-05-07",
+     330
+    ],
+    [
+     "2026-05-08",
+     330
+    ],
+    [
+     "2026-05-09",
+     286.67
+    ],
+    [
+     "2026-05-10",
+     330
+    ],
+    [
+     "2026-05-11",
+     330
+    ],
+    [
+     "2026-05-12",
+     330
+    ],
+    [
+     "2026-05-13",
+     330
+    ],
+    [
+     "2026-05-14",
+     330
+    ],
+    [
+     "2026-05-15",
+     330
+    ],
+    [
+     "2026-05-16",
+     330
+    ],
+    [
+     "2026-05-17",
+     330
+    ],
+    [
+     "2026-05-18",
+     330
+    ],
+    [
+     "2026-05-19",
+     330
+    ],
+    [
+     "2026-05-20",
+     330
+    ],
+    [
+     "2026-05-21",
+     330
+    ],
+    [
+     "2026-05-22",
+     330
+    ],
+    [
+     "2026-05-23",
+     330
+    ],
+    [
+     "2026-05-24",
+     330
+    ],
+    [
+     "2026-05-25",
+     330
+    ],
+    [
+     "2026-05-26",
+     330
+    ],
+    [
+     "2026-05-27",
+     330
+    ],
+    [
+     "2026-05-28",
+     330
+    ],
+    [
+     "2026-05-29",
+     330
+    ],
+    [
+     "2026-05-30",
+     330
+    ],
+    [
+     "2026-05-31",
+     330
+    ],
+    [
+     "2026-06-01",
+     330
+    ],
+    [
+     "2026-06-02",
+     330
+    ],
+    [
+     "2026-06-03",
+     330
+    ],
+    [
+     "2026-06-04",
+     330
+    ],
+    [
+     "2026-06-05",
+     330
+    ],
+    [
+     "2026-06-06",
+     330
+    ],
+    [
+     "2026-06-07",
+     330
+    ],
+    [
+     "2026-06-08",
+     330
+    ],
+    [
+     "2026-06-09",
+     330
+    ],
+    [
+     "2026-06-10",
+     330
+    ],
+    [
+     "2026-06-11",
+     330
+    ],
+    [
+     "2026-06-12",
+     330
+    ],
+    [
+     "2026-06-13",
+     330
+    ],
+    [
+     "2026-06-14",
+     330
+    ],
+    [
+     "2026-06-15",
+     330
+    ],
+    [
+     "2026-06-16",
+     330
+    ],
+    [
+     "2026-06-17",
+     330
+    ],
+    [
+     "2026-06-18",
+     330
+    ],
+    [
+     "2026-06-19",
+     330
+    ],
+    [
+     "2026-06-20",
+     330
+    ],
+    [
+     "2026-06-21",
+     330
+    ],
+    [
+     "2026-06-22",
+     330
+    ],
+    [
+     "2026-06-23",
+     330
+    ],
+    [
+     "2026-06-24",
+     330
+    ],
+    [
+     "2026-06-25",
+     330
+    ],
+    [
+     "2026-06-26",
+     330
+    ],
+    [
+     "2026-08-30",
+     599.99
+    ],
+    [
+     "2026-08-31",
+     599.99
+    ],
+    [
+     "2026-09-01",
+     599.99
+    ],
+    [
+     "2026-09-02",
+     599.99
+    ],
+    [
+     "2026-09-03",
+     599.99
+    ],
+    [
+     "2026-09-04",
+     599.99
+    ],
+    [
+     "2026-09-05",
+     599.99
+    ],
+    [
+     "2026-09-06",
+     599.99
+    ],
+    [
+     "2026-09-07",
+     599.99
+    ],
+    [
+     "2026-09-08",
+     599.99
+    ],
+    [
+     "2026-09-09",
+     599.99
+    ],
+    [
+     "2026-09-10",
+     599.99
+    ],
+    [
+     "2026-09-11",
+     599.99
+    ],
+    [
+     "2026-09-12",
+     599.99
+    ],
+    [
+     "2026-09-13",
+     599.99
+    ],
+    [
+     "2026-09-14",
+     599.99
+    ],
+    [
+     "2026-09-15",
+     599.99
+    ],
+    [
+     "2026-09-16",
+     599.99
+    ],
+    [
+     "2026-09-17",
+     599.99
+    ],
+    [
+     "2026-09-18",
+     599.99
+    ],
+    [
+     "2026-09-19",
+     599.99
+    ],
+    [
+     "2026-09-20",
+     599.99
+    ],
+    [
+     "2026-09-21",
+     599.99
+    ],
+    [
+     "2026-09-22",
+     599.99
+    ],
+    [
+     "2026-09-23",
+     599.99
+    ],
+    [
+     "2026-09-24",
+     599.99
+    ],
+    [
+     "2026-09-25",
+     599.99
+    ],
+    [
+     "2026-09-26",
+     599.99
+    ],
+    [
+     "2026-09-27",
+     599.99
+    ],
+    [
+     "2026-09-28",
+     599.99
+    ],
+    [
+     "2026-09-29",
+     599.99
+    ],
+    [
+     "2026-11-01",
+     599.99
+    ],
+    [
+     "2026-11-02",
+     599.99
+    ],
+    [
+     "2026-11-03",
+     599.99
+    ],
+    [
+     "2026-11-04",
+     599.99
+    ],
+    [
+     "2026-11-05",
+     599.99
+    ],
+    [
+     "2026-11-06",
+     599.99
+    ],
+    [
+     "2026-11-07",
+     599.99
+    ],
+    [
+     "2026-11-08",
+     599.99
+    ],
+    [
+     "2026-11-09",
+     599.99
+    ],
+    [
+     "2026-11-10",
+     599.99
+    ],
+    [
+     "2026-11-11",
+     599.99
+    ],
+    [
+     "2026-11-12",
+     599.99
+    ],
+    [
+     "2026-11-13",
+     599.99
+    ],
+    [
+     "2026-11-14",
+     599.99
+    ],
+    [
+     "2026-11-15",
+     599.99
+    ],
+    [
+     "2026-11-16",
+     599.99
+    ],
+    [
+     "2026-11-17",
+     599.99
+    ],
+    [
+     "2026-11-18",
+     599.99
+    ],
+    [
+     "2026-11-19",
+     599.99
+    ],
+    [
+     "2026-11-20",
+     599.99
+    ],
+    [
+     "2026-11-21",
+     599.99
+    ],
+    [
+     "2026-11-22",
+     599.99
+    ],
+    [
+     "2026-11-24",
+     599.99
+    ],
+    [
+     "2026-11-25",
+     599.99
+    ],
+    [
+     "2026-11-26",
+     599.99
+    ],
+    [
+     "2026-12-03",
+     599.99
+    ],
+    [
+     "2026-12-04",
+     599.99
+    ],
+    [
+     "2026-12-05",
+     599.99
+    ],
+    [
+     "2026-12-06",
+     599.99
+    ],
+    [
+     "2026-12-08",
+     599.99
+    ],
+    [
+     "2026-12-09",
+     599.99
+    ],
+    [
+     "2026-12-10",
+     599.99
+    ],
+    [
+     "2026-12-11",
+     599.99
+    ],
+    [
+     "2026-12-12",
+     599.99
+    ],
+    [
+     "2026-12-13",
+     599.99
+    ],
+    [
+     "2026-12-14",
+     599.99
+    ],
+    [
+     "2026-12-15",
+     599.99
+    ],
+    [
+     "2026-12-16",
+     599.99
+    ],
+    [
+     "2026-12-17",
+     599.99
+    ],
+    [
+     "2026-12-18",
+     599.99
+    ],
+    [
+     "2026-12-19",
+     599.99
+    ],
+    [
+     "2026-12-20",
+     599.99
+    ],
+    [
+     "2026-12-29",
+     599.99
+    ]
+   ],
+   "problem": "listing found but no priced row"
+  },
+  "card": {
+   "productId": 183568,
+   "basis": "unique-name-in-Jumbo-Cards (confirm print)",
+   "market": 19.6,
+   "date": "2026-12-30",
+   "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
+   "history": [
+    [
+     "2026-04-21",
+     25.23
+    ],
+    [
+     "2026-04-22",
+     25.56
+    ],
+    [
+     "2026-04-23",
+     25.56
+    ],
+    [
+     "2026-04-24",
+     25.23
+    ],
+    [
+     "2026-04-25",
+     25.56
+    ],
+    [
+     "2026-04-26",
+     25.56
+    ],
+    [
+     "2026-04-27",
+     25.23
+    ],
+    [
+     "2026-04-28",
+     25.56
+    ],
+    [
+     "2026-04-29",
+     25.56
+    ],
+    [
+     "2026-04-30",
+     25.23
+    ],
+    [
+     "2026-05-01",
+     25.19
+    ],
+    [
+     "2026-05-02",
+     25.56
+    ],
+    [
+     "2026-05-03",
+     24.45
+    ],
+    [
+     "2026-05-04",
+     25.19
+    ],
+    [
+     "2026-05-05",
+     24.45
+    ],
+    [
+     "2026-05-06",
+     24.15
+    ],
+    [
+     "2026-05-07",
+     23.56
+    ],
+    [
+     "2026-05-08",
+     23.56
+    ],
+    [
+     "2026-05-09",
+     24.15
+    ],
+    [
+     "2026-05-10",
+     23.56
+    ],
+    [
+     "2026-05-11",
+     23.56
+    ],
+    [
+     "2026-05-12",
+     23.56
+    ],
+    [
+     "2026-05-13",
+     23.56
+    ],
+    [
+     "2026-05-14",
+     23.56
+    ],
+    [
+     "2026-05-15",
+     23.56
+    ],
+    [
+     "2026-05-16",
+     23.56
+    ],
+    [
+     "2026-05-17",
+     23.56
+    ],
+    [
+     "2026-05-18",
+     23.56
+    ],
+    [
+     "2026-05-19",
+     23.56
+    ],
+    [
+     "2026-05-20",
+     23.56
+    ],
+    [
+     "2026-05-21",
+     23.56
+    ],
+    [
+     "2026-05-22",
+     23.56
+    ],
+    [
+     "2026-05-23",
+     23.56
+    ],
+    [
+     "2026-05-24",
+     23.56
+    ],
+    [
+     "2026-05-25",
+     23.56
+    ],
+    [
+     "2026-05-26",
+     23.56
+    ],
+    [
+     "2026-05-27",
+     23.56
+    ],
+    [
+     "2026-05-28",
+     23.56
+    ],
+    [
+     "2026-05-29",
+     23.56
+    ],
+    [
+     "2026-05-30",
+     23.56
+    ],
+    [
+     "2026-05-31",
+     23.56
+    ],
+    [
+     "2026-06-01",
+     23.56
+    ],
+    [
+     "2026-06-02",
+     23.56
+    ],
+    [
+     "2026-06-03",
+     23.56
+    ],
+    [
+     "2026-06-04",
+     23.56
+    ],
+    [
+     "2026-06-05",
+     23.56
+    ],
+    [
+     "2026-06-06",
+     23.2
+    ],
+    [
+     "2026-06-07",
+     23.2
+    ],
+    [
+     "2026-06-08",
+     21.36
+    ],
+    [
+     "2026-06-09",
+     21.36
+    ],
+    [
+     "2026-06-10",
+     21.36
+    ],
+    [
+     "2026-06-11",
+     21.36
+    ],
+    [
+     "2026-06-12",
+     21.36
+    ],
+    [
+     "2026-06-13",
+     21.36
+    ],
+    [
+     "2026-06-14",
+     21.36
+    ],
+    [
+     "2026-06-15",
+     21.36
+    ],
+    [
+     "2026-06-16",
+     21.36
+    ],
+    [
+     "2026-06-17",
+     20.14
+    ],
+    [
+     "2026-06-18",
+     20.14
+    ],
+    [
+     "2026-06-19",
+     20.14
+    ],
+    [
+     "2026-06-20",
+     20.14
+    ],
+    [
+     "2026-06-21",
+     20.14
+    ],
+    [
+     "2026-06-22",
+     20.11
+    ],
+    [
+     "2026-06-23",
+     20.11
+    ],
+    [
+     "2026-06-24",
+     20.11
+    ],
+    [
+     "2026-06-25",
+     20.11
+    ],
+    [
+     "2026-06-26",
+     20.11
+    ],
+    [
+     "2026-06-27",
+     20.11
+    ],
+    [
+     "2026-06-28",
+     20.11
+    ],
+    [
+     "2026-06-29",
+     20.11
+    ],
+    [
+     "2026-06-30",
+     20.11
+    ],
+    [
+     "2026-07-01",
+     20.11
+    ],
+    [
+     "2026-07-02",
+     20.11
+    ],
+    [
+     "2026-07-03",
+     20.11
+    ],
+    [
+     "2026-07-04",
+     20.11
+    ],
+    [
+     "2026-07-05",
+     20.11
+    ],
+    [
+     "2026-07-06",
+     20.11
+    ],
+    [
+     "2026-07-07",
+     20.11
+    ],
+    [
+     "2026-07-08",
+     20.11
+    ],
+    [
+     "2026-07-09",
+     20.11
+    ],
+    [
+     "2026-07-10",
+     20.11
+    ],
+    [
+     "2026-07-11",
+     20.11
+    ],
+    [
+     "2026-07-12",
+     20.11
+    ],
+    [
+     "2026-07-13",
+     20.11
+    ],
+    [
+     "2026-07-14",
+     20.11
+    ],
+    [
+     "2026-07-15",
+     20.11
+    ],
+    [
+     "2026-07-16",
+     20.11
+    ],
+    [
+     "2026-07-17",
+     20.11
+    ],
+    [
+     "2026-07-18",
+     20.11
+    ],
+    [
+     "2026-07-19",
+     19.33
+    ],
+    [
+     "2026-07-20",
+     19.33
+    ],
+    [
+     "2026-07-21",
+     19.33
+    ],
+    [
+     "2026-07-22",
+     19.33
+    ],
+    [
+     "2026-07-23",
+     19.33
+    ],
+    [
+     "2026-07-24",
+     19.33
+    ],
+    [
+     "2026-07-25",
+     19.33
+    ],
+    [
+     "2026-07-26",
+     19.33
+    ],
+    [
+     "2026-07-27",
+     19.33
+    ],
+    [
+     "2026-07-28",
+     19.33
+    ],
+    [
+     "2026-07-29",
+     19.33
+    ],
+    [
+     "2026-07-30",
+     19.33
+    ],
+    [
+     "2026-07-31",
+     19.33
+    ],
+    [
+     "2026-08-01",
+     19.33
+    ],
+    [
+     "2026-08-02",
+     19.33
+    ],
+    [
+     "2026-08-03",
+     19.33
+    ],
+    [
+     "2026-08-04",
+     19.33
+    ],
+    [
+     "2026-08-05",
+     19.27
+    ],
+    [
+     "2026-08-06",
+     19.27
+    ],
+    [
+     "2026-08-07",
+     19.27
+    ],
+    [
+     "2026-08-08",
+     19.27
+    ],
+    [
+     "2026-08-09",
+     19.27
+    ],
+    [
+     "2026-08-10",
+     19.27
+    ],
+    [
+     "2026-08-11",
+     19.27
+    ],
+    [
+     "2026-08-12",
+     19.27
+    ],
+    [
+     "2026-08-13",
+     19.27
+    ],
+    [
+     "2026-08-14",
+     19.27
+    ],
+    [
+     "2026-08-15",
+     19.27
+    ],
+    [
+     "2026-08-16",
+     19.27
+    ],
+    [
+     "2026-08-17",
+     19.27
+    ],
+    [
+     "2026-08-18",
+     19.27
+    ],
+    [
+     "2026-08-19",
+     19.27
+    ],
+    [
+     "2026-08-20",
+     19.27
+    ],
+    [
+     "2026-08-21",
+     19.27
+    ],
+    [
+     "2026-08-22",
+     19.27
+    ],
+    [
+     "2026-08-23",
+     19.27
+    ],
+    [
+     "2026-08-24",
+     19.27
+    ],
+    [
+     "2026-08-25",
+     19.27
+    ],
+    [
+     "2026-08-26",
+     18.15
+    ],
+    [
+     "2026-08-27",
+     18.15
+    ],
+    [
+     "2026-08-28",
+     18.15
+    ],
+    [
+     "2026-08-29",
+     18.15
+    ],
+    [
+     "2026-08-30",
+     18.41
+    ],
+    [
+     "2026-08-31",
+     17.81
+    ],
+    [
+     "2026-09-01",
+     17.81
+    ],
+    [
+     "2026-09-02",
+     17.81
+    ],
+    [
+     "2026-09-03",
+     17.81
+    ],
+    [
+     "2026-09-04",
+     17.81
+    ],
+    [
+     "2026-09-05",
+     17.81
+    ],
+    [
+     "2026-09-06",
+     17.81
+    ],
+    [
+     "2026-09-07",
+     18.12
+    ],
+    [
+     "2026-09-08",
+     18.12
+    ],
+    [
+     "2026-09-09",
+     18.12
+    ],
+    [
+     "2026-09-10",
+     18.12
+    ],
+    [
+     "2026-09-11",
+     18.12
+    ],
+    [
+     "2026-09-12",
+     18.12
+    ],
+    [
+     "2026-09-13",
+     18.12
+    ],
+    [
+     "2026-09-14",
+     18.36
+    ],
+    [
+     "2026-09-15",
+     18.36
+    ],
+    [
+     "2026-09-16",
+     18.36
+    ],
+    [
+     "2026-09-17",
+     18.36
+    ],
+    [
+     "2026-09-18",
+     18.36
+    ],
+    [
+     "2026-09-19",
+     18.36
+    ],
+    [
+     "2026-09-20",
+     18.36
+    ],
+    [
+     "2026-09-21",
+     18.36
+    ],
+    [
+     "2026-09-22",
+     18.36
+    ],
+    [
+     "2026-09-23",
+     18.36
+    ],
+    [
+     "2026-09-24",
+     18.36
+    ],
+    [
+     "2026-09-25",
+     18.36
+    ],
+    [
+     "2026-09-26",
+     18.36
+    ],
+    [
+     "2026-09-27",
+     18.36
+    ],
+    [
+     "2026-09-28",
+     18.36
+    ],
+    [
+     "2026-09-29",
+     18.36
+    ],
+    [
+     "2026-09-30",
+     18.36
+    ],
+    [
+     "2026-10-01",
+     18.36
+    ],
+    [
+     "2026-10-02",
+     18.36
+    ],
+    [
+     "2026-10-03",
+     18.36
+    ],
+    [
+     "2026-10-04",
+     18.36
+    ],
+    [
+     "2026-10-05",
+     18.36
+    ],
+    [
+     "2026-10-06",
+     18.36
+    ],
+    [
+     "2026-10-07",
+     18.36
+    ],
+    [
+     "2026-10-08",
+     18.36
+    ],
+    [
+     "2026-10-09",
+     18.36
+    ],
+    [
+     "2026-10-10",
+     18.36
+    ],
+    [
+     "2026-10-11",
+     18.36
+    ],
+    [
+     "2026-10-12",
+     18.36
+    ],
+    [
+     "2026-10-13",
+     18.36
+    ],
+    [
+     "2026-10-14",
+     18.36
+    ],
+    [
+     "2026-10-17",
+     18.36
+    ],
+    [
+     "2026-10-18",
+     18.36
+    ],
+    [
+     "2026-10-19",
+     18.36
+    ],
+    [
+     "2026-10-20",
+     18.54
+    ],
+    [
+     "2026-10-21",
+     18.54
+    ],
+    [
+     "2026-10-22",
+     18.54
+    ],
+    [
+     "2026-10-23",
+     18.54
+    ],
+    [
+     "2026-10-24",
+     18.54
+    ],
+    [
+     "2026-10-25",
+     18.54
+    ],
+    [
+     "2026-10-26",
+     18.54
+    ],
+    [
+     "2026-10-27",
+     18.54
+    ],
+    [
+     "2026-10-28",
+     18.54
+    ],
+    [
+     "2026-10-29",
+     18.54
+    ],
+    [
+     "2026-10-30",
+     18.54
+    ],
+    [
+     "2026-10-31",
+     18.54
+    ],
+    [
+     "2026-11-01",
+     18.54
+    ],
+    [
+     "2026-11-02",
+     18.36
+    ],
+    [
+     "2026-11-03",
+     18.36
+    ],
+    [
+     "2026-11-04",
+     18.54
+    ],
+    [
+     "2026-11-05",
+     18.54
+    ],
+    [
+     "2026-11-06",
+     18.54
+    ],
+    [
+     "2026-11-07",
+     18.54
+    ],
+    [
+     "2026-11-08",
+     18.54
+    ],
+    [
+     "2026-11-09",
+     18.54
+    ],
+    [
+     "2026-11-10",
+     18.54
+    ],
+    [
+     "2026-11-11",
+     18.54
+    ],
+    [
+     "2026-11-12",
+     18.54
+    ],
+    [
+     "2026-11-13",
+     18.54
+    ],
+    [
+     "2026-11-14",
+     18.54
+    ],
+    [
+     "2026-11-15",
+     18.54
+    ],
+    [
+     "2026-11-16",
+     18.54
+    ],
+    [
+     "2026-11-17",
+     18.54
+    ],
+    [
+     "2026-11-18",
+     18.54
+    ],
+    [
+     "2026-11-19",
+     18.54
+    ],
+    [
+     "2026-11-20",
+     18.54
+    ],
+    [
+     "2026-11-21",
+     18.54
+    ],
+    [
+     "2026-11-22",
+     18.54
+    ],
+    [
+     "2026-11-24",
+     18.54
+    ],
+    [
+     "2026-11-25",
+     18.54
+    ],
+    [
+     "2026-11-26",
+     18.54
+    ],
+    [
+     "2026-11-27",
+     18.58
+    ],
+    [
+     "2026-11-28",
+     18.58
+    ],
+    [
+     "2026-11-29",
+     18.58
+    ],
+    [
+     "2026-12-01",
+     18.58
+    ],
+    [
+     "2026-12-02",
+     18.58
+    ],
+    [
+     "2026-12-03",
+     18.58
+    ],
+    [
+     "2026-12-04",
+     18.58
+    ],
+    [
+     "2026-12-05",
+     18.58
+    ],
+    [
+     "2026-12-06",
+     19.09
+    ],
+    [
+     "2026-12-08",
+     19.09
+    ],
+    [
+     "2026-12-09",
+     19.09
+    ],
+    [
+     "2026-12-10",
+     19.09
+    ],
+    [
+     "2026-12-11",
+     19.09
+    ],
+    [
+     "2026-12-12",
+     19.09
+    ],
+    [
+     "2026-12-13",
+     19.09
+    ],
+    [
+     "2026-12-14",
+     19.08
+    ],
+    [
+     "2026-12-15",
+     19.08
+    ],
+    [
+     "2026-12-16",
+     19.65
+    ],
+    [
+     "2026-12-17",
+     19.65
+    ],
+    [
+     "2026-12-18",
+     19.65
+    ],
+    [
+     "2026-12-19",
+     19.65
+    ],
+    [
+     "2026-12-20",
+     19.65
+    ],
+    [
+     "2026-12-21",
+     19.6
+    ],
+    [
+     "2026-12-22",
+     19.6
+    ],
+    [
+     "2026-12-23",
+     19.6
+    ],
+    [
+     "2026-12-24",
+     19.6
+    ],
+    [
+     "2026-12-25",
+     19.6
+    ],
+    [
+     "2026-12-26",
+     19.6
+    ],
+    [
+     "2026-12-27",
+     19.6
+    ],
+    [
+     "2026-12-28",
+     19.6
+    ],
+    [
+     "2026-12-29",
+     19.6
+    ],
+    [
+     "2026-12-30",
+     19.6
     ]
    ],
    "problem": null
@@ -2811,7 +4402,7 @@
    "productId": 185246,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -3177,7 +4768,7 @@
    "productId": 185249,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 13.2,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -3919,6 +5510,10 @@
     [
      "2026-12-29",
      13.2
+    ],
+    [
+     "2026-12-30",
+     13.2
     ]
    ],
    "problem": null
@@ -3942,7 +5537,7 @@
    "productId": 237678,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -4915,8 +6510,8 @@
   "card": {
    "productId": 185252,
    "basis": "likely print: user-supplied 2026-10-17, not fully confirmed",
-   "market": 16.99,
-   "date": "2026-12-29",
+   "market": 17.47,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -5918,6 +7513,10 @@
     [
      "2026-12-29",
      16.99
+    ],
+    [
+     "2026-12-30",
+     17.47
     ]
    ],
    "problem": null
@@ -5952,7 +7551,7 @@
    "productId": 185251,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 11.13,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -6930,6 +8529,10 @@
     [
      "2026-12-29",
      11.13
+    ],
+    [
+     "2026-12-30",
+     11.13
     ]
    ],
    "problem": null
@@ -6953,7 +8556,7 @@
    "productId": 192083,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -6999,7 +8602,7 @@
    "productId": 192085,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 7.07,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -8001,6 +9604,10 @@
     [
      "2026-12-29",
      7.07
+    ],
+    [
+     "2026-12-30",
+     7.07
     ]
    ],
    "problem": null
@@ -8024,7 +9631,7 @@
    "productId": 218328,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -8032,8 +9639,8 @@
   "card": {
    "productId": 169946,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
-   "market": 3.57,
-   "date": "2026-12-29",
+   "market": 2.79,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -8867,6 +10474,10 @@
     [
      "2026-12-29",
      3.57
+    ],
+    [
+     "2026-12-30",
+     2.79
     ]
    ],
    "problem": null
@@ -8890,7 +10501,7 @@
    "productId": 192230,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -9575,8 +11186,8 @@
   "card": {
    "productId": 193278,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
-   "market": 10.32,
-   "date": "2026-12-29",
+   "market": 10.4,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -10578,6 +12189,10 @@
     [
      "2026-12-29",
      10.32
+    ],
+    [
+     "2026-12-30",
+     10.4
     ]
    ],
    "problem": null
@@ -10601,7 +12216,7 @@
    "productId": 194597,
    "basis": "exact-name",
    "market": 900.0,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -11591,6 +13206,10 @@
     [
      "2026-12-29",
      900.0
+    ],
+    [
+     "2026-12-30",
+     900.0
     ]
    ],
    "problem": null
@@ -11625,7 +13244,7 @@
    "productId": 198521,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -11807,7 +13426,7 @@
    "productId": 198532,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 10.74,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -12809,6 +14428,10 @@
     [
      "2026-12-29",
      10.74
+    ],
+    [
+     "2026-12-30",
+     10.74
     ]
    ],
    "problem": null
@@ -12832,7 +14455,7 @@
    "productId": 198528,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -13271,7 +14894,7 @@
    "productId": 205167,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 6.06,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -14273,6 +15896,10 @@
     [
      "2026-12-29",
      6.06
+    ],
+    [
+     "2026-12-30",
+     6.06
     ]
    ],
    "problem": null
@@ -14296,7 +15923,7 @@
    "productId": null,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "candidates": [],
@@ -14421,7 +16048,7 @@
    "productId": 200172,
    "basis": "exact-name",
    "market": 1735.0,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -15359,6 +16986,10 @@
     [
      "2026-12-29",
      1735.0
+    ],
+    [
+     "2026-12-30",
+     1735.0
     ]
    ],
    "problem": null
@@ -15404,7 +17035,7 @@
    "productId": 220755,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 7.93,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -16406,6 +18037,10 @@
     [
      "2026-12-29",
      7.93
+    ],
+    [
+     "2026-12-30",
+     7.93
     ]
    ],
    "problem": null
@@ -16440,7 +18075,7 @@
    "productId": 220753,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 4.3,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -17434,6 +19069,10 @@
     [
      "2026-12-29",
      4.3
+    ],
+    [
+     "2026-12-30",
+     4.3
     ]
    ],
    "problem": null
@@ -17468,7 +19107,7 @@
    "productId": 220754,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 7.33,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -18470,6 +20109,10 @@
     [
      "2026-12-29",
      7.33
+    ],
+    [
+     "2026-12-30",
+     7.33
     ]
    ],
    "problem": null
@@ -18493,7 +20136,7 @@
    "productId": 205384,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -18647,7 +20290,7 @@
    "productId": 207497,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 17.83,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -19561,6 +21204,10 @@
     [
      "2026-12-29",
      17.83
+    ],
+    [
+     "2026-12-30",
+     17.83
     ]
    ],
    "problem": null
@@ -19584,7 +21231,7 @@
    "productId": 206424,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -19946,7 +21593,7 @@
    "productId": 206426,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 5.48,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -20948,6 +22595,10 @@
     [
      "2026-12-29",
      5.48
+    ],
+    [
+     "2026-12-30",
+     5.48
     ]
    ],
    "problem": null
@@ -20971,7 +22622,7 @@
    "productId": null,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "candidates": [],
@@ -21018,7 +22669,7 @@
    "productId": null,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "candidates": [],
@@ -21080,7 +22731,7 @@
    "productId": 210563,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -21854,7 +23505,7 @@
    "productId": 214236,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 4.93,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -22856,6 +24507,10 @@
     [
      "2026-12-29",
      4.93
+    ],
+    [
+     "2026-12-30",
+     4.93
     ]
    ],
    "problem": null
@@ -22889,8 +24544,8 @@
   "card": {
    "productId": 223753,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
-   "market": 0.95,
-   "date": "2026-12-29",
+   "market": 0.93,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -23892,6 +25547,10 @@
     [
      "2026-12-29",
      0.95
+    ],
+    [
+     "2026-12-30",
+     0.93
     ]
    ],
    "problem": null
@@ -23925,8 +25584,8 @@
   "card": {
    "productId": 223756,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
-   "market": 1.62,
-   "date": "2026-12-29",
+   "market": 1.69,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -24928,6 +26587,10 @@
     [
      "2026-12-29",
      1.62
+    ],
+    [
+     "2026-12-30",
+     1.69
     ]
    ],
    "problem": null
@@ -24962,7 +26625,7 @@
    "productId": 229436,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -24986,7 +26649,7 @@
    "productId": 231298,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -24995,7 +26658,7 @@
    "productId": 257780,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 7.03,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -25997,6 +27660,10 @@
     [
      "2026-12-29",
      7.03
+    ],
+    [
+     "2026-12-30",
+     7.03
     ]
    ],
    "problem": null
@@ -26020,7 +27687,7 @@
    "productId": 231299,
    "basis": "exact-name",
    "market": 31.49,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -27022,6 +28689,10 @@
     [
      "2026-12-29",
      31.49
+    ],
+    [
+     "2026-12-30",
+     31.49
     ]
    ],
    "problem": null
@@ -27067,7 +28738,7 @@
    "productId": 232614,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 3.92,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -28069,6 +29740,10 @@
     [
      "2026-12-29",
      3.92
+    ],
+    [
+     "2026-12-30",
+     3.92
     ]
    ],
    "problem": null
@@ -28102,8 +29777,8 @@
   "card": {
    "productId": 232609,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
-   "market": 4.35,
-   "date": "2026-12-29",
+   "market": 4.43,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -29105,6 +30780,10 @@
     [
      "2026-12-29",
      4.35
+    ],
+    [
+     "2026-12-30",
+     4.43
     ]
    ],
    "problem": null
@@ -29128,7 +30807,7 @@
    "productId": 231300,
    "basis": "exact-name",
    "market": 26.73,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -30130,6 +31809,10 @@
     [
      "2026-12-29",
      26.73
+    ],
+    [
+     "2026-12-30",
+     26.73
     ]
    ],
    "problem": null
@@ -30164,7 +31847,7 @@
    "productId": 231301,
    "basis": "exact-name",
    "market": 34.12,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -31166,6 +32849,10 @@
     [
      "2026-12-29",
      34.12
+    ],
+    [
+     "2026-12-30",
+     34.12
     ]
    ],
    "problem": null
@@ -31211,7 +32898,7 @@
    "productId": 251622,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 2.3,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -32213,6 +33900,10 @@
     [
      "2026-12-29",
      2.3
+    ],
+    [
+     "2026-12-30",
+     2.3
     ]
    ],
    "problem": null
@@ -32247,7 +33938,7 @@
    "productId": 251623,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 1.61,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -33249,6 +34940,10 @@
     [
      "2026-12-29",
      1.61
+    ],
+    [
+     "2026-12-30",
+     1.61
     ]
    ],
    "problem": null
@@ -33272,7 +34967,7 @@
    "productId": 231303,
    "basis": "exact-name",
    "market": 24.81,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -34274,6 +35969,10 @@
     [
      "2026-12-29",
      24.81
+    ],
+    [
+     "2026-12-30",
+     24.81
     ]
    ],
    "problem": null
@@ -34308,7 +36007,7 @@
    "productId": 231304,
    "basis": "exact-name",
    "market": 26.54,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -35310,6 +37009,10 @@
     [
      "2026-12-29",
      26.54
+    ],
+    [
+     "2026-12-30",
+     26.54
     ]
    ],
    "problem": null
@@ -35344,7 +37047,7 @@
    "productId": 231305,
    "basis": "exact-name",
    "market": 65.94,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -36346,6 +38049,10 @@
     [
      "2026-12-29",
      65.94
+    ],
+    [
+     "2026-12-30",
+     65.94
     ]
    ],
    "problem": null
@@ -36391,7 +38098,7 @@
    "productId": 251105,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 4.96,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -37393,6 +39100,10 @@
     [
      "2026-12-29",
      4.96
+    ],
+    [
+     "2026-12-30",
+     4.96
     ]
    ],
    "problem": null
@@ -37426,8 +39137,8 @@
   "card": {
    "productId": 251104,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
-   "market": 4.84,
-   "date": "2026-12-29",
+   "market": 4.79,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -38429,6 +40140,10 @@
     [
      "2026-12-29",
      4.84
+    ],
+    [
+     "2026-12-30",
+     4.79
     ]
    ],
    "problem": null
@@ -38462,8 +40177,8 @@
   "card": {
    "productId": 251104,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
-   "market": 4.84,
-   "date": "2026-12-29",
+   "market": 4.79,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -39465,6 +41180,10 @@
     [
      "2026-12-29",
      4.84
+    ],
+    [
+     "2026-12-30",
+     4.79
     ]
    ],
    "problem": null
@@ -39498,8 +41217,8 @@
   "card": {
    "productId": 251100,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
-   "market": 11.15,
-   "date": "2026-12-29",
+   "market": 11.05,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -40501,6 +42220,10 @@
     [
      "2026-12-29",
      11.15
+    ],
+    [
+     "2026-12-30",
+     11.05
     ]
    ],
    "problem": null
@@ -40524,7 +42247,7 @@
    "productId": 252416,
    "basis": "exact-name",
    "market": 349.95,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -41526,6 +43249,10 @@
     [
      "2026-12-29",
      349.95
+    ],
+    [
+     "2026-12-30",
+     349.95
     ]
    ],
    "problem": null
@@ -41570,8 +43297,8 @@
   "card": {
    "productId": 251100,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
-   "market": 11.15,
-   "date": "2026-12-29",
+   "market": 11.05,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -42573,6 +44300,10 @@
     [
      "2026-12-29",
      11.15
+    ],
+    [
+     "2026-12-30",
+     11.05
     ]
    ],
    "problem": null
@@ -42596,7 +44327,7 @@
    "productId": 231306,
    "basis": "exact-name",
    "market": 67.87,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -43598,6 +45329,10 @@
     [
      "2026-12-29",
      67.87
+    ],
+    [
+     "2026-12-30",
+     67.87
     ]
    ],
    "problem": null
@@ -43632,7 +45367,7 @@
    "productId": 253396,
    "basis": "exact-name",
    "market": 288.28,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -44634,6 +46369,10 @@
     [
      "2026-12-29",
      288.28
+    ],
+    [
+     "2026-12-30",
+     288.28
     ]
    ],
    "problem": null
@@ -44667,8 +46406,8 @@
   "sealed": {
    "productId": 248208,
    "basis": "exact-name",
-   "market": 313.97,
-   "date": "2026-12-29",
+   "market": 314.72,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -45670,6 +47409,10 @@
     [
      "2026-12-29",
      313.97
+    ],
+    [
+     "2026-12-30",
+     314.72
     ]
    ],
    "problem": null
@@ -45704,7 +47447,7 @@
    "productId": 262646,
    "basis": "exact-name",
    "market": 82.65,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -46706,6 +48449,10 @@
     [
      "2026-12-29",
      82.65
+    ],
+    [
+     "2026-12-30",
+     82.65
     ]
    ],
    "problem": null
@@ -46751,7 +48498,7 @@
    "productId": 279028,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 1.31,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -47753,6 +49500,10 @@
     [
      "2026-12-29",
      1.31
+    ],
+    [
+     "2026-12-30",
+     1.31
     ]
    ],
    "problem": null
@@ -47776,7 +49527,7 @@
    "productId": 286477,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -47821,8 +49572,8 @@
   "card": {
    "productId": 450094,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
-   "market": 8.07,
-   "date": "2026-12-29",
+   "market": 8.89,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -48824,6 +50575,10 @@
     [
      "2026-12-29",
      8.07
+    ],
+    [
+     "2026-12-30",
+     8.89
     ]
    ],
    "problem": null
@@ -48847,7 +50602,7 @@
    "productId": 286476,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -49401,7 +51156,7 @@
    "productId": 450093,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 60.0,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -50403,6 +52158,10 @@
     [
      "2026-12-29",
      60.0
+    ],
+    [
+     "2026-12-30",
+     60.0
     ]
    ],
    "problem": null
@@ -50426,7 +52185,7 @@
    "productId": 287228,
    "basis": "exact-name",
    "market": 295.16,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -51428,6 +53187,10 @@
     [
      "2026-12-29",
      295.16
+    ],
+    [
+     "2026-12-30",
+     295.16
     ]
    ],
    "problem": null
@@ -51462,7 +53225,7 @@
    "productId": null,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "candidates": [],
@@ -51597,8 +53360,8 @@
   "card": {
    "productId": 479880,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
-   "market": 1.18,
-   "date": "2026-12-29",
+   "market": 1.17,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -52600,6 +54363,10 @@
     [
      "2026-12-29",
      1.18
+    ],
+    [
+     "2026-12-30",
+     1.17
     ]
    ],
    "problem": null
@@ -52634,7 +54401,7 @@
    "productId": 479879,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 1.3,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -53635,6 +55402,10 @@
     ],
     [
      "2026-12-29",
+     1.3
+    ],
+    [
+     "2026-12-30",
      1.3
     ]
    ],
@@ -53670,7 +55441,7 @@
    "productId": 478425,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 6.83,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -54672,6 +56443,10 @@
     [
      "2026-12-29",
      6.83
+    ],
+    [
+     "2026-12-30",
+     6.83
     ]
    ],
    "problem": null
@@ -54706,7 +56481,7 @@
    "productId": 506006,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 5.05,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -55708,6 +57483,10 @@
     [
      "2026-12-29",
      5.05
+    ],
+    [
+     "2026-12-30",
+     5.05
     ]
    ],
    "problem": null
@@ -55731,7 +57510,7 @@
    "productId": 621096,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -55740,7 +57519,7 @@
    "productId": 497721,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 1.1,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -56742,6 +58521,10 @@
     [
      "2026-12-29",
      1.1
+    ],
+    [
+     "2026-12-30",
+     1.1
     ]
    ],
    "problem": null
@@ -56776,7 +58559,7 @@
    "productId": 478425,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 6.83,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -57778,6 +59561,10 @@
     [
      "2026-12-29",
      6.83
+    ],
+    [
+     "2026-12-30",
+     6.83
     ]
    ],
    "problem": null
@@ -57801,7 +59588,7 @@
    "productId": 531572,
    "basis": "exact-name",
    "market": 39.78,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -58803,6 +60590,10 @@
     [
      "2026-12-29",
      39.78
+    ],
+    [
+     "2026-12-30",
+     39.78
     ]
    ],
    "problem": null
@@ -58848,7 +60639,7 @@
    "productId": 707208,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -58872,7 +60663,7 @@
    "productId": 575185,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -59674,7 +61465,7 @@
    "productId": 564284,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 9.46,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -60668,6 +62459,10 @@
     [
      "2026-12-29",
      9.46
+    ],
+    [
+     "2026-12-30",
+     9.46
     ]
    ],
    "problem": null
@@ -60691,7 +62486,7 @@
    "productId": 604493,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -61189,7 +62984,7 @@
    "productId": 602875,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 14.99,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -61979,6 +63774,10 @@
     [
      "2026-12-29",
      14.99
+    ],
+    [
+     "2026-12-30",
+     14.99
     ]
    ],
    "problem": null
@@ -62002,7 +63801,7 @@
    "productId": 594896,
    "basis": "exact-name",
    "market": 51.23,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -63004,6 +64803,10 @@
     [
      "2026-12-29",
      51.23
+    ],
+    [
+     "2026-12-30",
+     51.23
     ]
    ],
    "problem": null
@@ -63049,7 +64852,7 @@
    "productId": 707209,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -63072,8 +64875,8 @@
   "sealed": {
    "productId": 629647,
    "basis": "exact-name",
-   "market": 85.0,
-   "date": "2026-12-29",
+   "market": 85.27,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -64075,6 +65878,10 @@
     [
      "2026-12-29",
      85.0
+    ],
+    [
+     "2026-12-30",
+     85.27
     ]
    ],
    "problem": null
@@ -64109,7 +65916,7 @@
    "productId": 662758,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -64117,8 +65924,8 @@
   "card": {
    "productId": 651982,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
-   "market": 7.24,
-   "date": "2026-12-29",
+   "market": 7.26,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -65112,6 +66919,10 @@
     [
      "2026-12-29",
      7.24
+    ],
+    [
+     "2026-12-30",
+     7.26
     ]
    ],
    "problem": null
@@ -65135,7 +66946,7 @@
    "productId": 657884,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -65170,7 +66981,7 @@
    "productId": 665038,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -65179,7 +66990,7 @@
    "productId": 545663,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 2.09,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -66177,6 +67988,10 @@
     [
      "2026-12-29",
      2.09
+    ],
+    [
+     "2026-12-30",
+     2.09
     ]
    ],
    "problem": null
@@ -66200,7 +68015,7 @@
    "productId": 662745,
    "basis": "exact-name",
    "market": 38.63,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -67202,6 +69017,10 @@
     [
      "2026-12-29",
      38.63
+    ],
+    [
+     "2026-12-30",
+     38.63
     ]
    ],
    "problem": null
@@ -67236,7 +69055,7 @@
    "productId": 666512,
    "basis": "exact-name",
    "market": 43.86,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -68238,6 +70057,10 @@
     [
      "2026-12-29",
      43.86
+    ],
+    [
+     "2026-12-30",
+     43.86
     ]
    ],
    "problem": null
@@ -68283,7 +70106,7 @@
    "productId": 713269,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 1.69,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -68693,6 +70516,10 @@
     [
      "2026-12-29",
      1.69
+    ],
+    [
+     "2026-12-30",
+     1.69
     ]
    ],
    "problem": null
@@ -68715,8 +70542,8 @@
   "sealed": {
    "productId": 662770,
    "basis": "exact-name",
-   "market": 88.31,
-   "date": "2026-12-29",
+   "market": 88.24,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -69718,6 +71545,10 @@
     [
      "2026-12-29",
      88.31
+    ],
+    [
+     "2026-12-30",
+     88.24
     ]
    ],
    "problem": null
@@ -69763,7 +71594,7 @@
    "productId": 662000,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 1.92,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -70757,6 +72588,10 @@
     [
      "2026-12-29",
      1.92
+    ],
+    [
+     "2026-12-30",
+     1.92
     ]
    ],
    "problem": null
@@ -70780,7 +72615,7 @@
    "productId": 656955,
    "basis": "exact-name",
    "market": 39.89,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -71782,6 +73617,10 @@
     [
      "2026-12-29",
      39.89
+    ],
+    [
+     "2026-12-30",
+     39.89
     ]
    ],
    "problem": null
@@ -71816,7 +73655,7 @@
    "productId": 662750,
    "basis": "exact-name",
    "market": 34.78,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -72818,6 +74657,10 @@
     [
      "2026-12-29",
      34.78
+    ],
+    [
+     "2026-12-30",
+     34.78
     ]
    ],
    "problem": null
@@ -72863,7 +74706,7 @@
    "productId": 692116,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 0.79,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -73853,6 +75696,10 @@
     [
      "2026-12-29",
      0.79
+    ],
+    [
+     "2026-12-30",
+     0.79
     ]
    ],
    "problem": null
@@ -73886,8 +75733,8 @@
   "card": {
    "productId": 692117,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
-   "market": 1.19,
-   "date": "2026-12-29",
+   "market": 1.18,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -74877,6 +76724,10 @@
     [
      "2026-12-29",
      1.19
+    ],
+    [
+     "2026-12-30",
+     1.18
     ]
    ],
    "problem": null
@@ -74910,8 +76761,8 @@
   "card": {
    "productId": 692115,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
-   "market": 1.21,
-   "date": "2026-12-29",
+   "market": 1.22,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -75901,6 +77752,10 @@
     [
      "2026-12-29",
      1.21
+    ],
+    [
+     "2026-12-30",
+     1.22
     ]
    ],
    "problem": null
@@ -75935,7 +77790,7 @@
    "productId": 710794,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 2.93,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -76473,6 +78328,10 @@
     [
      "2026-12-29",
      2.93
+    ],
+    [
+     "2026-12-30",
+     2.93
     ]
    ],
    "problem": null
@@ -76507,7 +78366,7 @@
    "productId": 179079,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 350.0,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -76989,6 +78848,10 @@
     [
      "2026-12-29",
      350.0
+    ],
+    [
+     "2026-12-30",
+     350.0
     ]
    ],
    "problem": null
@@ -77023,7 +78886,7 @@
    "productId": 211500,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 34.49,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -78013,6 +79876,10 @@
     [
      "2026-12-29",
      34.49
+    ],
+    [
+     "2026-12-30",
+     34.49
     ]
    ],
    "problem": null
@@ -78047,7 +79914,7 @@
    "productId": null,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "candidates": [],
@@ -78148,7 +80015,7 @@
    "productId": null,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "candidates": [],
@@ -78249,7 +80116,7 @@
    "productId": null,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "candidates": [],
@@ -78350,7 +80217,7 @@
    "productId": null,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "candidates": [],
@@ -78451,7 +80318,7 @@
    "productId": 211427,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 45.0,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -78801,6 +80668,10 @@
     [
      "2026-12-29",
      45.0
+    ],
+    [
+     "2026-12-30",
+     45.0
     ]
    ],
    "problem": null
@@ -78837,7 +80708,7 @@
    "productId": 211429,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 11.48,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -79123,6 +80994,10 @@
     [
      "2026-12-29",
      11.48
+    ],
+    [
+     "2026-12-30",
+     11.48
     ]
    ],
    "problem": null
@@ -79157,7 +81032,7 @@
    "productId": 211504,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 17.5,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -79443,6 +81318,10 @@
     [
      "2026-12-29",
      17.5
+    ],
+    [
+     "2026-12-30",
+     17.5
     ]
    ],
    "problem": null
@@ -79466,7 +81345,7 @@
    "productId": 714416,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -79475,7 +81354,7 @@
    "productId": 211415,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 61.19,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -80021,6 +81900,10 @@
     [
      "2026-12-29",
      61.19
+    ],
+    [
+     "2026-12-30",
+     61.19
     ]
    ],
    "problem": null
@@ -80055,7 +81938,7 @@
    "productId": 211505,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 54.49,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -80133,6 +82016,10 @@
     [
      "2026-12-29",
      54.49
+    ],
+    [
+     "2026-12-30",
+     54.49
     ]
    ],
    "problem": null
@@ -80156,7 +82043,7 @@
    "productId": null,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "candidates": [],
@@ -80203,7 +82090,7 @@
    "productId": null,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "candidates": [],
@@ -80265,7 +82152,7 @@
    "productId": 98620,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -80300,7 +82187,7 @@
    "productId": 206311,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -80346,7 +82233,7 @@
    "productId": 180718,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 54.95,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -81335,6 +83222,10 @@
     ],
     [
      "2026-12-29",
+     54.95
+    ],
+    [
+     "2026-12-30",
      54.95
     ]
    ],
@@ -81370,7 +83261,7 @@
    "productId": 211418,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 51.96,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -82359,6 +84250,10 @@
     ],
     [
      "2026-12-29",
+     51.96
+    ],
+    [
+     "2026-12-30",
      51.96
     ]
    ],
@@ -82394,7 +84289,7 @@
    "productId": 211419,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 46.5,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -83076,6 +84971,10 @@
     [
      "2026-12-29",
      46.5
+    ],
+    [
+     "2026-12-30",
+     46.5
     ]
    ],
    "problem": null
@@ -83099,7 +84998,7 @@
    "productId": 98635,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -83108,7 +85007,7 @@
    "productId": 211501,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 29.45,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -84042,6 +85941,10 @@
     [
      "2026-12-29",
      29.45
+    ],
+    [
+     "2026-12-30",
+     29.45
     ]
    ],
    "problem": null
@@ -84065,7 +85968,7 @@
    "productId": 206308,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -84074,7 +85977,7 @@
    "productId": 211457,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 13.95,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -84912,6 +86815,10 @@
     [
      "2026-12-29",
      13.95
+    ],
+    [
+     "2026-12-30",
+     13.95
     ]
    ],
    "problem": null
@@ -84946,7 +86853,7 @@
    "productId": 211425,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 29.7,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -85647,6 +87554,10 @@
     ],
     [
      "2026-12-29",
+     29.7
+    ],
+    [
+     "2026-12-30",
      29.7
     ]
    ],
@@ -85684,7 +87595,7 @@
    "productId": 211428,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 31.5,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -86490,6 +88401,10 @@
     [
      "2026-12-29",
      31.5
+    ],
+    [
+     "2026-12-30",
+     31.5
     ]
    ],
    "problem": null
@@ -86524,7 +88439,7 @@
    "productId": 211488,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -86804,7 +88719,7 @@
    "productId": 211489,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -87273,7 +89188,7 @@
    "productId": 97729,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -87559,7 +89474,7 @@
    "productId": 173082,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 6.42,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -88269,6 +90184,10 @@
     [
      "2026-12-29",
      6.42
+    ],
+    [
+     "2026-12-30",
+     6.42
     ]
    ],
    "problem": null
@@ -88292,7 +90211,7 @@
    "productId": 91612,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -88301,7 +90220,7 @@
    "productId": 91614,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 16.2,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -89291,6 +91210,10 @@
     [
      "2026-12-29",
      16.2
+    ],
+    [
+     "2026-12-30",
+     16.2
     ]
    ],
    "problem": null
@@ -89314,7 +91237,7 @@
    "productId": null,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "candidates": [],
@@ -89361,7 +91284,7 @@
    "productId": null,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "candidates": [],
@@ -89423,7 +91346,7 @@
    "productId": 97791,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -89432,7 +91355,7 @@
    "productId": 211461,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 17.88,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -90422,6 +92345,10 @@
     [
      "2026-12-29",
      17.88
+    ],
+    [
+     "2026-12-30",
+     17.88
     ]
    ],
    "problem": null
@@ -90456,7 +92383,7 @@
    "productId": null,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "candidates": [
@@ -90531,7 +92458,7 @@
    "productId": 97742,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -90540,7 +92467,7 @@
    "productId": 211458,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 9.97,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -91470,6 +93397,10 @@
     [
      "2026-12-29",
      9.97
+    ],
+    [
+     "2026-12-30",
+     9.97
     ]
    ],
    "problem": null
@@ -91493,7 +93424,7 @@
    "productId": 97793,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -91502,7 +93433,7 @@
    "productId": 211430,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 14.97,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -92492,6 +94423,10 @@
     [
      "2026-12-29",
      14.97
+    ],
+    [
+     "2026-12-30",
+     14.97
     ]
    ],
    "problem": null
@@ -92515,7 +94450,7 @@
    "productId": 97794,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -92949,7 +94884,7 @@
    "productId": 191545,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 6.73,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -93935,6 +95870,10 @@
     [
      "2026-12-29",
      6.73
+    ],
+    [
+     "2026-12-30",
+     6.73
     ]
    ],
    "problem": null
@@ -93969,7 +95908,7 @@
    "productId": 211446,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -94004,7 +95943,7 @@
    "productId": 211459,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -94028,7 +95967,7 @@
    "productId": 97820,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -94326,7 +96265,7 @@
    "productId": 152934,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 11.56,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -95196,6 +97135,10 @@
     [
      "2026-12-29",
      11.56
+    ],
+    [
+     "2026-12-30",
+     11.56
     ]
    ],
    "problem": null
@@ -95219,7 +97162,7 @@
    "productId": 99151,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -95465,7 +97408,7 @@
    "productId": 106207,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 13.35,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -96447,6 +98390,10 @@
     [
      "2026-12-29",
      13.35
+    ],
+    [
+     "2026-12-30",
+     13.35
     ]
    ],
    "problem": null
@@ -96470,7 +98417,7 @@
    "productId": 100499,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -96608,7 +98555,7 @@
    "productId": 147232,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 24.88,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -97574,6 +99521,10 @@
     [
      "2026-12-29",
      24.88
+    ],
+    [
+     "2026-12-30",
+     24.88
     ]
    ],
    "problem": null
@@ -97608,7 +99559,7 @@
    "productId": 560469,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -97637,7 +99588,7 @@
    "productId": 103462,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -97672,7 +99623,7 @@
    "productId": 104379,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -97681,7 +99632,7 @@
    "productId": 173081,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 18.25,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -98667,6 +100618,10 @@
     [
      "2026-12-29",
      18.25
+    ],
+    [
+     "2026-12-30",
+     18.25
     ]
    ],
    "problem": null
@@ -98690,7 +100645,7 @@
    "productId": 107104,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -98699,7 +100654,7 @@
    "productId": 211416,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 28.97,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -99525,6 +101480,10 @@
     [
      "2026-12-29",
      28.97
+    ],
+    [
+     "2026-12-30",
+     28.97
     ]
    ],
    "problem": null
@@ -99548,7 +101507,7 @@
    "productId": 107105,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -99557,7 +101516,7 @@
    "productId": 211466,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 34.14,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -100143,6 +102102,10 @@
     [
      "2026-12-29",
      34.14
+    ],
+    [
+     "2026-12-30",
+     34.14
     ]
    ],
    "problem": null
@@ -100177,7 +102140,7 @@
    "productId": null,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "candidates": [
@@ -100265,7 +102228,7 @@
    "productId": 211422,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -100440,7 +102403,7 @@
    "productId": 117278,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -100810,7 +102773,7 @@
    "productId": 147230,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 17.95,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -101756,6 +103719,10 @@
     [
      "2026-12-29",
      17.95
+    ],
+    [
+     "2026-12-30",
+     17.95
     ]
    ],
    "problem": null
@@ -101779,7 +103746,7 @@
    "productId": 117277,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -101793,7 +103760,7 @@
    "productId": 147235,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 11.68,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -102779,6 +104746,10 @@
     [
      "2026-12-29",
      11.68
+    ],
+    [
+     "2026-12-30",
+     11.68
     ]
    ],
    "problem": null
@@ -102813,7 +104784,7 @@
    "productId": 147231,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 11.18,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -103799,6 +105770,10 @@
     [
      "2026-12-29",
      11.18
+    ],
+    [
+     "2026-12-30",
+     11.18
     ]
    ],
    "problem": null
@@ -103833,7 +105808,7 @@
    "productId": 211450,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -103857,7 +105832,7 @@
    "productId": 118336,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -104103,7 +106078,7 @@
    "productId": 141939,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 12.28,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -105089,6 +107064,10 @@
     [
      "2026-12-29",
      12.28
+    ],
+    [
+     "2026-12-30",
+     12.28
     ]
    ],
    "problem": null
@@ -105112,7 +107091,7 @@
    "productId": 118335,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -105121,7 +107100,7 @@
    "productId": 147233,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 18.3,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -106107,6 +108086,10 @@
     [
      "2026-12-29",
      18.3
+    ],
+    [
+     "2026-12-30",
+     18.3
     ]
    ],
    "problem": null
@@ -106141,7 +108124,7 @@
    "productId": 542981,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -106227,7 +108210,7 @@
    "productId": 618848,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -106285,7 +108268,7 @@
    "productId": 147234,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 18.27,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -107271,6 +109254,10 @@
     [
      "2026-12-29",
      18.27
+    ],
+    [
+     "2026-12-30",
+     18.27
     ]
    ],
    "problem": null
@@ -107305,7 +109292,7 @@
    "productId": 211487,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 90.0,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -107839,6 +109826,10 @@
     [
      "2026-12-29",
      90.0
+    ],
+    [
+     "2026-12-30",
+     90.0
     ]
    ],
    "problem": null
@@ -107875,7 +109866,7 @@
    "productId": 211463,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -107901,7 +109892,7 @@
    "productId": 125563,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -108351,7 +110342,7 @@
    "productId": 147236,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 11.27,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -109337,6 +111328,10 @@
     [
      "2026-12-29",
      11.27
+    ],
+    [
+     "2026-12-30",
+     11.27
     ]
    ],
    "problem": null
@@ -109360,7 +111355,7 @@
    "productId": 125740,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -109929,8 +111924,8 @@
   "card": {
    "productId": 169946,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
-   "market": 3.57,
-   "date": "2026-12-29",
+   "market": 2.79,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -110764,6 +112759,10 @@
     [
      "2026-12-29",
      3.57
+    ],
+    [
+     "2026-12-30",
+     2.79
     ]
    ],
    "problem": null
@@ -110787,7 +112786,7 @@
    "productId": 125739,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -111217,7 +113216,7 @@
    "productId": 169951,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 5.19,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -111767,6 +113766,10 @@
     [
      "2026-12-29",
      5.19
+    ],
+    [
+     "2026-12-30",
+     5.19
     ]
    ],
    "problem": null
@@ -111790,7 +113793,7 @@
    "productId": 125738,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -111799,7 +113802,7 @@
    "productId": 148410,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 34.51,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -112777,6 +114780,10 @@
     [
      "2026-12-29",
      34.51
+    ],
+    [
+     "2026-12-30",
+     34.51
     ]
    ],
    "problem": null
@@ -112800,7 +114807,7 @@
    "productId": 125737,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -112809,7 +114816,7 @@
    "productId": 211486,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 49.95,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -113651,6 +115658,10 @@
     [
      "2026-12-29",
      49.95
+    ],
+    [
+     "2026-12-30",
+     49.95
     ]
    ],
    "problem": null
@@ -113674,7 +115685,7 @@
    "productId": 125736,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -114240,7 +116251,7 @@
    "productId": 131864,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 12.89,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -115226,6 +117237,10 @@
     [
      "2026-12-29",
      12.89
+    ],
+    [
+     "2026-12-30",
+     12.89
     ]
    ],
    "problem": null
@@ -115249,7 +117264,7 @@
    "productId": 125735,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -115815,7 +117830,7 @@
    "productId": 169950,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 10.65,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -116797,6 +118812,10 @@
     [
      "2026-12-29",
      10.65
+    ],
+    [
+     "2026-12-30",
+     10.65
     ]
    ],
    "problem": null
@@ -116820,7 +118839,7 @@
    "productId": 125734,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -117502,7 +119521,7 @@
    "productId": 131863,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 15.02,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -118484,6 +120503,10 @@
     [
      "2026-12-29",
      15.02
+    ],
+    [
+     "2026-12-30",
+     15.02
     ]
    ],
    "problem": null
@@ -118507,7 +120530,7 @@
    "productId": 693146,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -118516,7 +120539,7 @@
    "productId": 153074,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 19.99,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -118838,6 +120861,10 @@
     [
      "2026-12-29",
      19.99
+    ],
+    [
+     "2026-12-30",
+     19.99
     ]
    ],
    "problem": null
@@ -118872,7 +120899,7 @@
    "productId": 131869,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 26.33,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -119778,6 +121805,10 @@
     [
      "2026-12-29",
      26.33
+    ],
+    [
+     "2026-12-30",
+     26.33
     ]
    ],
    "problem": null
@@ -119801,7 +121832,7 @@
    "productId": 131865,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -120107,7 +122138,7 @@
    "productId": 131866,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 4.29,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -121089,6 +123120,10 @@
     [
      "2026-12-29",
      4.29
+    ],
+    [
+     "2026-12-30",
+     4.29
     ]
    ],
    "problem": null
@@ -121112,7 +123147,7 @@
    "productId": 129896,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -121121,7 +123156,7 @@
    "productId": 169947,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 8.97,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -122103,6 +124138,10 @@
     [
      "2026-12-29",
      8.97
+    ],
+    [
+     "2026-12-30",
+     8.97
     ]
    ],
    "problem": null
@@ -122126,7 +124165,7 @@
    "productId": 129897,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -122135,7 +124174,7 @@
    "productId": 169948,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 13.36,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -123117,6 +125156,10 @@
     [
      "2026-12-29",
      13.36
+    ],
+    [
+     "2026-12-30",
+     13.36
     ]
    ],
    "problem": null
@@ -123140,7 +125183,7 @@
    "productId": 131870,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -123434,7 +125477,7 @@
    "productId": 131871,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 8.95,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -124416,6 +126459,10 @@
     [
      "2026-12-29",
      8.95
+    ],
+    [
+     "2026-12-30",
+     8.95
     ]
    ],
    "problem": null
@@ -124439,7 +126486,7 @@
    "productId": 131693,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -124733,7 +126780,7 @@
    "productId": 152939,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 16.92,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -125715,6 +127762,10 @@
     [
      "2026-12-29",
      16.92
+    ],
+    [
+     "2026-12-30",
+     16.92
     ]
    ],
    "problem": null
@@ -125738,7 +127789,7 @@
    "productId": 133808,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -125804,7 +127855,7 @@
    "productId": 152946,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 19.23,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -126786,6 +128837,10 @@
     [
      "2026-12-29",
      19.23
+    ],
+    [
+     "2026-12-30",
+     19.23
     ]
    ],
    "problem": null
@@ -126809,7 +128864,7 @@
    "productId": 133806,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -126818,7 +128873,7 @@
    "productId": 152933,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 5.57,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -127800,6 +129855,10 @@
     [
      "2026-12-29",
      5.57
+    ],
+    [
+     "2026-12-30",
+     5.57
     ]
    ],
    "problem": null
@@ -127823,7 +129882,7 @@
    "productId": 133807,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -127893,7 +129952,7 @@
    "productId": 169945,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 12.4,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -128875,6 +130934,10 @@
     [
      "2026-12-29",
      12.4
+    ],
+    [
+     "2026-12-30",
+     12.4
     ]
    ],
    "problem": null
@@ -128898,7 +130961,7 @@
    "productId": 133805,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -129144,7 +131207,7 @@
    "productId": 148409,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 10.99,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -130126,6 +132189,10 @@
     [
      "2026-12-29",
      10.99
+    ],
+    [
+     "2026-12-30",
+     10.99
     ]
    ],
    "problem": null
@@ -130149,7 +132216,7 @@
    "productId": 137523,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -130571,7 +132638,7 @@
    "productId": 152931,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 25.04,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -131553,6 +133620,10 @@
     [
      "2026-12-29",
      25.04
+    ],
+    [
+     "2026-12-30",
+     25.04
     ]
    ],
    "problem": null
@@ -131576,7 +133647,7 @@
    "productId": 137872,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -131850,7 +133921,7 @@
    "productId": 169955,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 4.71,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -132760,6 +134831,10 @@
     [
      "2026-12-29",
      4.71
+    ],
+    [
+     "2026-12-30",
+     4.71
     ]
    ],
    "problem": null
@@ -132783,7 +134858,7 @@
    "productId": 141243,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -133313,7 +135388,7 @@
    "productId": 141631,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 2.65,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -133919,6 +135994,10 @@
     [
      "2026-12-29",
      2.65
+    ],
+    [
+     "2026-12-30",
+     2.65
     ]
    ],
    "problem": null
@@ -133942,7 +136021,7 @@
    "productId": 153454,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -134252,7 +136331,7 @@
    "productId": 153453,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 9.99,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -134850,6 +136929,10 @@
     [
      "2026-12-29",
      9.99
+    ],
+    [
+     "2026-12-30",
+     9.99
     ]
    ],
    "problem": null
@@ -134873,7 +136956,7 @@
    "productId": 209439,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -135055,7 +137138,7 @@
    "productId": 169944,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 22.28,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -136037,6 +138120,10 @@
     [
      "2026-12-29",
      22.28
+    ],
+    [
+     "2026-12-30",
+     22.28
     ]
    ],
    "problem": null
@@ -136071,7 +138158,7 @@
    "productId": 149387,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 7.08,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -137053,6 +139140,10 @@
     [
      "2026-12-29",
      7.08
+    ],
+    [
+     "2026-12-30",
+     7.08
     ]
    ],
    "problem": null
@@ -137087,7 +139178,7 @@
    "productId": 149389,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 10.77,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -138068,6 +140159,10 @@
     ],
     [
      "2026-12-29",
+     10.77
+    ],
+    [
+     "2026-12-30",
      10.77
     ]
    ],
@@ -138103,7 +140198,7 @@
    "productId": 149388,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 4.79,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -139085,6 +141180,10 @@
     [
      "2026-12-29",
      4.79
+    ],
+    [
+     "2026-12-30",
+     4.79
     ]
    ],
    "problem": null
@@ -139119,7 +141218,7 @@
    "productId": 169949,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 4.65,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -139993,6 +142092,10 @@
     [
      "2026-12-29",
      4.65
+    ],
+    [
+     "2026-12-30",
+     4.65
     ]
    ],
    "problem": null
@@ -140027,7 +142130,7 @@
    "productId": 211470,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 5.96,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -140833,6 +142936,10 @@
     [
      "2026-12-29",
      5.96
+    ],
+    [
+     "2026-12-30",
+     5.96
     ]
    ],
    "problem": null
@@ -140869,7 +142976,7 @@
    "productId": 211491,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -141064,7 +143171,7 @@
    "productId": 169950,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId) - Mewtwo-EX Challenge Box: kept 169950 (XY183, same print as the 2016 box); 61/162 not sourced",
    "market": 10.65,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -142046,6 +144153,10 @@
     [
      "2026-12-29",
      10.65
+    ],
+    [
+     "2026-12-30",
+     10.65
     ]
    ],
    "problem": null
@@ -142082,7 +144193,7 @@
    "productId": 198772,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 38.04,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -143060,6 +145171,10 @@
     [
      "2026-12-29",
      38.04
+    ],
+    [
+     "2026-12-30",
+     38.04
     ]
    ],
    "problem": null
@@ -143085,7 +145200,7 @@
    "productId": 230426,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": 97.5,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -144083,6 +146198,10 @@
     [
      "2026-12-29",
      97.5
+    ],
+    [
+     "2026-12-30",
+     97.5
     ]
    ],
    "problem": null
@@ -144091,7 +146210,7 @@
    "productId": 169954,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -144892,7 +147011,7 @@
    "productId": 264259,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -145486,7 +147605,7 @@
    "productId": 156258,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 12.15,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -146440,6 +148559,10 @@
     [
      "2026-12-29",
      12.15
+    ],
+    [
+     "2026-12-30",
+     12.15
     ]
    ],
    "problem": null
@@ -146463,7 +148586,7 @@
    "productId": 164314,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -146873,7 +148996,7 @@
    "productId": 191618,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 9.99,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -147723,6 +149846,10 @@
     [
      "2026-12-29",
      9.99
+    ],
+    [
+     "2026-12-30",
+     9.99
     ]
    ],
    "problem": null
@@ -147746,7 +149873,7 @@
    "productId": 179033,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -147823,8 +149950,8 @@
   "card": {
    "productId": 179036,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
-   "market": 16.0,
-   "date": "2026-12-29",
+   "market": 17.0,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -148170,6 +150297,10 @@
     [
      "2026-12-29",
      16.0
+    ],
+    [
+     "2026-12-30",
+     17.0
     ]
    ],
    "problem": null
@@ -148204,7 +150335,7 @@
    "productId": 277679,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -148261,7 +150392,7 @@
    "productId": 246416,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -148270,7 +150401,7 @@
    "productId": 164235,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": 31.24,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -149248,6 +151379,10 @@
     [
      "2026-12-29",
      31.24
+    ],
+    [
+     "2026-12-30",
+     31.24
     ]
    ],
    "problem": null
@@ -149271,7 +151406,7 @@
    "productId": 155061,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -149401,7 +151536,7 @@
    "productId": 155600,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 12.1,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -149711,6 +151846,10 @@
     [
      "2026-12-29",
      12.1
+    ],
+    [
+     "2026-12-30",
+     12.1
     ]
    ],
    "problem": null
@@ -149734,7 +151873,7 @@
    "productId": 161256,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -149743,7 +151882,7 @@
    "productId": 162043,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 11.97,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -150697,6 +152836,10 @@
     [
      "2026-12-29",
      11.97
+    ],
+    [
+     "2026-12-30",
+     11.97
     ]
    ],
    "problem": null
@@ -150731,7 +152874,7 @@
    "productId": 169938,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 6.87,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -151709,6 +153852,10 @@
     [
      "2026-12-29",
      6.87
+    ],
+    [
+     "2026-12-30",
+     6.87
     ]
    ],
    "problem": null
@@ -151732,7 +153879,7 @@
    "productId": 164315,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -152122,7 +154269,7 @@
    "productId": 210765,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 6.5,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -153028,6 +155175,10 @@
     [
      "2026-12-29",
      6.5
+    ],
+    [
+     "2026-12-30",
+     6.5
     ]
    ],
    "problem": null
@@ -153062,7 +155213,7 @@
    "productId": 174495,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 14.27,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -153612,6 +155763,10 @@
     [
      "2026-12-29",
      14.27
+    ],
+    [
+     "2026-12-30",
+     14.27
     ]
    ],
    "problem": null
@@ -153635,7 +155790,7 @@
    "productId": 169414,
    "basis": "exact-name",
    "market": 265.0,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -154261,6 +156416,10 @@
     [
      "2026-12-29",
      265.0
+    ],
+    [
+     "2026-12-30",
+     265.0
     ]
    ],
    "problem": null
@@ -154306,7 +156465,7 @@
    "productId": 170121,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": 27.21,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -154815,6 +156974,10 @@
     ],
     [
      "2026-12-29",
+     27.21
+    ],
+    [
+     "2026-12-30",
      27.21
     ]
    ],
@@ -154852,7 +157015,7 @@
    "productId": 170121,
    "basis": "researched by Gaz 2026-10-17 (jumbo_new_ids.json) - TCGplayer product id from the listed page",
    "market": 27.21,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -155362,6 +157525,10 @@
     [
      "2026-12-29",
      27.21
+    ],
+    [
+     "2026-12-30",
+     27.21
     ]
    ],
    "problem": null
@@ -155387,7 +157554,7 @@
    "productId": 230425,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -155533,7 +157700,7 @@
    "productId": 599671,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -155557,7 +157724,7 @@
    "productId": 209655,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -155763,7 +157930,7 @@
    "productId": 169945,
    "basis": "likely print: user-supplied 2026-10-17, not fully confirmed",
    "market": 12.4,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -156745,6 +158912,10 @@
     [
      "2026-12-29",
      12.4
+    ],
+    [
+     "2026-12-30",
+     12.4
     ]
    ],
    "problem": null
@@ -156768,7 +158939,7 @@
    "productId": 656924,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -157026,7 +159197,7 @@
    "productId": 707231,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -157050,7 +159221,7 @@
    "productId": 175559,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -157152,7 +159323,7 @@
    "productId": 177709,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
    "market": 19.97,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -157742,6 +159913,10 @@
     [
      "2026-12-29",
      19.97
+    ],
+    [
+     "2026-12-30",
+     19.97
     ]
    ],
    "problem": null
@@ -157765,7 +159940,7 @@
    "productId": 175558,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -157774,7 +159949,7 @@
    "productId": 177901,
    "basis": "likely print: user-supplied 2026-10-17, not fully confirmed",
    "market": 15.44,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -158776,6 +160951,10 @@
     [
      "2026-12-29",
      15.44
+    ],
+    [
+     "2026-12-30",
+     15.44
     ]
    ],
    "problem": null
@@ -158810,7 +160989,7 @@
    "productId": 211485,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -158844,8 +161023,8 @@
   "card": {
    "productId": 179036,
    "basis": "user-confirmed 2026-10-17 (jumbo row id -> TCGplayer Jumbo Cards productId)",
-   "market": 16.0,
-   "date": "2026-12-29",
+   "market": 17.0,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -159191,6 +161370,10 @@
     [
      "2026-12-29",
      16.0
+    ],
+    [
+     "2026-12-30",
+     17.0
     ]
    ],
    "problem": null
@@ -159227,7 +161410,7 @@
    "productId": 191605,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -160067,7 +162250,7 @@
    "productId": 211496,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 18.21,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -161013,6 +163196,10 @@
     [
      "2026-12-29",
      18.21
+    ],
+    [
+     "2026-12-30",
+     18.21
     ]
    ],
    "problem": null
@@ -161047,7 +163234,7 @@
    "productId": 191353,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 8.0,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -162025,6 +164212,10 @@
     [
      "2026-12-29",
      8.0
+    ],
+    [
+     "2026-12-30",
+     8.0
     ]
    ],
    "problem": null
@@ -162059,7 +164250,7 @@
    "productId": 707206,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -162094,7 +164285,7 @@
    "productId": 707205,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -162661,7 +164852,7 @@
    "productId": 179368,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 9.43,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -163639,6 +165830,10 @@
     [
      "2026-12-29",
      9.43
+    ],
+    [
+     "2026-12-30",
+     9.43
     ]
    ],
    "problem": null
@@ -163997,7 +166192,7 @@
    "productId": 264312,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -165505,7 +167700,7 @@
    "productId": 169944,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 22.28,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -166487,6 +168682,10 @@
     [
      "2026-12-29",
      22.28
+    ],
+    [
+     "2026-12-30",
+     22.28
     ]
    ],
    "problem": null
@@ -166510,7 +168709,7 @@
    "productId": 733562,
    "basis": "exact-name",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -166577,17 +168776,17 @@
      "productId": 185252,
      "name": "Charizard GX - SM195 (SM Black Star Promo)",
      "number": "SM195",
-     "market": 16.99
+     "market": 17.47
     },
     {
      "productId": 205166,
      "name": "Charizard GX - SM211 (SM Black Star Promo)",
      "number": "SM211",
-     "market": 9.87
+     "market": 10.01
     }
    ],
    "candidateRange": [
-    9.87,
+    10.01,
     25.98
    ],
    "problem": "ambiguous: 3 candidates"
@@ -166631,7 +168830,7 @@
    "productId": 191625,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 18.58,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -167633,6 +169832,10 @@
     [
      "2026-12-29",
      18.58
+    ],
+    [
+     "2026-12-30",
+     18.58
     ]
    ],
    "problem": null
@@ -168147,11 +170350,11 @@
      "productId": 652029,
      "name": "Charizard ex - 054/091",
      "number": "054/091",
-     "market": 5.09
+     "market": 5.32
     }
    ],
    "candidateRange": [
-    5.09,
+    5.32,
     41.99
    ],
    "problem": "ambiguous: 5 candidates"
@@ -168297,7 +170500,7 @@
    "productId": 169944,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 22.28,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -169279,6 +171482,10 @@
     [
      "2026-12-29",
      22.28
+    ],
+    [
+     "2026-12-30",
+     22.28
     ]
    ],
    "problem": null
@@ -169313,7 +171520,7 @@
    "productId": 191618,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 9.99,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -170163,6 +172370,10 @@
     [
      "2026-12-29",
      9.99
+    ],
+    [
+     "2026-12-30",
+     9.99
     ]
    ],
    "problem": null
@@ -170197,7 +172408,7 @@
    "productId": 210765,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 6.5,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -171103,6 +173314,10 @@
     [
      "2026-12-29",
      6.5
+    ],
+    [
+     "2026-12-30",
+     6.5
     ]
    ],
    "problem": null
@@ -171137,7 +173352,7 @@
    "productId": 169938,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 6.87,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -172115,6 +174330,10 @@
     [
      "2026-12-29",
      6.87
+    ],
+    [
+     "2026-12-30",
+     6.87
     ]
    ],
    "problem": null
@@ -172251,17 +174470,17 @@
      "productId": 185252,
      "name": "Charizard GX - SM195 (SM Black Star Promo)",
      "number": "SM195",
-     "market": 16.99
+     "market": 17.47
     },
     {
      "productId": 205166,
      "name": "Charizard GX - SM211 (SM Black Star Promo)",
      "number": "SM211",
-     "market": 9.87
+     "market": 10.01
     }
    ],
    "candidateRange": [
-    9.87,
+    10.01,
     25.98
    ],
    "problem": "ambiguous: 3 candidates"
@@ -172303,7 +174522,7 @@
    "productId": 191625,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 18.58,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -173305,6 +175524,10 @@
     [
      "2026-12-29",
      18.58
+    ],
+    [
+     "2026-12-30",
+     18.58
     ]
    ],
    "problem": null
@@ -173783,11 +176006,11 @@
      "productId": 652029,
      "name": "Charizard ex - 054/091",
      "number": "054/091",
-     "market": 5.09
+     "market": 5.32
     }
    ],
    "candidateRange": [
-    5.09,
+    5.32,
     41.99
    ],
    "problem": "ambiguous: 5 candidates"
@@ -173882,7 +176105,7 @@
    "productId": 270713,
    "basis": "exact-name",
    "market": 109.0,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -174884,6 +177107,10 @@
     [
      "2026-12-29",
      109.0
+    ],
+    [
+     "2026-12-30",
+     109.0
     ]
    ],
    "problem": null
@@ -174918,7 +177145,7 @@
    "productId": 270715,
    "basis": "exact-name",
    "market": 97.62,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -175920,6 +178147,10 @@
     [
      "2026-12-29",
      97.62
+    ],
+    [
+     "2026-12-30",
+     97.62
     ]
    ],
    "problem": null
@@ -175973,13 +178204,13 @@
      "productId": 232443,
      "name": "Pikachu V - SWSH061",
      "number": "SWSH061",
-     "market": 4.13
+     "market": 4.1
     },
     {
      "productId": 260712,
      "name": "Pikachu V - SWSH198",
      "number": "SWSH198",
-     "market": 3.53
+     "market": 3.52
     },
     {
      "productId": 491634,
@@ -175989,7 +178220,7 @@
     }
    ],
    "candidateRange": [
-    3.53,
+    3.52,
     22.0
    ],
    "problem": "ambiguous: 3 candidates"
@@ -176108,7 +178339,7 @@
    "productId": 270714,
    "basis": "exact-name",
    "market": 128.5,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -177110,6 +179341,10 @@
     [
      "2026-12-29",
      128.5
+    ],
+    [
+     "2026-12-30",
+     128.5
     ]
    ],
    "problem": null
@@ -177215,7 +179450,7 @@
    "productId": 203916,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 4.47,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -178193,6 +180428,10 @@
     [
      "2026-12-29",
      4.47
+    ],
+    [
+     "2026-12-30",
+     4.47
     ]
    ],
    "problem": null
@@ -178227,7 +180466,7 @@
    "productId": 475654,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 4.1,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -179205,6 +181444,10 @@
     [
      "2026-12-29",
      4.1
+    ],
+    [
+     "2026-12-30",
+     4.1
     ]
    ],
    "problem": null
@@ -179238,8 +181481,8 @@
   "card": {
    "productId": 537979,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
-   "market": 3.46,
-   "date": "2026-12-29",
+   "market": 3.5,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -180213,6 +182456,10 @@
     [
      "2026-12-29",
      3.46
+    ],
+    [
+     "2026-12-30",
+     3.5
     ]
    ],
    "problem": null
@@ -180247,7 +182494,7 @@
    "productId": 475655,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 7.31,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -181221,6 +183468,10 @@
     [
      "2026-12-29",
      7.31
+    ],
+    [
+     "2026-12-30",
+     7.31
     ]
    ],
    "problem": null
@@ -181255,7 +183506,7 @@
    "productId": 537977,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 2.35,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -182229,6 +184480,10 @@
     [
      "2026-12-29",
      2.35
+    ],
+    [
+     "2026-12-30",
+     2.35
     ]
    ],
    "problem": null
@@ -182263,7 +184518,7 @@
    "productId": 537976,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 2.13,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -183237,6 +185492,10 @@
     [
      "2026-12-29",
      2.13
+    ],
+    [
+     "2026-12-30",
+     2.13
     ]
    ],
    "problem": null
@@ -183260,7 +185519,7 @@
    "productId": 502006,
    "basis": "exact-name",
    "market": 117.49,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -184262,6 +186521,10 @@
     [
      "2026-12-29",
      117.49
+    ],
+    [
+     "2026-12-30",
+     117.49
     ]
    ],
    "problem": null
@@ -184383,11 +186646,11 @@
      "productId": 652029,
      "name": "Charizard ex - 054/091",
      "number": "054/091",
-     "market": 5.09
+     "market": 5.32
     }
    ],
    "candidateRange": [
-    5.09,
+    5.32,
     41.99
    ],
    "problem": "ambiguous: 5 candidates"
@@ -184428,8 +186691,8 @@
   "card": {
    "productId": 666593,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
-   "market": 1.8,
-   "date": "2026-12-29",
+   "market": 1.78,
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -185419,6 +187682,10 @@
     [
      "2026-12-29",
      1.8
+    ],
+    [
+     "2026-12-30",
+     1.78
     ]
    ],
    "problem": null
@@ -185497,7 +187764,7 @@
    "productId": 713269,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 1.69,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -185907,6 +188174,10 @@
     [
      "2026-12-29",
      1.69
+    ],
+    [
+     "2026-12-30",
+     1.69
     ]
    ],
    "problem": null
@@ -185941,7 +188212,7 @@
    "productId": 131868,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 8.64,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -186871,6 +189142,10 @@
     [
      "2026-12-29",
      8.64
+    ],
+    [
+     "2026-12-30",
+     8.64
     ]
    ],
    "problem": null
@@ -186905,7 +189180,7 @@
    "productId": 594779,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": null,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [],
    "problem": "listing found but no priced row"
@@ -187040,7 +189315,7 @@
    "productId": 179368,
    "basis": "unique-name-in-Jumbo-Cards (confirm print)",
    "market": 9.43,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "source": "tcgcsv marketPrice (TCGplayer market; not sold-verified)",
    "history": [
     [
@@ -188017,6 +190292,10 @@
     ],
     [
      "2026-12-29",
+     9.43
+    ],
+    [
+     "2026-12-30",
      9.43
     ]
    ],
