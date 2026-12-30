@@ -1,13 +1,41 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "note": "Headlines and links from public RSS feeds. News signal only; verify at the source. No retailer pages are scraped.",
  "feedStatus": {
   "pokebeach": "failed: HTTPError 500",
-  "googlenews-reprint": "ok (41 entries, 0 new matches)",
-  "googlenews-retail": "ok (18 entries, 2 new matches)",
+  "googlenews-reprint": "ok (41 entries, 1 new matches)",
+  "googlenews-retail": "ok (24 entries, 1 new matches)",
   "pokemon-com-news": "disabled"
  },
  "items": [
+  {
+   "id": "f94ff2790207",
+   "feed": "googlenews-reprint",
+   "title": "Pokémon TCG: Valentine’s Box Restocks on TCGplayer After Selling Out - Joseph Writer Anderson",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0hCWGZUV2x6WTd6WGlVMW1tYUZZODMxM2lTenlZM19waldvM0hHbDRzczZ2c3A0U19rdGE2SElVWDg1LW5GNmxRRmZRZGNyS3dTS3JkbUVfeEs5alFncks0THRVeUdfR1dQdzAxVkViX1QyOUk5aWhMVWEzaHQxd0EyelJaNUZKWER2V3RTNGFZSGRVTWpPT2xUYi15QTJTakJRWDd2eHVON200dG1zNQ?oc=5",
+   "published": "2026-12-30",
+   "firstSeen": "2026-12-30",
+   "classes": [
+    "restock"
+   ],
+   "matched": [
+    "restock"
+   ]
+  },
+  {
+   "id": "ff53687ab0ad",
+   "feed": "googlenews-retail",
+   "title": "Pokémon TCG: Valentine’s Box Restocks on TCGplayer After Selling Out - Joseph Writer Anderson",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0hCWGZUV2x6WTd6WGlVMW1tYUZZODMxM2lTenlZM19waldvM0hHbDRzczZ2c3A0U19rdGE2SElVWDg1LW5GNmxRRmZRZGNyS3dTS3JkbUVfeEs5alFncks0THRVeUdfR1dQdzAxVkViX1QyOUk5aWhMVWEzaHQxd0EyelJaNUZKWER2V3RTNGFZSGRVTWpPT2xUYi15QTJTakJRWDd2eHVON200dG1zNQ?oc=5",
+   "published": "2026-12-30",
+   "firstSeen": "2026-12-30",
+   "classes": [
+    "restock"
+   ],
+   "matched": [
+    "restock"
+   ]
+  },
   {
    "id": "243dd47f0cea",
    "feed": "googlenews-retail",
@@ -2348,57 +2376,6 @@
    "classes": [],
    "matched": [
     "delta reign"
-   ]
-  },
-  {
-   "id": "b39845d2879b",
-   "feed": "googlenews-reprint",
-   "title": "Walmart's Pokémon 30th Celebration TCG Lottery Starts Soon & Includes Mini Tins — Here's How to Win - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOThOejV0LWlQNnFXT19ZRk9DTEhsMEs1aXN6TmVleHpFWVQ4bXNvdmNjdndfa3J4NWhMeUoteldoS1pmNVhQNlpZLTk0LUJNOWxYRy1fVGNubllMckhXbGVlX0h3YVFWa0xuREpnUlhueE1QVUhIMEVWV0UtOGZKSHQ5OVVObzJyRW5HY1NKWGdZcFkxMWM5YXVB?oc=5",
-   "published": "2026-09-30",
-   "firstSeen": "2026-10-07",
-   "classes": [],
-   "matched": [
-    "30th celebration"
-   ]
-  },
-  {
-   "id": "8a112ea8ddf3",
-   "feed": "googlenews-reprint",
-   "title": "The Pokémon Center Opens Pre-Orders For Delta Reign, The Next Big TCG Set - Polygon.com",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON0pVU3ZJaWhma0thRkVkV1BwdXE0NDhUbGtNVmNONjREOEFVRE9lcHVhb2QycnVUcnBYZHZPTW9LbktRSzJJZjc4ZUVoLUlPVFloN185QnpBZFlzWGQxNHBYTmFlTFlSRS1QMy1fVEZ3N2J2cmNPOXRZMm1Bakh4RjRTb0RjcF9xSUYwRw?oc=5",
-   "published": "2026-09-30",
-   "firstSeen": "2026-10-07",
-   "classes": [
-    "preorder"
-   ],
-   "matched": [
-    "pre-order",
-    "delta reign"
-   ]
-  },
-  {
-   "id": "d4f49f992667",
-   "feed": "googlenews-reprint",
-   "title": "Where to buy Pokemon TCG 30th Celebration now that the highly-anticipated set is out - GamesRadar+",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd3VURTE1Y1dyWmY5dEo2VFBXVUgxZ1g1RlhHcjRyVFhYOUtteVM0ZXlaYmwxREVyZEtTZ0N1YVdzZXZ3elo5STM5ei05RzJ6M2lkUnFQRjZpLU82UjRGNU9Eb1hCdHpDNUlvWmtnMkRPZW5XRDJ5cEtjYUVad0dUTHNnczZlREFWeWZKZklVQ0lYa0ZLMnROYWFLTldJUmJXRDRkVlVIdDRaTE1iaENmV2RwVTNOQW83REJIWnNYZmpuQQ?oc=5",
-   "published": "2026-09-30",
-   "firstSeen": "2026-10-08",
-   "classes": [],
-   "matched": [
-    "30th celebration"
-   ]
-  },
-  {
-   "id": "7c933af0f55f",
-   "feed": "googlenews-reprint",
-   "title": "Walmart's Pokémon 30th Celebration TCG Lottery Starts Soon & Includes Mini Tins — Here's How to Win - SheKnows",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY1dRSldyV3IxUUxwR216VWpRZjZUV3VIZHMxSlZqYXJ2b0ZaWVVxN09fU0taNkF3aWZLU0trdTlFUmwyeHFCMTQxdUZxTlFGcFFIWFZEV2w0R3BFdjZ0Z3VoT0ZHWlNvaTRmZnBCRFVVbFNVc0lyY2c1MHluUjRZZGNlVE91d0RiZXV6MEU4ZFo2bVYyajNiR21TcElSZEE2NW45TktoekNzYnc?oc=5",
-   "published": "2026-09-30",
-   "firstSeen": "2026-10-09",
-   "classes": [],
-   "matched": [
-    "30th celebration"
    ]
   }
  ]
