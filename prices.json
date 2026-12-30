@@ -1,6 +1,6 @@
 {
  "count": 541,
- "generated": "2026-12-30T14:01:21Z",
+ "generated": "2026-12-30T16:12:22Z",
  "pinMismatch": [
   {
    "got": "1st Edition",
@@ -3806,12 +3806,12 @@
   "kg-608258"
  ],
  "feedStaleness": {
-  "checked": "2026-12-30T14:01:22Z",
+  "checked": "2026-12-30T16:12:22Z",
   "feeds": [
    {
     "feed": "untracked_sealed.json",
     "generated": "2026-12-28T19:40:32Z",
-    "ageDays": 1.8,
+    "ageDays": 1.9,
     "maxAgeDays": 7,
     "status": "ok"
    },
