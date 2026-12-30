@@ -424,9 +424,14 @@
    "t": "2026-12-30T00:24Z",
    "remaining": 420,
    "label": "hourly"
+  },
+  {
+   "t": "2026-12-30T07:49Z",
+   "remaining": 420,
+   "label": "hourly"
   }
  ],
- "generated": "2026-12-30T00:24Z",
+ "generated": "2026-12-30T07:49Z",
  "resources": [
   {
    "api": "Browse",
@@ -504,7 +509,7 @@
    "api": "Analytics",
    "resource": "developer.analytics.app_rate_limit",
    "limit": 5000,
-   "remaining": 4990,
+   "remaining": 4980,
    "reset": "2026-12-30T08:00:00.000Z",
    "window": 86400
   },
