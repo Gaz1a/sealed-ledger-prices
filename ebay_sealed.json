@@ -6095,7 +6095,7 @@
   }
  ],
  "jumbo": {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "source": "ebay_jumbo.json",
   "items": [
    {
@@ -6127,7 +6127,7 @@
     "kind": "card",
     "title": "Pok\u00e9mon Gengar EX TCG Card Phantom Forces 34/119 Jumbo Oversized Card",
     "url": "https://www.ebay.com/itm/960357232591?_skw=Gengar+EX+jumbo+34%2F119&hash=itemdf99c06fcf:g:C6sAAeSwjiBrEBZw",
-    "allIn": 6.62,
+    "allIn": 6.61,
     "target": 23.94,
     "underTarget": true,
     "auction": true,
@@ -6219,18 +6219,6 @@
     "itemEndDate": "2027-01-03T20:48:50.000Z"
    },
    {
-    "jumboId": "j-2019-pikachu-gx-eevee-gx-special-collection-en",
-    "kind": "sealed",
-    "title": "2019 Pokemon BSP Pikachu & Eevee Special Collection #SM233 Eevee GX ",
-    "url": "https://www.ebay.com/itm/377756223004?_skw=Pikachu+GX+%26+Eevee+GX+Special+Collection&hash=item57f406861c:g:QIUAAeSw0n5rKpxi",
-    "allIn": 27.49,
-    "target": 439.99,
-    "underTarget": true,
-    "auction": true,
-    "bids": 9,
-    "itemEndDate": "2026-12-31T03:32:00.000Z"
-   },
-   {
     "jumboId": "j-2021-blastoise-vmax-battle-box-en",
     "kind": "card",
     "title": "Pokemon TCG Promo SWSH103 Blastoise VMAX JUMBO Card Oversized - MP",
@@ -6291,15 +6279,27 @@
     "itemEndDate": "2027-01-02T23:50:14.000Z"
    },
    {
+    "jumboId": "j-2024-dark-powers-ex-special-collection-en",
+    "kind": "sealed",
+    "title": "2025 POKEMON DARK POWERS EX SPECIAL COLLECTION FACTORY SEALED BOX Q7217-8",
+    "url": "https://www.ebay.com/itm/940203662928?_skw=Dark+Powers+ex+Special+Collection&hash=itemdae8815e50:g:IpoAAeSwV0JrNCmC",
+    "allIn": 15.5,
+    "target": 111.91,
+    "underTarget": true,
+    "auction": true,
+    "bids": 5,
+    "itemEndDate": "2027-01-06T01:15:00.000Z"
+   },
+   {
     "jumboId": "j-2024-legendary-warriors-premium-collection-en",
     "kind": "sealed",
     "title": "Pokemon TCG Sword & Shield Legendary Warriors Premium Collection Factory Sealed",
     "url": "https://www.ebay.com/itm/377761860809?_skw=Legendary+Warriors+Premium+Collection&hash=item57f45c8cc9:g:ou0AAeSwy7xrLVt5",
-    "allIn": 102.5,
-    "target": 178.81,
-    "underTarget": true,
+    "allIn": 197.5,
+    "target": 177.79,
+    "underTarget": false,
     "auction": true,
-    "bids": 11,
+    "bids": 31,
     "itemEndDate": "2026-12-31T17:56:26.000Z"
    },
    {
@@ -6307,11 +6307,11 @@
     "kind": "sealed_528080",
     "title": "Pokemon Scarlet & Violet Paldean Fates Skeledirge EX Premium Collection - Sealed",
     "url": "https://www.ebay.com/itm/206791462152?_skw=Paldean+Fates+Premium+Collection+%5BSkeledirge+ex%5D&hash=item3025bb4d08:g:YJ8AAeSwsxhrLyPh",
-    "allIn": 175.0,
-    "target": 215.03,
+    "allIn": 177.5,
+    "target": 216.9,
     "underTarget": true,
     "auction": true,
-    "bids": 1,
+    "bids": 2,
     "itemEndDate": "2027-01-02T02:18:55.000Z"
    },
    {
@@ -6319,72 +6319,108 @@
     "kind": "sealed",
     "title": "Pok\u00e9mon TCG Paradox Wisdom Premium Collection Kit w/ Promo & Booster (2024)",
     "url": "https://www.ebay.com/itm/366909805515?_skw=Paradox+Wisdom+Premium+Collection&hash=item556d8753cb:g:t2MAAeSwv-xq-37P",
-    "allIn": 72.81,
-    "target": 65.0,
+    "allIn": 72.4,
+    "target": 65.18,
     "underTarget": false,
     "auction": true,
     "bids": 0,
     "itemEndDate": "2027-01-04T22:09:39.000Z"
    },
    {
-    "jumboId": "j-2025-unova-heavy-hitters-premium-collection-en",
+    "jumboId": "j-2025-archaludon-ex-box-en",
     "kind": "sealed",
-    "title": "Pokemon Unova Heavy Hitters Premium Collection Box #IO",
-    "url": "https://www.ebay.com/itm/198896408575?_skw=Unova+Heavy+Hitters+Premium+Collection&hash=item2e4f2657ff:g:Q10AAeSwwtRrMcJq",
-    "allIn": 6.24,
-    "target": 100.68,
+    "title": "2025 POKEMON JOURNEY TOGETHER RESHIRAM & ARCHALUDON EX SEALED BOX Q7217-8",
+    "url": "https://www.ebay.com/itm/940203663209?_skw=Archaludon+ex+Box&hash=itemdae8815f69:g:F~IAAeSwccJrNCmV",
+    "allIn": 8.25,
+    "target": 35.9,
     "underTarget": true,
     "auction": true,
     "bids": 2,
-    "itemEndDate": "2027-01-04T03:27:00.000Z"
+    "itemEndDate": "2027-01-06T01:55:00.000Z"
+   },
+   {
+    "jumboId": "j-2025-archaludon-ex-box-en",
+    "kind": "sealed",
+    "title": "Pokemon TCG Archaludon Ex & Reshiram Ex Box Factory Sealed -Surging Sparks / TWM",
+    "url": "https://www.ebay.com/itm/327533103246?_skw=Archaludon+ex+Box&hash=item4c427e888e:g:r5QAAeSwMmxrNHsJ",
+    "allIn": 24.56,
+    "target": 35.9,
+    "underTarget": true,
+    "auction": true,
+    "bids": 1,
+    "itemEndDate": "2027-01-06T03:34:54.000Z"
    },
    {
     "jumboId": "j-2025-unova-heavy-hitters-premium-collection-en",
     "kind": "sealed",
-    "title": "Pokemon Unova Heavy Hitters Premium Collection Box #LA",
-    "url": "https://www.ebay.com/itm/198896408643?_skw=Unova+Heavy+Hitters+Premium+Collection&hash=item2e4f265843:g:gjUAAeSwPL5rMcJq",
-    "allIn": 6.24,
-    "target": 100.68,
+    "title": "Pokemon Unova Heavy Hitters Premium Collection Box #ZZ",
+    "url": "https://www.ebay.com/itm/198896408611?_skw=Unova+Heavy+Hitters+Premium+Collection&hash=item2e4f265823:g:gecAAeSwJtBrMcJp",
+    "allIn": 7.24,
+    "target": 95.66,
     "underTarget": true,
     "auction": true,
-    "bids": 2,
-    "itemEndDate": "2027-01-04T04:28:00.000Z"
+    "bids": 4,
+    "itemEndDate": "2027-01-04T03:29:00.000Z"
    },
    {
     "jumboId": "j-2025-venusaur-ex-blastoise-ex-premium-collection-en",
     "kind": "sealed",
-    "title": "Pok\u00e9mon TCG: Venusaur ex & Blastoise ex Premium Collection Box New & Sealed",
-    "url": "https://www.ebay.com/itm/327529098886?_skw=Venusaur+ex+%26+Blastoise+ex+Premium+Collection&hash=item4c42416e86:g:TwIAAeSwEPFrMT6Y",
-    "allIn": 51.0,
-    "target": 86.37,
+    "title": "Pokemon TCG- Venusaur ex & Blastoise ex Premium Collection- Sealed/New",
+    "url": "https://www.ebay.com/itm/840263552679?_skw=Venusaur+ex+%26+Blastoise+ex+Premium+Collection&hash=itemc3a39c4ea7:g:GvgAAeSwdDtrMsHC",
+    "allIn": 80.0,
+    "target": 87.06,
     "underTarget": true,
     "auction": true,
-    "bids": 3,
-    "itemEndDate": "2027-01-03T16:37:06.000Z"
+    "bids": 0,
+    "itemEndDate": "2027-01-01T03:00:27.000Z"
+   },
+   {
+    "jumboId": "j-2026-30th-celebration-greninja-ex-box-en",
+    "kind": "sealed",
+    "title": "POK\u00c9MON 30TH CELEBRATION TIN BOX GRENINJA EX PROMO NEW FACTORY SEALED ENGLISH",
+    "url": "https://www.ebay.com/itm/801094299148?_skw=30th+Celebration+Greninja+ex+Box&hash=itemba84f0ee0c:g:ZSUAAeSwbstrMxWK",
+    "allIn": 8.1,
+    "target": 42.89,
+    "underTarget": true,
+    "auction": true,
+    "bids": 2,
+    "itemEndDate": "2027-01-05T02:16:03.000Z"
    },
    {
     "jumboId": "j-2026-30th-celebration-sylveon-ex-box-en",
     "kind": "sealed",
-    "title": "Pok\u00e9mon TCG 30th Celebration Sylveon EX Tin Box Promo Booster English Sealed",
-    "url": "https://www.ebay.com/itm/128268500492?_skw=30th+Celebration+Sylveon+ex+Box&hash=item1ddd65fe0c:g:Yw0AAeSwhmBrLYe7",
-    "allIn": 23.49,
-    "target": 43.34,
+    "title": "Pok\u00e9mon TCG 30th Celebration 2X Kit Sylveon ex Box + Greninja ex Promo",
+    "url": "https://www.ebay.com/itm/128278947207?_skw=30th+Celebration+Sylveon+ex+Box&hash=item1dde056587:g:0gIAAeSwVRZrNjob",
+    "allIn": 24.79,
+    "target": 44.35,
     "underTarget": true,
     "auction": true,
-    "bids": 8,
-    "itemEndDate": "2026-12-31T21:01:53.000Z"
+    "bids": 0,
+    "itemEndDate": "2027-01-07T11:20:35.000Z"
    },
    {
     "jumboId": "j-2015-mega-mewtwo-box-en",
     "kind": "card_211503",
     "title": "Pok\u00e9mon TCG M Mewtwo EX 64/162 Breakthrough Full Art Holo Ultra Rare Jumbo card",
     "url": "https://www.ebay.com/itm/407457754671?_skw=M+Mewtwo+EX+jumbo+64%2F162&hash=item5ede5fee2f:g:2DEAAeSwnIJq2Rn2",
-    "allIn": 171.86,
+    "allIn": 171.48,
     "target": 169.99,
     "underTarget": false,
     "auction": true,
     "bids": 0,
     "itemEndDate": "2027-01-05T10:57:59.000Z"
+   },
+   {
+    "jumboId": "j-2000-corocoro-comic-april-2000-issue-insert-march-15-2000-en",
+    "kind": "card",
+    "title": "Pokemon TCG Nintendo Base Set Charizard 4/102 Jumbo Oversized Holo 120 HP",
+    "url": "https://www.ebay.com/itm/336967594060?_skw=Charizard+jumbo+4%2F102&hash=item4e74d5704c:g:nOoAAeSwxOFrDjkj",
+    "allIn": 69.9,
+    "target": 280.0,
+    "underTarget": true,
+    "auction": true,
+    "bids": 0,
+    "itemEndDate": "2027-01-05T03:06:03.000Z"
    },
    {
     "jumboId": "j-2018-dawn-wings-necrozma-premium-collection-en",
