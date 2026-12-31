@@ -1924,11 +1924,11 @@
    "lastCount": 0
   }
  },
- "checkedAt": "2026-12-30",
- "status": "ok",
+ "checkedAt": "2026-12-31",
+ "status": "skipped: eBay allowance too low after the reserve for other scans; entries rotate to the next run",
  "entriesTotal": 407,
  "entriesChecked": 407,
- "entriesCheckedThisRun": 391,
+ "entriesCheckedThisRun": 0,
  "entriesWithLiveListing": 238,
  "entriesNoHitIn14Days": 166,
  "neverChecked": 0,
@@ -2101,125 +2101,25 @@
   "j-2025-salamence-ex-reshiram-ex-special-collection-en"
  ],
  "markets": "by language: English US/GB/CA/AU; French FR/DE/IT/ES; others all 8",
- "apiCalls": 1816,
- "errors": {
-  "URLError": 3
- },
- "maxCalls": 1814,
- "perMarket": {
-  "EBAY_US": {
-   "queries": 365,
-   "raw": 8383,
-   "kept": 2839
-  },
-  "EBAY_GB": {
-   "queries": 365,
-   "raw": 6507,
-   "kept": 1601
-  },
-  "EBAY_DE": {
-   "queries": 89,
-   "raw": 550,
-   "kept": 7
-  },
-  "EBAY_ES": {
-   "queries": 89,
-   "raw": 1542,
-   "kept": 11
-  },
-  "EBAY_IT": {
-   "queries": 89,
-   "raw": 1598,
-   "kept": 12
-  },
-  "EBAY_FR": {
-   "queries": 89,
-   "raw": 743,
-   "kept": 4
-  },
-  "EBAY_CA": {
-   "queries": 365,
-   "raw": 7981,
-   "kept": 2641
-  },
-  "EBAY_AU": {
-   "queries": 365,
-   "raw": 9280,
-   "kept": 2797
-  }
- },
- "drops": {
-  "EBAY_US": {
-   "noise": 2074,
-   "irrelevant": 1192,
-   "lang": 316,
-   "floor": 1529,
-   "single": 433
-  },
-  "EBAY_GB": {
-   "noise": 1790,
-   "irrelevant": 838,
-   "lang": 275,
-   "floor": 1413,
-   "single": 590
-  },
-  "EBAY_DE": {
-   "noise": 30,
-   "irrelevant": 291,
-   "lang": 57,
-   "floor": 1,
-   "single": 164
-  },
-  "EBAY_ES": {
-   "noise": 189,
-   "irrelevant": 739,
-   "lang": 239,
-   "floor": 0,
-   "single": 364
-  },
-  "EBAY_IT": {
-   "noise": 155,
-   "irrelevant": 720,
-   "lang": 258,
-   "floor": 0,
-   "single": 453
-  },
-  "EBAY_FR": {
-   "noise": 30,
-   "irrelevant": 484,
-   "lang": 10,
-   "floor": 1,
-   "single": 214
-  },
-  "EBAY_CA": {
-   "noise": 1983,
-   "irrelevant": 1085,
-   "lang": 314,
-   "floor": 1482,
-   "single": 476
-  },
-  "EBAY_AU": {
-   "noise": 2088,
-   "irrelevant": 1237,
-   "lang": 331,
-   "floor": 1647,
-   "single": 1180
-  }
- },
+ "apiCalls": 0,
+ "errors": {},
+ "maxCalls": 0,
+ "perMarket": null,
+ "drops": null,
  "noPrice": null,
  "fxSource": "ecb",
  "fxErrors": null,
  "fx": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ecb",
   "rates": {
    "USD": 1.0,
-   "EUR": 1.0597,
-   "GBP": 1.269893,
-   "CAD": 0.692479,
-   "AUD": 0.647343,
-   "JPY": 0.006153,
-   "KRW": 0.00075
+   "EUR": 1.0585,
+   "GBP": 1.270708,
+   "CAD": 0.692826,
+   "AUD": 0.648194,
+   "JPY": 0.00615,
+   "KRW": 0.000753
   },
   "estimated": false,
   "fallbackStreakDays": 0,
@@ -2227,11 +2127,11 @@
   "errors": null
  },
  "allowance": {
-  "remaining": 3950,
+  "remaining": 1930,
   "limit": 5000,
-  "hoursToReset": 13.3,
-  "reserve": 2136,
+  "hoursToReset": 13.0,
+  "reserve": 2095,
   "asked": 2300,
-  "budget": 1814
+  "budget": 0
  }
 }
