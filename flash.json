@@ -1,10 +1,43 @@
 {
- "generated": "2026-12-31T17:17+00:00",
+ "generated": "2026-12-31T23:41+00:00",
  "queries": 72,
  "wants": 91,
  "refused": 0,
- "lastFullScan": "2026-12-31T17:17+00:00",
+ "lastFullScan": "2026-12-31T23:41+00:00",
  "hits": [
+  {
+   "itemId": "v1|920295286099|0",
+   "found": "2026-12-31T23:41+00:00",
+   "wantId": "radar-637384",
+   "want": "Black Bolt Booster Box",
+   "cond": "sealed",
+   "listing": "IN STOCK Pokemon Scarlet & Violet SV11B Black Bolt Booster Box SEALED Japanese",
+   "url": "https://www.ebay.com/itm/920295286099?_skw=Pokemon+Japan+%C2%B7+SV11B%3A+Black+Bolt+Black+Bolt+Booster+Box&hash=itemd645dfa553:g:~JkAAeSwINhrLz~Q",
+   "price": 90.0,
+   "shipping": 0.0,
+   "allIn": 90.0,
+   "target": 131.69,
+   "market": 131.9,
+   "pctUnderTarget": 31.7,
+   "tcgUrl": "https://www.tcgplayer.com/product/637384",
+   "seller": "whatspr-44",
+   "feedbackPct": "100.0",
+   "feedbackScore": 157,
+   "listed": "2026-12-26T17:41:59.000Z",
+   "image": "https://i.ebayimg.com/images/g/~JkAAeSwINhrLz~Q/s-l225.jpg",
+   "photos": [
+    "https://i.ebayimg.com/images/g/~JkAAeSwINhrLz~Q/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/~3EAAeSw6eprLz~Q/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/XecAAeSwbVBrLz~Q/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/-6kAAeSw9HFrLz~P/s-l225.jpg",
+    "https://i.ebayimg.com/images/g/~pwAAeSwd9ZrLz~P/s-l225.jpg"
+   ],
+   "risk": {
+    "score": 0,
+    "band": "low",
+    "flags": []
+   }
+  },
   {
    "itemId": "v1|860150791274|0",
    "found": "2026-12-31T06:40+00:00",
@@ -448,38 +481,6 @@
    "photos": [
     "https://i.ebayimg.com/images/g/08kAAeSwq05rL4qO/s-l225.jpg",
     "https://i.ebayimg.com/images/g/Rb0AAeSw3TZrL4qO/s-l225.jpg"
-   ],
-   "risk": {
-    "score": 0,
-    "band": "low",
-    "flags": []
-   }
-  },
-  {
-   "itemId": "v1|267881414464|0",
-   "found": "2026-12-24T18:52+00:00",
-   "wantId": "k-115",
-   "want": "Kangaskhan 5/64 (holo)",
-   "cond": "nm",
-   "listing": "Kangaskhan 5/64 Jungle Holo Rare 1999 Eng Pokemon WOTC NM Minty! Free shipping ",
-   "url": "https://www.ebay.com/itm/267881414464?_skw=Kangaskhan+5%2F64&hash=item3e5ef9ff40:g:JBUAAeSwgn5rLTnh",
-   "price": 17.99,
-   "shipping": 0.0,
-   "allIn": 17.99,
-   "target": 19.86,
-   "market": 20.35,
-   "pctUnderTarget": 9.4,
-   "tcgUrl": "https://www.tcgplayer.com/product/45131?Condition=Near+Mint&Language=English",
-   "seller": "buyit_4cheap",
-   "feedbackPct": "100.0",
-   "feedbackScore": 235,
-   "listed": "2026-12-24T15:28:19.000Z",
-   "image": "https://i.ebayimg.com/images/g/JBUAAeSwgn5rLTnh/s-l225.jpg",
-   "photos": [
-    "https://i.ebayimg.com/images/g/JBUAAeSwgn5rLTnh/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/B7sAAeSwJtBrLTnm/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/KAEAAeSwVZZrLTnp/s-l225.jpg",
-    "https://i.ebayimg.com/images/g/BIwAAeSw~U9rLTnt/s-l225.jpg"
    ],
    "risk": {
     "score": 0,
