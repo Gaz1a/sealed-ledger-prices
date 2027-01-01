@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "note": "Headlines and links from public RSS feeds. News signal only; verify at the source. No retailer pages are scraped.",
  "feedStatus": {
   "pokebeach": "failed: HTTPError 500",
-  "googlenews-reprint": "ok (40 entries, 2 new matches)",
-  "googlenews-retail": "ok (18 entries, 1 new matches)",
+  "googlenews-reprint": "ok (37 entries, 1 new matches)",
+  "googlenews-retail": "ok (19 entries, 1 new matches)",
   "pokemon-com-news": "disabled"
  },
  "items": [
@@ -65,6 +65,21 @@
    ]
   },
   {
+   "id": "82743c476d72",
+   "feed": "googlenews-retail",
+   "title": "Pokémon Flowing Fists: Release Date, Products & Chase Cards - Cardlines",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd3hrbmRGRTBvQkhIZ3hpRWNnVE85QlRfN1ZmSThCUmpETzJkZjROQUxyTWpvQmRsY3Vmd3c0eDFJeHhHNkRqQVhLbkpDU0g2d3NIemxMa3U4RjctSnhxWWpKbTdMRjlXeDR2Q2xrUnh6UmFzanEtR0xIZFh2b2Y1bHdCeGNxSE9iRWc?oc=5",
+   "published": "2026-12-30",
+   "firstSeen": "2027-01-01",
+   "classes": [
+    "release"
+   ],
+   "matched": [
+    "release date",
+    "flowing fists"
+   ]
+  },
+  {
    "id": "243dd47f0cea",
    "feed": "googlenews-retail",
    "title": "Pokémon Flowing Fists Booster Box Preorders Drop Near MSRP on TCGplayer - Joseph Writer Anderson",
@@ -118,6 +133,20 @@
    "classes": [],
    "matched": [
     "flowing fists"
+   ]
+  },
+  {
+   "id": "da781509c03a",
+   "feed": "googlenews-reprint",
+   "title": "Pokémon Day 2027 Collection Preorders Drop Under $30 on TCGplayer - Joseph Writer Anderson",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVUY2bk1zb3V2bGZpQVI5U2YyRFZEelNzRXR2R09RMzNTb29aTkFILVRxSmhESmNsYUZZc05ubV94cG5VLXJUV3FEMHlxUnBpTEh3emxwTmhDMHIzU2JKdUtXdXd0ZE1faDNDSTRod1pFWGdPTEJDLXNXakx0cUkzc19kR19mZ0x0MGF4UHU5OHZnTnJXNDFCTElJVGU4UWFHcEc1RFFYVEM0akdQeFE?oc=5",
+   "published": "2026-12-28",
+   "firstSeen": "2027-01-01",
+   "classes": [
+    "preorder"
+   ],
+   "matched": [
+    "preorder"
    ]
   },
   {
@@ -2349,45 +2378,6 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQklwaF9oZUlmOTBwcks3RXlhZjFwVDRmWDFyOXIwalk1dHZIdFhoeHN1MEN5N2JZOXBzZi1qanM1ZVpGVlFRckdMSEZfNmQ4TzhaV2FaQnJEb3lsUFJTUkUxYlZjaHlkcXFrbWZCSmltZmp5bGpmUGw3NlBWd2FjXzRNWkJObHZt?oc=5",
    "published": "2026-10-03",
    "firstSeen": "2026-10-09",
-   "classes": [],
-   "matched": [
-    "30th celebration"
-   ]
-  },
-  {
-   "id": "ddcefc58e09e",
-   "feed": "googlenews-reprint",
-   "title": "Pokémon TCG: Here's How to Shop the 30th Celebration Elite Trainer Box & Booster Bundle Online - Billboard",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQODBSVGNXZHRTRVBMZFV3M1paQmtzdFZtdUNzeGI4Z2x2Q3Fsbm9BS1ZINGJHOEI3LVpEYU1kQXNWWm82QlV1Z1ItclhtZFZpOVNfOXdZbVlLZVRXQjlGRnFFU1FNN2F3akhKcjJTdmhQSXpBb2tEY3dYZlBFVXgtQ3lDMEVGeXpBam9mZXF5ZlFucWsteUg0SmRHUm9WUnBnOE5FaVRGOHpBcmFSVjN3M0JuTlRUX2YybHFqdF9pTFlDYW1wa3V4bg?oc=5",
-   "published": "2026-10-02",
-   "firstSeen": "2026-10-07",
-   "classes": [],
-   "matched": [
-    "elite trainer",
-    "30th celebration"
-   ]
-  },
-  {
-   "id": "6e0ed7ce6ef6",
-   "feed": "googlenews-reprint",
-   "title": "Pokémon TCG’s Final 2026 Set Is Already Causing Even More Preorder Chaos - IGN",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ldGM0SDZuYzhTcm8xdVJ3Y2hYZ21WTVhRbjd1aUtwZXcyTjdwWWtIb29WZERHbzRmbWZnTV8yMWx1cjhKS21GS3RmNWl3dDNBT2hTbUxuZ2ZULThPSmlWV25RWG5zRndPNGpxMWVkZnd2SEk?oc=5",
-   "published": "2026-10-02",
-   "firstSeen": "2026-10-07",
-   "classes": [
-    "preorder"
-   ],
-   "matched": [
-    "preorder"
-   ]
-  },
-  {
-   "id": "96d6a804ba2d",
-   "feed": "googlenews-reprint",
-   "title": "Macy’s Is Giving Away Free Pokémon 30th Celebration Promo Cards *Today* — When You'll Want to Be Online - SheKnows",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc1JBTThfUXdVRm85ZzJoa3o0QnRqQUJ2aFZGZnJnSTdpemhhSE14RDRDX3czRlZZOWFlTmZTcjZEc04zMkNIY2JlaVM0V3NVSkhBV05TVXc5aHc1WXZkLVdHa0ZUY2JmWU96VXY4b3hTWGs1YzBVS1dDOFc5Ums0N1M0a3VlUTJLUlA3X0ZldVJ2Q09RUHU3THVqVlEtd1ByZ1lsRHpQRGY?oc=5",
-   "published": "2026-10-02",
-   "firstSeen": "2026-10-07",
    "classes": [],
    "matched": [
     "30th celebration"
