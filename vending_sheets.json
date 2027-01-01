@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-31T20:25:30+00:00",
+ "generated": "2027-01-01T20:41:22+00:00",
  "rule": "Series 2 at $300 all-in or less (Gaz, Nov 16); unpeeled only",
  "deals": [],
  "bySheet": {
   "vs-00": {
-   "n": 6,
+   "n": 5,
    "cheapest": {
     "title": "Unpeeled 1997 Pokemon World Hobby Fair Vending Sheet 00 Pikachu Mewtwo Mew Rare!",
     "url": "https://www.ebay.com/itm/198858842901",
@@ -19,7 +19,7 @@
    "cheapest": {
     "title": "Pokemon Card Vending Series 1 Blue Sheet No 3 Mt Moon Unpeeled 1998 Japanese",
     "url": "https://www.ebay.com/itm/336762055346",
-    "landed": 572.08,
+    "landed": 906.8,
     "auction": false,
     "bids": null,
     "ends": null
@@ -134,9 +134,9 @@
    "cheapest": {
     "title": "Pok\u00e9mon Japanese Vending Series 2 Red Sheet Unpeeled #14 Ultra Rare HTF",
     "url": "https://www.ebay.com/itm/801101636135",
-    "landed": 73.66,
+    "landed": 81.0,
     "auction": true,
-    "bids": 1,
+    "bids": 4,
     "ends": "2027-01-07T03:27:30.000Z"
    }
   },
@@ -151,12 +151,23 @@
     "ends": null
    }
   },
-  "vs2-17": {
-   "n": 3,
+  "vs2-16": {
+   "n": 1,
    "cheapest": {
-    "title": "Pokemon Vending Series 2 (Red) Japanese Sheet #17 unpeeled mint condition",
+    "title": "Pok\u00e9mon Vending Series 2 (Red) japanese Sheet #16 unpeeled mint condition",
     "url": "https://www.ebay.com/itm/366829920834",
-    "landed": 337.01,
+    "landed": 335.23,
+    "auction": false,
+    "bids": null,
+    "ends": null
+   }
+  },
+  "vs2-17": {
+   "n": 2,
+   "cheapest": {
+    "title": "Pokemon Card 1998 Vending Series 2 Sheet 17 Kabuto Grimer Koffing Unpeeled Japan",
+    "url": "https://www.ebay.com/itm/377752391029",
+    "landed": 2499.75,
     "auction": false,
     "bids": null,
     "ends": null
@@ -254,20 +265,9 @@
     "bids": null,
     "ends": null
    }
-  },
-  "vs3-17": {
-   "n": 1,
-   "cheapest": {
-    "title": "Pokemon Card Japanese Vending Series 3 Sheet #17 Unpeeled Bill's Cottage 1999",
-    "url": "https://www.ebay.com/itm/801095185591",
-    "landed": 660.0,
-    "auction": false,
-    "bids": null,
-    "ends": null
-   }
   }
  },
- "listings": 67,
+ "listings": 65,
  "lots": [
   {
    "sheet": "lot",
@@ -295,18 +295,6 @@
   },
   {
    "sheet": "lot",
-   "title": "Vending Series 2 Complete Set Unpeeled Glossy Japanese sheets 1-18",
-   "url": "https://www.ebay.com/itm/880243615815",
-   "auction": false,
-   "price": 11950.0,
-   "shipping": null,
-   "landed": null,
-   "bids": null,
-   "ends": null,
-   "seller": "theupkeepgames"
-  },
-  {
-   "sheet": "lot",
    "title": "1998 Japanese Pok\u00e9mon Vending Series 2, Complete 1-18 Unpeeled Sheets. Pristine!",
    "url": "https://www.ebay.com/itm/327018763637",
    "auction": false,
@@ -316,6 +304,18 @@
    "bids": null,
    "ends": null,
    "seller": "satoshimonsters"
+  },
+  {
+   "sheet": "lot",
+   "title": "Vending Series 2 Complete Set Unpeeled Glossy Japanese sheets 1-18",
+   "url": "https://www.ebay.com/itm/880243615815",
+   "auction": false,
+   "price": 11950.0,
+   "shipping": null,
+   "landed": null,
+   "bids": null,
+   "ends": null,
+   "seller": "theupkeepgames"
   },
   {
    "sheet": "lot",
@@ -331,18 +331,6 @@
   },
   {
    "sheet": "lot",
-   "title": "Vending Series 3 Complete Set Unpeeled Glossy Japanese Ooyama Pikachu",
-   "url": "https://www.ebay.com/itm/880243572306",
-   "auction": false,
-   "price": 12950.0,
-   "shipping": null,
-   "landed": null,
-   "bids": null,
-   "ends": null,
-   "seller": "theupkeepgames"
-  },
-  {
-   "sheet": "lot",
    "title": "1998 Japanese Vending Series 1 Expansion Sheets #7, #11, & #14 Unpeeled NM\ud83d\udd25 Lot",
    "url": "https://www.ebay.com/itm/198443988301",
    "auction": false,
@@ -352,6 +340,18 @@
    "bids": null,
    "ends": null,
    "seller": "rudley-trading-cards"
+  },
+  {
+   "sheet": "lot",
+   "title": "Vending Series 3 Complete Set Unpeeled Glossy Japanese Ooyama Pikachu",
+   "url": "https://www.ebay.com/itm/880243572306",
+   "auction": false,
+   "price": 12950.0,
+   "shipping": null,
+   "landed": null,
+   "bids": null,
+   "ends": null,
+   "seller": "theupkeepgames"
   }
  ]
 }
